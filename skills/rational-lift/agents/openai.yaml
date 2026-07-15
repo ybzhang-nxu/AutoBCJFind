@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rational Lift"
+  short_description: "Lift modular affine solutions to rationals"
+  default_prompt: "Use $rational-lift to perform CRT reconstruction, bounded rational lifting, and exact modular remapping."

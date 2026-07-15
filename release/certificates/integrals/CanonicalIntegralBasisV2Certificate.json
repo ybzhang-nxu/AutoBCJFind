@@ -1,0 +1,109 @@
+{
+  "artifact_type": "CanonicalIntegralBasisV2Certificate",
+  "content_hash": "b13d90b289298c30ae01b14c4da9988bfffed3988de10b8705775977692d9edc",
+  "payload": {
+    "basis": {
+      "basis_id": "exact_shifted_scalar_5pt_v2",
+      "exact_in_epsilon": true,
+      "master_count": 11,
+      "master_ids": [
+        "P5_Dplus2",
+        "B4_hat1",
+        "B4_hat2",
+        "B4_hat3",
+        "B4_hat4",
+        "B4_hat5",
+        "U2_13",
+        "U2_24",
+        "U2_35",
+        "U2_14",
+        "U2_25"
+      ]
+    },
+    "certificate_id": "CANONICAL_INTEGRAL_BASIS_5PT_V2",
+    "coefficient_domain": {
+      "denominator_alphabet": [
+        "D_loop - 4",
+        "s12",
+        "s12 - s34",
+        "s12 - s45",
+        "s23",
+        "s23 - s45",
+        "s23 - s51",
+        "s34",
+        "s34 - s51",
+        "s45",
+        "s51"
+      ],
+      "denominator_alphabet_generated_live": true,
+      "direct_D_loop_4_substitution": "FORBIDDEN_SINGULAR_SPECIALIZATION",
+      "epsilon_limit_policy": "REDUCE_AS_RATIONAL_FUNCTION_THEN_TAKE_CONTROLLED_LAURENT_LIMIT",
+      "generic_localization_domain": "(D_loop-4)*s12*s23*s34*s45*s51*(s12-s34)*(s12-s45)*(s23-s45)*(s23-s51)*(s34-s51) != 0"
+    },
+    "denominator_sign_bridge": {
+      "coefficient_map": "c_Y=(-1)^(N_source+N_target)*c_FIRE",
+      "fire": "D_i=-Y_i",
+      "independent_feynman_parameter_residual": "VERIFIED",
+      "per_term_signs_regenerated": true
+    },
+    "epsilon_precision_policy": {
+      "exact_basis": [
+        "P5_Dplus2",
+        "B4_hat1",
+        "B4_hat2",
+        "B4_hat3",
+        "B4_hat4",
+        "B4_hat5",
+        "U2_13",
+        "U2_24",
+        "U2_35",
+        "U2_14",
+        "U2_25"
+      ],
+      "shifted_pentagon_O_epsilon_claim_made": false,
+      "shifted_pentagon_omission_authorized": false,
+      "through_epsilon0_basis": [
+        "P5_Dplus2",
+        "B4_hat1",
+        "B4_hat2",
+        "B4_hat3",
+        "B4_hat4",
+        "B4_hat5",
+        "U2_13",
+        "U2_24",
+        "U2_35",
+        "U2_14",
+        "U2_25"
+      ]
+    },
+    "evidence_boundary": {
+      "gate1_claimed": false,
+      "graph_or_integrated_amplitude_claimed": false,
+      "same_D_rank_and_all_10_triangle_rules": "DUAL_KIRA_3.1_AND_FIRE_6.5.2",
+      "shifted_pentagon": "BDK_EXACT_RECURRENCE_REGENERATED_FROM_S_INVERSE",
+      "shifted_pentagon_dual_IBP_claimed": false
+    },
+    "map_chain": {
+      "all_kira_fire_exact_residuals_zero": true,
+      "all_triangle_rows_nonempty": true,
+      "candidate_source_count": 21,
+      "candidate_to_same_D_map_sha256": "6c0907a2255bf9f5065408c4c3a69b37a6d6fa17f4238406ffe15d82513e9754",
+      "candidate_to_shifted_map_sha256": "43a33e8356a78e92edec29ba4fb5d4c1af3fc8522454501dabf88e5e21efbb94",
+      "coefficient_term_comparison_count": 26,
+      "same_D_master_rank": 11,
+      "same_D_to_shifted_map_sha256": "815b34e2efed3e0166a7afa5dd481483584cf8b53feed75d5cc9e32897b3ec27",
+      "shifted_master_count": 11,
+      "triangle_reduction_count": 10
+    },
+    "schema_version": 1,
+    "status": "EXACT_11_ELEMENT_SHIFTED_BASIS_CERTIFIED"
+  },
+  "schema_version": 1,
+  "spec_hash": "e3fc568f35cec0d0dc31117823ff272e9e852d7820099832275bc09d266908cc",
+  "upstream_hashes": [
+    "a0cfb00da9a710f5ca42e29e46a50881b1834c1be1c02a7376651bf926710764",
+    "bd3f0fc42fb6d2cc51d53fb037109bb2ccfbf27832b889ea575db67489ffb3ee",
+    "c7615ab3dc9f5d034d71596078a6c156b9ff17fab9798c56e2a63ac155f3f11c",
+    "cebd7c5fe8d52505e81a5e19e64ed3098747b671d6eca9646bc9a546103d18fe"
+  ]
+}

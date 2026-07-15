@@ -1,0 +1,80 @@
+stage_id: current-formula-blind-reconstruction
+schema_version: 1
+claim: UNIQUE_WITHIN_FORMULA_SHAPED_ANSATZ
+scope: >-
+  Uniqueness in the declared 72-column B1--B6 formula-shaped ansatz only;
+  this is not a completeness claim for a general local full ansatz.
+
+raw_target_contract:
+  training_source: full_cut
+  training_backend: T1
+  holdout_sources:
+    - full_cut
+    - dimension_cut
+  holdout_backend: T2
+  target_definition: direct physical-state tree cut with no known-sector subtraction
+
+training:
+  prime: 1000003
+  dimension: 6
+  samples_per_topology: 7
+  external_seed_base: 10000
+  cut_seed_base: 20000
+  seed_schedule: external=base+2*serial; cut=base+3*serial
+
+holdout_suites:
+  - prime: 1000033
+    source: full_cut
+    dimension: 6
+    external_seed_base: 310000
+    cut_seed_base: 410000
+  - prime: 1000037
+    source: full_cut
+    dimension: 6
+    external_seed_base: 510000
+    cut_seed_base: 610000
+  - prime: 1000037
+    source: dimension_cut
+    profile:
+      D_mom_ext: 4
+      D_pol_ext: 6
+      D_loop: 6
+      D_spin: 8
+    external_seed_base: 710000
+    cut_seed_base: 810000
+
+cut_topologies:
+  - [1, 1, 1, 1, 1]
+  - [2, 1, 1, 1]
+  - [1, 2, 1, 1]
+  - [1, 1, 2, 1]
+  - [1, 1, 1, 2]
+  - [1, 2, 2]
+  - [2, 1, 2]
+  - [2, 2, 1]
+  - [1, 1, 3]
+  - [1, 3, 1]
+  - [3, 1, 1]
+  - [2, 3]
+  - [3, 2]
+
+solve_contract:
+  column_count: 72
+  required_rank: 72
+  required_augmented_rank: 72
+  required_nullity: 0
+  reconstruction: bounded extended-Euclidean modular rational reconstruction
+
+artifact_contract:
+  chain:
+    - effective_stage_spec
+    - raw_training_rows
+    - unique_solution
+    - sealed_holdout
+  strict_verifier_recomputes:
+    - effective StageSpec hash and schedule
+    - basis definition hash
+    - raw rows and direct targets
+    - rank, augmented rank, pivots, kernel, and exact coefficients
+    - fresh-prime T2 holdout residuals
+    - complete dependency DAG

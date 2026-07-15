@@ -1,0 +1,43 @@
+schema_version: 1
+stage_id: 5pt-Q-survival-full-minireplay
+project: AutoBCJ-MinReplay
+
+theory:
+  name: pure_yang_mills
+  loops: 1
+  points: 5
+
+prescription:
+  equality: strict_fixed_routing_pointwise
+  state_sum: ordinary_physical
+  routing: fixed_adjacent_loop_routing
+  scaleless: retained
+  surface_terms: not_quotiented
+
+kinematics:
+  external_embedding: four_dimensional_massless
+  cut_dimension_profiles:
+    - {prime: 1000003, D: 6, seed: 0}
+  state_dimension_symbol: Ds
+
+unknowns:
+  master_policy: fixed_leg_master_words
+  sector: routed_Q
+  presentation:
+    generator: A_a_B_b_C_c
+    routes: [1, 2, 3, 4, 5]
+  known_answer_policy: post_audit_only
+
+constraints:
+  filtration: [maximal, adjacent_boxes, balanced_triples, three_leg_corner_triples, doubles]
+
+replay:
+  mode: full
+  sample_count: 64
+
+acceptance:
+  presentation_dimension: 125
+  quotient_dimension: 64
+  presentation_kernel_dimension: 61
+  final_physical_nullity: 0
+  floating_proofs: forbidden

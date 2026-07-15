@@ -1,0 +1,110 @@
+schema_version: 1
+stage_id: 5pt-full-basis-affine-particular-physical-helicity-profile-matrix-promotion-v1
+scope: root_last_formal_promotion_of_exact_16_profile_472_source_affine_maps
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_affine_particular_physical_helicity_profile_matrix_promotion.py
+  module_sha256: ec2b534b1ec179a39277fe51f018d6ed621924c2f75fbf950030f957eebc9d7d
+  script_path: scripts/build_full_basis_affine_particular_physical_helicity_profile_matrix_promotion.py
+  script_sha256: d779a782537abbdcd4079e37520460878f3bff1aacd74aeb2a05c9a0d4e909ec
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  discovery_module_path: src/autobcj_minireplay/full_basis_affine_particular_physical_helicity_profile_matrix.py
+  discovery_module_sha256: 2335143054ad9a05cad6932c2384f1171c377d8e1445a1a66b3302585212d981
+  discovery_script_path: scripts/build_full_basis_affine_particular_physical_helicity_profile_matrix.py
+  discovery_script_sha256: cf03ba0ef06d08c2099a008796208d87af4ec00ebe5fd7288d5ddae6c25807b0
+  forbidden_production_imports:
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+registered_discovery:
+  stage_spec_path: specs/full_basis_affine_particular_physical_helicity_profile_matrix_5pt.yaml
+  stage_spec_raw_sha256: 83942d3218b250dea2dfc88a4f1accfd917c677ede3242a44be88139ec42eabc
+  stage_spec_sha256: 01fdc5ad7fc199210ac317926f242e1e191402173628d63925706ac9e1e74f5c
+  pilot_result_sha256: b510ec11d29a3e55a210301b79616b908d8cb38c5add9309b70265d33fe273d2
+  profile_map_type: FullBasisAffineParticularPhysicalHelicityProfileAffineMap
+  profile_map_sha256s:
+    - c434873af9ac017bb798f13f988c020aa5d52b293b1136d2ac5976151276eb18
+    - 216685353d0e6a32d809031284f32b850071b6b19c667cbb3de4f1179047ca01
+    - dc7a44cd75fdce1bb51200032ee38fc7902d000d9d2267b191a058b6010740b3
+    - 3deab7c9b267da08299bef362972cef1384bf0f30d5d9f32db944faeb317802d
+    - 58bd769fdf1a1742d5c43058114fb5c837c80d0e0820c8f0a8998e9be9256497
+    - 2eef733e4a825d85aeaf05c8d38bc9629ec3894d3d42f0ffafeeef3e7ddb0082
+    - 4944cb24f45b405f769134f0588bbe1e3b575f47991ebbbb24571fdaf9d852fc
+    - 8c13d14e6130d78d27647809fb856ce6c20d8542435c0ea93ee306b30374688f
+    - 7bb92c0c1f851754b4e12055bcdbf0d764fd1a6b918158f79ea5af37c23c5c0f
+    - cc6aa63dc77eab180dfe750ae038d7f7fc8a562d2c57c1ab628dad412ee23436
+    - 78a50331e98a87b10e5895f4484803db958c444b15e7839da4145e0fabd2fddf
+    - 8062263f7e2e96f71e77566b544b08f034724589430fb89faa069379bf47391b
+    - bb36c1d05de8fb0b0fbf6f56670c7a2f5d91e60653317aca2d30070854dd11b3
+    - 9690df0c8747afd7590378cd6ef36fe3add4d10da2faf02988520c47c1b0eb51
+    - 3ef1d4667fb8e9b58065a3e2eed4fdb063152b2118166b29d01c3d111e0a6cb0
+    - 4848ba541ee97bb55ac4e1be8360ba3c0742429fa60ed017218c4b9c9196b155
+  profile_map_sha256s_sha256: 7c3ba8cd9cfceb467ab3c640b73ee6a42607bc7b6cb8e59189db19f8e67ac7ad
+  profile_results_sha256: 379cbc1bc8b7baf483d9b53a64d6ba1048dc3c7f46a1dbbc5b534ac1938f9654
+  matrix_type: FullBasisAffineParticularPhysicalHelicityProfileMatrix
+  matrix_sha256: 1c1078023818a525f456b0d1400fc63d6f65e8f38dc2f0c3e7f9857e41da2411
+  discovery_clean_replay_type: FullBasisAffineParticularPhysicalHelicityProfileMatrixCleanReplay
+  discovery_clean_replay_sha256: 8c29208b9026a713197c76dea622139b910c6d59b54693c579c6b4678ae46609
+  profile_count: 16
+  record_count_per_profile: 472
+  total_affine_record_count: 7552
+  scratch_object_count: 18
+  scratch_total_bytes: 344607
+  scratch_manifest_sha256: f95095c007f907189a24b11ad5114a342fff835598626000942c7536869f9692
+  scratch_path_is_not_a_formal_input: true
+  discovery_formal_CAS_promotion_authorized: false
+
+upstream_closure:
+  promotion_certificate_sha256: 17c1014d0a17b959217d4e259a7485b10c8f51c8c2017e9454d9cb2d9fe969fa
+  promotion_clean_replay_sha256: 3b8321ab3fe4f0983eac879547b8755f15b571672143ee8134d7fdf4e711830f
+  particular_P_LSZ_vector_projection_sha256s:
+    - 3de9fa277c9717ac3f287aabfb94f02a2f481b08dc1e09c62a2a5b7843b1e560
+    - 192f25b3f0db5368b9ab8d899f5437d010fea147fabd55f2df741f1e54c75c5a
+  particular_P_LSZ_certificate_sha256: c0195924f3f06dda935cb3421047e038d6ab96eff03df41d888f3acbe9712b84
+  particular_P_LSZ_clean_replay_sha256: e7fbbf12d6ded9292094baaf826b84e34feed2bb591de2e711fcb524ef61acd7
+  frozen_profile_matrix_sha256: 810530f0445df9da586402237bdd402d3238a9b557cfd4e1b3e03cd5dc98ced6
+  frozen_profile_matrix_clean_replay_sha256: f25f44147667af9756202086a4511cb28dab24da9a76f2399145bd6c85bc883a
+
+formal_execution_contract:
+  scratch_path_must_not_be_read_or_required: true
+  formal_inputs_are_repository_upstreams_only: true
+  first_live_rebuild_writes_exactly_16_maps_plus_matrix: true
+  second_live_rebuild_byte_compares_all_16_times_472_records: true
+  discovery_clean_written_only_after_second_live_rebuild: true
+  READY_certificate_written_after_all_18_discovery_objects: true
+  promotion_clean_replay_written_last: true
+  profile_order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  worker_count: 1
+  hard_max_rss_kib: 5242880
+  required_process_swap_delta_kib: 0
+  content_addressed_create_once: true
+
+artifact_plan:
+  profile_map_type: FullBasisAffineParticularPhysicalHelicityProfileAffineMap
+  profile_map_count: 16
+  matrix_type: FullBasisAffineParticularPhysicalHelicityProfileMatrix
+  discovery_clean_replay_type: FullBasisAffineParticularPhysicalHelicityProfileMatrixCleanReplay
+  READY_type: FullBasisAffineParticularPhysicalHelicityProfileMatrixReady
+  promotion_clean_replay_type: FullBasisAffineParticularPhysicalHelicityProfileMatrixPromotionCleanReplay
+  formal_object_count: 20
+  READY_is_root_last_after_discovery_clean: true
+  promotion_clean_is_terminal_object: true
+
+claim_boundary:
+  status: FULL_BASIS_AFFINE_PARTICULAR_PHYSICAL_HELICITY_PROFILE_MATRIX_READY
+  exact_16_profile_472_source_affine_maps_formally_promoted: true
+  matrix_first_affine_Kira_reduction_ready: true
+  particular_P_LSZ_graph_space_projection_bound: true
+  direct_reduction_complete: false
+  Kira_backend_or_artifact_opened: false
+  IBP_or_reduction_table_consumed: false
+  candidate_MI_artifact_opened: false
+  known_formula_target_or_validation_protocol_consumed: false
+  scientific_full_numerator_certificate: false

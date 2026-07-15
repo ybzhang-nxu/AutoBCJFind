@@ -1,0 +1,114 @@
+schema_version: 1
+stage_id: 5pt-layered-full-numerator-reconstruction-production-v1
+scope: reconstruction_only_12_grouped_jobs_36_dimension_cells
+
+frozen_framework:
+  stage_spec_path: specs/layered_full_numerator_solver_5pt.yaml
+  stage_spec_raw_sha256: 8afb58e12fc095a542eab03218f4933b324980b08c3136a22de99921d99865df
+  stage_spec_sha256: a545d3e0a9624c060dfae645fb25eee0bf2c4640b59034680931649ab4ac620e
+  solver_module: src/autobcj_minireplay/layered_full_numerator_solver.py
+  solver_source_sha256: 4fb27c1bcf6586596ea7047123b843c62a8efc330834109a25b631d2499ca1ae
+  production_module: src/autobcj_minireplay/layered_full_numerator_production.py
+  production_source_sha256: b588ea9d90bf349f25c014dec29c6cd9688a473b8350b17c30616663dfae4616
+  artifact_dag_module: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_source_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  linear_algebra_module: src/autobcj_minireplay/linear_algebra.py
+  linear_algebra_source_sha256: 7031131720c12ab2b87c3f0fc90704b3ed403950130e2a86fc1082fd62f1e3b5
+  answer_blind_dependency_closure:
+    src/autobcj_minireplay/__init__.py: 7a70b904d2c17dcebf60a8ef774182887e67cf5d9dfd8314d532b278521c1224
+    src/autobcj_minireplay/artifact_dag.py: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+    src/autobcj_minireplay/linear_algebra.py: 7031131720c12ab2b87c3f0fc90704b3ed403950130e2a86fc1082fd62f1e3b5
+    src/autobcj_minireplay/full_basis_cut_lhs.py: c7da93c5fcd44496338e75a074284d43b0cdcc664e467ad3e8bd229c8d9456d5
+    src/autobcj_minireplay/full_basis_evaluator.py: 6fb70039ac22700c2651a13a6eb7188347daeaab7c97eb4b19abe2a7167cf7f7
+    src/autobcj_minireplay/graph_color_registry.py: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25
+    src/autobcj_minireplay/conventions.py: 479aa118e64f186179d065ed10fd53d2e6a74b23f3ef0d2d135b74a884c5c2f4
+    src/autobcj_minireplay/stage04i/finite_field.py: 10fcd5131c513c338c9d490f39b2dd463d8f9e9f9b6e6755c7e3d1c2e55b0de5
+    src/autobcj_minireplay/stage04i/__init__.py: 6d0876b7d8a7cbe65281cebb53c6c5cbea6b7d2c8cb0347e78a584773d9e6965
+    src/autobcj_minireplay/stage04i/dimensions.py: 108540a9e3388d0535b4d88cc84ba75b99544c7fea25bf826e13715041feb827
+    src/autobcj_minireplay/stage04i/dimension_cut.py: 5e0ea5b48db7110a64fb7939a265886169c67af4b1c4ff379dab6d2c7e297751
+    src/autobcj_minireplay/stage04i/explicit_tree.py: 7776baa3581e952da8bc5ad23d0b5e19710da6a6e1aad7648eaf0842d481f0fb
+    src/autobcj_minireplay/stage04i/cuts.py: 9b9ad0aa5f4765ba438b8c9119d9917304f73e38b60c962cd09e7cb0c73756a1
+    src/autobcj_minireplay/stage04i/full_cut.py: 9e2073ff6d646062dd3522dd7b11cdf00411f2472affd6cd504e487b89e831e2
+    scripts/run_layered_full_numerator_reconstruction.py: b1ed175dc8e746943cc2cae1102958fffc5f9ed13a97e35ed5d294c3c79591d9
+
+reconstruction_schedule:
+  grouped_job_count: 12
+  logical_cell_count: 36
+  D_spin_cells_per_group: 3
+  prime_order: [1000033, 1000121, 1100009]
+  dimension_profiles:
+    - D_loop: 6
+      D_mom_ext: 4
+      D_pol_ext: 6
+      profile_ids: [Dl6-profile-A, Dl6-profile-B]
+      D_spins: [6, 8, 10]
+    - D_loop: 8
+      D_mom_ext: 4
+      D_pol_ext: 8
+      profile_ids: [Dl8-profile-A, Dl8-profile-B]
+      D_spins: [8, 10, 12]
+  job_order: prime_then_D_loop_then_profile
+  only_training_seed_namespace_is_consumed: true
+  non_reconstruction_prime_or_seed_namespace_access: forbidden
+
+layers:
+  order: [M, B, T, D]
+  topology_round_robin:
+    M: [[1, 1, 1, 1, 1]]
+    B: [[2, 1, 1, 1], [1, 2, 1, 1], [1, 1, 2, 1], [1, 1, 1, 2]]
+    T: [[1, 1, 3], [1, 3, 1], [3, 1, 1], [1, 2, 2], [2, 1, 2], [2, 2, 1]]
+    D: [[2, 3], [3, 2]]
+  S_layer_opened: false
+
+adaptive_sampling:
+  selection: substituted_parameter_row_incremental_multi_RHS_RREF
+  topology_order: strict_round_robin
+  minimum_successful_trials_per_topology: 3
+  rank_stagnation_window_after_all_topologies_visited: 64
+  maximum_successful_trials_per_current_parameter: 32
+  maximum_bad_point_attempts_per_fixed_sample: 128
+  accept_only_parameter_rank_increase: true
+  retain_any_dependent_augmented_inconsistency_as_blocker: true
+  no_expected_rank_or_nullity_is_frozen: true
+  final_crosscheck: one_FLINT_RREF_of_A_with_three_RHS
+  layer_transition: three_particulars_plus_one_shared_kernel
+
+content_addressed_storage:
+  root_is_runtime_only: true
+  T2_cache_subdir: base-cache/T2-cut-objects
+  shared_row_subdir: base-cache/shared-orbit-rows
+  compact_reference_artifact_type: LayeredReconstructionCompactReference
+  bad_point_artifact_type: LayeredReconstructionBadPoint
+  trial_manifest_artifact_type: LayeredReconstructionTrialManifest
+  sparse_vector_artifact_type: LayeredReconstructionSparseVector
+  vector_manifest_artifact_type: LayeredReconstructionVectorManifest
+  layer_result_artifact_type: LayeredReconstructionLayerResult
+  group_candidate_artifact_type: LayeredReconstructionModularAffineCandidate
+  batch_manifest_artifact_type: LayeredReconstructionBatchManifest
+  batch_clean_replay_artifact_type: LayeredReconstructionBatchCleanReplay
+  clean_replay_artifact_type: LayeredReconstructionCleanReplay
+  object_filename: scientific_content_sha256_dot_json
+  create_once_atomic_hardlink: true
+  compact_references_contain_no_dense_row: true
+  sparse_kernel_is_independent_CAS: true
+  three_D_spin_dense_row_copies_persisted: 0
+
+execution:
+  outer_process_workers: 20
+  child_threads: 1
+  FLINT_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  cpu_affinity_from: config/local_performance.json
+  cpu_affinity_profile: balanced
+  local_performance_file_is_not_stage_spec_hash_input: true
+  runtime_profile_hash_is_not_scientific: true
+
+claim_boundary:
+  only_allowed_candidate_status: MODULAR_AFFINE_CANDIDATE_Q_LIFT_S_PENDING
+  scientific_full_numerator_certificate: false
+  sealed_validation_opened: false
+  Q_lift_authorized: false
+  S_layer_opened: false
+  known_numerator_formula_or_benchmark_consumed: false
+  answer_blind_direct_T2_targets_only: true

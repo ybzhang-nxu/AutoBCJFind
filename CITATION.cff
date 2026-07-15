@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use AutobcjFind v0.1, its compact certificates, or its exact rational vectors,
+  please cite this software record and the associated paper after its arXiv identifier
+  is public.
+title: >-
+  AutobcjFind: Constructing the Inverse Problem: Adaptive Exact Reconstruction of
+  One-Loop Five-Gluon BCJ Numerators
+type: software
+authors:
+  - family-names: Mai
+    given-names: Lin
+    affiliation: School of Physics, Ningxia University
+    email: 12025130767@stu.nxu.edu.cn
+  - family-names: Zhang
+    given-names: Yaobo
+    affiliation: School of Physics, Ningxia University
+    email: yaobozhang@nxu.edu.cn
+version: 0.1.0
+date-released: 2026-07-15
+repository-code: "https://github.com/ybzhang-nxu/AutoBCJFind"
+abstract: >-
+  A compact exact-arithmetic software and evidence snapshot for adaptive reconstruction
+  of the affine solution space of local one-loop five-gluon color-kinematics-dual
+  numerators. The v0.1 release includes neither the manuscript files nor the full
+  production-data archive; the manuscript is maintained separately for arXiv submission.
+keywords:
+  - BCJ numerators
+  - color-kinematics duality
+  - scattering amplitudes
+  - exact arithmetic
+  - reproducible research
+preferred-citation:
+  type: article
+  title: >-
+    Constructing the Inverse Problem: Adaptive Exact Reconstruction of One-Loop
+    Five-Gluon BCJ Numerators
+  authors:
+    - family-names: Mai
+      given-names: Lin
+    - family-names: Zhang
+      given-names: Yaobo
+  year: 2026
+# Add DOI fields after the archival data release has stable identifiers.

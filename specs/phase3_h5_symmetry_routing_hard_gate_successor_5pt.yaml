@@ -1,0 +1,161 @@
+schema_version: 1
+stage_id: 5pt-phase3-h5-symmetry-routing-hard-gate-successor-v1
+status: BLOCKED_PHASE3_H5_ROUTING_READY_FUNCTION_THEOREM_ROOTS_MISSING
+scope: target_unread_H1_H4_D5xP_routing_readiness_not_function_theorem
+
+source_pins:
+  module:
+    path: src/autobcj_minireplay/phase3_h5_symmetry_routing_hard_gate_successor.py
+    raw_sha256: 23d269bb7c807703d50a8aa07000b63daf6975e572a4167d76dccf9c1daed514
+  script:
+    path: scripts/build_phase3_h5_symmetry_routing_hard_gate_successor.py
+    raw_sha256: 2701a902d67b6fa952115f3eb3001860b53010ac74e849dd85a42464a3c6427b
+  test:
+    path: tests/test_phase3_h5_symmetry_routing_hard_gate_successor.py
+    raw_sha256: 26223cf6d03e6ec1c072f2579601af1c8b5a2722e837df63df19b184128a9db7
+  documentation:
+    path: docs/PHASE3_H5_SYMMETRY_ROUTING_HARD_GATE_SUCCESSOR.md
+    raw_sha256: d763aa5295e53de9277febeb09fc0cc736d40ae6d42601a0aae87e1f39e7523c
+  artifact_dag:
+    path: src/autobcj_minireplay/artifact_dag.py
+    raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  structural_spec:
+    path: specs/phase3_h5_h6_structural_5pt.yaml
+    raw_sha256: 3c862375fb19ad4dcc6b9226227581813f5780a66d4ffa3a4060dfacb4e3170b
+  structural_H5_certificate:
+    path: artifacts/phase3-h5-h6-structural/Phase3H5D5ParityAffineInterfaceCertificate/50b7cda2a72006cac48da826ffaa83c7214e10eeac8de64415a9f9e22291d88c.json
+    raw_sha256: a0441093ea0b732cd4b08be0f6d1894d093fec9b1a880ccb9aa82a47f7201a45
+    artifact_type: Phase3H5D5ParityAffineInterfaceCertificate
+    content_sha256: 50b7cda2a72006cac48da826ffaa83c7214e10eeac8de64415a9f9e22291d88c
+  H1_H2_draft_spec:
+    path: specs/phase3_h1_h2_current_formula_rational_function_theorem_5pt.yaml
+    raw_sha256: 3e32e77152e17d009454873152e6e670cafe06bba9223892b10b8e78de73d2ad
+  H3_H4_adapter_spec:
+    path: specs/phase3_h3_h4_frozen_profile_adapter_522_reader_5pt.yaml
+    raw_sha256: 4b1834e921372bb780c2d5970531d6960249cf81e5dd81d54c143bbbf4e2629a
+  H3_H4_source_MI_spec:
+    path: specs/phase3_h3_h4_complete_source_mi_stream_5pt.yaml
+    raw_sha256: 2ff49da90399becd962ee3cacc9b0eb80db8cd49f8aeb0c5ab1d2f572a47bd1e
+  H3_H4_affine_spec:
+    path: specs/phase3_h3_h4_affine_u_hv_source_mi_stream_5pt.yaml
+    raw_sha256: 81bb7ef4da50851b55046f996119a5f19d5f09e5157cbf5b529653335147f603
+  H3_H4_laurent_spec:
+    path: specs/phase3_h3_h4_laurent_pole_log_pretarget_5pt.yaml
+    raw_sha256: a6c55c32045f308339a56d4af392bb84d4e1d8d7997a33030b30ab8b9c1e09b7
+  H3_H4_P5_spec:
+    path: specs/phase3_h3_h4_p5_complex_path_holomorphy_composition_5pt.yaml
+    raw_sha256: b1f94f597c85e60bee7b4e2bea9adf00f45292e65c8275f2c79bff34466bc24a
+  forbidden_target_modules:
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+
+upstream_evidence:
+  structural_integrand_D5:
+    certificate_sha256: 50b7cda2a72006cac48da826ffaa83c7214e10eeac8de64415a9f9e22291d88c
+    standard_column_count: 10724
+    orbit_coordinate_count: 1127
+    evidence_level: exact_integrand_coordinate_and_affine_route_interface
+    H5_final_hard_gate_complete: false
+  endpoint_roots:
+    - evidence_id: H3_H4_adapter
+      registered_root_sha256: 68291d797fba79112ce1b660139a15cb02a324ccc12ef89b66748f47caa02d30
+      evidence_level: point_specialized_or_endpoint
+      function_identity: false
+    - evidence_id: H3_H4_source_MI
+      registered_root_sha256: fbd4c526dcc58ae42f54e068dbd86eb85328d0708099cf014e50bedac4e4f378
+      evidence_level: point_specialized_or_endpoint
+      function_identity: false
+    - evidence_id: H3_H4_affine_u_HV
+      registered_root_sha256: f11f71aa4cb17047252efc711ff1ede2020480d04d653fbd8562377ea98af269
+      evidence_level: point_specialized_or_endpoint
+      function_identity: false
+    - evidence_id: H3_H4_Laurent
+      registered_root_sha256: 1d7fbc73508cf05492045524b5c5881cda846dde1b8e24ff3bbc8e29e3d49b96
+      evidence_level: point_specialized_or_endpoint
+      function_identity: false
+    - evidence_id: H3_H4_P5_path
+      registered_root_sha256: 68d07d33e6426a49b6bca3cf970905d70626cd3aee6a99c52f4f9a8993428bf4
+      evidence_level: point_specialized_or_endpoint
+      function_identity: false
+  endpoint_evidence_is_not_function_identity: true
+
+routing_contract:
+  leg_labels: [0, 1, 2, 3, 4]
+  group: D5_x_kinematic_sheet_parity_Z2
+  D5_element_order: [C0, C1, C2, C3, C4, C0R, C1R, C2R, C3R, C4R]
+  D5xP_element_count: 20
+  seed_profile_order:
+    - H1_positive
+    - H1_parity_swap
+    - H2_positive
+    - H2_parity_swap
+    - H3_positive
+    - H3_parity_swap
+    - H4_positive
+    - H4_parity_swap
+  raw_route_record_count: 160
+  unique_family_helicity_sheet_state_count: 32
+  route_quotient: integer_external_momentum_shifts_mod_total_momentum
+  parity_does_not_flip_fixed_helicity_labels: true
+  exact_group_and_route_composition_required: true
+
+function_root_registry:
+  - family_id: H1
+    registered_function_theorem: false
+    function_root_sha256: UNREGISTERED
+    endpoint_substitution_forbidden: true
+  - family_id: H2
+    registered_function_theorem: false
+    function_root_sha256: UNREGISTERED
+    endpoint_substitution_forbidden: true
+  - family_id: H3
+    registered_function_theorem: false
+    function_root_sha256: UNREGISTERED
+    endpoint_substitution_forbidden: true
+  - family_id: H4
+    registered_function_theorem: false
+    function_root_sha256: UNREGISTERED
+    endpoint_substitution_forbidden: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h5-symmetry-routing-hard-gate-successor
+  ordered_artifact_types:
+    - Phase3H5SymmetryRoutingContract
+    - Phase3H5EndpointEvidenceBoundary
+    - Phase3H5SymmetryRoutingHardGateReadiness
+    - Phase3H5SymmetryRoutingHardGateReadinessCleanReplay
+  build_prefix_length: 3
+  build_root_last: true
+  fresh_replay_appends_clean_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+  content_addressed_create_once: true
+
+formal_promotion_registry:
+  registration_state: DRAFT_UNREGISTERED
+  formal_build_authorized: false
+  fresh_replay_authorized: false
+  public_zero_write_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_DISCOVERY
+  evidence_sha256: DRAFT_PENDING_DISCOVERY
+  readiness_sha256: DRAFT_PENDING_DISCOVERY
+  clean_replay_sha256: DRAFT_PENDING_DISCOVERY
+
+claim_boundary:
+  status: BLOCKED_PHASE3_H5_ROUTING_READY_FUNCTION_THEOREM_ROOTS_MISSING
+  routing_contract_complete: true
+  endpoint_evidence_bound: true
+  H1_function_theorem_registered: false
+  H2_function_theorem_registered: false
+  H3_function_theorem_registered: false
+  H4_function_theorem_registered: false
+  function_level_symmetry_comparison_executed: false
+  H5_final_hard_gate_complete: false
+  helicity_amplitudes_complete: false
+  full_color_complete: false
+  factorization_limits_verified: false
+  scientific_full_numerator_certificate: false
+  external_target_read: false
+  formal_H5_function_theorem_artifacts_written: false

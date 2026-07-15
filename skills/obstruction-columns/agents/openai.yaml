@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obstruction Columns"
+  short_description: "Repair inconsistent ansatz spaces exactly"
+  default_prompt: "Use $obstruction-columns to extract a left obstruction and score candidate ansatz columns."

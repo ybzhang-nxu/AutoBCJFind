@@ -1,0 +1,150 @@
+schema_version: 1
+stage_id: 5pt-stage-s-lsz-zero-tree-projection-v1
+scope: helicity_independent_P_LSZ_resolution_of_all_906315_residual_zero_tree_descriptors_with_all_plus_amplitude_corollary
+
+source_pins:
+  module_path: src/autobcj_minireplay/stage_s_lsz_zero_tree_projection.py
+  module_sha256: 7c96d5a38ec17d8d20d7782b3309ae42aa13557176a7ec02a9ad4e7bacb7528e
+  script_path: scripts/build_stage_s_lsz_zero_tree_projection.py
+  script_sha256: fe35587eaa9d1ff2a6ae2ce7dc9e1b23622991b3fba98e3cbecc105c252f571a
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+upstream_full_basis_map:
+  stage_spec_path: specs/full_basis_regular_integrand_map_5pt.yaml
+  stage_spec_raw_sha256: f3e828899cafea24f9adddb922523fc03b5ea2269d45fd5952fbc6fa970ba186
+  stage_spec_sha256: 902b0c285e3354ce055bb226285442f48b7d04a22516e081cc7d3879f212f384
+  artifact_root: artifacts/full-basis-regular-integrand-map
+  graph_inventory_type: FullBasisRegularGraphRouteInventory
+  graph_inventory_sha256: 7a70b4e14db9b85ee50750fec38851b9ce5815e20c8d1718b774af3fd35cd8cd
+  support_inventory_type: FullBasisContactSupportInventory
+  support_inventory_sha256: 006c62987746243feefd281dfcbff71deb59f3b18b853544edb063906e4043f1
+  certificate_sha256: c274fd7515eacb0799a40da049cbd62ead497aaf4ffdb23a3a647f14a78de43e
+  clean_replay_sha256: e430d60dd55d4c9121e111fef5152d4334e4c0f47f97f3c0660696bbe5da5f91
+
+upstream_descriptor_dictionary:
+  stage_spec_path: specs/full_basis_residual_support_classification_5pt.yaml
+  stage_spec_raw_sha256: 4152226b937482f6059fdb18e3f8bbd5f6852abc4d3c8cfb51f3a7914804c404
+  stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  artifact_root: artifacts/full-basis-residual-support-classification
+  dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+  dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+  chunk_type: FullBasisPhysicalSourceDescriptorChunk
+  ordered_chunk_count: 389
+  ordered_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  descriptor_schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  descriptor_count: 1591610
+
+upstream_stage_s_inventory:
+  stage_spec_path: specs/stage_s_4d_scalarization_inventory_5pt.yaml
+  stage_spec_raw_sha256: 47c958d6363b17b4c25d58ff2c3ac5a44bbfcddf28d2bc16476019d413de7f54
+  stage_spec_sha256: 5d746f899c53523b95ebd681b3659f2eeb215d0caf3a8bdfb22dcdea24ee61dc
+  artifact_root: artifacts/stage-s-4d-scalarization-inventory
+  descriptor_inventory_sha256: fe77175945952e162ecfba6c15a11e0e8740e5d4321f07fa67229faf168597a4
+  certificate_sha256: 83fb160552e259a585cd6c537c0438ef419045fdac02303020f607d72f49fdb6
+  clean_replay_sha256: 1bf1874bb766c6668ae9590fc8da1e94ed06e5efc6f5ff5c516ad6d9d924fe36
+  fixed_profile_id: GF1000273_seed73100273_positive_all_plus_reference_plus_1
+  blocked_descriptor_count: 906315
+
+upstream_lsz_projection:
+  graph_tree_evidence_path: artifacts/external-bubble-lsz-projection/dag/graph_and_tree_input_evidence.json
+  graph_tree_evidence_sha256: ca644edd0a2205a7f56b0803dbfcb7e60f4985e22e9d40a0e9bdb163961c0a9d
+  linear_projection_path: artifacts/external-bubble-lsz-projection/dag/lsz_linear_projection.json
+  linear_projection_sha256: 4ee74ec855388634de07eb92c6212a7e84c8986df327c777707d907f6b8412f8
+  authorization_certificate_path: artifacts/external-bubble-lsz-projection/certificates/ScopedExternalBubbleLSZAuthorizationCertificate.json
+  authorization_certificate_sha256: 84a6b22c0b640d9c3de0de544deaff8f1339ec32ddbaba4c2eb3d30070b6b245
+  artifact_spec_sha256: ec95117079c2706a34830c75b90a01a91ca3583bbc117c93971c530d3cd07120
+  projection_id: P_LSZ_R_12345_all_plus_u6
+  domain_dimension: 56
+  rank: 31
+  kernel_dimension: 25
+  kernel_basis_sha256: e596079a24fb4781015f907b70691924163fe642ec2c548efcda2cdce6607b5e
+  tree_records_sha256: 495633a417e7e7d3355b683518374070b41525eea93d924679ab9d838b9fdb51
+
+graph_preimage_contract:
+  selected_graph_count: 56
+  regular_graph_count: 31
+  formal_external_graph_count: 25
+  graphs_per_external_leg: 5
+  external_legs: [1, 2, 3, 4, 5]
+  formal_graph_required_channel_class: FORMAL_EXTERNAL_BUBBLE_RETAINED
+  formal_graph_required_topology_family: external_bubble
+  formal_graph_required_loop_core_length: 2
+  regular_graphs_have_no_unresolved_zero_tree: true
+  formal_graphs_have_exactly_one_unresolved_zero_tree: true
+  zero_tree_canonical_subset_is_external_leg_singleton: true
+  formal_graph_ids_equal_P_LSZ_kernel_ids: true
+  projection_is_coefficientwise_over_descriptor_module: true
+
+descriptor_coverage_contract:
+  descriptor_component_count: 6
+  zero_tree_component_index: 2
+  direct_descriptor_count: 685295
+  blocked_descriptor_count: 906315
+  total_descriptor_count: 1591610
+  blocked_record_format: [physical_source_descriptor_sha256, external_leg]
+  blocked_descriptor_requires_one_singleton_leg: true
+  descriptor_hash_and_all_components_live_revalidated: true
+  every_blocked_descriptor_maps_to_five_kernel_graphs_on_its_leg: true
+  provenance_erasure_is_handled_by_universal_preimage_not_reconstruction: true
+
+origin_sector_boundary:
+  classification_order: [graph_origin, raw_denominator_sector]
+  regular_contact_external_bubble_atom_count: 111710
+  regular_contact_tadpole_atom_count: 195380
+  regular_contact_zero_denominator_atom_count: 4560
+  formal_contact_external_bubble_atom_count: 1618400
+  formal_contact_tadpole_atom_count: 462800
+  formal_contact_zero_denominator_atom_count: 11400
+  P_LSZ_acts_on_graph_origin_before_contact_sector: true
+  regular_origin_contact_sectors_are_retained: true
+  formal_origin_contact_sectors_are_projected: true
+
+residual_difference_contract:
+  domain: differences_between_Q_Dspin_kernel_related_numerator_representatives
+  P_LSZ_graph_diagonal_is_helicity_independent: true
+  P_LSZ_is_applied_before_helicity_scalarization: true
+  external_field_term_is_numerator_representative_independent: true
+  delta_Z_times_tree_cancels_in_a_residual_direction_difference: true
+  delta_Z_value_or_scheme_is_not_needed_for_the_difference: true
+  MHV_delta_Z_value_or_scheme_consumed: false
+  helicity_independent_residual_zero_tree_projection_complete: true
+  full_MHV_physical_amplitude_authorized: false
+
+all_plus_external_field_contract:
+  helicity_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  one_loop_identity: "A_LSZ^(1)=P_LSZ(A_graph^(1))+(1/2 sum_i delta_Z_i) A_tree^(0)"
+  all_plus_tree_is_zero_element: true
+  tree_check_count: 4
+  tree_records_sha256: 495633a417e7e7d3355b683518374070b41525eea93d924679ab9d838b9fdb51
+  all_plus_wavefunction_times_tree_term_zero: true
+  MHV_tree_is_nonzero: true
+  MHV_delta_Z_scheme_bridge_supplied: false
+  MHV_authorized: false
+
+artifact_plan:
+  graph_audit_type: StageSLSZGraphKernelAudit
+  coverage_chunk_type: StageSLSZBlockedDescriptorCoverageChunk
+  coverage_type: StageSLSZBlockedDescriptorCoverage
+  certificate_type: StageSLSZZeroTreeProjectionCertificate
+  clean_replay_type: StageSLSZZeroTreeProjectionCleanReplay
+  content_addressed_create_once: true
+  coverage_chunks_follow_upstream_descriptor_chunk_order: true
+  strict_replay_rebuilds_all_descriptor_records: true
+
+claim_boundary:
+  status: S_RESIDUAL_ZERO_TREE_P_LSZ_RESOLVED_DIRECT_REDUCTION_PENDING
+  fixed_all_plus_zero_tree_blocker_resolved: true
+  residual_direction_zero_tree_projection_helicity_independent: true
+  all_906315_blocked_descriptors_in_P_LSZ_kernel: true
+  formal_external_bubbles_called_scaleless_or_IBP_zero: false
+  offshell_cancellation_proved: false
+  unregulated_graph_sum_integration_equivalence_proved: false
+  MHV_external_field_renormalization_complete: false
+  MHV_zero_tree_blocker_resolved: false
+  all_207_direct_images_reduced: false
+  current_207_dimensional_kernel_eliminated: false
+  integration_reduction_complete: false
+  integration_zero_claim_made: false
+  scientific_full_numerator_certificate: false

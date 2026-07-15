@@ -1,0 +1,83 @@
+schema_version: 1
+stage_id: 5pt-full-basis-affine-particular-symbolic-kira-reduction-matrix-promotion-v1
+scope: live_successor_proof_of_three_narrow_v1_affine_matrix_claims
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_affine_particular_symbolic_kira_reduction_matrix_promotion.py
+  module_sha256: 3e2010cc6ecc5bd765e7d46c59c630699966d819924948435903f12826278f1c
+  script_path: scripts/build_full_basis_affine_particular_symbolic_kira_reduction_matrix_promotion.py
+  script_sha256: 0f58bb5881a72269bb778f23e20b553e469c88baf404463d7c1df576b66f4319
+  test_path: tests/test_full_basis_affine_particular_symbolic_kira_reduction_matrix_promotion.py
+  test_sha256: 46845d9797c4ae1e9b7ea94463eeecf9b60f087d1b97726490938ba5d8971889
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+v1_closure:
+  module_path: src/autobcj_minireplay/full_basis_affine_particular_symbolic_kira_reduction_matrix.py
+  module_sha256: 3d3f3f7f226a02e0d172d6b7774c774252ae19677fee8c347e5224c376aabd35
+  script_path: scripts/build_full_basis_affine_particular_symbolic_kira_reduction_matrix.py
+  script_sha256: 6af99b4a455797d41205e1ebd7f6f85d88316d030da42c611d4d852dea490568
+  test_path: tests/test_full_basis_affine_particular_symbolic_kira_reduction_matrix.py
+  test_sha256: 6e5e1ea042a340f0385900b6f9ab617a069a6ec5867be5b8bca8c54025f7f384
+  stage_spec_path: specs/full_basis_affine_particular_symbolic_kira_reduction_matrix_5pt.yaml
+  stage_spec_raw_sha256: fd94a77d5113a84f71d41dd75c5c7f0119836f8d28563ca681001847fb0f1b06
+  stage_spec_scientific_sha256: a39b4714f8c78abfb9f431f404109c5bf49eadfdf65c7e09b56d3f20e04aa66a
+  artifact_root: artifacts/full-basis-affine-particular-symbolic-kira-reduction-matrix
+  profile_reduction_type: FullBasisAffineParticularSymbolicKiraProfileReduction
+  profile_reduction_count: 16
+  ordered_profile_reduction_sha256s_sha256: ae3f07bb412d136b32b9935a6d097aed7bbcca35a8fec0c64363bed456bc2fca
+  matrix_type: FullBasisAffineParticularSymbolicKiraReductionMatrix
+  matrix_sha256: ef4b7bb5f7985c454f50daeb0e8454db3afc816d2b7b3aab9a7eba3503c3e012
+  clean_replay_type: FullBasisAffineParticularSymbolicKiraReductionMatrixCleanReplay
+  clean_replay_sha256: 1ec11cc99322b39741d773f5db26bb68ec61aac3573d309d1dc90b609af776a8
+  formal_object_count: 18
+  formal_total_bytes: 138541
+  three_promoted_claims_were_conservatively_false: true
+
+formal_upstream_roots:
+  profile_matrix_root: artifacts/full-basis-affine-particular-physical-helicity-profile-matrix-promotion
+  particular_support_promotion_root: artifacts/full-basis-affine-particular-support-promotion
+  particular_p_lsz_root: artifacts/full-basis-affine-particular-p-lsz-projection
+
+live_successor_proof_contract:
+  public_v1_strict_replay_required_before_every_READY: true
+  hash_only_or_clean_only_promotion_forbidden: true
+  v1_formal_CAS_must_remain_byte_and_mtime_unchanged: true
+  all_16_profile_payloads_independently_rechecked: true
+  matrix_pre_Kira_closure_witnesses_independently_rechecked: true
+  clean_replay_witnesses_independently_rechecked: true
+  source_count_per_vector: 472
+  symbolic_zero_source_count: 296
+  ordinary_reduced_source_count: 176
+  canonical_shifted_master_count: 11
+  affine_vector_count_per_profile: 2
+
+execution_gate:
+  no_store_live_proof_registered: true
+  registered_READY_sha256: e16f78464be0046060daa722d4a67d8b6a691df0f1cc60c84176484304ff93ee
+  registered_clean_replay_sha256: a76fee870b8dc1d325dbc913cedf06480c555ba800e151edf96dbb32298b1ec7
+  formal_artifact_write_authorized: true
+
+artifact_plan:
+  READY_type: FullBasisAffineParticularSymbolicKiraReductionMatrixPromotionReady
+  clean_replay_type: FullBasisAffineParticularSymbolicKiraReductionMatrixPromotionCleanReplay
+  formal_object_count: 2
+  READY_written_before_terminal_clean: true
+  content_addressed_create_once: true
+
+claim_boundary:
+  status: FULL_BASIS_AFFINE_PARTICULAR_SYMBOLIC_KIRA_MATRIX_PROMOTED_READY
+  live_v1_strict_replay_required_before_READY: true
+  supersedes_v1_conservative_claim_boundary_without_relabeling_v1: true
+  exact_16_profile_source_matrix_validated: true
+  particular_P_LSZ_projection_validated: true
+  affine_intercept_and_slope_reduced_to_11_MI_pairs: true
+  cross_prime_arithmetic_performed: false
+  fixed_all_plus_207_direction_quotient_consumed: false
+  master_integrals_evaluated: false
+  partial_amplitude_assembled: false
+  H1_H6_validated: false
+  generic_Stage_S_certified: false
+  generic_representative_equivalence_certified: false
+  Phase4_prescription_equivalence_certified: false
+  scientific_full_numerator_certificate: false

@@ -1,0 +1,96 @@
+{
+  "artifact_type": "certificate:ReconstructionCertificate",
+  "content_hash": "ed582db46ae1dce18001c0f97d24c9be79bd9e9b1b84be9033d93d8467eb48ff",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:22Z"
+  },
+  "payload": {
+    "certificate_type": "ReconstructionCertificate",
+    "claims": {
+      "coefficient_hash": "1731a265a6578cf419f000363d1a355d46ebcce7528b717de8a3c1552272c8a3",
+      "full64_reconstruction": null,
+      "minimal_odd_reconstruction": {
+        "augmented_rank": 10,
+        "basis_dimension": 10,
+        "coefficients": [
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "matches_recorded_strict_post_audit": true,
+        "nullity": 0,
+        "pivot_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "rank": 10,
+        "strict_coefficients_used_in_solve": false
+      },
+      "physical_column_dimension": 64,
+      "profile": {
+        "D": 6,
+        "prime": 1000003
+      },
+      "reflection16_reconstruction": {
+        "columns": 16,
+        "matches_recorded_strict_post_audit": true,
+        "nonzero_solution_coordinates": 6,
+        "nullity": 0,
+        "rank": 16,
+        "rank_growth": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "reflection_basis_dimension": 16,
+      "semantic_checks": {
+        "full64_unique_if_requested": true,
+        "minimal_coefficients_expected": true,
+        "minimal_rank10": true,
+        "reflection_unique": true
+      },
+      "solve_artifact_hash": "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80",
+      "solved_Q_support_count": 22,
+      "target_kind": "legacy_common_sector_residual"
+    },
+    "notes": "Triple-cut reconstruction replay; known strict coefficients are post-audit only.",
+    "producer": "autobcj-minireplay",
+    "schema_version": 1,
+    "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+    "stage_id": "5pt-Q-survival-minireplay"
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+  ]
+}

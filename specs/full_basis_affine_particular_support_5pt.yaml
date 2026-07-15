@@ -1,0 +1,243 @@
+schema_version: 1
+stage_id: 5pt-full-basis-affine-particular-support-v1
+scope: answer_blind_exact_affine_intercept_slope_physical_support_with_frozen_dictionary_coverage_gate
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_affine_particular_support.py
+  module_sha256: fcb961ce5f8e5cbbe7bec9b7ed3ff4c5fb98aa7114cc13fa792e3dc88a3fb6e0
+  script_path: scripts/build_full_basis_affine_particular_support.py
+  script_sha256: 60ff7dbe9b66ca7ac26168d3afcde1dab88952cb04c95edf60f3bfceb38c4315
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  residual_classifier_path: src/autobcj_minireplay/full_basis_residual_support_classification.py
+  residual_classifier_sha256: 44ed658d4e56d2bb4d116b7b7da7982ffb276c864ad3581b6d98d3fa625ef015
+  regular_map_path: src/autobcj_minireplay/full_basis_regular_integrand_map.py
+  regular_map_sha256: 251f3f14619574fea5080b35c6dd70ea15e9ac3579eea585bfe4fd6100312851
+  forbidden_production_imports:
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.integrand_polynomial
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.graph_color_assembly
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_regular_map:
+  stage_spec_path: specs/full_basis_regular_integrand_map_5pt.yaml
+  stage_spec_raw_sha256: f3e828899cafea24f9adddb922523fc03b5ea2269d45fd5952fbc6fa970ba186
+  stage_spec_sha256: 902b0c285e3354ce055bb226285442f48b7d04a22516e081cc7d3879f212f384
+  artifact_root: artifacts/full-basis-regular-integrand-map
+  graph_inventory_type: FullBasisRegularGraphRouteInventory
+  graph_inventory_sha256: 7a70b4e14db9b85ee50750fec38851b9ce5815e20c8d1718b774af3fd35cd8cd
+  orbit_inventory_type: FullBasisOrbitDescriptorInventory
+  orbit_inventory_sha256: 10923ffeb10520f27be31dd28a811966b1d6c8db7b426004d36ac52abaefd11d
+  support_inventory_type: FullBasisContactSupportInventory
+  support_inventory_sha256: 006c62987746243feefd281dfcbff71deb59f3b18b853544edb063906e4043f1
+  certificate_type: FullBasisRegularIntegrandMap
+  certificate_sha256: c274fd7515eacb0799a40da049cbd62ead497aaf4ffdb23a3a647f14a78de43e
+  clean_replay_type: FullBasisRegularIntegrandMapCleanReplay
+  clean_replay_sha256: e430d60dd55d4c9121e111fef5152d4334e4c0f47f97f3c0660696bbe5da5f91
+  target_color_channel: R_12345
+  target_word: [1, 2, 3, 4, 5]
+  selected_graph_count: 56
+  selected_graph_descendant_pair_count: 351
+  orbit_coordinate_count: 1127
+  orbit_coordinates_sha256: 789f05b67ddb8fb33bb215e9c28f9c9c34833af0d1c65c30fb122b948f8e48c3
+
+upstream_Q_Dspin_lift:
+  stage_spec_path: specs/layered_qds_affine_lift_5pt.yaml
+  stage_spec_raw_sha256: 7ee57e7608661f46d183c48796fc818ba21307def6884a56549e531070b232af
+  stage_spec_sha256: 3645380f23d5469661575a4e3af9b7c87fbcaa039329b45ab1536c46d9f394c0
+  artifact_root: artifacts/layered-full-numerator/reconstruction-production-v1/qds-affine-cas
+  manifest_type: LayeredQDsAffineLiftManifest
+  manifest_sha256: cd7734387060b8423ed6092970ab90e0f8289b05ddfe4e71290af70951f12f3e
+  clean_replay_type: LayeredQDsAffineLiftCleanReplay
+  clean_replay_sha256: a5c627449f5a8c9367eff41302b746fed3ba2d7c845354c8885116e2410f38ab
+  rational_vector_type: LayeredQDsAffineSparseRationalVector
+  affine_intercept_vector_sha256: 7a2a1793d614479f0c67fa30514d4516b8f88c6ac8664b90ab0b92fe085e784b
+  affine_slope_vector_sha256: 8a8597d6236fc6634b34c225e16f5064e785076f9a3ee2eb7306cbbcd163fe26
+  rational_vector_count: 209
+  canonical_kernel_direction_count: 207
+  rational_vector_sha256_list_sha256: 13d1ef9f70ec9b5e6a165f39fe29309b86efbe4af9ed2f39f35caa10e089f403
+  canonical_kernel_vector_sha256_list_sha256: 2efd6cda6f6556fd6d12a037ea0200d5ca8114dae31844ee66062a6137acf907
+  rational_coordinate_reconstruction_count: 235543
+  total_sparse_nonzero_entry_count: 15686
+  vector_upstream_hash_count: 13
+  vector_upstream_hashes_sha256: c92eb13ce44dfd6d405061a6e3466295d23d7c36e347d6eafcd89878a9d0a676
+  reconstruction_prime_order: [1000033, 1000121, 1100009]
+  CRT_numerator_bound_A: 100000000
+  CRT_denominator_bound_B: 100000000
+  CRT_modulus_M: 1100178405778335937
+  only_affine_intercept_and_slope_vector_artifacts_may_be_opened: true
+  canonical_kernel_hashes_are_manifest_lineage_only: true
+  canonical_kernel_vector_artifact_open_count: 0
+
+upstream_residual_dictionary:
+  stage_spec_path: specs/full_basis_residual_support_classification_5pt.yaml
+  stage_spec_raw_sha256: 4152226b937482f6059fdb18e3f8bbd5f6852abc4d3c8cfb51f3a7914804c404
+  stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  artifact_root: artifacts/full-basis-residual-support-classification
+  dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+  dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+  chunk_type: FullBasisPhysicalSourceDescriptorChunk
+  descriptor_schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  physical_source_descriptor_count: 1591610
+  ordered_chunk_count: 389
+  ordered_chunk_record_limit: 4096
+  ordered_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  residual_certificate_not_opened: true
+  residual_direction_artifacts_not_opened: true
+  canonical_kernel_vector_artifacts_not_opened: true
+
+affine_vectors:
+  record_format:
+    - vector_kind
+    - vector_sha256
+    - sparse_entries_sha256
+    - dense_rational_vector_sha256
+    - nonzero_orbit_coordinate_count
+    - integer_normalization_scale
+  records:
+    - [AFFINE_INTERCEPT, 7a2a1793d614479f0c67fa30514d4516b8f88c6ac8664b90ab0b92fe085e784b, b21ac4a6531e1d0d8efbfb3e73615ae6af72e8093e518926f0c01002fee9ba1e, 57d40f32617a9e88e9aef7c1da9d2e5bc87ff44fa0f6423c860446650920302f, 304, 260384]
+    - [AFFINE_SLOPE, 8a8597d6236fc6634b34c225e16f5064e785076f9a3ee2eb7306cbbcd163fe26, fd08a1a3cc7c8d1f7088cb157ec68401c83c75a4d39cec518ae6295825256da3, 02be69e09e3e8240aed80391095ffefddef809f4ef83733aabe3dd718b61845d, 139, 520768]
+  affine_intercept_coordinate_indices_sha256: 3f01dee8373e40085a807c66196f4e280ebe4311fd90be31591e696de30d28c2
+  affine_slope_coordinate_indices_sha256: 3f8aaafcd310a7798a995ef22421cd3e0b70ee80cbc63c72f00c1c2c2bc55535
+  slope_nonzero_coordinate_set_is_subset_of_intercept: true
+  union_nonzero_orbit_coordinate_count: 304
+  union_standard_member_count: 2857
+  union_structural_atom_count: 1002807
+  slope_standard_member_count: 1351
+  slope_structural_atom_count: 474201
+
+physical_descriptor_contract:
+  schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  component_format:
+    - canonical_Y_denominator_powers_a1_to_a5
+    - normalized_nonzero_tree_inverse_factor_subsets
+    - unresolved_zero_tree_factor_subsets
+    - noncanonical_route_square_shifts
+    - normalized_tensor_factor_multiset
+    - physical_two_particle_s_factor_multiset
+  descriptor_hash_preimage_format:
+    - descriptor_schema_id
+    - canonical_descriptor_components
+  categories:
+    - REGULAR
+    - FORMAL_EXTERNAL_GRAPH
+    - CONTACT_GENERATED_EXTERNAL_BUBBLE
+    - CONTACT_GENERATED_TADPOLE
+    - CONTACT_GENERATED_ZERO_DENOMINATOR
+  category_expanded_support_record_format:
+    - category_index
+    - physical_source_descriptor_sha256
+    - reduced_numerator
+    - positive_denominator
+  aggregate_support_record_format:
+    - physical_source_descriptor_sha256
+    - reduced_numerator
+    - positive_denominator
+  exact_rational_cancellation_across_excluded_provenance: true
+  formal_zero_tree_support_is_retained: true
+  integration_or_scaleless_quotient_applied: false
+
+registered_live_transcription:
+  AFFINE_INTERCEPT:
+    category_expanded_support_record_count: 909517
+    category_expanded_support_sha256: d570205478e4acb5e641f9dab0acd97b465bc7a476a6ff306c9768e5604f54ca
+    aggregate_support_record_count: 909517
+    aggregate_support_sha256: c5c35977249f6aa12663c1a84dfb3917a08f86605af9b9ca8244020d64141619
+    category_nonzero_record_counts: [315297, 504940, 35820, 53020, 440]
+    formal_zero_tree_support_record_count: 504940
+    cross_category_exact_zero_descriptor_count: 0
+    mixed_provenance_descriptor_count: 0
+  AFFINE_SLOPE:
+    category_expanded_support_record_count: 449631
+    category_expanded_support_sha256: 9d0c3b0fcda23194fe4858fc67e57d64436974d408a2ff2a4ee9096307148b0a
+    aggregate_support_record_count: 449631
+    aggregate_support_sha256: 1b685f7628031a2bf0bf34f239bafc27c7017a09c63ad19a39beb07d07f79ce4
+    category_nonzero_record_counts: [128861, 254840, 26550, 38940, 440]
+    formal_zero_tree_support_record_count: 254840
+    cross_category_exact_zero_descriptor_count: 0
+    mixed_provenance_descriptor_count: 0
+
+coverage_requirement:
+  every_output_descriptor_must_exist_in_frozen_dictionary: true
+  support_chunks_must_not_be_written_before_complete_coverage: true
+  output_descriptor_union_count: 909517
+  output_descriptor_union_sha256: 13aa9f2ee0f4f18595068dab9dfedf8c58af380a96fdeac336397d7d3026f9e5
+  covered_output_descriptor_count: 585880
+  covered_output_descriptor_sha256: e9444e407e039ff08b704fc73a3038fba87efbf8a561936d27be397b1914eabf
+  missing_output_descriptor_count: 323637
+  ordered_missing_output_descriptor_sha256: 0efd0a9dce6c71d94d6f292051955b0e82949c2a7e6a190a8c265b8bf76cefbc
+  first_missing_descriptor_sha256: 000019629ea828d6831385ff133c1b222036e0dabe2a56ab3eb8e89ef8baf6f9
+  last_missing_descriptor_sha256: fffffe9f4006b9aa8c293badb10d573b6d5db6ad4efc0a3b5c26e594ceea5037
+  per_vector_missing:
+    AFFINE_INTERCEPT:
+      missing_count: 323637
+      ordered_missing_sha256: 0efd0a9dce6c71d94d6f292051955b0e82949c2a7e6a190a8c265b8bf76cefbc
+      missing_category_counts: [150777, 172440, 140, 280, 0]
+    AFFINE_SLOPE:
+      missing_count: 3311
+      ordered_missing_sha256: 8495ac7301b2bdc1b2c1eb99824abf31538d9638e70ec6cb7d254476b54eb5d2
+      missing_category_counts: [931, 1960, 140, 280, 0]
+  first_missing_descriptor_preimage:
+    canonical_descriptor_components:
+      - [0, 1, 0, 0, 1]
+      - [[1, 5], [1, 5], [2, 3]]
+      - []
+      - []
+      - [[E, 4, 5], [KDOT_E, 1, [0, 0, 1, 0, 1]], [KDOT_E, 2, [0, 0, 1, 1, 0]], [L, 3, [0, -1, 0, -1, -1]]]
+      - [[2, 4, 1]]
+    provenance_witness_only_not_part_of_descriptor_key:
+      orbit_coordinate_index: 1089
+      standard_column_id: FBQ1:b9cc4a1957f9f4d0182372cfeac322dabd7521c40cf927b90a7684a1fef26b7a
+      graph_id: G5L2-f1f3cf752d76dba2a99656ff00ae7165e561588595be45d3cb0f08bdfa8af89c
+      descendant_index: 5
+      category: REGULAR
+  first_missing_ordered_absence_witness:
+    dictionary_chunk_index: 0
+    dictionary_chunk_sha256: 6b32af40481d30f20b0e996bbfbe72872092400b8d70756a66426d145265e64a
+    insertion_position_within_chunk: 3
+    predecessor_descriptor_sha256: 0000196141a12e0b16045655a2623c555ea6383cfed39b6ba50af8fd47a43da4
+    missing_descriptor_sha256: 000019629ea828d6831385ff133c1b222036e0dabe2a56ab3eb8e89ef8baf6f9
+    successor_descriptor_sha256: 00001a88372d8020ad700a19a9cb6c183cf50b64bd3bee7b905606d28983d539
+  required_blocked_status: AFFINE_PARTICULAR_SUPPORT_BLOCKED_DESCRIPTOR_COVERAGE
+  required_reason_code: FROZEN_PHYSICAL_DESCRIPTOR_DICTIONARY_INCOMPLETE_FOR_AFFINE_PARTICULAR_SUPPORT
+  descriptor_extension_stage_required: true
+
+artifact_plan:
+  blocker_type: FullBasisAffineParticularSupportCoverageBlocker
+  reserved_category_support_chunk_type: FullBasisAffineParticularCategorySupportChunk
+  reserved_aggregate_support_chunk_type: FullBasisAffineParticularAggregateSupportChunk
+  reserved_vector_support_type: FullBasisAffineParticularVectorSupport
+  reserved_certificate_type: FullBasisAffineParticularSupport
+  reserved_clean_replay_type: FullBasisAffineParticularSupportCleanReplay
+  current_frozen_input_allows_only_blocker: true
+  blocker_is_content_addressed_create_once: true
+  blocker_replay_recomputes_both_exact_supports_and_all_389_dictionary_chunks: true
+  no_reserved_success_artifact_may_be_written_while_coverage_is_incomplete: true
+
+claim_boundary:
+  status: AFFINE_PARTICULAR_SUPPORT_BLOCKED_DESCRIPTOR_COVERAGE
+  exact_affine_intercept_and_slope_transcribed: true
+  exact_support_commitments_computed: true
+  formal_zero_tree_support_retained: true
+  frozen_dictionary_coverage_complete: false
+  support_chunks_promoted: false
+  particular_support_certificate_promoted: false
+  clean_replay_artifact_promoted: false
+  descriptor_extension_required: true
+  canonical_kernel_vector_artifacts_opened: false
+  kernel_direction_used_to_select_or_modify_particular_support: false
+  current_207_dimensional_kernel_eliminated: false
+  full_reconstructed_canonical_candidate_amplitude_certified: false
+  S_layer_opened: false
+  IBP_scaleless_tensor_integration_or_LSZ_rule_consumed: false
+  integration_reduction_complete: false
+  integration_zero_claim_made: false
+  validation_primes_or_seed_namespaces_consumed: false
+  known_numerator_formula_Kira_or_benchmark_consumed: false
+  scientific_full_numerator_certificate: false

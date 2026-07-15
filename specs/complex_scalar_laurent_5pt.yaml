@@ -1,0 +1,95 @@
+schema_version: 1
+stage_id: 5pt-complex-scalar-laurent-v1
+scope: bubble_and_one_mass_box_laurent_transport_smoke_only
+
+normalization_contract:
+  normalization_id: qcdloop_native_rGamma_divided
+  dimension: D=4-2*epsilon
+  bubble_powers: [-1, 0, 1]
+  one_mass_box_powers: [-2, -1, 0]
+  mu_squared: "1"
+  box_argument_order: ["0", "0", "0", M, s, t]
+
+frozen_path:
+  path_id: complex_generic_0_euclidean_plus_i0_arch
+  invariant_order: [s12, s23, s34, s45, s51]
+  euclidean_origin: ["-101", "-103", "-107", "-109", "-113"]
+  endpoint:
+    - "24223104"
+    - "-29639715"
+    - "165194100/101"
+    - "35514"
+    - "-72387993558/2323"
+  imaginary_lift_eta: ["2", "3", "5", "7", "11"]
+  formula: (1-x)*E+x*P+i*eta*x*(1-x)
+
+smoke_jobs:
+  - ordinal: 0
+    job_id: bubble_spacelike_s23
+    topology: bubble
+    invariant_names: [s23]
+    mu_squared: "1"
+  - ordinal: 1
+    job_id: bubble_timelike_s34
+    topology: bubble
+    invariant_names: [s34]
+    mu_squared: "1"
+  - ordinal: 2
+    job_id: one_mass_box_B4_hat1_mixed_sign
+    topology: one_mass_box
+    invariant_names: [s23, s34, s51]
+    mu_squared: "1"
+
+numerical_contract:
+  backend: python-flint-acb
+  backend_version: 0.8.0
+  primary_bits: 192
+  repeat_bits: 224
+  goal_bits: 150
+  minimum_relative_accuracy_bits: 140
+  depth_limit: 40
+  eval_limit: 200000
+  process_start_method: spawn
+  canonical_output_order: ascending_job_ordinal
+
+crosscheck_contract:
+  qcdloop_backend: QCDLoop
+  qcdloop_version: 2.1.0
+  qcdloop_precision: quadruple
+  qcdloop_relative_tolerance: "1e-28"
+  wolfram_minimum_version: "14.2"
+  wolfram_working_precision: 90
+  wolfram_accuracy_goal: 55
+  wolfram_absolute_tolerance: "1e-40"
+  wolfram_default_process_limit: 2
+  operational_override_must_not_change_scientific_hash: true
+  mpmath_is_independent_certificate: false
+
+read_boundary:
+  amplitude_target_read: false
+  amplitude_assembled: false
+  shifted_pentagon_evaluated: false
+  P5_omission_claimed: false
+  formal_artifact_write: false
+
+claim_boundary:
+  full_smoke_authorized_status: COMPLEX_SCALAR_LAURENT_SMOKE_VERIFIED
+  diagnostic_incomplete_status: COMPLEX_SCALAR_LAURENT_DIAGNOSTIC_INCOMPLETE_CROSSCHECK
+  readiness_status: COMPLEX_SCALAR_LAURENT_READY_NOT_EXECUTED
+  all_required_crosschecks_required: true
+  scalar_smoke_only: true
+  complete_11MI_vector: false
+  amplitude_claimed: false
+  P5_claimed: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/complex_scalar_laurent.py
+  module_sha256: 52c41da43c35de9b43f888d64f66a97912212029deed9a388230707f4a3f3d79
+  cli_path: scripts/build_complex_scalar_laurent.py
+  cli_sha256: b0ad7fb10df30a3f9f38b836f9026bb1d4df2d928e282824d7b704787588be4d
+  test_path: tests/test_complex_scalar_laurent.py
+  test_sha256: f85c417e0aa67986aab6b225817f9b08ecc97b3f608014917b196d299081ed14
+  wolfram_path: scripts/check_complex_scalar_laurent.wls
+  wolfram_sha256: c44eff10f3b76f49766f9ced6869cc8be2c0ba825c41835498ef627106a79c5b
+  documentation_path: docs/COMPLEX_SCALAR_LAURENT.md
+  documentation_sha256: 86c4b9af28e6ba408c96a7b859834f5be07ac85696b2fd3b4f2b28b2933860c2

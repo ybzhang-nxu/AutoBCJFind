@@ -1,0 +1,169 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h2-rational-function-formal-successor-v1
+status: PHASE3_H1_H2_FORMAL_SUCCESSOR_DRAFT
+scope: formal_successor_for_exact_current_formula_H1_H2_rational_identity
+
+source_theorem:
+  stage_id: 5pt-phase3-h1-h2-current-formula-rational-function-theorem-v1
+  immutable_files_remain_unmodified: true
+  R0_is_observation_only: true
+
+source_pins:
+  candidate_implementations:
+    artifact_dag:
+      path: autobcj-minireplay/src/autobcj_minireplay/artifact_dag.py
+      sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+    current_formula:
+      path: autobcj-minireplay/src/autobcj_minireplay/current_formula.py
+      sha256: 7a3fd2c66ba268979f92604deba813673e6fbe327b7ee3bca3e63b9e15326715
+    integrand_polynomial:
+      path: autobcj-minireplay/src/autobcj_minireplay/integrand_polynomial.py
+      sha256: e15f7493ae8f2687c4025c80de4638d4953bdc196211d23d0cd6226cb5115bb2
+    amplitude_profile_integrand_family:
+      path: autobcj-minireplay/src/autobcj_minireplay/amplitude_profile_integrand_family.py
+      sha256: 9780540ab0476bd2974ddb3bafef89b72b16f4552b55877dd262c9cc28023e70
+    integrand_reduction_bridge:
+      path: autobcj-minireplay/src/autobcj_minireplay/integrand_reduction_bridge.py
+      sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6
+    graph_color_assembly:
+      path: autobcj-minireplay/src/autobcj_minireplay/graph_color_assembly.py
+      sha256: ebad7569e3693055e5086e68239709bb379f3705065ebaafc83240b586fefb69
+    graph_color_registry:
+      path: autobcj-minireplay/src/autobcj_minireplay/graph_color_registry.py
+      sha256: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25
+    symbolic_dynamic_kira_reduction:
+      path: autobcj-minireplay/src/autobcj_minireplay/symbolic_dynamic_kira_reduction.py
+      sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015
+    dynamic_kira_reduction:
+      path: autobcj-minireplay/src/autobcj_minireplay/dynamic_kira_reduction.py
+      sha256: b624c8d880d68edff56094653dafd69aaa7380b7d7b0c9b2a223765dac30b54f
+    canonical_integral_basis:
+      path: autobcj-minireplay/src/autobcj_minireplay/canonical_integral_basis.py
+      sha256: cbe32134c5198c721933620e291545467302b3e023b5d347994a96d674b42466
+    all_plus_nlo_smoke:
+      path: autobcj-minireplay/src/autobcj_minireplay/all_plus_nlo_smoke.py
+      sha256: 83ca1eb1cb25b850a23634a376ed5d04684df9ca39548ba2317b459cf88563cc
+  draft_stage_sources:
+    source_stage_spec:
+      path: autobcj-minireplay/specs/phase3_h1_h2_current_formula_rational_function_theorem_5pt.yaml
+      sha256: 3e32e77152e17d009454873152e6e670cafe06bba9223892b10b8e78de73d2ad
+    source_theorem_module:
+      path: autobcj-minireplay/src/autobcj_minireplay/phase3_h1_h2_current_formula_rational_function_theorem.py
+      sha256: c326b7c01b28c663726d7dfddf1e92cb1a0dedf5cdba7193e6f21f5448f397ca
+    streaming_engine:
+      path: autobcj-minireplay/src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+      sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+    functional_laurent:
+      path: autobcj-minireplay/src/autobcj_minireplay/phase3_h1_h2_functional_laurent.py
+      sha256: 3980d169a4775dc3580534896242220c772e6249c57a3c4da6d27f1eb1a5cb27
+    source_cli:
+      path: autobcj-minireplay/scripts/build_phase3_h1_h2_current_formula_rational_function_theorem.py
+      sha256: 1a36324fbe093c0ab992abe4edb7be01d1932324b71c13aa8d83134aebb0068d
+    source_test:
+      path: autobcj-minireplay/tests/test_phase3_h1_h2_current_formula_rational_function_theorem.py
+      sha256: 7eae5fce150c5576e6a295cc95697811696777446aca3a15389131f297fdb078
+    source_theorem_documentation:
+      path: autobcj-minireplay/docs/PHASE3_H1_H2_CURRENT_FORMULA_RATIONAL_FUNCTION_THEOREM.md
+      sha256: ba582a4191019b07cb9a730ee987c6d5cf272579a29e6ee2c75b6849006e22db
+  formal_stage_sources:
+    formal_helper:
+      path: autobcj-minireplay/src/autobcj_minireplay/phase3_h1_h2_rational_function_formal.py
+      sha256: d4ba7f0af10e60b853c207decea893ab618b76208c116d522894ab6e36ee6727
+    formal_helper_test:
+      path: autobcj-minireplay/tests/test_phase3_h1_h2_rational_function_formal.py
+      sha256: b5352f7c542ce57726ffdd68df37135fb07437b283a19263efd4f87147cba170
+    successor_module:
+      path: autobcj-minireplay/src/autobcj_minireplay/phase3_h1_h2_rational_function_formal_successor.py
+      sha256: 158504363c08db11922cbad416314bab1ef9f5573bdcd36d996a83530cdfd624
+    successor_cli:
+      path: autobcj-minireplay/scripts/build_phase3_h1_h2_rational_function_formal_successor.py
+      sha256: 64a850bda8cc9ca3a087ca5ed66b438e3991f12fb43428df3c32364290ccb172
+    successor_test:
+      path: autobcj-minireplay/tests/test_phase3_h1_h2_rational_function_formal_successor.py
+      sha256: 7822fbc4ab6212abc717e44549ddc20478678643c9ff2f4f3289f958bf5bc08a
+    successor_documentation:
+      path: autobcj-minireplay/docs/PHASE3_H1_H2_RATIONAL_FUNCTION_FORMAL_SUCCESSOR.md
+      sha256: ab1a2b497771a58830ba79ad6ad1be059e218f630fb94b815e10900570508f76
+  post_freeze_target_sources:
+    target_adapter:
+      path: autobcj-minireplay/src/autobcj_minireplay/phase3_h1_h2_bdk_chart_target.py
+      sha256: 067315c36d9f4f92d4346e8d6d5e3dab08509b279fdec3658222eb93ab90074a
+    all_plus_target:
+      path: autobcj-minireplay/src/autobcj_minireplay/all_plus_benchmark.py
+      sha256: 7f2f151510cc9a6808c1433ef87c65a79d9adecbbc0a76d9900d247408d7cc25
+    single_minus_target:
+      path: autobcj-minireplay/src/autobcj_minireplay/single_minus_bdk_target.py
+      sha256: d04981ab715606b4c026f72c39a815c60bcf3e938c6368cdd16977ac0d6127c7
+
+pretarget_upstream_roots:
+  - 8f871bc55c43f990d1cda6641749fc9c3fe0f441a5a0375d9e348fdf69464b88
+  - 4ff8b4f08fb3368160d059e6103f93dbad3be3df0bb7ee7831a2e8fe6ecc659e
+  - 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  - 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+  - 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  - b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+
+scientific_contract:
+  coefficient_domain: Q
+  variable_order: [x, y, z, a, b]
+  profile_order: [H1_positive, H1_parity_swap, H2_positive, H2_parity_swap]
+  source_union_count: 472
+  regular_graph_count: 31
+  target_read_after_parent_freeze_only: true
+  generic_reconstructed_representative_claimed: false
+  scientific_full_numerator_certificate: false
+
+execution_gate:
+  start_method: spawn
+  lanes:
+    - [H1_positive, H2_parity_swap]
+    - [H1_parity_swap, H2_positive]
+  child_thread_count: 1
+  estimated_lane_peak_GiB: 32
+  estimated_total_peak_GiB: 64
+  required_MemAvailable_GiB: 96
+  parent_waits_for_all_four_target_unread_results: true
+  parent_freezes_before_target_import: true
+  failure_persistent_write_count: 0
+
+formal_protocol:
+  states:
+    - discover_no_store_R1
+    - registered_build_three_objects
+    - fresh_replay_append_terminal_clean
+    - fresh_public_zero_write_replay
+  discovery_persistent_write_count: 0
+  registered_build_object_count: 3
+  clean_append_write_count: 1
+  public_replay_write_count: 0
+  clean_hash_binds_actual_mtime_values: false
+
+artifact_plan:
+  object_order:
+    - Phase3H1H2RationalChartDegreeContract
+    - Phase3H1H2CurrentFormulaRationalCandidateMaps
+    - Phase3H1H2BDKRationalFunctionComparison
+    - Phase3H1H2RationalFunctionTheoremCleanReplay
+  formal_root: autobcj-minireplay/artifacts/phase3-h1-h2-current-formula-rational-function-theorem
+
+registration:
+  state: AWAITING_IMMUTABLE_PREDECESSOR_R0
+  predecessor_observation: null
+  predecessor_no_store_observation_sha256: UNREGISTERED
+  registered_no_store_total_root_sha256: UNREGISTERED
+  registered_roots:
+    contract_sha256: UNREGISTERED
+    candidate_maps_sha256: UNREGISTERED
+    comparison_sha256: UNREGISTERED
+    clean_replay_sha256: UNREGISTERED
+  formal_artifact_write_authorized: false
+  clean_append_authorized: false
+
+claim_boundary:
+  formal_artifact_write_authorized: false
+  full_candidate_extraction_complete: false
+  H1_function_identity_verified: false
+  H2_function_identity_verified: false
+  generic_reconstructed_representative_verified: false
+  scientific_full_numerator_certificate: false
+  public_zero_write_replay_complete: false

@@ -1,0 +1,358 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h2-current-formula-rational-function-theorem-v1
+status: PHASE3_H1_H2_RATIONAL_FUNCTION_THEOREM_DRAFT_PRETARGET_ONLY
+
+scope:
+  object: current_formula_LSZ_amputated_leading_trace_H1_H2_only
+  helicities:
+    H1: '+++++'
+    H2: '-++++'
+  generic_reconstructed_representative_consumed_only_after_separate_generic_StageS_composition: true
+  generic_representative_or_full_numerator_claimed_here: false
+
+rational_chart:
+  coefficient_domain: Q
+  variable_order: [x, y, z, a, b]
+  lambdas:
+    - ['1', '0']
+    - ['0', '1']
+    - ['1', '1']
+    - ['1', x]
+    - ['1', y]
+  tilde_lambdas:
+    - ['-1-a', '-z-b']
+    - ['-1-y*a', '-x*z-y*b']
+    - ['1', '0']
+    - ['0', z]
+    - [a, b]
+  solved_momentum_conservation_components: 4
+  mass_shell_identities: 5
+  tau: x*y*z*a+x*y*a*b-x*z*a+x*b-y*a*b-y*b
+  tr5: z*tau
+  jacobian_determinant: z**2*tau
+  dominance_rule: nonzero_Jacobian_on_Zariski_open_complement_of_z_times_tau
+  parity_chart: exchange_lambda_and_tilde_lambda_before_helicity_specialization
+  parity_preserves_all_sij_and_flips_tr5: true
+
+symbolic_Kira_exact_bounds:
+  unique_canonical_coefficient_count: 277
+  numerator_total_degree_max: 17
+  denominator_total_degree_max: 15
+  numerator_multidegree_max_d_s12_s23_s34_s45_s51: [3, 14, 14, 14, 14, 14]
+  denominator_multidegree_max_d_s12_s23_s34_s45_s51: [3, 12, 12, 12, 12, 12]
+  numerator_term_count_max: 2122
+  denominator_term_count_max: 284
+
+symbolic_Kira_denominator_factor_caps:
+  f01: 1
+  f02: 1
+  f03: 1
+  f04: 1
+  f05: 1
+  f06: 4
+  f07: 4
+  f08: 4
+  f09: 4
+  f10: 4
+  f11: 1
+  f12: 4
+  f13: 4
+  f14: 4
+  f15: 4
+  f16: 1
+  f17: 4
+  f18: 1
+  f19: 1
+
+chart_denominator_contract:
+  derivation_order:
+    - pull_back_all_15_kinematic_Kira_factors_to_the_candidate_chart
+    - factor_over_Q_and_take_the_live_per_coefficient_LCM_caps
+    - adjoin_the_independent_Gram_Jacobian_factor_tau
+    - add_regular_graph_tree_LCM_polarization_and_loop_coordinate_caps
+    - add_box_2_over_s_t_caps_before_any_target_read
+  irreducible_alphabet:
+    - a
+    - a + 1
+    - b
+    - x
+    - x + y*a
+    - x - 1
+    - x - y
+    - x*y*z*a + x*y*a*b - x*z*a + x*b - y*a*b - y*b
+    - x*z + y*b
+    - x*z + y*b - z - b
+    - x*z - y*z*a + y*b - z
+    - x*z*a + x*z - y*z*a + y*b
+    - x*z*a + x*z - y*z*a + y*b - z - b
+    - x*z*a - b
+    - x*z*a - y*z*a + y*b - b
+    - y
+    - y - 1
+    - y*a + 1
+    - z
+    - z + b
+    - z*a - b
+  irreducible_alphabet_count: 21
+  Gram_Jacobian_factor: x*y*z*a+x*y*a*b-x*z*a+x*b-y*a*b-y*b
+  Kira_pullback_caps:
+    x*z-y*z*a+y*b-z: 4
+    a: 1
+    a+1: 4
+    x*z*a+x*z-y*z*a+y*b: 4
+    x*z*a-y*z*a+y*b-b: 4
+    x*z*a+x*z-y*z*a+y*b-z-b: 1
+    x*z*a-b: 4
+    y*a+1: 4
+    x+y*a: 4
+    z*a-b: 1
+    b: 4
+    z+b: 4
+    x*z+y*b: 1
+    x*z+y*b-z-b: 4
+    x: 4
+    x-1: 1
+    x-y: 1
+    y: 1
+    y-1: 4
+    z: 8
+  regular_graph_tree_LCM_caps:
+    a: 2
+    x*z*a+x*z-y*z*a+y*b-z-b: 2
+    z*a-b: 2
+    x*z+y*b: 2
+    x-1: 2
+    x-y: 2
+    y: 2
+    z: 2
+  regular_graph_tree_edge_count_distribution:
+    '0': 1
+    '1': 5
+    '2': 15
+    '3': 10
+  loop_coordinate_adjugate_cap:
+    determinant: z*tau
+    maximum_power: 5
+  scalar_box_LCM_derived_without_target: true
+  target_denominator_or_complexity_used_to_select_alphabet_or_caps: false
+
+source_pins:
+  candidate_artifacts:
+    current_formula_manifest:
+      path: artifacts/current-formula/bundle_manifest.json
+      artifact_type: artifact_bundle_manifest
+      spec_hash: 1c8623c358094b2981d929a9b129644e06c9699a3c1390959c859cbb6d80469a
+      content_hash: 8f871bc55c43f990d1cda6641749fc9c3fe0f441a5a0375d9e348fdf69464b88
+    current_formula_solution:
+      path: artifacts/current-formula/solve/current_formula_coefficients.json
+      artifact_type: current_formula_unique_solution
+      spec_hash: 1c8623c358094b2981d929a9b129644e06c9699a3c1390959c859cbb6d80469a
+      content_hash: 4ff8b4f08fb3368160d059e6103f93dbad3be3df0bb7ee7831a2e8fe6ecc659e
+    graph_color_assembly:
+      path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+      artifact_type: five_point_formula_shaped_graph_color_assembly_certificate
+      spec_hash: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+      content_hash: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+    symbolic_Kira_manifest:
+      path: artifacts/symbolic_dynamic_kira_5pt_reduction_bundle.json
+      artifact_type: artifact_bundle_manifest
+      spec_hash: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+      content_hash: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+    symbolic_Kira_table:
+      path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionTable.json
+      artifact_type: SymbolicDynamicKiraReductionTable
+      spec_hash: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+      content_hash: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+    symbolic_Kira_certificate:
+      path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionCertificate.json
+      artifact_type: SymbolicDynamicKiraReductionCertificate
+      spec_hash: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+      content_hash: b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+  candidate_implementations:
+    artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+    current_formula: {path: src/autobcj_minireplay/current_formula.py, sha256: 7a3fd2c66ba268979f92604deba813673e6fbe327b7ee3bca3e63b9e15326715}
+    integrand_polynomial: {path: src/autobcj_minireplay/integrand_polynomial.py, sha256: e15f7493ae8f2687c4025c80de4638d4953bdc196211d23d0cd6226cb5115bb2}
+    amplitude_profile_integrand_family: {path: src/autobcj_minireplay/amplitude_profile_integrand_family.py, sha256: 9780540ab0476bd2974ddb3bafef89b72b16f4552b55877dd262c9cc28023e70}
+    integrand_reduction_bridge: {path: src/autobcj_minireplay/integrand_reduction_bridge.py, sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6}
+    graph_color_assembly: {path: src/autobcj_minireplay/graph_color_assembly.py, sha256: ebad7569e3693055e5086e68239709bb379f3705065ebaafc83240b586fefb69}
+    graph_color_registry: {path: src/autobcj_minireplay/graph_color_registry.py, sha256: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25}
+    symbolic_dynamic_kira_reduction: {path: src/autobcj_minireplay/symbolic_dynamic_kira_reduction.py, sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015}
+    dynamic_kira_reduction: {path: src/autobcj_minireplay/dynamic_kira_reduction.py, sha256: b624c8d880d68edff56094653dafd69aaa7380b7d7b0c9b2a223765dac30b54f}
+    canonical_integral_basis: {path: src/autobcj_minireplay/canonical_integral_basis.py, sha256: cbe32134c5198c721933620e291545467302b3e023b5d347994a96d674b42466}
+    all_plus_nlo_smoke: {path: src/autobcj_minireplay/all_plus_nlo_smoke.py, sha256: 83ca1eb1cb25b850a23634a376ed5d04684df9ca39548ba2317b459cf88563cc}
+  draft_stage_sources:
+    module:
+      path: src/autobcj_minireplay/phase3_h1_h2_current_formula_rational_function_theorem.py
+      sha256: c326b7c01b28c663726d7dfddf1e92cb1a0dedf5cdba7193e6f21f5448f397ca
+    streaming_engine:
+      path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+      sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+    functional_laurent:
+      path: src/autobcj_minireplay/phase3_h1_h2_functional_laurent.py
+      sha256: 3980d169a4775dc3580534896242220c772e6249c57a3c4da6d27f1eb1a5cb27
+    CLI:
+      path: scripts/build_phase3_h1_h2_current_formula_rational_function_theorem.py
+      sha256: 1a36324fbe093c0ab992abe4edb7be01d1932324b71c13aa8d83134aebb0068d
+    tests:
+      path: tests/test_phase3_h1_h2_current_formula_rational_function_theorem.py
+      sha256: 7eae5fce150c5576e6a295cc95697811696777446aca3a15389131f297fdb078
+  post_freeze_target_sources:
+    adapter:
+      path: src/autobcj_minireplay/phase3_h1_h2_bdk_chart_target.py
+      sha256: 067315c36d9f4f92d4346e8d6d5e3dab08509b279fdec3658222eb93ab90074a
+      live_verified_during_pretarget: false
+    all_plus_target:
+      path: src/autobcj_minireplay/all_plus_benchmark.py
+      sha256: 7f2f151510cc9a6808c1433ef87c65a79d9adecbbc0a76d9900d247408d7cc25
+      live_verified_during_pretarget: false
+    single_minus_target:
+      path: src/autobcj_minireplay/single_minus_bdk_target.py
+      sha256: d04981ab715606b4c026f72c39a815c60bcf3e938c6368cdd16977ac0d6127c7
+      live_verified_during_pretarget: false
+    BDK_pdf:
+      source_id: hep-ph/9302280v1
+      url: https://arxiv.org/pdf/hep-ph/9302280v1
+      sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+      local_cache_read_during_pretarget: false
+
+pretarget_import_contract:
+  production_AST_import_gate_required: true
+  fresh_process_sys_modules_gate_required: true
+  forbidden_module_imports:
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+  target_adapter_source_or_value_read_during_pretarget: false
+  candidate_degree_alphabet_support_or_schedule_target_informed: false
+
+candidate_extraction:
+  backend: python_flint_fmpq_mpoly_denominator_cleared_streaming
+  ordered_profiles: [H1_positive, H1_parity_swap, H2_positive, H2_parity_swap]
+  current_formula_nonzero_column_count: 30
+  regular_graph_count: 31
+  source_inventory_count: 472
+  canonical_master_count: 11
+  dimension_substitution: d=4-2*epsilon
+  require_functional_total_pole_zero: true
+  require_functional_five_log_coefficients_zero: true
+  require_functional_P5_coefficient_epsilon_valuation_at_least_one: true
+  full_pilot_estimated_peak_GiB: 32
+  full_pilot_peak_is_measured: false
+  full_pilot_MemAvailable_gate_GiB: 70
+  transient_MemAvailable_pulse_does_not_authorize_full_pilot: true
+  formal_CAS_create_once_after_no_store_success_only: true
+  streaming_source_layer_implemented: true
+  characteristic_zero_472x11_Kira_row_layer_implemented: true
+  full_31_graph_factor_bucket_aggregation_implemented_not_run: true
+  bucket_key: canonical_source_denominator_plus_sorted_Kira_factor_id_power_signature
+  Kira_global_LCM_expanded_only_once_during_explicit_final_clear: true
+  Kira_global_LCM_expanded_term_count: 937545
+  chunk_contract: one_graph_at_a_time_interruptible_checkpoint_free_no_write
+  exact_upper_bounds:
+    source_contributions: 14632
+    source_union: 472
+    Kira_product_terms: 9021
+    master_factor_buckets: 4836
+  measured_source_subsets:
+    pentagon:
+      graph_id: G5L5-f920484cc482ee4fda1af2d0634c1c92581e495da59969958fd25d401e84c5c6
+      profile_id: H1_positive
+      prime: 2129999953
+      coordinates_x_y_z_a_b: [2, 5, 7, 11, 13]
+      numerator_term_count: 269018
+      source_term_count: 252
+      source_values_sha256: ac79b6aeef683be6133f738e88cdbc0cc7ce895a6ef13d58e0e6ff69deb96af4
+      canonical_11MI_components_sha256: f35a06783d62d28ffd768c6c716658b50f58a86b73aadfda87b6d836259fa275
+      source_and_11MI_residual_nonzero_count: 0
+      measured_process_maxrss_kib: 292768
+      measured_total_wall_seconds: 116.78
+    tree_symmetry:
+      graph_id: G5L2-0c3506eaa681d859d8560e8f446ba2b4f3763129ebf51eb3817ab2da68c0e571
+      profile_id: H1_positive
+      prime: 2129999953
+      coordinates_x_y_z_a_b: [2, 5, 7, 11, 13]
+      tree_count: 3
+      descendant_count: 8
+      symmetry_factor: 1/2
+      numerator_term_count: 132126
+      source_term_count: 101
+      source_values_sha256: 51aa5c62beeab1808e18d76db59a1f6154957e11120e0055451e68569db505be
+      source_residual_nonzero_count: 0
+      measured_process_maxrss_kib: 277160
+      measured_total_wall_seconds: 94.50
+  functional_Laurent_contract:
+    implemented_target_unread: true
+    epsilon_series_power_range: [-1, 2]
+    input_degree_caps:
+      numerator_total_degree: 128
+      denominator_total_degree: 128
+      numerator_multidegree_d_x_y_z_a_b: [3, 40, 40, 40, 40, 40]
+      denominator_multidegree_d_x_y_z_a_b: [3, 40, 40, 40, 40, 40]
+    factor_cap_derivation: source_LCM_x4_plus_Kira_leading_factor_caps_x4_plus_scalar_box_s_t
+    factor_cap_audits:
+      H1_positive: {sha256: 145e383ec4adcd0718cf29d877aac36032c7259a80707a5b653b0e1665cc422a, maximum_cap: 86, cap_sum: 401}
+      H1_parity_swap: {sha256: ae381329a92669e85dc6d2e375194dcd88dcd1f2f555834537331ea9ae7785a9, maximum_cap: 94, cap_sum: 413}
+      H2_positive: {sha256: b54800c491c295dbb9d3c63c86046fc7bff3b8dc5bff8f40d07bcc4e917d2ca6, maximum_cap: 86, cap_sum: 405}
+      H2_parity_swap: {sha256: 55f6a13ff88e1c5afbe84c28f3f4e68c75e515065a25490654d4aa83ef79556f, maximum_cap: 94, cap_sum: 409}
+    required_functional_identities:
+      epsilon^-2: 0
+      epsilon^-1: 0
+      five_formal_logs: 0
+      P5_epsilon_valuation_at_least: 1
+    numeric_functional_guard:
+      performed: true
+      prime: 2129999953
+      coordinates_x_y_z_a_b: [2, 5, 7, 11, 13]
+      profile_ids: [H1_positive, H2_positive]
+      regular_graph_count_each: 31
+      source_inventory_count_each: 472
+      candidate_freeze_sha256: 37a30abf8a10873abeab9c5837e0e9512fc118eb70aaf44a67281c2eb086532c
+      H1_source_sha256: 0e00723d22facd86b90e8a8c98eb4258017435795dcb8eea640a2c3589d62dbc
+      H1_11MI_sha256: 22ab42a607b945523ded312eee484dd6398c8e744a4cc3d2df22944bb6f09ca2
+      H1_finite_mod_prime: 1230665233
+      H2_source_sha256: 6fa9fc8e37e9f63ffb96268adb1f02476814bd8e3b0212ad31296e23959fae9c
+      H2_11MI_sha256: 11f9f5492f7c8f060c2b33ce3eacdcecc56f5c4b0dda80e904554c81e7ef5683
+      H2_finite_mod_prime: 186992744
+      all_poles_logs_and_target_residuals_zero: true
+      measured_wall_seconds: 175.11
+      measured_process_maxrss_kib: 157912
+      filesystem_outputs_blocks: 0
+      formal_CAS_written: false
+    post_freeze_verify_interface:
+      same_fresh_process_retains_live_CandidateFreeze: true
+      default_full_no_store_target_unread: true
+      requires_explicit_full_stream_authorization: true
+      requires_separate_post_freeze_target_authorization: true
+      formal_and_filesystem_writes: false
+    full_four_profile_run_performed: false
+
+fresh_finite_field_holdout:
+  role: evaluator_cross_check_only_not_function_identity_proof
+  nodes:
+    - {node_id: phase3-h1-h2-holdout-p0-n0, prime: 2129999953, coordinates_x_y_z_a_b: [2, 5, 7, 11, 13], sheets: [positive, parity_swap]}
+    - {node_id: phase3-h1-h2-holdout-p0-n1, prime: 2129999953, coordinates_x_y_z_a_b: [3, 8, 17, 19, 23], sheets: [positive, parity_swap]}
+    - {node_id: phase3-h1-h2-holdout-p1-n0, prime: 2129999873, coordinates_x_y_z_a_b: [5, 9, 13, 17, 29], sheets: [positive, parity_swap]}
+    - {node_id: phase3-h1-h2-holdout-p1-n1, prime: 2129999873, coordinates_x_y_z_a_b: [7, 12, 19, 23, 31], sheets: [positive, parity_swap]}
+  bad_factor_policy: abort_entire_holdout_stage_no_retry_no_replacement
+  exact_characteristic_zero_coefficient_map_is_primary_proof: true
+
+target_read_boundary:
+  candidate_maps_content_addressed_before_target_import: true
+  target_modules_imported_during_pretarget: false
+  target_values_or_source_used_to_choose_degree_alphabet_or_support: false
+  comparison_rule: clear_registered_denominators_then_exact_Q_coefficient_map_zero
+
+artifact_plan:
+  pretarget_chart_and_degree_contract: Phase3H1H2RationalChartDegreeContract
+  candidate_maps: Phase3H1H2CurrentFormulaRationalCandidateMaps
+  post_freeze_target_comparison: Phase3H1H2BDKRationalFunctionComparison
+  clean_replay: Phase3H1H2RationalFunctionTheoremCleanReplay
+  default_output: no_store_draft
+
+claim_boundary:
+  formal_artifact_write_authorized: false
+  full_candidate_extraction_complete: false
+  H1_function_identity_verified: false
+  H2_function_identity_verified: false
+  generic_reconstructed_representative_verified: false
+  scientific_full_numerator_certificate: false

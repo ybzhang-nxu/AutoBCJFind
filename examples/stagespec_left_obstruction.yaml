@@ -1,0 +1,16 @@
+schema_version: 1
+stage_id: left-obstruction-column-demo
+variables: [x]
+equations: [c0, c1]
+matrix:
+  - [1]
+  - [1]
+target: [0, 1]
+proposals:
+  - id: introduce-slack-column
+    action: add_column
+    name: slack
+    coefficients: [0, 1]
+max_steps: 3
+metadata:
+  purpose: demonstrate left-obstruction-guided ansatz enlargement

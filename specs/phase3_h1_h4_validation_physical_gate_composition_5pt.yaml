@@ -1,0 +1,102 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h4-validation-physical-gate-composition-v1
+scope: read_only_request_ledger_and_physical_path_lineage_composition_without_amplitude_data
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h1_h4_validation_physical_gate_composition.py
+  module_sha256: c8e4f39397da891d122109b06b1560c21a6d35c4ace4ce415bfc1812a9ac7a7a
+  script_path: scripts/build_phase3_h1_h4_validation_physical_gate_composition.py
+  script_sha256: 50a1cc1b5c12cd2e7709e59322293df853427f7ccdf2e20cd92887c75ef7593e
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+upstream:
+  selection_bundle_sha256: 7cb45fe84c6d4a65fed81f8bafabc46f8ee09dd37212752a932883ef89eef9e8
+  selection_sha256: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+  original_blocker_sha256: eabc7889c5416ed9d7cd421eec22c306315197ff4c57f033b47854f95c5e1267
+  physical_certificate_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_clean_replay_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+  physical_point_sha256s:
+    - 0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd
+    - 62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165
+    - 7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a
+    - c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf
+    - fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a
+  immutable_base_selection_path: specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+  immutable_base_selection_raw_sha256: b597930fde488a077e55e832ca2359e4a083d908b3b8a573e17335d765a5d259
+  immutable_base_selection_canonical_sha256: 0010c3a3946c3a6af26f15cd44c06a5d18006ac83d8fa40a33f497c34ad613dc
+
+request_closure:
+  requested_count: 5
+  upstream_materialized_count: 0
+  successor_materialized_count: 5
+  join_key_order: [request_id, seed, label]
+  first_attempt_required: true
+  retry_or_reselection_permitted: false
+  label_source: immutable_base_selection_yaml
+  request_and_seed_source: convention_correct_selection_certificate
+  materialization_source: five_physical_point_artifacts_bound_by_clean_replay
+
+composition_contract:
+  factor_path_count: 75
+  Gram_path_count: 5
+  dimension_only_factors_not_counted_as_paths: [f01, f02, f03, f04]
+  physical_point_branch_gate: true
+  original_blocker_superseded_by_certificate: true
+  original_blocker_artifact_retained_immutable: true
+  original_blocker_was_true_at_freeze_time: true
+  H3_H4_amplitude_finite_gate: false
+
+read_boundary:
+  forbidden_import_prefixes:
+    - autobcj_minireplay.all_plus_c5_multi_prime
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.single_minus_current_formula
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.kira_explicit_reduction
+    - autobcj_minireplay.kira_rank_probe
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.nonadjacent_mhv_euclidean_finite_benchmark
+  scientific_read_allowlist:
+    - specs/phase3_h1_h4_validation_physical_gate_composition_5pt.yaml
+    - specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+    - artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelectionBundle/7cb45fe84c6d4a65fed81f8bafabc46f8ee09dd37212752a932883ef89eef9e8.json
+    - artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+    - artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolPhysicalBlocker/eabc7889c5416ed9d7cd421eec22c306315197ff4c57f033b47854f95c5e1267.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0Path/f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathCleanReplay/3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf.json
+    - artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a.json
+    - src/autobcj_minireplay/phase3_h1_h4_validation_physical_gate_composition.py
+    - scripts/build_phase3_h1_h4_validation_physical_gate_composition.py
+    - src/autobcj_minireplay/artifact_dag.py
+  repository_python_required: true
+  candidate_numerator_or_Q_lift_map_read: false
+  MI_vector_read: false
+  Kira_read: false
+  external_target_read: false
+
+artifact_plan:
+  composition_type: Phase3H1H4ValidationPhysicalGateComposition
+  clean_replay_type: Phase3H1H4ValidationPhysicalGateCompositionCleanReplay
+  content_addressed_create_once: true
+  scratch_output_must_be_outside_formal_artifacts_root: true
+  formal_CAS_promotion_requires_explicit_post_scratch_authorization: true
+
+claim_boundary:
+  status: PHASE3_H1_H4_PHYSICAL_POINT_BRANCH_GATE_COMPOSED_AMPLITUDE_PENDING
+  physical_point_branch_gate: true
+  original_blocker_superseded_by_certificate: true
+  candidate_MI_frozen: false
+  residue_gate_executed: false
+  spurious_pole_cancellation_verified: false
+  H3_H4_amplitude_finite_gate: false
+  external_target_read: false

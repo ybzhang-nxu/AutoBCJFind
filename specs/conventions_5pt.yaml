@@ -1,0 +1,149 @@
+schema_version: 1
+spec_id: 5pt-conventions-and-sources-v1
+
+metric:
+  signature: mostly_minus
+  tensor: "eta=diag(+1,-1,-1,-1,...)"
+  scalar_product: "p.q=p^0 q^0-sum_{a>=1} p^a q^a"
+
+color:
+  gauge_group: SU(N_c)
+  generator_symbol: "T^a"
+  generator_representation: fundamental_hermitian_traceless
+  commutator: "[T^a,T^b]=i*sqrt(2)*f^{abc} T^c"
+  trace_normalization: "Tr(T^a T^b)=delta^{ab}"
+  structure_constant_definition: "f^{abc}=(-i/sqrt(2))*Tr([T^a,T^b] T^c)"
+  adjoint_generator: "(F_adj^a)_{bc}=-i*f^{abc}"
+  casimir_definition: "f^{acd} f^{bcd}=C_A*delta^{ab}=N_c*delta^{ab}"
+  cubic_color_vertex: "tilde_f^{abc}=i*sqrt(2)*f^{abc}=Tr([T^a,T^b] T^c)"
+  normalization_audit:
+    fundamental_trace_index: "1"
+    commutator_f_factor_squared: "2"
+    f_from_trace_factor_squared: "1/2"
+    tilde_f_over_f_magnitude_squared: "2"
+    graph_coupling_over_g_squared: "1/2"
+    casimir_over_N_c: "1"
+
+stripping:
+  amplitude_object: color_ordered_leading_color_partial_amplitude
+  coupling: "with tilde_f graph vertices strip (g/sqrt(2))^(n-2+2L); at L=1 strip (g/sqrt(2))^n"
+  cubic_vertex_matching: "(g/sqrt(2))*tilde_f^{abc}=i*g*f^{abc}"
+  sqrt2_policy: "all sqrt(2) factors reside in tilde_f and g/sqrt(2); never absorb them into C_A or N_c"
+  global_i: common_global_i_stripped_from_tree_and_one_loop_partial_amplitudes
+  leading_color: "strip N_c Tr(T^{a1}...T^{an})"
+  graph_symmetry: "1/S_g is outside n_g and retained in the graph sum"
+  graph_symmetry_definition: "S_g=order of the internal graph automorphism group with external legs fixed"
+
+dimensional_regularization:
+  regulator: "D=4-2*epsilon"
+  loop_measure: "mu_R^(2*epsilon) integral d^D ell/(2*pi)^D"
+  propagator_denominator: "1/(q^2+i0)"
+  c_gamma: "cGamma=(4*pi)^epsilon*Gamma(1+epsilon)*Gamma(1-epsilon)^2/(16*pi^2*Gamma(1-2*epsilon))"
+  s_epsilon: "S_epsilon=(4*pi)^epsilon*exp(-gamma_E*epsilon)"
+  renormalization_scale: mu_R
+  msbar_scale_policy: "S_epsilon is absorbed into the MSbar coupling; mu_R is the displayed scale"
+  schemes:
+    FDH: "D_loop=4-2*epsilon; D_spin=4"
+    HV: "D_loop=4-2*epsilon; D_spin=4-2*epsilon"
+  bridge:
+    b0_definition: "b0=beta0/C_A"
+    pure_yang_mills_b0: "11/3"
+    bare_to_msbar: "A_n^(1,MSbar,FDH)=A_n^(1,bare,FDH)-((n-2)/2)*(b0/epsilon)*cGamma*A_n^(0)"
+    fdh_to_hv: "A_n^(1,HV)=A_n^(1,FDH)-(1/3)*cGamma*A_n^(0)"
+    common_factor: "cGamma*A_n^(0)"
+    target_compatibility: "GZ bare_FDH and BDK MSbar_renormalized targets must be bridged before comparison and must never be mixed as one target"
+
+parity:
+  levi_civita: "epsilon^{0123}=+1; epsilon_{0123}=-1"
+  tr5_definition: "tr5(1234)=4*i*epsilon_{mu nu rho sigma} k1^mu k2^nu k3^rho k4^sigma"
+  parity_sheets: "tr5 -> -tr5"
+
+spinors:
+  momentum_bispinor: "k_{alpha dotalpha}=lambda_alpha tilde_lambda_dotalpha"
+  angle_bracket: "<ij>=epsilon^{alpha beta} lambda_i_alpha lambda_j_beta"
+  square_bracket: "[ij]=epsilon^{dotalpha dotbeta} tilde_lambda_i_dotalpha tilde_lambda_j_dotbeta"
+  invariant_relation: "<ij>[ji]=s_ij=2*k_i.k_j"
+  little_group_action: "lambda_i->t_i lambda_i; tilde_lambda_i->t_i^(-1) tilde_lambda_i"
+  amplitude_weight: "A(...,h_i,...)->t_i^(-2*h_i) A(...,h_i,...)"
+  prefactor_policy: "declare and strip one common little-group prefactor before Mandelstam/tr5 coefficient comparison"
+  mhv_12_tree_prefactor: "<12>^4/(<12><23><34><45><51>)"
+
+routing:
+  momentum_conservation: "k1+k2+k3+k4+k5=0"
+  orientation: "ell flows from leg 5 to leg 1"
+  adjacent_definition: "ell_1=ell; ell_{i+1}=ell_i+k_i"
+  inverse_shift_operator: "tau_K[F](ell)=F(ell+K)"
+  propagators: "Y_i=ell_i^2"
+  route_shifts_to_ell_1:
+    ell_1: "0"
+    ell_2: "k1"
+    ell_3: "k1+k2"
+    ell_4: "k1+k2+k3"
+    ell_5: "k1+k2+k3+k4=-k5"
+  cyclic_map: "i->i+1 mod 5 together with ell_i->ell_{i+1}"
+
+analytic_continuation:
+  feynman_prescription: "+i0 in every quadratic propagator"
+  invariant_prescription: "s_ij->s_ij+i0, hence log((-s_ij-i0)/mu_R^2)"
+  euclidean_origin: "start with all independent Mandelstam invariants negative"
+  logarithm_branch: "principal Log, continued continuously from the Euclidean region"
+  polylog_branch: "principal classical polylogarithms, continued along the same Feynman +i0 path"
+
+coefficient_field:
+  base: "Q(D_loop,D_spin,s12,s23,s34,s45,s51)"
+  generator: "tr5"
+  delta5: "Delta5=det_{1<=i,j<=4}(2*k_i.k_j)"
+  relation: "tr5^2=Delta5"
+  field: "Frac(Q(D_loop,D_spin,s12,s23,s34,s45,s51)[tr5]/(tr5^2-Delta5))"
+  comparison_rule: "reduce every expression to a+b*tr5 before exact equality testing"
+
+scalar_integral_library:
+  status: VERIFIED
+  package: QCDLoop
+  version: "2.1.0"
+  normalization: "qcdloop_native_rGamma_divided; I_basis=rGamma*I_QCDLoop; M_(2pi)=i*cGamma*I_QCDLoop; direct scope=tadpole,bubble,triangle,box through epsilon^0"
+  validation_certificate_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  verification: PASSED
+  blocker: null
+
+sources:
+  - source_id: cao-he-zhang-zhu-forward-limit
+    arxiv: "2509.25129"
+    version: v1
+    source_url: "https://arxiv.org/pdf/2509.25129v1"
+    title: Loop-Level Double Copy Relations from Forward Limits
+    pdf_sha256: "69c3d1fafe31e77695982f78175785079919fc2527b3993792f924ff4685a220"
+    equation_refs: ["(B1)", "(B2)", "(B3)", "(B4)", "(B5)", "(B6)"]
+    role: "five-point common sectors and deformed numerator transcription"
+    renormalization_status: integrand_level_not_applicable
+    target_convention: integrand_level
+  - source_id: giele-zanderighi-gluonic
+    arxiv: "0805.2152"
+    version: v2
+    source_url: "https://arxiv.org/pdf/0805.2152v2"
+    title: On the Numerical Evaluation of One-Loop Amplitudes - the Gluonic Case
+    pdf_sha256: "8eb33f33b88e0f0801927131d4535b1aea076c55a47dcbaa6d2ba409ab9e6699"
+    equation_refs: ["(3.2)", "(3.3)", "(3.4)"]
+    role: "unrenormalized FDH pole target, cGamma, and FDH-to-HV bridge"
+    renormalization_status: unrenormalized
+    target_convention: bare_FDH
+  - source_id: bern-dixon-kosower-five-gluon
+    arxiv: "hep-ph/9302280"
+    version: v1
+    source_url: "https://arxiv.org/pdf/hep-ph/9302280v1"
+    title: One-Loop Corrections to Five-Gluon Amplitudes
+    pdf_sha256: "476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182"
+    equation_refs: ["(4)", "(6)", "(7)", "(8)", "(9)", "(10)"]
+    role: "five-gluon helicity amplitudes and MSbar-renormalized amplitude formulas"
+    renormalization_status: MSbar_renormalized
+    target_convention: MSbar_renormalized
+  - source_id: bern-dixon-kosower-dimensional-recurrence
+    arxiv: "hep-ph/9212308"
+    version: v1
+    source_url: "https://arxiv.org/pdf/hep-ph/9212308v1"
+    title: Dimensionally Regulated One-Loop Integrals
+    pdf_sha256: "065d5ddb0bca8c3b1bf18bb925dc6e753e022b0a6e7e334c166761c52283fa05"
+    equation_refs: ["(4)", "(6)", "(7)", "(8)", "(9)", "(14)", "(15)", "(16)", "(17)", "(18)", "(19)"]
+    role: "Feynman-parameter normalization, kinematic S matrix, and exact D-to-D+2 one-loop recurrence"
+    renormalization_status: integral_level_not_applicable
+    target_convention: BDK_Feynman_parameter_normalization

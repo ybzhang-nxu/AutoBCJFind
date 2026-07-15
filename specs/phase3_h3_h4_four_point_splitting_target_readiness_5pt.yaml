@@ -1,0 +1,240 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-four-point-splitting-target-readiness-v1
+status: PHASE3_H3_H4_FOUR_POINT_SPLITTING_TARGET_CONTRACT_VERIFIED_BLOCKED
+scope: target_unread_freeze_first_H3_H4_factorization_readiness_only
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_four_point_splitting_target_readiness.py
+  module_sha256: a07ac7df7323b08938ed18425b37e299f052926c4b024ea33da63d0c14662fe6
+  script_path: scripts/build_phase3_h3_h4_four_point_splitting_target_readiness.py
+  script_sha256: 0c8352ba7f50abe355a83980f406fd4276ca1d1ea1ce9f03752b0c4f571fa1fb
+  test_path: tests/test_phase3_h3_h4_four_point_splitting_target_readiness.py
+  test_sha256: 7b2ad878b72161fd6b400941149d3250db694a4155b04edfdb170cd7bcd7eee3
+  documentation_path: docs/PHASE3_H3_H4_FOUR_POINT_SPLITTING_TARGET_READINESS.md
+  documentation_sha256: 551a73eec188bc8b01e2bccf6c899a8a3a0157ee85315c5ed23dd5b88bc7d86a
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  conventions_path: specs/conventions_5pt.yaml
+  conventions_raw_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  kinematics_spec_path: specs/factorization_kinematics_family_5pt.yaml
+  kinematics_spec_raw_sha256: ad4c90b60ace5e95ec5b197a2a995c9f2373b6417347e79ee0e2df943690a4ad
+  kinematics_module_path: src/autobcj_minireplay/factorization_kinematics.py
+  kinematics_module_sha256: 7ab1a4d9b7c751e0f0109958197e3722b98f85e85cd024822e53fba2258ac7d2
+  kinematics_certificate_path: artifacts/factorization-kinematics-family/certificates/KinematicsFamilyCertificate.json
+  kinematics_certificate_file_sha256: 34eb72954f8bcad8a005c27ccacc9e2115de8db56399ae97d860eee36f054766
+  kinematics_bundle_path: artifacts/factorization-kinematics-family/bundle.json
+  kinematics_bundle_file_sha256: efa8b3387676ba23b2b6d5176231fcb766895d704d85204ce53010049b680aa1
+  functional_residue_spec_path: specs/phase3_h3_h4_functional_affine_u_residue_spurious_5pt.yaml
+  functional_residue_spec_raw_sha256: 50f73f3f13411068e3a8b944e51038c26068c8de78462bb0acfc646203a3df32
+  functional_residue_module_path: src/autobcj_minireplay/phase3_h3_h4_functional_affine_u_residue_spurious.py
+  functional_residue_module_sha256: 958e3ca2d8b6476225f13acfc2f2edca2641eaf996c342ff0672b92f8b7e7754
+  forbidden_target_modules:
+    - autobcj_minireplay.phase3_h3_h4_four_point_splitting_postfreeze_target
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.mhv_universal_pole_target
+
+primary_sources:
+  - source_id: bern-dixon-dunbar-kosower-collinear-9403226
+    title: One-Loop n-Point Gauge Theory Amplitudes, Unitarity and Collinear Limits
+    arxiv: hep-ph/9403226
+    version: v2
+    pdf_url: https://arxiv.org/pdf/hep-ph/9403226v2
+    pdf_sha256: 225feb116b6a3f892737bed95e58acbe62ba85caf5c102fb9bbfae0b775d1338
+    equation_refs: [treesplit, loopsplit, gggrenorm, MSbar_split_counterterm]
+    role: tree_and_one_loop_color_ordered_factorization_tree_splits_and_MSbar_conversion
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+  - source_id: all-epsilon-soft-splitting-9810409
+    title: The Infrared Behavior of One-Loop Gluon Amplitudes at Next-to-Next-to-Leading Order
+    arxiv: hep-ph/9810409
+    version: v1
+    pdf_url: https://arxiv.org/pdf/hep-ph/9810409v1
+    pdf_sha256: 5c56c38fbf721f0e320c8ab0d7b5a5e5f1ed3caa5a64a7dea8545c50cffdae03
+    equation_refs: [OneLoopCollinear, TreeSplit, SplitLoop, FNFuncsAllEps, OneLoopSoft, soft, stri, dec, vf, vg, vertica]
+    role: pure_YM_all_epsilon_split_soft_and_MHV_four_point_integral_forms_with_delta_R
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+  - source_id: independent-splitting-9903515
+    title: One-Loop Splitting Amplitudes in Gauge Theory
+    arxiv: hep-ph/9903515
+    version: v2
+    pdf_url: https://arxiv.org/pdf/hep-ph/9903515v2
+    pdf_sha256: 2aa4f4d721b079afec9b9b9d0480731946cbe71932685a1cd92643fa619ab11d
+    equation_refs: [2.6, 4.1, 4.2, 4.3, 4.4, 4.5, 6.1, 6.10]
+    role: independent_all_epsilon_split_and_soft_normalization_crosscheck
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+  - source_id: four-point-one-minus-0810.2964
+    title: One-Loop Gluonic Amplitudes from Single Unitarity Cuts
+    arxiv: 0810.2964
+    version: v1
+    pdf_url: https://arxiv.org/pdf/0810.2964v1
+    pdf_sha256: 2877cd6547aed22228d44e6701a2505802ef6bcf0431e4ad35d782e186fbffc5
+    equation_refs: [eq:resmppp, K4_minus_one_six]
+    role: four_point_one_minus_through_epsilon0_for_future_subleading_collinear_extension
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+
+read_boundary:
+  external_target_module_imported: false
+  external_target_value_or_artifact_read: false
+  primary_pdf_opened_by_readiness: false
+  candidate_amplitude_evaluated: false
+  master_integral_evaluated: false
+  formal_artifact_written_by_inspection: false
+  upstream_artifacts_read_only: true
+
+registered_upstreams:
+  kinematics_certificate_content_sha256: a04781058cee0be42f4ec928b8cefa22f6640df1364d0ecb06ff5744f1d02df7
+  kinematics_bundle_content_sha256: 7acfdf926ff02a9ca372228ffaf980dee8e19bcb0a0a2056b020c07588d7d5a6
+  kinematics_family_count: 15
+  kinematics_sample_count: 225
+  one_loop_factorization_verified_upstream: false
+  functional_residue_stage_id: 5pt-phase3-h3-h4-functional-affine-u-residue-spurious-v1
+  functional_candidate_complete: false
+  adjacent_factorization_gate_executed: false
+
+helicity_channel_contract:
+  profiles:
+    - {profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1]}
+    - {profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1]}
+    - {profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1]}
+    - {profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1]}
+  adjacent_factor_order: [f05, f11, f16, f18, f19]
+  branch: angle_bracket_zero_with_square_bracket_fixed
+  rho: "2"
+  z: "1/5"
+  one_minus_z: "4/5"
+  sqrt_z_one_minus_z_root_free: "2/5"
+  obligation_count: 20
+  expected_nonzero_MHV_parent_count: 18
+  expected_helicity_forced_zero_count: 2
+  helicity_forced_zero_ids: ["H3_positive::f05", "H3_parity_swap::f05"]
+  obligations:
+    - {obligation_id: "H3_positive::f05", profile_id: H3_positive, factor_id: f05, invariant: s12, ordered_pair: [1, 2], child_helicities: [-1, -1], leading_parent_helicity: null, hard_A4_negative_helicity_count: null, expected_leading_target_kind: HELICITY_FORCED_ZERO_AT_TAU_MINUS_1, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_positive::f11", profile_id: H3_positive, factor_id: f11, invariant: s23, ordered_pair: [2, 3], child_helicities: [-1, 1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_positive::f16", profile_id: H3_positive, factor_id: f16, invariant: s34, ordered_pair: [3, 4], child_helicities: [1, 1], leading_parent_helicity: 1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_positive::f18", profile_id: H3_positive, factor_id: f18, invariant: s45, ordered_pair: [4, 5], child_helicities: [1, 1], leading_parent_helicity: 1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_positive::f19", profile_id: H3_positive, factor_id: f19, invariant: s51, ordered_pair: [5, 1], child_helicities: [1, -1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_parity_swap::f05", profile_id: H3_parity_swap, factor_id: f05, invariant: s12, ordered_pair: [1, 2], child_helicities: [-1, -1], leading_parent_helicity: null, hard_A4_negative_helicity_count: null, expected_leading_target_kind: HELICITY_FORCED_ZERO_AT_TAU_MINUS_1, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_parity_swap::f11", profile_id: H3_parity_swap, factor_id: f11, invariant: s23, ordered_pair: [2, 3], child_helicities: [-1, 1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_parity_swap::f16", profile_id: H3_parity_swap, factor_id: f16, invariant: s34, ordered_pair: [3, 4], child_helicities: [1, 1], leading_parent_helicity: 1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_parity_swap::f18", profile_id: H3_parity_swap, factor_id: f18, invariant: s45, ordered_pair: [4, 5], child_helicities: [1, 1], leading_parent_helicity: 1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H3_parity_swap::f19", profile_id: H3_parity_swap, factor_id: f19, invariant: s51, ordered_pair: [5, 1], child_helicities: [1, -1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_positive::f05", profile_id: H4_positive, factor_id: f05, invariant: s12, ordered_pair: [1, 2], child_helicities: [-1, 1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_positive::f11", profile_id: H4_positive, factor_id: f11, invariant: s23, ordered_pair: [2, 3], child_helicities: [1, -1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_positive::f16", profile_id: H4_positive, factor_id: f16, invariant: s34, ordered_pair: [3, 4], child_helicities: [-1, 1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_positive::f18", profile_id: H4_positive, factor_id: f18, invariant: s45, ordered_pair: [4, 5], child_helicities: [1, 1], leading_parent_helicity: 1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_positive::f19", profile_id: H4_positive, factor_id: f19, invariant: s51, ordered_pair: [5, 1], child_helicities: [1, -1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_parity_swap::f05", profile_id: H4_parity_swap, factor_id: f05, invariant: s12, ordered_pair: [1, 2], child_helicities: [-1, 1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_parity_swap::f11", profile_id: H4_parity_swap, factor_id: f11, invariant: s23, ordered_pair: [2, 3], child_helicities: [1, -1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_parity_swap::f16", profile_id: H4_parity_swap, factor_id: f16, invariant: s34, ordered_pair: [3, 4], child_helicities: [-1, 1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_parity_swap::f18", profile_id: H4_parity_swap, factor_id: f18, invariant: s45, ordered_pair: [4, 5], child_helicities: [1, 1], leading_parent_helicity: 1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+    - {obligation_id: "H4_parity_swap::f19", profile_id: H4_parity_swap, factor_id: f19, invariant: s51, ordered_pair: [5, 1], child_helicities: [1, -1], leading_parent_helicity: -1, hard_A4_negative_helicity_count: 2, expected_leading_target_kind: NONZERO_MHV_PARENT_TARGET, epsilon_orders: [-2, -1, 0], compare_leading_log_polynomial: true}
+  full_subleading_collinear_target_requires_A4_one_minus: true
+  leading_adjacent_residue_requires_A4_one_minus: false
+
+soft_contract:
+  family_branch: holomorphic_lambda_soft
+  obligation_count: 20
+  positive_helicity_tau_minus_2_count: 12
+  negative_helicity_current_branch_count: 8
+  negative_helicity_required_family: anti_holomorphic_tilde_lambda_soft
+  negative_helicity_required_family_present: false
+  obligations:
+    - {obligation_id: "H3_positive::soft_leg_1", profile_id: H3_positive, soft_leg: 1, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H3_positive::soft_leg_2", profile_id: H3_positive, soft_leg: 2, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H3_positive::soft_leg_3", profile_id: H3_positive, soft_leg: 3, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H3_positive::soft_leg_4", profile_id: H3_positive, soft_leg: 4, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H3_positive::soft_leg_5", profile_id: H3_positive, soft_leg: 5, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H3_parity_swap::soft_leg_1", profile_id: H3_parity_swap, soft_leg: 1, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H3_parity_swap::soft_leg_2", profile_id: H3_parity_swap, soft_leg: 2, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H3_parity_swap::soft_leg_3", profile_id: H3_parity_swap, soft_leg: 3, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H3_parity_swap::soft_leg_4", profile_id: H3_parity_swap, soft_leg: 4, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H3_parity_swap::soft_leg_5", profile_id: H3_parity_swap, soft_leg: 5, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H4_positive::soft_leg_1", profile_id: H4_positive, soft_leg: 1, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H4_positive::soft_leg_2", profile_id: H4_positive, soft_leg: 2, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H4_positive::soft_leg_3", profile_id: H4_positive, soft_leg: 3, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H4_positive::soft_leg_4", profile_id: H4_positive, soft_leg: 4, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H4_positive::soft_leg_5", profile_id: H4_positive, soft_leg: 5, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H4_parity_swap::soft_leg_1", profile_id: H4_parity_swap, soft_leg: 1, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H4_parity_swap::soft_leg_2", profile_id: H4_parity_swap, soft_leg: 2, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H4_parity_swap::soft_leg_3", profile_id: H4_parity_swap, soft_leg: 3, helicity: -1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: false, required_family: anti_holomorphic_tilde_lambda_soft, required_family_present: false}
+    - {obligation_id: "H4_parity_swap::soft_leg_4", profile_id: H4_parity_swap, soft_leg: 4, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+    - {obligation_id: "H4_parity_swap::soft_leg_5", profile_id: H4_parity_swap, soft_leg: 5, helicity: 1, current_family_branch: holomorphic_lambda_soft, expected_tau_minus_2_nonzero: true, required_family: holomorphic_lambda_soft, required_family_present: true}
+  full_soft_gate_complete: false
+
+normalization_scheme_contract:
+  amplitude_object: global_i_stripped_leading_color_partial_amplitude
+  loop_prefactor: cGamma
+  pure_YM_b0: "11/3"
+  A_n_bare_to_MSbar: "A_n_MSbar=A_n_bare-((n-2)/2)*(b0/epsilon)*cGamma*A_n_tree"
+  Split_bare_to_MSbar: "Split1_MSbar=Split1_bare-(b0/(2*epsilon))*cGamma*Split0"
+  Soft_bare_to_MSbar: "Soft1_MSbar=Soft1_bare-(b0/(2*epsilon))*cGamma*Soft0"
+  FDH_delta_R: 0
+  HV_delta_R: 1
+  FDH_to_HV_amplitude: "A_n_HV=A_n_FDH-(1/3)*cGamma*A_n_tree"
+  FDH_HV_split_soft_shift_through_epsilon0: cancels_between_n_and_n_minus_1
+  scheme_profiles: [FDH, HV]
+
+epsilon_limit_branch_contract:
+  epsilon_orders: [-2, -1, 0]
+  operation_order: expand_epsilon_first_then_take_tau_to_zero_plus
+  limit_coordinate: tau_to_zero_plus
+  residue_conversion: lim_sab_A5_equals_sab_at_tau1_times_lim_tau_A5
+  log_coordinate: "L_tau=principal_Log(tau)"
+  invariant_log_rule: "Log((-s_ab(tau)-i0)/mu_R^2)=L_tau+Log((-s_ab(1)-i0)/mu_R^2)"
+  feynman_prescription: "+i0"
+  branch_path_certificate_present: false
+  finite_fields_validate_logs: false
+  leading_log_polynomial_compared: true
+
+postfreeze_target_contract:
+  future_adapter_module: autobcj_minireplay.phase3_h3_h4_four_point_splitting_postfreeze_target
+  future_adapter_path: src/autobcj_minireplay/phase3_h3_h4_four_point_splitting_postfreeze_target.py
+  future_adapter_present: false
+  adapter_import_before_prediction_freeze: forbidden
+  target_value_embedded_in_readiness: false
+  prediction_artifact_required: true
+  prediction_root_last_required: true
+  target_envelope_content_addressed_required: true
+  primary_formula_transcription_complete: false
+  scientific_target_evaluated: false
+
+formal_protocol:
+  artifact_types_root_last:
+    - Phase3H3H4FactorizationTargetContract
+    - Phase3H3H4FactorizationTargetReadiness
+    - Phase3H3H4FactorizationTargetReadinessCleanReplay
+  build_prefix_length: 2
+  clean_replay_appends_terminal_root: true
+  create_once: true
+  fresh_no_store_replay_before_clean: true
+  production_formal_write_authorized: false
+  synthetic_tests_may_write_tmp_only: true
+
+registration:
+  registration_state: DRAFT_BLOCKED_READINESS
+  no_store_registration_authorized: false
+  registered_no_store_success_root_sha256: UNREGISTERED
+  formal_promotion_authorized: false
+  formal_artifact_root: FORBIDDEN_DRAFT
+
+claim_boundary:
+  status: PHASE3_H3_H4_FOUR_POINT_SPLITTING_TARGET_CONTRACT_VERIFIED_BLOCKED
+  exact_contract_complete: true
+  adjacent_obligation_inventory_complete: true
+  soft_obligation_inventory_complete: true
+  rho_z_projective_parent_contract_complete: true
+  scheme_epsilon_limit_contract_complete: true
+  primary_source_formula_availability_audited: true
+  primary_target_transcription_complete: false
+  branch_path_certificate_present: false
+  functional_limit_family_bound_to_H3_H4_chart: false
+  full_functional_candidate_present: false
+  adjacent_factorization_gate_executed: false
+  full_soft_gate_executed: false
+  external_target_read: false
+  scientific_factorization_theorem: false

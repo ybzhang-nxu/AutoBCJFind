@@ -1,0 +1,180 @@
+schema_version: 1
+stage_id: 5pt-phase4-p2-exact-q-selected-contribution-v1
+scope: selected_GF_witness_exact_Qd_three_route_source_contribution_only
+
+GF_upstream:
+  spec_path: specs/phase4_p2_gf_first_decision_5pt.yaml
+  spec_raw_sha256: 98a3276263980029adc28e9286b4d63d84c54e1e182f12ffed9ff7672392c450
+  spec_scientific_sha256: 5e10d14fb5d2ae99205d4d1bea905ffc758388729d5fe36c3cc52ac3e89f0f7d
+  module_path: src/autobcj_minireplay/phase4_p2_gf_first_decision.py
+  module_sha256: e3fe31165ee9128eccffb1899b183ab34416833e8c2a4a424958022e773917f3
+  cli_path: scripts/build_phase4_p2_gf_first_decision.py
+  cli_sha256: 3d9c15c61f7791b517d02a96bdd7ebf6b72738550e720437ace12a47a57a30a6
+  test_path: tests/test_phase4_p2_gf_first_decision.py
+  test_sha256: 2ac00988bb6aa5cf3891cf732629e27d30fdb233de0fd6435b0449258db0b6ff
+  formal_root: artifacts/phase4-p2-gf-first-decision
+  objects_in_order:
+    - {type: Phase4P2GFFirstDecisionInputFreeze, sha256: a8a90aa366084b41333edbacdc867c79bfa0143f0cf086d291d6552ab2c67d56}
+    - {type: Phase4P2GFThreeRoute522SourceMatrix, sha256: 799e44ff3fc23d8d16264062060af04468b8665e23a43ee77bd014a74d2c5735}
+    - {type: Phase4P2GFThreeRoute11MIReducedMatrix, sha256: 6651a679b76cc9015b3672c635c5c982c1ff9f3acb7146c81ab94e5a7dbc1905}
+    - {type: Phase4P2GFDirectDeltaNonzeroWitness, sha256: e4672be7548cb5d5da61219857c3f6b81c598a3a9ce3b90fca3d960629651fd4}
+    - {type: Phase4P2GFFirstDecisionReady, sha256: 10130b1b0588eb8867493cba0513c136ca5ef7b003f4b89093a3325adc05bce9}
+    - {type: Phase4P2GFFirstDecisionCleanReplay, sha256: 3aa43268cfaa2251faef51e6150ba32520abac9e47e5e7426c71a7760213acdf}
+  public_live_replay_required: true
+
+direct_formal_inputs:
+  pair_target:
+    formal_root: artifacts/phase4-b6-reference-pair-promotion
+    type: Phase4B6ReferenceTarget
+    sha256: 4d9680ad4ee718fb3196e1a7af36384eabd6c94490824af6cfa8bec31cbe4cdc
+  global_projector:
+    formal_root: artifacts/phase4-global-difference-lsz-promotion
+    type: Phase4GlobalDifferenceLSZGraphOriginProjector
+    sha256: 711d77efbe12a5f573e1c5b5c3c6fc25ca42bed119a784ea58b8519ff439f4c3
+  Kira_522_table:
+    formal_root: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion
+    type: Phase4SymbolicDynamicKira522ReductionTable
+    sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+
+selected_key:
+  ring_index: 0
+  ring_id: R_12345
+  helicity_profile_id: all_plus
+  D_spin_ordinal: 1
+  endpoint_id: E1
+  u: 1
+  D_spin: 3
+  master_scan_ordinal: 0
+  master_id: B4_hat1
+
+exact_point:
+  chart_coordinates: [2, 5, 7, 11, 13]
+  lambdas: [[1, 0], [0, 1], [1, 1], [1, 2], [1, 5]]
+  tilde_lambdas: [[-12, -20], [-56, -79], [1, 0], [0, 7], [11, 13]]
+  invariants: {s12: -172, s23: -79, s34: 7, s45: -231, s51: 320}
+  tau: 1292
+  tr5: 9044
+  Jacobian: 63308
+  historical_point_design_commitment_only: d3e6173ee8f23e3b422975d148ba342b35541fcbb9246ed6da89d2577a806efe
+  live_exact_point_payload_sha256: 90a10630c80b704646521bc2c5b3749c48ebd521a1034298ee1943ca7f8d667f
+  historical_design_commitment_only: ddca009e9f58dd8af7e1c8ee3e1f912947d9b28504c18ee25059a3aacd9ba3f0
+  chart_factor_source_module_path: src/autobcj_minireplay/phase3_h1_h2_current_formula_rational_function_theorem.py
+  chart_factor_source_module_sha256: c326b7c01b28c663726d7dfddf1e92cb1a0dedf5cdba7193e6f21f5448f397ca
+  ordered_denominator_factor_records:
+    - {factor: a, value: 11}
+    - {factor: a + 1, value: 12}
+    - {factor: b, value: 13}
+    - {factor: x, value: 2}
+    - {factor: x + y*a, value: 57}
+    - {factor: x - 1, value: 1}
+    - {factor: x - y, value: -3}
+    - {factor: x*y*z*a + x*y*a*b - x*z*a + x*b - y*a*b - y*b, value: 1292}
+    - {factor: x*z + y*b, value: 79}
+    - {factor: x*z + y*b - z - b, value: 59}
+    - {factor: x*z - y*z*a + y*b - z, value: -313}
+    - {factor: x*z*a + x*z - y*z*a + y*b, value: -152}
+    - {factor: x*z*a + x*z - y*z*a + y*b - z - b, value: -172}
+    - {factor: x*z*a - b, value: 141}
+    - {factor: x*z*a - y*z*a + y*b - b, value: -179}
+    - {factor: y, value: 5}
+    - {factor: y - 1, value: 4}
+    - {factor: y*a + 1, value: 56}
+    - {factor: z, value: 7}
+    - {factor: z + b, value: 20}
+    - {factor: z*a - b, value: 64}
+  ordered_denominator_factor_records_sha256: 61fa5f3cad8024e7d3507bafe6bb84bc2de16168b3cc64aff4bad67155b8065d
+  same_version_point_change_forbidden: true
+
+graph_core:
+  pilot_module_path: src/autobcj_minireplay/phase4_delta_graph_source_matrix.py
+  pilot_module_sha256: 51d86c44fcfc94b3395b0943bbdc90183379b49823905e8c141dee4f1a373e46
+  reuse_only: [live_graph_assembly, graph_registry, natural_ring_routing, graph_origin_projector]
+  live_lift_and_routing:
+    graph_assembly_spec_path: specs/graph_color_assembly_5pt.yaml
+    graph_assembly_spec_raw_sha256: 7abfdcc10144b95fda1503663fd4af955b9954a21ce8885279239e176a216006
+    graph_assembly_spec_scientific_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+    graph_assembly_module_path: src/autobcj_minireplay/graph_color_assembly.py
+    graph_assembly_module_sha256: ebad7569e3693055e5086e68239709bb379f3705065ebaafc83240b586fefb69
+    graph_assembly_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+    integrand_polynomial_module_path: src/autobcj_minireplay/integrand_polynomial.py
+    integrand_polynomial_module_sha256: e15f7493ae8f2687c4025c80de4638d4953bdc196211d23d0cd6226cb5115bb2
+    routing_module_path: src/autobcj_minireplay/integrand_reduction_bridge.py
+    routing_module_sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6
+    helicity_module_path: src/autobcj_minireplay/helicity_kinematics.py
+    helicity_module_sha256: b770fa0d641d979adc9c489421791a35b164aa55269b789fbbe1314c987974ee
+    descendant_lift_shape: [297, 120]
+    descendant_lift_rank: 120
+    descendant_lift_nonzero_entries: 2772
+    ring_channel_count: 12
+    natural_ring_routing_required: true
+    graph_origin_P_LSZ_precedes_scalarization: true
+
+exact_reconstruction:
+  coefficient_field: Q
+  reduced_field: Q(d)
+  u_definition: u=D_spin-2
+  three_routes_recomputed_independently: true
+  all_522_sources_retained: true
+  per_source_strict_minus_B6_equals_direct_delta_required: true
+  summed_strict_minus_B6_equals_direct_delta_required: true
+  direct_delta_nonzero_required_for_P2: true
+  trace_empty_parameterized_by_u: true
+  Q_contact_scale_parameterized_by_u: true
+  B5_contact_scale_parameterized_by_u: true
+  H1_H2_extractor_and_cache_forbidden: true
+  inventory_count: 522
+  inventory_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+  selected_master_table_support_count: 6
+
+good_prime_cross_check:
+  prime: 1000033
+  chart_coordinates: [2, 5, 7, 11, 13]
+  endpoint_id: E1
+  u: 1
+  route_order: [strict, B6, direct_delta]
+  per_source_route_check_count: 1566
+  existing_phase4_GF_path_is_cross_check_only: true
+  exact_values_must_be_built_first: true
+  unscaled_spinor_source_factor: 2^(5-sum(a1_to_a5))
+  exact_Q_to_raw_GF_global_scale: sqrt(2)^(-5)
+  comparison_applies_inverse_global_scale_before_each_source_check: true
+
+artifact_plan:
+  formal_root: artifacts/phase4-p2-exact-q-selected-contribution
+  object_order: [input_freeze, selected_contribution_table, decision, READY, clean]
+  formal_object_count: 5
+  content_addressed_create_once: true
+  formal_writes_forbidden_while_DRAFT: true
+  input_freeze_commits_module_CLI_test_source_pins: true
+  canonical_source_pin_root_required: true
+  formal_replay_requires_byte_size_mtime_no_write_identity: true
+
+claim_boundary:
+  status_on_nonzero: PHASE4_P2_EXACT_Q_DIRECT_DELTA_NONZERO_P2_VERIFIED
+  status_on_zero: PHASE4_P2_EXACT_Q_POINT_ZERO_SUPERSEDING_POINT_REQUIRED
+  selected_exact_Q_contribution_only: true
+  MI_evaluated: false
+  P0: false
+  P1: false
+  P2_only_if_direct_delta_nonzero: true
+  integration_complete: false
+  full_numerator_certificate: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase4_p2_exact_q_selected_contribution.py
+  module_sha256: 4082e342a38b7d581e5d7e1a9f451d2509517175fd7d392ef557eac66acad7a6
+  cli_path: scripts/build_phase4_p2_exact_q_selected_contribution.py
+  cli_sha256: 16ebb80f120c320662ffd594dcb0e2321d2415a86460e0f16dfba10c85b7b73e
+  test_path: tests/test_phase4_p2_exact_q_selected_contribution.py
+  test_sha256: b96df0ff80167ba20fca500130c2b4daf2ad5e8e925bafde5f4eeb2fe82a12d7
+
+execution_gate:
+  no_store_live_proof_registered: true
+  registered_input_sha256: bbc42aec2a261716027110165498f44b4749557b556b28a9eb50b58a61a77eba
+  registered_table_sha256: 733094e78bca25bd9e94c7fbd3674aabe2eddbe284a43f25b94051585ce005ba
+  registered_decision_type: Phase4P2ExactQDirectDeltaNonzeroWitness
+  registered_decision_sha256: c510ab4c13bcd86b81d143c18347190d694fa5c2afbeb18447280100422dec8e
+  registered_READY_sha256: a2659122f318330f3f454e0e36548fbb2ea26cfad9f289efacba2ec2edc424a3
+  registered_clean_sha256: 806bd88563dd7b381e6f412fa1e5f1b96ce2127d517c1f4d4e4b323e0097ae08
+  formal_artifact_write_authorized: false
+  GF_public_replay_runs_concurrently_with_exact_science: true

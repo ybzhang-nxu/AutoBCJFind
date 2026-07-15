@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "scientific-charter.schema.json",
+  "title": "AutobcjFind ScientificCharter v1",
+  "description": "Immutable scientific meaning shared by normalized research-stage revisions.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "charter_id",
+    "physical_objective",
+    "coefficient_field",
+    "representation_envelope",
+    "allowed_basis",
+    "allowed_contact_sectors",
+    "allowed_compiler_ids",
+    "allowed_routing_table_ids",
+    "allowed_quotient_implementations",
+    "allowed_cut_rows",
+    "allowed_test_rows",
+    "equivalence_relation",
+    "validation_requirements",
+    "required_completion_checks",
+    "allowed_conventions",
+    "admissible_operations"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "charter_id": {"$ref": "#/$defs/nonEmptyString"},
+    "physical_objective": {"$ref": "#/$defs/nonEmptyString"},
+    "coefficient_field": {
+      "const": "Q",
+      "description": "Equality field implemented by the v1 exact-rational evaluator."
+    },
+    "representation_envelope": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_basis": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_contact_sectors": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_compiler_ids": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_routing_table_ids": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_quotient_implementations": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_cut_rows": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "allowed_test_rows": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "equivalence_relation": {"$ref": "#/$defs/nonEmptyString"},
+    "validation_requirements": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "required_completion_checks": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"},
+      "allOf": [
+        {"contains": {"const": "consistent"}},
+        {"contains": {"const": "kernel-classified"}},
+        {"contains": {"const": "independent-tests"}}
+      ]
+    },
+    "allowed_conventions": {"type": "object", "minProperties": 1},
+    "admissible_operations": {"$ref": "#/$defs/nonEmptyUniqueStrings"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+    "nonEmptyUniqueStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    }
+  }
+}

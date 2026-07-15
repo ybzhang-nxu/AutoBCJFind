@@ -1,0 +1,168 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-amplitude-hard-gate-readiness-v3
+status: PHASE3_H3_H4_AMPLITUDE_HARD_GATE_READINESS_V3_REGISTERED_BLOCKED
+scope: read_only_registered_endpoint_gates_and_exact_functional_blocker_composition
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_h3_h4_amplitude_hard_gate_readiness_v3.py, raw_sha256: 35d3fb6be3c657201082850edc10106c4db3cd43a263a17fd10f2067b2a9a624}
+  script: {path: scripts/build_phase3_h3_h4_amplitude_hard_gate_readiness_v3.py, raw_sha256: 6adb84f4e8f53c309f2dacc2ac7afab9b17d40cf4b5384cb7af2e6815b829446}
+  test: {path: tests/test_phase3_h3_h4_amplitude_hard_gate_readiness_v3.py, raw_sha256: 291550237b5bd0afdb8bcb1bda8f9c0f45999eaea12bcce4d22f4afe48690794}
+  documentation: {path: docs/PHASE3_H3_H4_AMPLITUDE_HARD_GATE_READINESS_V3.md, raw_sha256: 01c8531a143249a8f5238b9f00828bcd46f97922e0b3f50cf38aac8063a9a270}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  physical_spec: {path: specs/phase3_h1_h4_validation_physical_gate_composition_5pt.yaml, raw_sha256: d2b7fe495df4cb19af6d79f9213d42d1fbf8eb2768ca6430e2527510696acca2}
+  finite_spec: {path: specs/phase3_h3_h4_finite_candidate_assembly_5pt.yaml, raw_sha256: f7ecdc96532cff6eab99a980c05c9528e85256ecdc3617befbe2e72ecb61a901}
+  target_spec: {path: specs/phase3_h3_h4_bdk_mixed_sign_path_target_5pt.yaml, raw_sha256: 7eb1c70b4ef726554b5ff44b37a3217e28dd634578bb19dd6ade7e9173405f76}
+  comparison_spec: {path: specs/phase3_h3_h4_postfreeze_external_target_comparison_v2_5pt.yaml, raw_sha256: b20b9fbe18b1925d54c0024c72704051c716af85443995126b1bec29ed987208}
+  full_functional_spec: {path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml, raw_sha256: cb6eea70e1e5b5e47d8c615ed28152e7f13ef09ee4f250428ac424848fb28626}
+  residue_spurious_spec: {path: specs/phase3_h3_h4_functional_residue_spurious_hard_gate_5pt.yaml, raw_sha256: ee8d784bf5f59e6068a31a8268f34b1a12f84fe5796cdfcfd03d678112b22f82}
+  functional_gauge_spec: {path: specs/phase3_h3_h4_functional_gauge_replacement_stream_5pt.yaml, raw_sha256: 63c3a68b9336e66a3b56518308d65b3c3f8ac6f13e8f659f0d61bf8cf74032df}
+  adjacent_soft_factorization_spec: {path: specs/phase3_adjacent_factorization_hard_gate_production_5pt.yaml, raw_sha256: efb25ea690ed5f6deb49f908dce46359a2cfd924fc749539246c3916511c9cbe}
+
+closed_gate_contract:
+  ordered_gate_ids:
+    - PHYSICAL_POINT_BRANCH_GATE
+    - FINITE_CANDIDATE_FORMAL_ASSEMBLY_GATE
+    - BRANCH_AWARE_TARGET_FORMAL_PRODUCTION_GATE
+    - POSTFREEZE_48_CELL_TARGET_COMPARISON_GATE
+  physical_path:
+    spec_pin_id: physical_spec
+    stage_id: 5pt-phase3-h1-h4-validation-physical-gate-composition-v1
+    expected_status: PHASE3_H1_H4_PHYSICAL_POINT_BRANCH_GATE_COMPOSED_AMPLITUDE_PENDING
+    scientific_spec_sha256: f9e5fcc7dbfdaed2e5196fe09f19fb154f81a97eee72c556b0566e3139f4afdd
+    artifact_root: artifacts/phase3-h1-h4-validation-physical-gate-composition
+    composition_sha256: 5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8
+    clean_replay_sha256: 52917bdb32db019babab2e5461d7c463c3479b40a310ce138c6566f3fec0fcf8
+    total_file_count: 2
+  finite_candidate:
+    spec_pin_id: finite_spec
+    stage_id: 5pt-phase3-h3-h4-finite-candidate-assembly-v1
+    expected_status: PHASE3_H3_H4_FINITE_CANDIDATE_ASSEMBLY_FORMAL_REGISTERED
+    scientific_spec_sha256: 9dba272472867fa4d324916831288bbbb9dffcbfeb8f19a79e1b06c1ef1446da
+    artifact_root: artifacts/phase3-h3-h4-finite-candidate-assembly
+    terminal_sha256: b1d8a4a9241ad268550f5dd7060badf4ff91b6726c706606c5e958ca7596dbdc
+    manifest_sha256: a19428338e4c827f3ca61e7035a8e4390f28564569b38c66c63837e45de9b584
+    clean_replay_sha256: f4d0f67f862bfbc6d31a0e6debf31956e087040fefbbcf77d7fcd6b225a247c0
+    manifest_member_count: 54
+    total_file_count: 56
+  target:
+    spec_pin_id: target_spec
+    stage_id: 5pt-phase3-h3-h4-bdk-mixed-sign-path-target-v1
+    expected_status: PHASE3_H3_H4_BDK_TARGET_FORMAL_REGISTERED
+    scientific_spec_sha256: 419c7d4ed8221c403eb224754c11984cc5241c90170f9e701dc214fc5f3179f6
+    artifact_root: artifacts/phase3-h3-h4-bdk-mixed-sign-path-target
+    terminal_sha256: 4e1423400954624b1bf1122eb108de89bd0664b029f6faffe395b8453308fc08
+    manifest_sha256: caa0a890760e13e56b83a6d70aabe2a27fa994d9902ca8321d2698ee0869ab76
+    clean_replay_sha256: ff27421df5a348d62468ad21073f9db70e8af40f978a84a6baeca4ae23251583
+    manifest_member_count: 51
+    total_file_count: 53
+  comparison:
+    spec_pin_id: comparison_spec
+    stage_id: 5pt-phase3-h3-h4-postfreeze-external-target-comparison-v2
+    expected_status: PHASE3_H3_H4_POSTFREEZE_MIXED_SIGN_COMPARISON_V2_VERIFIED
+    scientific_spec_sha256: 5446931345d48144852aa8e7bfbc90f0b761879a297e1198dc2b919f6d2a193e
+    artifact_root: artifacts/phase3-h3-h4-postfreeze-external-target-comparison-v2
+    terminal_sha256: 9482dbcddc315cdadee1ab6bde7c534d36b3fb2295586fcbfbae67b351f9651b
+    manifest_sha256: f8f7e968a4dfd2927b890c66a388689cb15ae6f48ba7c970aca5ce66959ffe4e
+    clean_replay_sha256: 7e13aee4fc21c277267b40b3bb55fac3863f382dcafce8bb094cae7372449bc0
+    manifest_member_count: 51
+    total_file_count: 53
+
+blocker_contract:
+  ordered_ids:
+    - FULL_FUNCTIONAL_FOUR_PROFILE_ROOTS_MISSING
+    - FUNCTIONAL_RESIDUE_GATE_PENDING
+    - SPURIOUS_POLE_CANCELLATION_PENDING
+    - H3_H4_FUNCTIONAL_GAUGE_GATE_PENDING
+    - ADJACENT_AND_SOFT_FACTORIZATION_GATE_PENDING
+  blocker_count: 5
+  full_functional:
+    spec_pin_id: full_functional_spec
+    expected_status: PHASE3_H3_H4_FULL_FUNCTIONAL_522_STREAM_CODE_READY_PRODUCTION_PENDING
+    scientific_spec_sha256: 177d625447a1ad95fa3f0107ca8a3837899275d90a8d73017f703489aaf547a7
+    registration_state: DRAFT_PENDING_BUILD
+    manifest_sha256: DRAFT_PENDING_BUILD
+    clean_replay_sha256: DRAFT_PENDING_REPLAY
+    total_root_sha256: DRAFT_PENDING_REPLAY
+    four_profile_roots_registered: false
+  residue_spurious:
+    spec_pin_id: residue_spurious_spec
+    expected_status: PHASE3_H3_H4_FUNCTIONAL_RESIDUE_SPURIOUS_CODE_READY_BLOCKED_ON_FOUR_FUNCTION_ROOTS
+    scientific_spec_sha256: b6bf9ca7d65623bfbc2a32059a49707b9dff370c923c0007c0073b5ec12537b1
+    functional_residue_gate_verified: false
+    spurious_pole_cancellation_verified: false
+    formal_artifact_root_absent: true
+  functional_gauge:
+    spec_pin_id: functional_gauge_spec
+    expected_status: PENDING_FINAL_RECONSTRUCTED_CANDIDATE_FUNCTIONAL_LINEAGE
+    registration_state: PENDING_FINAL_CANDIDATE
+    observed_stream_count: 0
+    required_stream_count: 20
+    observed_exact_zero_slots: 0
+    required_exact_zero_slots: 440
+    H3_H4_functional_gauge_gate: false
+  adjacent_soft_factorization:
+    spec_pin_id: adjacent_soft_factorization_spec
+    expected_status: BLOCKED_ON_EXACT_FUNCTION_LIMIT_TARGET_BRANCH_AND_H5_H6_INTERFACES
+    scientific_spec_sha256: 79e977c30edb35901dbf3906daf912a51ed53a2770110f22084e98795c72a926
+    no_store_total_root_sha256: 83b06dfa1634a9dade8d110878abb6d40e9df5c48b4cd649bd6a5f12aacffa33
+    adjacent_obligation_count: 20
+    soft_obligation_count: 20
+    holomorphic_soft_obligation_count: 12
+    anti_holomorphic_soft_obligation_count: 8
+    factorization_hard_gate_complete: false
+    formal_write_count: 0
+    persistent_artifact_count: 0
+
+pointwise_boundary:
+  comparison_point_count: 12
+  comparison_cell_count: 48
+  comparison_gate_closed: true
+  comparison_is_function_identity_theorem: false
+  comparison_is_residue_theorem: false
+  comparison_is_gauge_theorem: false
+  comparison_is_factorization_theorem: false
+
+read_boundary:
+  upstream_specs_and_registered_artifacts_read_only: true
+  upstream_registered_tree_count: 4
+  upstream_registered_tree_snapshot_file_count: 164
+  upstream_registered_trees_unchanged: true
+  external_target_module_imported: false
+  external_target_source_read: false
+  heavy_functional_builder_called: false
+  formal_artifact_write: false
+  superseded_root_read: false
+  workspace_root: .
+  asserted_absent_write_roots:
+    - artifacts/phase3-h3-h4-amplitude-hard-gate-readiness-v3
+    - runlogs/phase3-h3-h4-amplitude-hard-gate-readiness-v3
+  own_artifact_root_absent: true
+  own_runtime_root_absent: true
+  global_workspace_zero_write_claimed: false
+
+registration:
+  registration_state: REGISTERED_NO_STORE
+  registered_no_store_readiness: true
+  registered_readiness_root_sha256: 81658aa1d328c8b598281471d5aa9efd9ccd02d72c4bd9c5dc41b81187fd55db
+  persistent_artifact_count: 0
+  formal_artifact_root: FORBIDDEN_READINESS_ONLY
+
+claim_boundary:
+  status: PHASE3_H3_H4_AMPLITUDE_HARD_GATE_READINESS_V3_REGISTERED_BLOCKED
+  readiness_composition_only: true
+  registered_no_store_readiness: true
+  physical_point_branch_gate: true
+  finite_candidate_formal_assembly_gate: true
+  branch_aware_target_formal_production_gate: true
+  postfreeze_target_comparison_gate: true
+  full_functional_four_profile_roots_registered: false
+  functional_residue_gate_verified: false
+  spurious_pole_cancellation_verified: false
+  H3_H4_functional_gauge_gate: false
+  adjacent_and_soft_factorization_gate: false
+  H3_H4_amplitude_finite_gate: false
+  pointwise_comparison_promoted_to_function_theorem: false
+  external_target_module_read: false
+  formal_artifacts_written: false
+  persistent_artifact_count: 0
+  scientific_full_numerator_certificate: false

@@ -1,0 +1,43 @@
+{
+  "artifact_type": "certificate:SymmetryCertificate",
+  "content_hash": "9cab7a537891e07fadc06b7e0cde103d11f7cf486e9881128eda56dd3e5e9570",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:18Z"
+  },
+  "payload": {
+    "certificate_type": "SymmetryCertificate",
+    "claims": {
+      "canonical_box_involution": {
+        "T_even_dimension": 36,
+        "T_odd_dimension": 28,
+        "all_even_basis_vectors_T_even": true,
+        "all_odd_basis_vectors_T_odd": true,
+        "combined_basis_rank_over_Q": 64,
+        "group_order": 2
+      },
+      "dimension_balance": {
+        "T_even_plus_T_odd": 64,
+        "physical": 64
+      },
+      "rooted_reflection": {
+        "odd_quotient_dimension": 28,
+        "orbit_basis_rank_over_Q": 16,
+        "orbit_dimension": 16,
+        "permutation_is_involution": true,
+        "strict_nonzero_odd28": 10,
+        "strict_nonzero_reflection_orbits": 6
+      },
+      "space_id": "YM5_Q_physical_64"
+    },
+    "notes": "Exact canonical-box and rooted-reflection decomposition replay.",
+    "producer": "autobcj-minireplay",
+    "schema_version": 1,
+    "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+    "stage_id": "5pt-Q-survival-minireplay"
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8"
+  ]
+}

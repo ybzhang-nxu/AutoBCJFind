@@ -1,0 +1,239 @@
+schema_version: 2
+stage_id: 5pt-nonadjacent-mhv-euclidean-finite-benchmark-v2
+
+sealed_protocol:
+  excluded_development_points:
+    - point_id: bdk-nonadjacent-mhv-euclidean-q1
+      exclusion_reason: target_value_was_read_before_graph_CRT_prediction_freeze
+    - point_id: bdk-nonadjacent-mhv-euclidean-q2
+      exclusion_reason: verifier_producer_source_changed_after_target_read
+    - point_id: bdk-nonadjacent-mhv-euclidean-q3
+      exclusion_reason: pretarget_reconstruction_failure_used_to_expand_CRT_schedule_and_bounds
+    - point_id: bdk-nonadjacent-mhv-euclidean-q4
+      exclusion_reason: full_verifier_reentered_target_unread_phase_after_target_import
+  sealed_point_id: bdk-nonadjacent-mhv-euclidean-q5
+  sealed_generation_namespace: rational-seed-13072026-attempt-2258
+  sealed_target_value_unread_at_stage_spec_freeze: true
+  pre_target_manifest_path: artifacts/nonadjacent_mhv_euclidean_finite_benchmark_pre_target_bundle.json
+  required_sequence:
+    - write_and_verify_content_addressed_pre_target_prediction
+    - default_live_rebuild_pre_target_scientific_payload
+    - import_isolated_BDK_target_once
+    - default_live_recompute_BDK_target_and_comparison
+
+verification_contract:
+  pre_target_default: live_rebuild_scientific_payload_and_exact_manifest
+  full_default: live_recompute_pinned_BDK_targets_comparison_errors_and_scheme_shift
+  structural_only_mode_available: false
+  self_consistent_rehash_detection_required: true
+  target_decimal_dps: 130
+  comparison_decimal_context_precision: 110
+
+frozen_nonadjacent_prediction:
+  spec_path: specs/nonadjacent_mhv_ten_point_prediction_5pt.yaml
+  spec_canonical_sha256: 547cbd1475025e476d7f6a597c772b3a99b1951f549dce534421f13b6b45b126
+  spec_file_sha256: b61d9acd667d71ebf6f4ac76b872d099d95f3b41880888abd4c7928a98f90e84
+  bundle_path: artifacts/nonadjacent_mhv_ten_point_prediction_bundle.json
+  bundle_content_sha256: e9f32cb371d82d9e8847fd69466c83e71e3f14e9eb1cf8269a9faebf13233c52
+  bundle_file_sha256: 1dd3f9f30a29b82ad23795f724616dfde712ead4e3b58325616d70b58a58c94e
+  prediction_path: artifacts/nonadjacent-mhv-ten-point-prediction/dag/pre_target_prediction.json
+  prediction_content_sha256: 793e62fbeb77f10ccfac5fe3bea1f2b13ee6ff361f81f6dc32a6fa1ceeb04fd3
+  prediction_file_sha256: 0f3d40045b50aa5243adbb7145ac7f1721f9684b20395911b53280bc500acf12
+  certificate_path: artifacts/nonadjacent-mhv-ten-point-prediction/certificates/NonadjacentMHVTenPointPredictionCertificate.json
+  certificate_content_sha256: 07935c03e25012f6062cb57e27643b09def085ac666cddd220855d4e220d85c3
+  certificate_file_sha256: 5e7621c4c1e36ae0824feb3c1d23f2662b8294d74cc7fe9b7cf60ab5f3ddde53
+  source_path: src/autobcj_minireplay/nonadjacent_mhv_prediction.py
+  source_sha256: 434e9fb84cca73a5b0679452c40b94b5a88c956c5ae33c0869b976c4061e37b3
+
+frozen_bubble_epsilon1_projection:
+  spec_path: specs/nonadjacent_mhv_bubble_eps1_projection_5pt.yaml
+  spec_canonical_sha256: 07ee4313dc2f1340f394c3623e5acc28f72980b34af5b2daa2e72284e2c97700
+  spec_file_sha256: 457616eb46d1d7f5f7a1cbaed6a0c3de35aaaf89b76fda5115d8924b906cc0e9
+  bundle_path: artifacts/nonadjacent_mhv_bubble_eps1_projection_bundle.json
+  bundle_content_sha256: 0f871e104396bf467cdbca341dbfd0ddeefbc89367007b3086ec45c3836c5172
+  bundle_file_sha256: 9cccca0784783d802105d921ab5b7faae48da6f1a3e849139de5bbc9fa6d54a7
+  projection_path: artifacts/nonadjacent-mhv-bubble-eps1-projection/dag/individual_fdh_hv_epsilon0_projection.json
+  projection_content_sha256: 32507f259fe94452cf6050be8156866947cdff43de9cf31d9ddb351bc1e66d0a
+  projection_file_sha256: f88746bf7f8049f14ab66bc1a18684cbe221f966f8b331ff1650c52b6218d672
+  certificate_path: artifacts/nonadjacent-mhv-bubble-eps1-projection/certificates/NonadjacentMHVBubbleEpsilonOneProjectionCertificate.json
+  certificate_content_sha256: 47b31c50705dfb2adb4b7c7efbdbf8c6dc84e5a239a1df8e87f1d6c9073a5049
+  certificate_file_sha256: 604e0e4cd67e7b274f727c1095519f182c58cbee866bc9591c982e2910831d8a
+  source_path: src/autobcj_minireplay/nonadjacent_mhv_bubble_eps1_projection.py
+  source_sha256: 8f1b0401f376bbc77367a5c36671209ceb4995e652b29b8a13c2183aa642a77b
+  consumed_formula:
+    normalization_id: qcdloop_native_rGamma_divided
+    exact_form: exp(-epsilon*L_s)/(epsilon*(1-2*epsilon))
+    log_definition: L_s=log((-s-i0)/mu_R^2)
+    epsilon_1: 4-2*L_s+(1/2)*L_s^2
+    pi_squared_coefficient: 0
+
+computational_upstream:
+  graph_color_assembly_certificate:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  symbolic_reduction_manifest:
+    path: artifacts/symbolic_dynamic_kira_5pt_reduction_bundle.json
+    content_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+    table_content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  scalar_toolchain_manifest:
+    path: artifacts/scalar-toolchain/bundle.json
+    content_sha256: 7dc4966212e78a17389b42a08170ee055ea1e9b18e5522ed14be5f0e13144516
+    certificate_content_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  shifted_pentagon_manifest:
+    path: artifacts/shifted_pentagon_nlo_bundle.json
+    content_sha256: cba008e62a61f6f464b17f8787aded9e0d9c989c8a793523b373f483581eef78
+    theorem_content_sha256: ed71ad19b09450f33f6c09ef3181b309d8a3f2e87776323637b7603eff12a554
+  convention_spec:
+    path: specs/conventions_5pt.yaml
+    canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  low_level_graph_worker:
+    module: autobcj_minireplay.amplitude_profile_integrand_family
+    function: _compute_point_u_snapshot
+    source_sha256: 9780540ab0476bd2974ddb3bafef89b72b16f4552b55877dd262c9cc28023e70
+  shared_euclidean_pipeline:
+    module: autobcj_minireplay.gate1b_euclidean_finite_smoke
+    source_sha256: c823e3b3951305229794652c5bf8dfb10c89d71aa895657b526c698876d5a110
+
+fixed_point:
+  point_id: bdk-nonadjacent-mhv-euclidean-q5
+  generation_namespace: rational-seed-13072026-attempt-2258
+  helicity_id: mhv_nonadjacent
+  helicities: [-1, 1, -1, 1, 1]
+  canonical_word: [1, 2, 3, 4, 5]
+  emitted_ring_id: R_12345
+  reference_offset: 1
+  lambdas:
+    - ["-1", "-2"]
+    - ["-2", "5"]
+    - ["-7", "1"]
+    - ["6", "-6"]
+    - ["-3", "6"]
+  tilde_lambdas:
+    - ["-1", "3"]
+    - ["-1", "-1"]
+    - ["-3", "5"]
+    - ["-7", "13"]
+    - ["-6", "14"]
+  adjacent_invariant_names: [s12, s23, s34, s45, s51]
+  adjacent_invariants: ["-36", "-264", "-144", "-360", "-48"]
+  exact_requirements:
+    momentum_conservation: true
+    all_external_momenta_massless: true
+    all_adjacent_invariants_negative: true
+    all_pair_invariants_nonzero: true
+    all_BDK_denominators_nonzero: true
+
+finite_fields:
+  congruence: p_mod_8_equals_1
+  crt_primes:
+    - 2147482577
+    - 2146482641
+    - 2145482593
+    - 2144482609
+    - 2143482641
+    - 2142482609
+    - 2141482529
+    - 2140482593
+    - 2139482497
+    - 2139482369
+    - 2139482161
+    - 2139482153
+  sealed_fresh_holdout_prime: 2139482633
+  construction_u: [0, 1]
+  schemes: [FDH, HV]
+  required_source_inventory_count: 472
+  graph_snapshot_worker_count: 8
+  reconstruction:
+    method: bounded_extended_Euclidean_after_CRT
+    numerator_bound: "10000000000000000000000000000000000000000000000000000000"
+    denominator_bound: "10000000000000000000000000000000000000000000000000000000"
+    sufficient_uniqueness_condition: 2*A*B<M
+    fresh_prime_componentwise_holdout: true
+
+reduction:
+  dimension_substitution: d=4-2*epsilon
+  affine_source_rule: weight(d,u)=c0+c1*u
+  scheme_vectors:
+    FDH: V0+2*V1
+    HV: V0+(d-2)*V1
+  normalization_bridge:
+    source: coefficient_stripped_in_(g/sqrt(2))^5
+    target: coefficient_stripped_in_g^5
+    operation: multiply_by_sqrt(2)^5_before_CRT
+    exponent_selected_before_target_access: true
+  exact_shifted_basis: exact_shifted_scalar_5pt_v2
+  boxes:
+    B4_hat1: [s23, s34, s51]
+    B4_hat2: [s34, s45, s12]
+    B4_hat3: [s45, s51, s23]
+    B4_hat4: [s51, s12, s34]
+    B4_hat5: [s12, s23, s45]
+  bubbles:
+    U2_13: s12
+    U2_24: s23
+    U2_35: s34
+    U2_14: s45
+    U2_25: s51
+  extracted_box_coefficient_powers: [0, 1, 2]
+  extracted_bubble_coefficient_powers: [-1, 0, 1]
+  p5_minimum_epsilon_valuation: 1
+
+scalar_evaluation:
+  backend: QCDLoop
+  version: 2.1.0
+  normalization_id: qcdloop_native_rGamma_divided
+  mu_squared: "1"
+  primary_precision: quadruple
+  independent_holdout_precision: double
+  one_mass_box_arguments: masses_squared=(0,0,0,0);invariants=(0,0,0,M,s,t)
+  massless_bubble_finite_contraction: u_minus1*I_epsilon1+u0*I_epsilon0+u1*I_epsilon_minus1
+  bubble_epsilon1_source: frozen_nonadjacent_bubble_epsilon1_projection
+  analytic_continuation: Feynman_+i0
+  expected_sheet: Euclidean_all_real
+
+post_freeze_target:
+  local_import_module: autobcj_minireplay.bdk_nonadjacent_mhv_target
+  source_id: hep-ph/9302280v1
+  source_urls:
+    abstract: https://arxiv.org/abs/hep-ph/9302280v1
+    pdf: https://arxiv.org/pdf/hep-ph/9302280v1
+    eprint: https://export.arxiv.org/e-print/hep-ph/9302280v1
+  source_hashes:
+    pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+    eprint_gzip_sha256: 394ded55f156be44872e4ae2871b94532b0ad0b1ea3d047b8d0d9227d9aaabd4
+    decompressed_tex_sha256: 03724a4596cbb57bf08e22c778ee790a62f32f5f3bde0628ac83c6302798276b
+  formula_locations:
+    - definitions_of_L0_L1_L2_Ls1
+    - universal_Vg
+    - corresponding_ones_for_(1-,2+,3-,4+,5+)
+    - Totalamp
+  amplitude: A^[1]_{5;1}(1-,2+,3-,4+,5+)
+  global_i_stripped: true
+  c_Gamma_stripped: true
+  renormalization: MSbar
+  schemes:
+    FDH: {delta_R: 0}
+    HV: {delta_R: 1}
+  target_module_source_sha256: 9397281b0b82590b3a4d5144a53e28ad87cacc091c55c6e904617ef560cbaad6
+  target_decimal_dps: 130
+  comparison_decimal_context_precision: 110
+  required_quad_absolute_error_at_most: "1e-24"
+  required_quad_relative_error_at_most: "1e-24"
+  required_double_relative_error_at_most: "1e-10"
+  read_order: only_after_content_addressed_FDH_and_HV_predictions_are_frozen
+
+claim_boundary:
+  authorized_status: NONADJACENT_MHV_EUCLIDEAN_FINITE_BENCHMARK_VERIFIED
+  frozen_nonadjacent_prediction_consumed: true
+  frozen_bubble_epsilon1_projection_consumed: true
+  FDH_and_HV_generic_point_finite_comparisons_complete: true
+  one_mass_box_finite_functions_numerically_evaluated: true
+  shifted_pentagon_zero_at_epsilon0_from_multi_prime_exact_factor_witness_and_holomorphy: true
+  shifted_pentagon_coefficient_reconstructed_over_Q: false
+  function_level_reconstruction_complete: false
+  non_euclidean_branch_verified: false
+  exact_in_epsilon_amplitude_complete: false
+  external_field_equivalence_complete: false
+  unregulated_56_graph_integration_equivalence_claimed: false
+  general_ansatz_complete: false
+  gate1_complete: false

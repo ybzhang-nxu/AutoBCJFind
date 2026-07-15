@@ -1,0 +1,68 @@
+schema_version: 1
+stage_id: 5pt-amplitude-profile-integrand-family-v1
+
+upstream:
+  graph_color_assembly_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  graph_color_assembly_spec_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+  formula_coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+  helicity_bundle_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  helicity_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+  fixed_integrand_bridge_certificate_sha256: 456ab7d0fa983ebdcc230dda5ef34db5f946d48a5d18377a4e334c7afdcf576c
+  fixed_integrand_bridge_spec_sha256: 36acf1d6dadef5477d4f2cf3061956466d6271871b1ed93098bdd067febbc00c
+  fixed_integrand_bridge_module_sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6
+
+target:
+  emitted_ring_id: R_12345
+  canonical_word: [1, 2, 3, 4, 5]
+  supported_ring_architecture: all_12_ring_channels_from_assembly
+  helicity_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  point_ids:
+    - seed-3101-sheet-positive
+    - seed-3101-sheet-negative
+  point_selection_api: ordered_subset_of_certified_helicity_point_manifest_up_to_10_points
+  reference_offset: 1
+  integral_notation: "I(a1,...,a5)=int d^Dloop ell/prod_i Y_i^ai"
+
+dimension_family:
+  D_mom_ext: 4
+  D_pol_ext: 4
+  D_loop: symbolic_integral_dimension_not_assigned_an_integer
+  u_definition: u=D_spin-2
+  external_algebra_realization: four_dimensional_vectors_with_explicit_trace_state_count_u
+  construction_u: [0, 1]
+  unseen_holdout_u: [2, 6]
+  coefficient_form: c0+c1*u_over_the_exact_prime_field
+
+source_inventory:
+  union_scope: every_regular_graph_source_exponent_present_at_either_construction_u
+  include_identically_cancelled_after_graph_sum: true
+  include_terms_zero_only_at_unseen_u6: true
+  retain_negative_integral_exponents: true
+  graph_numerator_payload: every_nonzero_color_graph_with_affine_polynomial_denominator_mask_and_tree_prefactor
+  external_bubble_payload: five_legs_with_affine_formal_residue_coefficients
+
+exact_audit:
+  require_graph_coefficient_holdout: true
+  require_regular_source_coefficient_holdout: true
+  require_external_bubble_coefficient_holdout: true
+  require_full_exponent_support_match: true
+  require_both_parity_sheets: true
+  minimum_unseen_u_count: 2
+
+external_bubble_policy:
+  zero_tree_factor: "1/k_i^2 at k_i^2=0"
+  action: retain_formally_never_invert_or_silently_drop
+  residue_grouping: ring_channel_point_and_external_leg
+  prescription_status: unresolved_requires_separate_offshell_LSZ_or_tensor_reduction_certificate
+
+claim_boundary:
+  formula_shaped_ansatz_only: true
+  ring_basis_coefficient_not_single_trace_partial_amplitude: true
+  single_trace_partial_amplitude_complete: false
+  general_ansatz_complete: false
+  external_bubble_prescription_complete: false
+  ibp_complete: false
+  integration_complete: false
+  helicity_amplitude_benchmark_complete: false
+  gate1_complete: false

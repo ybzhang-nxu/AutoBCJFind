@@ -1,0 +1,113 @@
+schema_version: 1
+stage_id: 5pt-phase4-delta-graph-source-inventory-blocker-promotion-v1
+scope: ordered_50_row_extension_target_for_future_522_inventory_only
+
+upstream_pilot:
+  stage_spec_path: specs/phase4_delta_graph_source_matrix_5pt.yaml
+  stage_spec_raw_sha256: f48a1d23c1217881a4b4c116a4ad95272fcfc8e054091162796bad3c24df4189
+  stage_spec_scientific_sha256: 090aada0f288bb83afd6481410dfe9693774ccc9f80aa1c82e3b46bf1b3cbedc
+  module_path: src/autobcj_minireplay/phase4_delta_graph_source_matrix.py
+  module_sha256: 51d86c44fcfc94b3395b0943bbdc90183379b49823905e8c141dee4f1a373e46
+  cli_path: scripts/build_phase4_delta_graph_source_matrix.py
+  cli_sha256: 454c3aa3949bd4a75e5eb92a849297781d0aba5bf9214d1126d0a941a005b89d
+  blocker_type: Phase4DeltaGraphSourceCoverageBlocker
+  blocker_sha256: a8ce35bdf8e45e25ea8d7ca322beb656b1d64038ca606b1287c85f7ef13fc446
+  certificate_type: Phase4DeltaGraphSourceMatrixCertificate
+  certificate_sha256: cf9d24c429aee57b6f66c6265279a4b4691a741dc6b76f15496e6df989fdb12c
+  clean_replay_type: Phase4DeltaGraphSourceMatrixCleanReplay
+  clean_replay_sha256: dff9e8c49874dc4c13fe82ab46249ca4073c01df962da47cb41d94c68567e2a8
+  pair_registration_complete: false
+  global_LSZ_registration_complete: false
+  formal_stage_blocked: true
+  live_build_and_clean_replay_before_every_READY: true
+
+inventory_contract:
+  frozen_inventory_artifact_path: artifacts/amplitude-profile-integrand-family/AmplitudeProfileIntegrandFamilyData.json
+  frozen_inventory_artifact_sha256: c54c379562e40c9e97630b0a64a7d7b9b1975dfc9608f302a14c6fefb2c50e5d
+  frozen_point_id: seed-3101-sheet-positive
+  frozen_count: 472
+  frozen_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+  extension_count: 50
+  extension_exponents_sha256: 363e4adf2210fb55822b9fd8c3e4d249e50bb0a52db3a049004f41ecd27671c1
+  combined_count: 522
+  combined_exponents_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+  extension_topology: nonadjacent_bubble
+  extension_numerator_rank: 3
+  extension_route_scaleless_count: 0
+  extension_ordinary_count: 50
+  combined_route_scaleless_count: 296
+  combined_ordinary_count: 226
+  ordered_50_rows_are_the_only_promoted_target_payload: true
+  frozen_472_artifact_not_modified_or_rewritten: true
+
+evidence_contract:
+  ring_count: 12
+  observed_count_per_ring: 522
+  outside_count_per_ring: 50
+  missing_count_per_ring: 0
+  observed_exponents_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+  outside_diagnostic_records_sha256: a1f8f757566ba0c4f79cbc7750ca2c7a5dd2560ae3f599d5283f1be856771c09
+  construction_endpoint_count: 24
+  fresh_holdout_count: 2
+  fresh_holdout_profiles:
+    - {profile_id: fresh-prime-1000249-u3, ring_id: R_12354, prime: 1000249, u: 3}
+    - {profile_id: fresh-prime-1000273-u7, ring_id: R_13524, prime: 1000273, u: 7}
+  projected_graph_identity_check_count: 1456
+  negative_controls:
+    - routing_poison
+    - color_coefficient_poison
+    - symmetry_factor_poison
+    - tree_denominator_poison
+  all_negative_controls_must_fail_closed: true
+
+successor_boundary:
+  family_id: pentagon_adjacent_5pt
+  extension_derived_bounds: {r: 2, s: 3, d: 0}
+  combined_derived_bounds: {r: 5, s: 4, d: 0}
+  existing_472_raw_job_bounds: {r: 5, s: 4, d: 0}
+  existing_472_raw_artifacts_are_immutable: true
+  future_522_job_must_consume_formal_ordered_50_target: true
+  Kira_or_IBP_run_by_this_stage: false
+
+claim_boundary:
+  status: PHASE4_DELTA_GRAPH_SOURCE_INVENTORY_BLOCKER_PROMOTION_READY
+  only_522_inventory_extension_target_promoted: true
+  source_matrix_promoted: false
+  pair_registration_complete: false
+  global_LSZ_registration_complete: false
+  P0: false
+  P1: false
+  P2: false
+  strict_and_B6_equivalence: false
+  Kira_or_IBP_opened: false
+  Kira_inventory_expanded_by_this_stage: false
+  integration_complete: false
+  scientific_full_numerator_certificate: false
+
+implementation:
+  module_path: src/autobcj_minireplay/phase4_delta_graph_source_inventory_blocker_promotion.py
+  module_sha256: 41b8ae5db84389bf9927186ac7f2647e19d22dd6c65ef5655bae94a3b5b7cd17
+  cli_path: scripts/build_phase4_delta_graph_source_inventory_blocker_promotion.py
+  cli_sha256: d6c55634b38b3e7bb3717cdac4cf32d69ce27081ff4a6d78aaffcc5972d93df0
+  test_path: tests/test_phase4_delta_graph_source_inventory_blocker_promotion.py
+  test_sha256: df19bd2c5ea78b239bab25a4f973fb4eb192e7e353696909cf4dce1e419df485
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution:
+  scratch_only_under_tmp_before_authorization: true
+  no_store_discovery_required: true
+  pilot_live_build_count_per_READY: 1
+  pilot_live_clean_replay_count_per_READY: 1
+  formal_create_once_requires_explicit_authorization: true
+
+formal_CAS:
+  formal_artifact_root: artifacts/phase4-delta-graph-source-inventory-blocker-promotion
+  must_not_alias_pilot_root: true
+  create_once: true
+  authorization_required: true
+
+registered_results:
+  target_sha256: 63be3e29068fd579dd76d5a70db63f67fa432aa367aa372435334859ea5f8046
+  ready_sha256: 0251a9e9310fe62b987bc25a6230350f8c3671092d729ec06a7662fba6313bbf
+  clean_replay_sha256: 54216afca5f7791bedaf5f573934397c04816f8a4f549de3fead8d33be479cae

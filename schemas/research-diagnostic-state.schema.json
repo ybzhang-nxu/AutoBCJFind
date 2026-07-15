@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research-diagnostic-state.schema.json",
+  "title": "AutobcjFind ResearchDiagnosticState v1",
+  "description": "Exact diagnostic for a compiled (A,b;S;T) problem, including L^T b, used-equation residuals, S(K), and independent T residuals.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "stage_spec_hash",
+    "problem_hash",
+    "status",
+    "accepted",
+    "affine_system_verified",
+    "quotient_closed",
+    "independent_tests_passed",
+    "requested_completion_checks",
+    "completion_results",
+    "affine",
+    "left_kernel",
+    "left_kernel_target_pairings",
+    "used_particular_residual",
+    "used_kernel_residuals",
+    "quotient_kernel_images",
+    "test_particular_residual",
+    "test_kernel_residuals"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stage_spec_hash": {"$ref": "#/$defs/sha256"},
+    "problem_hash": {"$ref": "#/$defs/sha256"},
+    "status": {
+      "enum": [
+        "left-obstructed",
+        "affine-evidence-failed",
+        "quotient-open",
+        "validation-failed",
+        "completion-incomplete",
+        "quotient-accepted",
+        "exact-accepted"
+      ]
+    },
+    "accepted": {"type": "boolean"},
+    "affine_system_verified": {"type": "boolean"},
+    "quotient_closed": {"type": "boolean"},
+    "independent_tests_passed": {"type": "boolean"},
+    "requested_completion_checks": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1},
+      "allOf": [
+        {"contains": {"const": "consistent"}},
+        {"contains": {"const": "kernel-classified"}},
+        {"contains": {"const": "independent-tests"}}
+      ]
+    },
+    "completion_results": {
+      "type": "object",
+      "required": ["consistent", "kernel-classified", "independent-tests"],
+      "additionalProperties": {"type": "boolean"}
+    },
+    "affine": {"$ref": "diagnostic-state.schema.json"},
+    "left_kernel": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    },
+    "left_kernel_target_pairings": {"$ref": "#/$defs/rationalVector"},
+    "used_particular_residual": {
+      "oneOf": [{"type": "null"}, {"$ref": "#/$defs/rationalVector"}]
+    },
+    "used_kernel_residuals": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    },
+    "quotient_kernel_images": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    },
+    "test_particular_residual": {
+      "oneOf": [{"type": "null"}, {"$ref": "#/$defs/rationalVector"}]
+    },
+    "test_kernel_residuals": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "canonicalRational": {
+      "type": "string",
+      "pattern": "^(?:0|-?[1-9][0-9]*|-?[1-9][0-9]*/[1-9][0-9]*)$"
+    },
+    "rationalVector": {"type": "array", "items": {"$ref": "#/$defs/canonicalRational"}}
+  }
+}

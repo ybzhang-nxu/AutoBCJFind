@@ -1,0 +1,127 @@
+schema_version: 1
+stage_id: 5pt-all-plus-two-point-parity-nlo-smoke-v1
+
+upstream:
+  lsz_authorization:
+    path: artifacts/external-bubble-lsz-projection/certificates/ScopedExternalBubbleLSZAuthorizationCertificate.json
+    artifact_type: external_bubble_lsz_scoped_authorization
+    spec_sha256: ec95117079c2706a34830c75b90a01a91ca3583bbc117c93971c530d3cd07120
+    content_sha256: 84a6b22c0b640d9c3de0de544deaff8f1339ec32ddbaba4c2eb3d30070b6b245
+  affine_integrand_family:
+    path: artifacts/amplitude-profile-integrand-family/AmplitudeProfileIntegrandFamilyData.json
+    artifact_type: five_point_amplitude_profile_integrand_family_data
+    spec_sha256: 6727e58351b1ab659e178dfd12bfcb2c558f52269bd8cf7d74e5b6390177ab5e
+    content_sha256: c54c379562e40c9e97630b0a64a7d7b9b1975dfc9608f302a14c6fefb2c50e5d
+  dynamic_reduction_table:
+    path: artifacts/dynamic-kira/certificates/DynamicKiraSourceReductionTable.json
+    artifact_type: DynamicKiraSourceReductionTable
+    spec_sha256: b57054e6ebbddfc79bbf1238f29df81e5f3df4fb08b07005d6079f0a8012f2e4
+    content_sha256: d4fd8b05e8d03aa6984309bc37638beec57d767364f025ac43b1e41d60a9aeba
+  dynamic_reduction_manifest:
+    path: artifacts/dynamic_kira_5pt_reduction_bundle.json
+    artifact_type: artifact_bundle_manifest
+    spec_sha256: b57054e6ebbddfc79bbf1238f29df81e5f3df4fb08b07005d6079f0a8012f2e4
+    content_sha256: 9ad5e543f7ad3c65e12f131b2424fb9b19f9526ac376fcbe1dfd43bd4267da21
+  shifted_pentagon_theorem:
+    path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonNLOOmissionConditionalTheoremCertificate.json
+    artifact_type: ShiftedPentagonNLOOmissionConditionalTheoremCertificate
+    spec_sha256: 48077f2e9be1a7b799748293b354e99b67da10a72773d673b06d045d88db700e
+    content_sha256: ed71ad19b09450f33f6c09ef3181b309d8a3f2e87776323637b7603eff12a554
+  scalar_toolchain:
+    path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+    artifact_type: ScalarIntegralToolchainCertificate
+    spec_sha256: c7fba8be0eac5a7c773b737b58a1b9ddca8c7775c928b40f2ae6db3ffa288709
+    content_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  color_assembly:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    artifact_type: five_point_formula_shaped_graph_color_assembly_certificate
+    spec_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  helicity_points:
+    path: artifacts/helicity-kinematics/artifacts/kinematics_point_manifest.json
+    artifact_type: ExactHelicityKinematicsPointManifest
+    spec_sha256: 32fa803ed866dbe6904d6f3d34702b360619b3baa14c0ec0b2daa610707f78ad
+    content_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+    bundle_path: artifacts/helicity-kinematics/bundle.json
+    bundle_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  conventions:
+    path: specs/conventions_5pt.yaml
+    canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+
+post_audit_target:
+  path: artifacts/all-plus-benchmark/AllPlusPostAuditTargetCertificate.json
+  artifact_type: five_point_all_plus_post_audit_target_certificate
+  spec_sha256: 55531d32d41bb3aecb9a129b7da1641c46dc994dff964e3d9b4d0005bc400fa3
+  content_sha256: 5c55f2a05267af9fb4a6660f34e5bec8fa3cd9cbc1566bbd023c4dc7286a703e
+  read_order: only_after_pre_target_prediction_artifact_is_frozen
+
+scope:
+  color_ring_column: R_12345
+  leading_single_trace_column: S_12345
+  expected_termwise_graph_count: 56
+  point_ids: [seed-3101-sheet-positive, seed-3101-sheet-negative]
+  parity_sheets: [positive, negative]
+  prime: 1000033
+  helicity_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  u: 2
+  D_spin: 4
+  source_inventory_count: 472
+  canonical_master_count: 11
+  future_point_api_maximum: 10
+  lsz_u2_projection_extension_required: true
+
+integral_contract:
+  dimension_substitution: d=4-2*epsilon
+  formal_log_letters: [L_s12, L_s23, L_s34, L_s45, L_s51]
+  one_mass_box:
+    c_minus_2: 2/(s*t)
+    c_minus_1: 2/(s*t)*(L_M-L_s-L_t)
+    coefficient_expansion_through: epsilon^2
+  massless_bubble:
+    c_minus_1: 1
+    c_0: 2-L_s
+    coefficient_expansion_through: epsilon^1
+  p5:
+    exact_basis_element: P5_Dplus2
+    require_coefficient_valuation_at_least: 1
+    shifted_integral_holomorphic_source: shifted_pentagon_theorem
+    unconditional_function_level_omission: false
+    fixed_GF_smoke_omission: conditional_on_nonsingular_kinematic_lift_and_no_inverse_epsilon_mixing
+  required_residuals:
+    total_epsilon_pole: 0
+    every_formal_log_letter: 0
+
+normalization_contract:
+  source_graph_coupling: (g/sqrt(2))^(n-2+2L)
+  tree_exponent_formula: n-2
+  loop_coupling_power_formula: n-2+2L
+  n: 5
+  L: 1
+  derived_sqrt2_exponent: 5
+  target_object: A_all_plus/(i*cGamma)|epsilon0_with_common_i_stripped
+  exponent_selected_without_target: true
+  negative_control_exponents: [4, 6]
+  negative_controls_run_only_after_target_read: true
+
+claim_boundary:
+  authorized_status: ALL_PLUS_TWO_POINT_PARITY_NLO_SMOKE_VERIFIED
+  exact_two_point_parity_smoke_complete: true
+  lsz_projection_extended_to_u2_two_point_scope: true
+  target_used_to_select_normalization_exponent: false
+  p5_unconditional_function_level_omission_authorized: false
+  fixed_GF_p5_scope_is_conditional: true
+  exact_in_epsilon_complete: false
+  required_five_base_points_complete: false
+  path_B_complete: false
+  function_reconstruction_complete: false
+  general_ansatz_complete: false
+  gate1a_complete: false
+  gate1_complete: false
+
+artifact_chain:
+  - AllPlusTwoPointParityNLOSmokeStageSpec
+  - AllPlusTwoPointParityNLOSmokeInputEvidence
+  - AllPlusTwoPointParityNLOPreTargetPrediction
+  - AllPlusTwoPointParityNLOPostAuditTargetSnapshot
+  - AllPlusTwoPointParityNLOSmokeCertificate

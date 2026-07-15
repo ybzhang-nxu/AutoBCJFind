@@ -1,0 +1,152 @@
+schema_version: 1
+selection_id: 5pt-stage-s-all207-physical-helicity-profile-selection-v1
+freeze_scope: disjoint_answer_blind_physical_helicity_profiles_frozen_before_any_new_scalar_map_evaluation
+freeze_order:
+  selection_contract_written_before_new_profile_generation: true
+  selection_contract_written_before_any_new_scalar_map_evaluation: true
+  map_or_validation_result_used_to_select_prime_seed_sheet_or_helicity: false
+  retry_replacement_or_adaptive_selection_permitted: false
+
+prime_selection:
+  algorithm: first_two_primes_congruent_to_1_mod_8_below_2pow31_minus_1_in_descending_order_after_excluding_frozen_forbidden_union
+  candidate_upper_bound_exclusive: 2147483647
+  required_prime_count: 2
+  selected:
+    - prime_index: 0
+      prime: 2147483497
+      canonical_square_root_two: 974023842
+      canonical_imaginary_unit: 415680079
+    - prime_index: 1
+      prime: 2147483489
+      canonical_square_root_two: 498740703
+      canonical_imaginary_unit: 625866212
+  forbidden_role_sets:
+    layered_reconstruction_primes: [1000033, 1000121, 1100009]
+    layered_validation_primes: [2000081, 3000017]
+    dynamic_and_symbolic_Kira_primes: [1000033]
+    StageA_profile_primes: [1000273]
+    structural_rank_audit_primes: [1000211, 1000249]
+    legacy_or_graph_training_primes: [1000003, 1000037, 1000081, 1000099]
+    finite_benchmark_CRT_or_holdout_primes:
+      - 2147482577
+      - 2146482641
+      - 2145482593
+      - 2144482609
+      - 2143482641
+      - 2142482609
+      - 2141482529
+      - 2140482593
+      - 2139482497
+      - 2139482369
+      - 2139482161
+      - 2139482153
+      - 2139482633
+  selected_primes_disjoint_from_every_forbidden_role_set: true
+
+seed_selection:
+  algorithm: first_64_bits_big_endian_of_SHA256_label_reduced_mod_2pow31_minus_1
+  modulus: 2147483647
+  records:
+    - seed_index: 0
+      label: 5pt-stage-s-all207-physical-helicity-profile-matrix-v1/base-point-0
+      label_sha256: d2a61b8db47228323f911d3f979151928d2ad5968bc26243117e0f6dd39c7aa4
+      first_64_bits_unsigned: 15178849889530554418
+      seed: 1505648464
+    - seed_index: 1
+      label: 5pt-stage-s-all207-physical-helicity-profile-matrix-v1/base-point-1
+      label_sha256: e553600cd806eb98b81b04f7bf6231dc18bd63a1d62aa21bb024f3d2883a32aa
+      first_64_bits_unsigned: 16524657066032688024
+      seed: 581807029
+  forbidden_role_sets:
+    reconstruction_training_seeds: [3101, 3253, 3469]
+    validation_holdout_seeds: [3671, 3907]
+    dynamic_and_symbolic_Kira_seeds: [3101, 3253]
+    StageA_profile_seeds: [73100273]
+  forbidden_seed_namespaces:
+    - layered-full-numerator-training-v1
+    - layered-full-numerator-sealed-holdout-v1
+  selected_numeric_seeds_disjoint_from_every_forbidden_numeric_role_set: true
+
+profile_matrix:
+  base_point_count: 2
+  base_point_pairing: prime_index_equals_seed_index
+  parity_sheets: [positive, negative]
+  helicity_classes:
+    - {helicity_id: all_plus, helicities: [1, 1, 1, 1, 1]}
+    - {helicity_id: single_minus, helicities: [-1, 1, 1, 1, 1]}
+    - {helicity_id: adjacent_mhv, helicities: [-1, -1, 1, 1, 1]}
+    - {helicity_id: nonadjacent_mhv, helicities: [-1, 1, -1, 1, 1]}
+  profile_order: prime_seed_base_point_then_parity_sheet_then_helicity_class
+  profile_count: 16
+  reference_leg_rule: cyclic_next_leg
+  reference_leg_pairs_one_based: [[1, 2], [2, 3], [3, 4], [4, 5], [5, 1]]
+  maximum_generation_attempts: 1
+  same_base_point_is_reused_across_four_helicities: true
+  negative_sheet_is_exact_parity_conjugate_of_positive_sheet: true
+
+bad_point_policy:
+  action: abort_entire_matrix_and_emit_first_pre_registered_blocker
+  no_retry_no_replacement_no_prime_or_seed_increment: true
+  reject_if:
+    - selected_prime_is_not_prime_or_not_1_mod_8
+    - canonical_i_or_sqrt2_root_mismatch
+    - first_spinor_generation_attempt_is_not_generic
+    - parity_conjugation_or_tr5_sign_relation_fails
+    - first_four_gram_determinant_zero
+    - any_pair_angle_square_or_mandelstam_zero
+    - any_cyclic_reference_denominator_zero
+    - any_required_tree_inverse_or_physical_s_factor_zero
+    - any_exact_support_denominator_zero_mod_selected_prime
+  tensor_signature_or_scalar_row_zero_at_a_valid_profile_is_evidence_not_a_bad_point: true
+  validation_or_map_outcome_may_not_trigger_retry: true
+
+descriptor_degree_audit:
+  audited_direct_descriptor_count: 685295
+  tree_inverse_count_max: 3
+  route_square_count_max: 2
+  tensor_factor_count_max: 4
+  E_factor_count_max: 2
+  KDOT_E_factor_count_max: 3
+  L_factor_count_max: 3
+  affine_loop_factor_count_max: 4
+  physical_s_factor_count_max: 1
+  physical_s_positive_exponent_sum_max: 1
+  physical_s_negative_exponent_sum_max: 0
+
+PIT_contract:
+  tested_function_class: cleared_denominator_rational_scalar_row_coefficients_in_16_free_spinor_generation_variables
+  free_spinor_generation_variable_count: 16
+  universal_denominator_alphabet:
+    - last_two_lambda_solve_determinant
+    - five_cyclic_helicity_reference_brackets
+    - first_four_momentum_Gram_determinant
+    - ten_nonzero_five_point_subset_channel_polynomials
+  cleared_numerator_total_degree_upper_bound: 2048
+  degree_derivation: uniform_spinor_rational_degree_plus_registered_descriptor_factor_maxima_and_universal_denominator_LCM
+  independent_base_sample_count_per_helicity_sheet_function: 2
+  parity_sheets_from_one_base_point_are_not_counted_as_independent_samples: true
+  StageA_generic_negative_control_row_count: 350
+  direction_count: 207
+  helicity_sheet_function_class_count: 8
+  simultaneous_hypothesis_count: 579600
+  per_function_two_base_point_false_zero_bound_exact: 16384/18014395892236383
+  per_function_two_base_point_false_zero_bound_decimal_at_most: "9.095e-13"
+  simultaneous_union_bound_exact: 3165388800/6004798630745461
+  simultaneous_union_bound_decimal_at_most: "5.272e-7"
+  probability_bound_conditioning:
+    - each_cleared_numerator_is_nonzero_after_reduction_mod_both_selected_primes
+    - free_spinor_inputs_are_modelled_as_independent_uniform_samples_conditioned_on_registered_nonzero_denominators
+  coefficient_bad_prime_divisibility_risk_covered: false
+  deterministic_SHA_derived_suite_has_unconditional_frequentist_randomness_claim: false
+  finite_profile_result_may_reduce_the_StageA_blocker: true
+  finite_profile_result_is_a_generic_tensor_theorem: false
+
+lane_pack_contract:
+  profiles_per_prime: 8
+  lane_width_bits: 96
+  direct_kernel_count_upper_bound: 347690
+  polynomial_terms_per_combination_upper_bound: 126
+  contribution_count_per_output_row_upper_bound: 43808940
+  packed_accumulator_bit_length_upper_bound: 88
+  no_cross_lane_carry_margin_bits: 8
+  scalar_reference_equivalence_checks_required: true

@@ -1,0 +1,109 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-limit-expansion-witness-production-v1
+status: BLOCKED_ON_H3_H4_FULL_FUNCTIONAL_EXACT_FUNCTION_ROOTS
+scope: H3_H4_exact_function_to_factorization_limit_expansion_sidecars
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_limit_expansion_witness_production.py
+  module_sha256: 9e866005f80ed3b09325c445433ca65aeb53a5758380140304b7c552dfe17921
+  script_path: scripts/build_phase3_h3_h4_limit_expansion_witness_production.py
+  script_sha256: 425cddc48515793290eff8b40cdcfb107d88c4ac413abcf19206c2e59c1fe4c1
+  test_path: tests/test_phase3_h3_h4_limit_expansion_witness_production.py
+  test_sha256: 51749ca4d5ba5aec2d9f629a01793202c56579728b0b0a685930a94e4381e69d
+  documentation_path: docs/PHASE3_H3_H4_LIMIT_EXPANSION_WITNESS_PRODUCTION.md
+  documentation_sha256: f9f0ce67252249c214f9bdea8ac4a327282beec8924f854cfb3fdd3387f7a33e
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  limit_input_module_path: src/autobcj_minireplay/phase3_factorization_limit_input_family_production.py
+  limit_input_module_sha256: 8d3dba9709ca6d5f2f97ecf92f9eece029f2afcb20ac547df97ef8e19fe89192
+  adjacent_gate_module_path: src/autobcj_minireplay/phase3_adjacent_factorization_hard_gate_production.py
+  adjacent_gate_module_sha256: dc77108abffbde672e56133479496149b0944043646890cd2c18d57d6522bb33
+
+public_chart_contract:
+  producer_stage_id: 5pt-phase3-factorization-limit-input-family-production-v2
+  producer_spec_path: specs/phase3_factorization_limit_input_family_production_5pt.yaml
+  ordered_chart_definitions_sha256: d02782d1d287391280658bf4776945844ebe98817b948d7277f5855884ea1517
+  ordered_limit_chart_sha256s_sha256: 4cb80f89f77a4a73f90105e03c7ae9df665400b2accb0b1aeaa755d179c537cd
+  chart_definition_count: 40
+  H3_chart_count: 20
+  H4_chart_count: 20
+  physical_path_certificate_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_gate_composition_sha256: 5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8
+  target_artifact_read: false
+
+future_input_registry:
+  exact_function_roots:
+    - {function_ordinal: 2, function_id: H3, ready: false, artifact_path: DRAFT_PENDING_H3_FULL_FUNCTIONAL_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H3_FULL_FUNCTIONAL_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 3, function_id: H4, ready: false, artifact_path: DRAFT_PENDING_H4_FULL_FUNCTIONAL_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H4_FULL_FUNCTIONAL_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+
+exact_limit_contract:
+  term_table_artifact_type: Phase3ExactHelicityFunctionLimitTermTable
+  term_table_in_exact_function_upstream_closure: true
+  request_count_per_function: 20
+  total_request_count: 40
+  epsilon_orders: [-2, -1, 0]
+  scheme_profiles: [FDH, HV]
+  epsilon_then_limit_operation_order: expand_epsilon_first_then_tau_to_zero_plus
+  tau_domain: closed_unit_interval_with_limit_from_positive_side
+  tau_direction: positive_real
+  log_coordinate: principal_Log_tau
+  feynman_prescription: +i0
+  coefficient_field: Q(i)
+  dedicated_limit_atom_components: [one, i]
+  ordinary_reducer_singular_substitution_forbidden: true
+  finite_field_log_comparison_forbidden: true
+  target_read_forbidden: true
+  known_answer_read_forbidden: true
+  superseded_root_read_forbidden: true
+
+execution:
+  worker_count: 2
+  minimum_MemAvailable_bytes: 8589934592
+  maximum_SwapUsed_bytes: 1048576
+  conflicting_command_tokens:
+    - build_stage_s_generic_residual_theorem.py --build-formal
+    - build_phase3_h1_h2_rational_function_formal
+    - build_phase3_h3_h4_full_functional_522_source_mi_stream.py --build
+  fork_copy_on_write: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h3-h4-limit-expansion-witness-production
+  science_object_count: 4
+  build_object_count: 5
+  registered_object_count: 6
+  content_addressed_create_once: true
+  manifest_written_last: true
+  clean_replay_separate_fresh_run_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_BUILD
+  ordered_limit_expansion_sha256s: [DRAFT_PENDING_H3_BUILD, DRAFT_PENDING_H4_BUILD]
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_H3_H4_FULL_FUNCTIONAL_EXACT_FUNCTION_ROOTS
+  public_chart_definitions_directly_pinned: true
+  public_chart_definition_count: 40
+  exact_function_root_count_ready: 0
+  limit_expansion_sidecar_count: 0
+  exact_extraction_count: 0
+  exact_branch_witness_count: 0
+  dedicated_atom_whitelist_enforced: false
+  epsilon_expanded_before_tau_limit: false
+  exact_Q_i_log_letter_nonvanishing_proved: false
+  physical_plus_i0_branch_transport_proved: false
+  ordinary_reducer_singular_substitution_used: false
+  finite_field_log_comparison_used: false
+  target_artifact_read: false
+  known_answer_read: false
+  superseded_root_read: false
+  registered_formal_production: false
+  factorization_theorem_claimed: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

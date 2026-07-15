@@ -1,0 +1,149 @@
+{
+  "artifact_type": "FullBasisAffineCandidateCurrentFormulaKernelCoordinates207",
+  "content_hash": "05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9",
+  "payload": {
+    "alpha_sha256": "e3577b69d15a023e9dd145f390cfd9a0bb12082d5cbba0a87582c2292e26e9cf",
+    "free_coordinate_identity_used_after_target_open": true,
+    "intercept_coordinate_check_count": 1127,
+    "intercept_nonzero_count": 15,
+    "intercept_residual_count": 0,
+    "kernel_dimension": 207,
+    "records": [
+      {
+        "free_coordinate_index": 687,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "kernel_index": 14,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "free_coordinate_index": 729,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "kernel_index": 23,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      },
+      {
+        "free_coordinate_index": 741,
+        "intercept_denominator": 32,
+        "intercept_numerator": -1,
+        "kernel_index": 28,
+        "slope_denominator": 64,
+        "slope_numerator": 1
+      },
+      {
+        "free_coordinate_index": 782,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "kernel_index": 43,
+        "slope_denominator": 8,
+        "slope_numerator": 1
+      },
+      {
+        "free_coordinate_index": 859,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "kernel_index": 72,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "free_coordinate_index": 864,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "kernel_index": 76,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "free_coordinate_index": 876,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "kernel_index": 81,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "free_coordinate_index": 888,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "kernel_index": 88,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      },
+      {
+        "free_coordinate_index": 904,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "kernel_index": 94,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "free_coordinate_index": 931,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "kernel_index": 106,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "free_coordinate_index": 997,
+        "intercept_denominator": 16,
+        "intercept_numerator": 3,
+        "kernel_index": 140,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "free_coordinate_index": 1019,
+        "intercept_denominator": 32,
+        "intercept_numerator": -3,
+        "kernel_index": 150,
+        "slope_denominator": 64,
+        "slope_numerator": 1
+      },
+      {
+        "free_coordinate_index": 1037,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "kernel_index": 164,
+        "slope_denominator": 16,
+        "slope_numerator": 1
+      },
+      {
+        "free_coordinate_index": 1059,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "kernel_index": 176,
+        "slope_denominator": 16,
+        "slope_numerator": -1
+      },
+      {
+        "free_coordinate_index": 1060,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "kernel_index": 177,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      }
+    ],
+    "records_sha256": "f0b9b279b7f60e9935a4c05f02a06345426f2001c14da03428ba53a56084c21e",
+    "schema_version": 1,
+    "slope_coordinate_check_count": 1127,
+    "slope_nonzero_count": 9,
+    "slope_residual_count": 0,
+    "sparse_record_count": 15,
+    "status": "KNOWN_REPRESENTATIVE_AFFINE_KERNEL_COORDINATES_SOLVED",
+    "target_did_not_select_basis_gauge_pivots_free_coordinates_or_prime": true
+  },
+  "schema_version": 1,
+  "spec_hash": "92ff0c1cca774e558806f2a2ad60680233b747036ecf469784108dfb7aa90fc6",
+  "upstream_hashes": [
+    "29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26",
+    "511b71a13d268f504de8d9c5ac923cb47d30071e2ca44178af183fc27730a81a",
+    "cd7734387060b8423ed6092970ab90e0f8289b05ddfe4e71290af70951f12f3e"
+  ]
+}

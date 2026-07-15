@@ -1,0 +1,444 @@
+schema_version: 1
+stage_id: 5pt-full-basis-all-ring-regular-integrand-map-v1
+scope: coefficient_free_all_12_ring_factorized_route_source_maps_and_descriptor_coverage
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_all_ring_regular_integrand_map.py
+  module_sha256: 9ceb15e4a2469ca417b671d128931c34e8951da46977b8834cd9ae269cc60cc7
+  script_path: scripts/build_full_basis_all_ring_regular_integrand_map.py
+  script_sha256: a4c09545c9cec721f6950d2866fc06d3827bb29c9f9b3217eeb74c56bf410297
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  regular_map_path: src/autobcj_minireplay/full_basis_regular_integrand_map.py
+  regular_map_sha256: 251f3f14619574fea5080b35c6dd70ea15e9ac3579eea585bfe4fd6100312851
+  residual_classifier_path: src/autobcj_minireplay/full_basis_residual_support_classification.py
+  residual_classifier_sha256: 44ed658d4e56d2bb4d116b7b7da7982ffb276c864ad3581b6d98d3fa625ef015
+  graph_registry_path: src/autobcj_minireplay/graph_color_registry.py
+  graph_registry_sha256: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25
+  color_projection_path: src/autobcj_minireplay/color_projection.py
+  color_projection_sha256: 459d4dff01b5aa7fb57d5e58dcac7afbf5e22baf17b04594b704036fca5f5bfb
+  forbidden_production_imports:
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.full_basis_affine_particular_support
+    - autobcj_minireplay.full_basis_residual_support_classification.LayeredQDsAffineSparseRationalVector
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.graph_color_assembly
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_regular_map:
+  stage_spec_path: specs/full_basis_regular_integrand_map_5pt.yaml
+  stage_spec_raw_sha256: f3e828899cafea24f9adddb922523fc03b5ea2269d45fd5952fbc6fa970ba186
+  stage_spec_sha256: 902b0c285e3354ce055bb226285442f48b7d04a22516e081cc7d3879f212f384
+  artifact_root: artifacts/full-basis-regular-integrand-map
+  graph_inventory_type: FullBasisRegularGraphRouteInventory
+  graph_inventory_sha256: 7a70b4e14db9b85ee50750fec38851b9ce5815e20c8d1718b774af3fd35cd8cd
+  orbit_inventory_type: FullBasisOrbitDescriptorInventory
+  orbit_inventory_sha256: 10923ffeb10520f27be31dd28a811966b1d6c8db7b426004d36ac52abaefd11d
+  support_inventory_type: FullBasisContactSupportInventory
+  support_inventory_sha256: 006c62987746243feefd281dfcbff71deb59f3b18b853544edb063906e4043f1
+  certificate_type: FullBasisRegularIntegrandMap
+  certificate_sha256: c274fd7515eacb0799a40da049cbd62ead497aaf4ffdb23a3a647f14a78de43e
+  clean_replay_type: FullBasisRegularIntegrandMapCleanReplay
+  clean_replay_sha256: e430d60dd55d4c9121e111fef5152d4334e4c0f47f97f3c0660696bbe5da5f91
+  graph_registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  color_projection_certificate_sha256: 507891fcbd09dadeb22e0a0ab560600d4b274489682ee0ef27523cbb1b62b91b
+  target_ring_id: R_12345
+  target_word: [1, 2, 3, 4, 5]
+  graph_count: 297
+  selected_graph_count: 56
+  selected_graph_descendant_pair_count: 351
+  orbit_coordinate_count: 1127
+  orbit_coordinates_sha256: 789f05b67ddb8fb33bb215e9c28f9c9c34833af0d1c65c30fb122b948f8e48c3
+  active_standard_column_count: 10463
+  selected_source_atom_count: 3672513
+
+upstream_graph_color:
+  graph_registry_spec_path: specs/graph_color_registry_5pt.yaml
+  graph_registry_spec_raw_sha256: c126e25b43adf31b0fc5f8134eac0b3fbfaadda4069b3f008d456f4c1f80cb59
+  graph_registry_spec_sha256: 1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217
+  graph_registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  color_projection_certificate_path: artifacts/color-projection/color_projection_certificate.json
+  color_projection_certificate_sha256: 507891fcbd09dadeb22e0a0ab560600d4b274489682ee0ef27523cbb1b62b91b
+  color_projection_spec_sha256: c7cd205291716f2a4bafe58114bf45eb8a1b7801ba814da96789da5a59306a3b
+  graph_count: 297
+  ring_channel_count: 12
+  graph_to_ring_rank: 12
+  graph_to_ring_zero_row_count: 105
+
+coverage_dictionary:
+  stage_spec_path: specs/full_basis_residual_support_classification_5pt.yaml
+  stage_spec_raw_sha256: 4152226b937482f6059fdb18e3f8bbd5f6852abc4d3c8cfb51f3a7914804c404
+  stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  artifact_root: artifacts/full-basis-residual-support-classification
+  dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+  dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+  chunk_type: FullBasisPhysicalSourceDescriptorChunk
+  descriptor_count: 1591610
+  ordered_descriptor_hashes_sha256: 72827ef3fa9b4f76089c26b661bedf07de68e4bbe205d01fe72e8e5ba67eb325
+  ordered_chunk_count: 389
+  ordered_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  descriptor_schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  coverage_is_tested_independently_per_ring_channel: true
+  R_12345_coverage_is_not_assumed_for_other_channels: true
+  residual_direction_artifacts_opened: false
+
+ring_channels:
+  - {ring_id: R_12345, word: [1,2,3,4,5], base_to_channel_permutation: [1,2,3,4,5], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 4ee8e4a2c278c2644307fe247f82399510826b75159bf220072cc5bca86df5cc, channel_projection_sha256: 917daae1604162787d37cdaa78c4a26b4693db299ad06cee8467eb87d1d8dd67}
+  - {ring_id: R_12354, word: [1,2,3,5,4], base_to_channel_permutation: [1,2,3,5,4], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 6b891e23ccdd1b9682ad00eb9116553610e47449a598212707338feb512bda35, channel_projection_sha256: a24e8fb1d7dad325038463c92e99803bd6ae5c8088a33b9700e0e29a1c713ed6}
+  - {ring_id: R_12435, word: [1,2,4,3,5], base_to_channel_permutation: [1,2,4,3,5], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 8dbf5421dbb6c1fe562268bcb2768c19a59147bc22ef0107ea71ae86032acdee, channel_projection_sha256: 58a94d194973e56e83edb92205227d1ed21072baf55723e85695381d69adb77f}
+  - {ring_id: R_12453, word: [1,2,4,5,3], base_to_channel_permutation: [1,2,4,5,3], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: d58547abd8e9722d98d314a5c1981d448624f7e92e4788146be79c21ce23e90d, channel_projection_sha256: 70cde55d18d9a0ba8a1cb3ff349f28c8cb49d6fb44b8dc23d1da85be3ee79e5a}
+  - {ring_id: R_12534, word: [1,2,5,3,4], base_to_channel_permutation: [1,2,5,3,4], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 7c6ba93086f3002370653eca6336a3fadd0939d907f9e2da5d9ca75b6c81fe89, channel_projection_sha256: a021087d5086d75678dde2a2fb779eb38f13c45ef820abac1f6670f081af8bc2}
+  - {ring_id: R_12543, word: [1,2,5,4,3], base_to_channel_permutation: [1,2,5,4,3], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: c84572780cea7c444c3cfde631e700f4403be76438e4ecf27148f818a7696f5b, channel_projection_sha256: 4d2a88545f7cc753774c8d1dcf61706a155e49ada99603b5ac7e82dfabdd7f2a}
+  - {ring_id: R_13245, word: [1,3,2,4,5], base_to_channel_permutation: [1,3,2,4,5], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: bd17e3f1e67c9294beb5ee05ff66f15528901a3912f15b1f76f6ca6dea9b5e2f, channel_projection_sha256: af7a6ab1cb829e3f1e9047c0bfeb00756165ef9f76b19145696d504ce04478f3}
+  - {ring_id: R_13254, word: [1,3,2,5,4], base_to_channel_permutation: [1,3,2,5,4], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 415c41a747ee98c614994f208f4752562fb2f12e997ad9491fd38fea163aeec8, channel_projection_sha256: 76108a424adc9d6855eee729b3c83642c014e43e05d71c8463d3acfa2c65e655}
+  - {ring_id: R_13425, word: [1,3,4,2,5], base_to_channel_permutation: [1,3,4,2,5], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: caa218ea57264b56f4f3868df72ef4f59dc5364750b794aa51116190fe2fd425, channel_projection_sha256: 2920d50102e3426b5ba5c98c89afa3703f198076847fbd28ec567a4295a628ba}
+  - {ring_id: R_13524, word: [1,3,5,2,4], base_to_channel_permutation: [1,3,5,2,4], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 19082e7af5104f6d25ca890cc83e5bbfa390a35ac9eeee326d3a133392f96b15, channel_projection_sha256: 30330b44cb02f73241b751ff798dc4223c59cc32474358122408813762d6f1f0}
+  - {ring_id: R_14235, word: [1,4,2,3,5], base_to_channel_permutation: [1,4,2,3,5], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: 2492c272bbd7e3649884c855ce179a48c0eaf092bb34741644bc3ae829d729e4, channel_projection_sha256: b4109ef7f88e0d8eebb51341363ad5c398ac1fad57def2e9252e51d359bc273a}
+  - {ring_id: R_14325, word: [1,4,3,2,5], base_to_channel_permutation: [1,4,3,2,5], natural_denominator_ids: [Y1,Y2,Y3,Y4,Y5], selected_graph_count: 56, regular_graph_count: 31, formal_external_graph_count: 25, regular_descendant_pair_count: 151, formal_external_descendant_pair_count: 200, selected_source_atom_count: 3672513, selected_graph_ids_sha256: dd02ebb928dd6353f7de7ab79481f367aa15d919df037e7b30b083e93f349634, channel_projection_sha256: 184c58d4c518a721b14766fc0f67ea61742f0746e11f9b6a3f8f8cdfd136220a}
+
+natural_channel_routing:
+  denominator_definition: "Y_i^(R)=(ell+sum_{j<i} k_{word_j})^2"
+  channel_word_order_is_not_replaced_by_12345: true
+  shift_coefficients_are_stored_in_physical_label_order: true
+  canonical_Y_index_is_computed_after_reordering_into_channel_word_order: true
+  noncanonical_master_route_squares_are_retained: true
+  alternate_route_supports_must_agree: true
+  legacy_hardcoded_prefix_negative_control:
+    ring_id: R_12354
+    graph_id: G5L2-12a3c6262f800f0029025d6bd2f94b3d1a2062e0fb03a574f5a01c0dfe392663
+    route: [1, [1,1,1,0,1]]
+    required_error: selected graph loop edge left the canonical Y family
+
+coefficient_free_scan:
+  coordinate_indices: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1099, 1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126]
+  pilot_coordinate_indices: [0, 1, 2, 3, 7, 11, 19, 31]
+  active_standard_column_count: 10463
+  per_channel_raw_structural_atom_count: 3672513
+  all_channel_raw_structural_atom_count: 44070156
+  descriptor_schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  descriptor_component_format: [canonical_Y_denominator_powers_a1_to_a5, normalized_nonzero_tree_inverse_factor_subsets, unresolved_zero_tree_factor_subsets, noncanonical_route_square_shifts, normalized_tensor_factor_multiset, physical_two_particle_s_factor_multiset]
+  source_union_key: [source_category, physical_source_descriptor_sha256]
+  denominator_source_union_key: natural_channel_Y_powers_a1_to_a5
+  maximum_parallel_channel_workers: 12
+  Q_lift_particular_opened: false
+  kernel_coefficients_opened: false
+  Kira_or_IBP_opened: false
+  known_numerator_or_benchmark_opened: false
+  integration_or_scaleless_filter_applied: false
+
+crossing_contract:
+  base_ring_id: R_12345
+  graph_crossing_uses_live_registry: true
+  all_297_graph_rows_checked_per_channel: true
+  selected_56_graph_bijection_checked_per_channel: true
+  ring_coefficient_relation: "c_R(p(g))=canonical_graph_sign*c_12345(g)"
+  descendants_compared_after_required_D5_cyclic_plus_reflection_minus_canonicalization: true
+  base_R_route_source_map_must_match_frozen_anchor_byte_for_byte: true
+
+registered_pilot:
+  coordinate_indices: [0, 1, 2, 3, 7, 11, 19, 31]
+  channel_count: 12
+  per_channel_raw_structural_atom_count: 24570
+  per_channel_descriptor_count: 20515
+  per_channel_category_source_union_count: 20515
+  per_channel_denominator_source_union_count: 127
+  crossing_commitment_sha256: 6e13a88362aa4599f4787a8619fa367caf19679c3e41ce269a1f199d79732c3c
+  channel_summaries_sha256: ee1a16958c9cb65fb7d99f782f6a0777dbb6036488946b84261bcb9c728f1b9a
+  pilot_sha256: 29ea2ee0562070440f7df945a16721f2ec9bf27d60b863d555f6858f276d88d4
+  base_R_anchor_byte_identical: true
+  formal_CAS_written: false
+
+registered_full_scan_results:
+  channels:
+    - ring_id: R_12345
+      raw_structural_atom_count: &raw_count 3672513
+      raw_structural_atom_category_counts: &raw_categories [[REGULAR, 1268263], [FORMAL_EXTERNAL_GRAPH, 2092600], [CONTACT_GENERATED_EXTERNAL_BUBBLE, 111710], [CONTACT_GENERATED_TADPOLE, 195380], [CONTACT_GENERATED_ZERO_DENOMINATOR, 4560]]
+      descriptor_count: &descriptor_count 2977878
+      descriptor_hashes_sha256: d8962a60c4c99c72c222c961a96f50cd0d88c376b33847dc877a9c12947f7e5a
+      repeated_raw_atom_descriptor_count: &repeated_count 694635
+      category_source_union_count: &source_count 2977878
+      category_source_union_sha256: f9fcb77f15dc67ed6e1690acc0648f74a1bdb9c63172f55395a15cf5c0e6e1bd
+      denominator_source_union_count: &denominator_count 202
+      denominator_source_union_sha256: &denominator_hash 2211710166c3787facec65e8d38f80c8edf1c9bd6fb36b92db13504228dd4855
+      covered_by_frozen_dictionary_count: 1591610
+      covered_by_frozen_dictionary_sha256: 72827ef3fa9b4f76089c26b661bedf07de68e4bbe205d01fe72e8e5ba67eb325
+      missing_from_frozen_dictionary_count: 1386268
+      missing_from_frozen_dictionary_sha256: 1ade5607e3c4a07659aeb2e6e79919ed7c7f3a22706a8ea9d8d8b21da024b46e
+      frozen_dictionary_not_in_channel_count: 0
+      frozen_dictionary_not_in_channel_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+      coverage_complete: &coverage_false false
+      first_missing_descriptor_sha256: 000014544ee56a0dd667d86e84f4e344adbcc23c57debe8267f6cf72f45cebea
+      scan_commitment_sha256: 11c846b90ec2af3420475de78508c8c4576113885419273a87da211677aad40d
+    - ring_id: R_12354
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 7928d0aa19ae611d9ef85693daee2172b7f52bd533431933dfc42bace1b8f151
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: f6133d89a569debdc7ccf53f4ef4ea749c856f3da362b07886049c5451655b83
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 417419
+      covered_by_frozen_dictionary_sha256: 51620fbb75c406622faacf5f65579227fe621e1d4cef33c89a2438d19a52e765
+      missing_from_frozen_dictionary_count: 2560459
+      missing_from_frozen_dictionary_sha256: f16069469bf182f9d4bddbe3b9d95a3ccf3b172da3cdc46faf0880488e71b319
+      frozen_dictionary_not_in_channel_count: 1174191
+      frozen_dictionary_not_in_channel_sha256: 34a13f9460c029946f331d330aac62276388f701d50f5e611c71ecf42867ebb9
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000007b556c13ef933a474c2608904f70355b269db4baebdb3fe69521a80ac6
+      scan_commitment_sha256: fe4b55c3d856e986da77eb2fbc3343966106d180eab8c046741d07edcaac4fb9
+    - ring_id: R_12435
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 66dfebe569bb40bc3f0a7bc05b213c499432694d150e8f3e55daceee2e5052c2
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 97900ad0a7692a61941ebb505d78ebad98346e3b469a8ea118b271bae6292fa5
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 417419
+      covered_by_frozen_dictionary_sha256: 49b1a5eb53911a1279cab098ef8c634090eeba1310986782afa516c5ca44fb85
+      missing_from_frozen_dictionary_count: 2560459
+      missing_from_frozen_dictionary_sha256: c7556bf5ee5683dac1a0835244b33a51b925f2097cbc044f5349190b5bd1afd6
+      frozen_dictionary_not_in_channel_count: 1174191
+      frozen_dictionary_not_in_channel_sha256: 7daa478365660eae7d0c6227cbf6f5441a132d82ae26f0cdc5812810cbf6c4fe
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 00000b6e7501b44299b68f5c16ca4e3eda56eda384d1f761e04b0a81dd88a45d
+      scan_commitment_sha256: babae64d6afd01e5ff260a759eebe8a0901b9dc5c7a194f4dd268785c1bdbfae
+    - ring_id: R_12453
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: e1a3646863719c944934b291d57d63f9f63d77fa9f781e3f72cfe24524db87f8
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: e3abdbaf50c0558f4bf1d512a0d007bac9b28032cc73b782c57332b8c3c0af66
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 114122
+      covered_by_frozen_dictionary_sha256: a16773c03656ad0f1e9bbeb7f261d8f0d4af1a513027b72060bf951e5b3df1d9
+      missing_from_frozen_dictionary_count: 2863756
+      missing_from_frozen_dictionary_sha256: 9716c911338ce4ecc9e11e7e75ecc0651fd0bbff06645ba816b3e9914c476c91
+      frozen_dictionary_not_in_channel_count: 1477488
+      frozen_dictionary_not_in_channel_sha256: 645e1dda0aad43a108c2a4040fda80b22074387bdfe64bf8eb8319ddcb072a2c
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 000000b9fc5907f202fe6a438bbde6a1c65a50d275b7fc4e04db806d24247a80
+      scan_commitment_sha256: 12d508ced6573a01f5143400d47d3e126b4cce5ac4004db5ca588a5575c66239
+    - ring_id: R_12534
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: bde494a3544d96a97207f1fdeff50387abf5337b4ec5300a583d7feca3da9c9c
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: f5341686981aedcd468c49854332ffff62f01c56fc52d9aaecd962f78fbb1a41
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 114122
+      covered_by_frozen_dictionary_sha256: 4d220a7dbc406d8d7600a8ee1256220eea52d0401057d6025112fee476a6c5f7
+      missing_from_frozen_dictionary_count: 2863756
+      missing_from_frozen_dictionary_sha256: a793353f6ebbe8568d2d266d096e0e8ce0e2fbd34cc7f633bb83963ce81e83f7
+      frozen_dictionary_not_in_channel_count: 1477488
+      frozen_dictionary_not_in_channel_sha256: 8a42e29790883fa30e93d83df4d1fd6e5d9a5c4b6b87fe060381bd61676debdd
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000014b214eb4abd80371d8b3981233558ba774535bd9c163fb1454221d829d
+      scan_commitment_sha256: da08c4c5c192ba5c9b4fb31befee57b0a4e73c60504a7b668277563b591e82f4
+    - ring_id: R_12543
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 03922326354a66e83fbdd7eb2b4d4064b21f187221f8ffbfbd7db7c6f2e1ed99
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 750af36a6f72ab57291b9653d8f07fe7082c92bbcd3f261673bb10cad9a39376
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 232568
+      covered_by_frozen_dictionary_sha256: ccfe513f1129d6e2a22d955a1dc26b4d6f1af67193b3d020829d3c0e26eb9858
+      missing_from_frozen_dictionary_count: 2745310
+      missing_from_frozen_dictionary_sha256: 42308c045790647f9acddf7988ad4b8b866008822ccfa87f0b8351b1338e61ed
+      frozen_dictionary_not_in_channel_count: 1359042
+      frozen_dictionary_not_in_channel_sha256: f9f5885d29d380a127bf96cfec6b9c888c4fedbe918422434708201e47c95e8a
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 00000286b783c334bd068dccaeb530b6357ef28eec8f765c06e75ef39c2b8010
+      scan_commitment_sha256: 2f64fde3559f763b2730434178ad32a2ef451d60b6dca0420af5959e755f8eb1
+    - ring_id: R_13245
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 5b16d99a0a139aba3aada90296e2a6d06a0ace4a266a45474ee47d2016c98fd1
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 956778434586f4813e599441c285d7f305e6a9e93629613e517d7ff7af21c222
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 417419
+      covered_by_frozen_dictionary_sha256: 8be5febcd3d80935faa76e91a3d5b0c04bc4fd7e62723e13065888e48e654625
+      missing_from_frozen_dictionary_count: 2560459
+      missing_from_frozen_dictionary_sha256: 9701e8ed53fa04a618e024d8f0007b9cb887465febe556e1f7fdbbc9efe7b886
+      frozen_dictionary_not_in_channel_count: 1174191
+      frozen_dictionary_not_in_channel_sha256: 6bef1ad4578cd0d9684754690834fb710ead2568d4f7f0c5021b085d25e1a523
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000016ac7d4d77a54cc2b377bd4fd46b7fab3877795aa45d6b3ee0fddf7290e
+      scan_commitment_sha256: 31271a44cd4c6433fd403fbc8953bcc0740ab422c466d27110fd6cb885083c23
+    - ring_id: R_13254
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 13212f0080387066ca4f622c3119367d252a699b297a6a263988f29591a181c8
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 7936f9e9a9e1c7e7795b92b6f6393e3ce5c7167cfdb3115a59c378b2470c6852
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 115393
+      covered_by_frozen_dictionary_sha256: 0b2493f447b14bd9ba5c78496c68519834d7d64a959377b449c40e7175a6ce8c
+      missing_from_frozen_dictionary_count: 2862485
+      missing_from_frozen_dictionary_sha256: 843b99f34a37b0f6293d1d0b8487a23baeb10973bfea0ad650d665f70be4793f
+      frozen_dictionary_not_in_channel_count: 1476217
+      frozen_dictionary_not_in_channel_sha256: 50a870ba4d858181ae68809961b01dbe68f9d181c0a4c0a9b90c601a03f80fba
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000016ac7d4d77a54cc2b377bd4fd46b7fab3877795aa45d6b3ee0fddf7290e
+      scan_commitment_sha256: e933b18f370b3f6477483f4af0ac4e69fc211e4f75a8fc1d7d271ade9c63559a
+    - ring_id: R_13425
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 17933f04af1235c38e8ccce8d803a45c831d0a75c41aab65eef2725213478f2b
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 9ce91d0bb9e6680dbf6ce5512e8181885949fd6b2abe613696965e4e3ed8e4b3
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 114122
+      covered_by_frozen_dictionary_sha256: 3b55a684bb218a3bc5ecbafa4d47e948db82d19ccd0c8e90ab372f8b1724c07c
+      missing_from_frozen_dictionary_count: 2863756
+      missing_from_frozen_dictionary_sha256: 4f1f1b2fab412c574aebd445125792d7ec56bc88569812433838e1d354cb8014
+      frozen_dictionary_not_in_channel_count: 1477488
+      frozen_dictionary_not_in_channel_sha256: d2fe4f3477e4b6a2225627353aa18be7ea1a619e5fa2e92d042ccf0247491b9b
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000035af0ad4b4b413cb20a8a4447a84f355d413cbe69ac98452b18f153c1b4
+      scan_commitment_sha256: 14848b9e18f8425e5b0649d4b2da6a50bf9568104ca17f082c52f9452387e5d3
+    - ring_id: R_13524
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 57bf0cd26db8e780db1df79735c5ae77ccd2d265c5a20f6201afc01af48172b7
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 546b582c49ae20509927b653195831bcf2652b566ddb2559b09ec219876f05ca
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 2199
+      covered_by_frozen_dictionary_sha256: 7aef4b00aa0496dae26f51eca36048847beee4076f016f172fe481d6403242e4
+      missing_from_frozen_dictionary_count: 2975679
+      missing_from_frozen_dictionary_sha256: 29efd0203a1749509cb6fba0a7f167d21fa0210ef56d0e1769f601afb4c77743
+      frozen_dictionary_not_in_channel_count: 1589411
+      frozen_dictionary_not_in_channel_sha256: aef0572711c0efdba6c6d37499bbbe1b5b78489b4e81ea5ea8a72abda790bcfc
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000005c48d118208d4a663dcca4dc258642c59d10bf4e9859e71e414717bf6e
+      scan_commitment_sha256: 3199a79a3080ac5cd2a0c84a54c16b940d2fc66ef3235296b5fc575b864cac3c
+    - ring_id: R_14235
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: 0a70525075c1742480a4bfb7a48a044660aaa63e0a7c8aecaad8af41c5d75fc5
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 4e1c6d490ac24af354e40d6cb6092600d4d9fd78d6cad39129c1eefdcbdedd90
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 114122
+      covered_by_frozen_dictionary_sha256: d641a6b3d63176e5bd1f35f584ed98ec7f00d02dd6ec050724464014d3e135f7
+      missing_from_frozen_dictionary_count: 2863756
+      missing_from_frozen_dictionary_sha256: 20d6a42416377ef3257fa72363b99bb13005e0379c79637a96ef7a13fc72492b
+      frozen_dictionary_not_in_channel_count: 1477488
+      frozen_dictionary_not_in_channel_sha256: 555db40a1101287b7cfe67be6b6a64c1b81ee5803b6e6fbe70761ab10d371368
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 0000011c051cb6278286a092c7dde6cb6c06f8205b42462d5ad662f6da360c3e
+      scan_commitment_sha256: 1152bc58b56857fbb0871152ab77fa05d3627ac6498c6edf009b0506d8ba4a2c
+    - ring_id: R_14325
+      raw_structural_atom_count: *raw_count
+      raw_structural_atom_category_counts: *raw_categories
+      descriptor_count: *descriptor_count
+      descriptor_hashes_sha256: b3239f951449f3e39ec37e6c1908a5df94d2c7b7315192d9f541af05af4abee9
+      repeated_raw_atom_descriptor_count: *repeated_count
+      category_source_union_count: *source_count
+      category_source_union_sha256: 3ac60e23c5544f8d9d6ca5e326158a93d32d0084e98cb3d897d2c0878e821482
+      denominator_source_union_count: *denominator_count
+      denominator_source_union_sha256: *denominator_hash
+      covered_by_frozen_dictionary_count: 232568
+      covered_by_frozen_dictionary_sha256: 03ca208cdabbc074076f7a5f885c01296c4336e688b722d67e028a30339b5b52
+      missing_from_frozen_dictionary_count: 2745310
+      missing_from_frozen_dictionary_sha256: e8121426e180632f2ba85ad48a59f376dfdde3edc8fa7be3f956ef19d3d4c87a
+      frozen_dictionary_not_in_channel_count: 1359042
+      frozen_dictionary_not_in_channel_sha256: 2d392fce6529d8d7f9a606579acfd368f0d366f3d02d134795711a5b247d3b36
+      coverage_complete: *coverage_false
+      first_missing_descriptor_sha256: 000004b451561ca81284baadc60455ca59e0d472d0dde95bdcf3266384592140
+      scan_commitment_sha256: 02819ba6836ba86716682db0c171daeb2aa2e881b8bd8e21e448a8f68680ae10
+  global_union:
+    channel_count: 12
+    sum_channel_descriptor_counts: 35734536
+    global_descriptor_union_count: 20983712
+    global_descriptor_union_sha256: a7d393ae8b96b95fae4c4608637a5c8873aa93d117392e61dda51784a74a9ee9
+    cross_channel_repeated_descriptor_count: 14750824
+    channel_occurrence_multiplicity_histogram: {"1": 11345849, "2": 6529449, "3": 1106165, "4": 2001220, "5": 30, "6": 954, "12": 45}
+    global_covered_by_frozen_dictionary_count: 1591610
+    global_covered_by_frozen_dictionary_sha256: 72827ef3fa9b4f76089c26b661bedf07de68e4bbe205d01fe72e8e5ba67eb325
+    global_new_vs_frozen_dictionary_count: 19392102
+    global_new_vs_frozen_dictionary_sha256: 37b9165a81fa24600fd7e4614135c6b4762427bd4595ba79dbfc1aaf99cd1ffe
+    frozen_dictionary_not_in_global_union_count: 0
+    frozen_dictionary_not_in_global_union_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+    channel_exclusive_descriptor_records:
+      - {ring_id: R_12345, exclusive_descriptor_count: 648966, exclusive_descriptor_sha256: 558d91a302eca851daaa88f425545f8c659c6b2fff270aa7fd87c3e000274939}
+      - {ring_id: R_12354, exclusive_descriptor_count: 668417, exclusive_descriptor_sha256: 816a89864234a36582106b6831f87d072cbdbdb5a548eaf202fc1f3956b0b9c9}
+      - {ring_id: R_12435, exclusive_descriptor_count: 649065, exclusive_descriptor_sha256: c48c3d5381ac040a87e1d3d83da28703ee9e7ceae30e332c1b676cba3b40bfc4}
+      - {ring_id: R_12453, exclusive_descriptor_count: 1156356, exclusive_descriptor_sha256: c23b5ed4c878220a3f7494837027c1ad6f5ef2a1d3786f0bbe72bcdb7f06e041}
+      - {ring_id: R_12534, exclusive_descriptor_count: 977665, exclusive_descriptor_sha256: 08f184c21d23929402dd6406440256f54f513bc7d5bb931c0770289ed7d6ed99}
+      - {ring_id: R_12543, exclusive_descriptor_count: 1156482, exclusive_descriptor_sha256: 91c774a42c0d7cece6f3011a3be35e9992fcc28d36d06df609a23384b5b4faaf}
+      - {ring_id: R_13245, exclusive_descriptor_count: 668417, exclusive_descriptor_sha256: 794e363c8b6575c59200f7df110d8bd440e1a6b7289f67732e8cb8c8b68e48fa}
+      - {ring_id: R_13254, exclusive_descriptor_count: 687868, exclusive_descriptor_sha256: 38d5ba9cd220a1c32ca76a4995ff4a778797614e4b069f11016ccee17088cd20}
+      - {ring_id: R_13425, exclusive_descriptor_count: 977665, exclusive_descriptor_sha256: b26135b04a004e65cdd4855a46ebdb17566edd33d332e2533d2bf8cad84f56e3}
+      - {ring_id: R_13524, exclusive_descriptor_count: 1442110, exclusive_descriptor_sha256: bb9ac0afaaafdc29f381e32decc1671a0bd773f70b5203f6b08560f5214b99d7}
+      - {ring_id: R_14235, exclusive_descriptor_count: 1156356, exclusive_descriptor_sha256: 2c12b506ddc3743e58fd861f43776b3358174d04d3411e5b2e277039277f1876}
+      - {ring_id: R_14325, exclusive_descriptor_count: 1156482, exclusive_descriptor_sha256: 1bdceb8fe6a67f6d54bcefb0602cc47050a2c25b7d9c6deb6f8a6f91729d3a30}
+    channel_exclusive_descriptor_sha256s_sha256: bba0f764d51a0332c3f41cab74157cc2fea2bd8ba4559b21fefc0e8a0ba84194
+    global_union_derived_by_exact_ordered_multiway_merge: true
+    full_descriptor_records_serialized: false
+    global_union_commitment_sha256: 7f6dc3714a74828d6a989621792ed04d8379e5c2c2fc6182c9bf748c87d29f55
+
+artifact_plan:
+  channel_map_type: FullBasisAllRingRouteSourceMap
+  channel_union_type: FullBasisAllRingDescriptorSourceUnion
+  crossing_type: FullBasisAllRingCrossingCommitment
+  coverage_blocker_type: FullBasisAllRingDescriptorCoverageBlocker
+  coverage_success_type: FullBasisAllRingDescriptorCoverageSuccess
+  certificate_type: FullBasisAllRingRegularIntegrandMap
+  clean_replay_type: FullBasisAllRingRegularIntegrandMapCleanReplay
+  channel_map_count: 12
+  channel_union_count: 12
+  full_descriptor_records_serialized: false
+  unions_are_full_scan_commitments_rebuilt_by_clean_replay: true
+  content_addressed_create_once: true
+  formal_CAS_requires_registered_full_scan_results: true
+
+claim_boundary:
+  status: FULL_BASIS_ALL_RING_STRUCTURAL_MAP_READY_DESCRIPTOR_COVERAGE_BLOCKED
+  all_12_ring_route_source_maps_constructed: true
+  per_channel_descriptor_source_unions_constructed: true
+  Q_lift_particular_consumed: false
+  kernel_coefficients_consumed: false
+  integration_reduction_complete: false
+  integration_zero_claim_made: false
+  full_color_amplitude_computed: false
+  H6_final_hard_gate_complete: false
+  scientific_full_numerator_certificate: false

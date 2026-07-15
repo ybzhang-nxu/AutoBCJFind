@@ -1,0 +1,196 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h2-cached-rational-function-formal-successor-r2-v1
+status: CACHE_EVIDENCE_AND_R2_INTEGRATION_AUTHORIZATION_BLOCKED_NO_STORE
+scope: evidence_gated_drop_in_cached_H1_H2_rational_function_formal_successor
+
+source_pins:
+  r1_and_cache_lineage:
+    artifact_dag:
+      path: src/autobcj_minireplay/artifact_dag.py
+      raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+    formal_helper:
+      path: src/autobcj_minireplay/phase3_h1_h2_rational_function_formal.py
+      raw_sha256: d4ba7f0af10e60b853c207decea893ab618b76208c116d522894ab6e36ee6727
+    r1_successor:
+      path: src/autobcj_minireplay/phase3_h1_h2_rational_function_formal_successor.py
+      raw_sha256: f9f81d3188e219cecfd3dedab4e2bbcb0985de5e714daadcbc9021508f68ce07
+    r1_successor_spec:
+      path: specs/phase3_h1_h2_rational_function_formal_successor_5pt.yaml
+      raw_sha256: 6dce9a2310360d23c18881174194cbac44eb42ee4e073ba5fa0d486e1a222080
+    cache_production:
+      path: src/autobcj_minireplay/phase3_h1_h2_functional_clear_cache_production.py
+      raw_sha256: 8af6f2b67616986a6adbc7c8e9d6139b198a05f05a68b2b9584ab284dfe7b117
+    cache_production_spec:
+      path: specs/phase3_h1_h2_functional_clear_cache_production_5pt.yaml
+      raw_sha256: ad39870ed4360a42782c1f1b5230abc53513e98190fbcca7b4a5a7fd48a3044c
+  transitive_science:
+    source_theorem:
+      path: src/autobcj_minireplay/phase3_h1_h2_current_formula_rational_function_theorem.py
+      raw_sha256: c326b7c01b28c663726d7dfddf1e92cb1a0dedf5cdba7193e6f21f5448f397ca
+    source_streaming:
+      path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+      raw_sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+    source_uncached_functional:
+      path: src/autobcj_minireplay/phase3_h1_h2_functional_laurent.py
+      raw_sha256: 3980d169a4775dc3580534896242220c772e6249c57a3c4da6d27f1eb1a5cb27
+    postfreeze_target_adapter:
+      path: src/autobcj_minireplay/phase3_h1_h2_bdk_chart_target.py
+      raw_sha256: 067315c36d9f4f92d4346e8d6d5e3dab08509b279fdec3658222eb93ab90074a
+    postfreeze_all_plus_target:
+      path: src/autobcj_minireplay/all_plus_benchmark.py
+      raw_sha256: 7f2f151510cc9a6808c1433ef87c65a79d9adecbbc0a76d9900d247408d7cc25
+    postfreeze_single_minus_target:
+      path: src/autobcj_minireplay/single_minus_bdk_target.py
+      raw_sha256: d04981ab715606b4c026f72c39a815c60bcf3e938c6368cdd16977ac0d6127c7
+  r2_stage_sources:
+    r2_module:
+      path: src/autobcj_minireplay/phase3_h1_h2_cached_rational_function_formal_successor_r2.py
+      raw_sha256: bb431f1e7e86da35622361917d1e7a546ca6158ee220b85ee0f37225ead6efc4
+    r2_cli:
+      path: scripts/build_phase3_h1_h2_cached_rational_function_formal_successor_r2.py
+      raw_sha256: bef0dd91c236892d5742b706ba37f8f33be9e66563622010e159e9e4f8f8d63b
+    r2_test:
+      path: tests/test_phase3_h1_h2_cached_rational_function_formal_successor_r2.py
+      raw_sha256: e386621f7b97f63d591a63d2ba76db7f5aaeaedf4fcc2acbb88b4728868dec1d
+    r2_documentation:
+      path: docs/PHASE3_H1_H2_CACHED_RATIONAL_FUNCTION_FORMAL_SUCCESSOR_R2.md
+      raw_sha256: fef940793008bda8c4581cbf288d640425e9513fce84c81d434766f0797d8e77
+
+lineage:
+  r1_stage_id: 5pt-phase3-h1-h2-rational-function-formal-successor-v1
+  r1_stage_spec_scientific_sha256: ef7622e2e4fcc9d87c761b19014cd95a7b520265e1e3a14b48994361f6a245e1
+  cache_stage_id: 5pt-phase3-h1-h2-functional-clear-cache-production-v1
+  r1_files_remain_unmodified: true
+  cache_predecessor_files_remain_unmodified: true
+
+pretarget_upstream_roots:
+  - 8f871bc55c43f990d1cda6641749fc9c3fe0f441a5a0375d9e348fdf69464b88
+  - 4ff8b4f08fb3368160d059e6103f93dbad3be3df0bb7ee7831a2e8fe6ecc659e
+  - 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  - 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+  - 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  - b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+
+cache_registration_gate:
+  production_spec_path: specs/phase3_h1_h2_functional_clear_cache_production_5pt.yaml
+  required_registered_status: FULL_PROFILE_AB_REGISTERED_SUCCESSOR_INTEGRATION_PENDING
+  required_profile_order: [H1_positive, H1_parity_swap, H2_positive, H2_parity_swap]
+  required_immutable_evidence_bundle_count: 4
+  registered_verifier: verify_full_profile_AB_evidence
+  ordered_root_recomputer: combine_full_profile_AB_evidence
+  require_full_31_graph_profile_AB_executed: true
+  require_full_profile_AB_verified: true
+  require_registration_reverified_from_evidence: true
+  require_execution_authorization_consumed_false: true
+  require_predecessor_active_successor_authorization_false: true
+  naked_hash_or_self_report_accepted: false
+  verify_on_every_inspect_build_and_replay: true
+  writes_before_both_cache_and_R2_promotion_gates: 0
+
+worker_substitution_contract:
+  old_callable: phase3_h1_h2_functional_laurent.build_functional_laurent_candidate
+  new_callable: phase3_h1_h2_functional_clear_cache_production.build_functional_laurent_candidate_cached
+  input_type: MasterLaurentMapResult
+  output_type: FunctionalLaurentCandidate
+  candidate_transfer_payload_unchanged: true
+  R1_profile_lane_order_unchanged: true
+  R1_exact_candidate_and_comparison_contracts_unchanged: true
+  uncached_fallback_forbidden: true
+  cache_bypass_forbidden: true
+  target_unread_until_parent_freeze: true
+
+runtime_import_gate:
+  forbidden_target_modules_before_parent_freeze:
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+  forbidden_superseded_callables:
+    - phase3_h1_h2_rational_function_formal_successor._production_lane_worker
+    - phase3_h1_h2_functional_laurent.build_functional_laurent_candidate
+  fresh_parent_required: true
+  fresh_spawn_children_required: true
+
+resource_gate:
+  start_method: spawn
+  lane_plan:
+    - [H1_positive, H2_parity_swap]
+    - [H1_parity_swap, H2_positive]
+  child_thread_count: 1
+  minimum_MemAvailable_bytes: 103079215104
+  maximum_SwapUsed_bytes: 1048576
+  conflicting_process_tokens:
+    - build_phase3_h1_h2_functional_clear_cache_production.py
+    - build_phase3_h1_h2_current_formula_rational_function_theorem.py
+    - build_stage_s
+    - build_phase3_h3_h4_full_functional_522_source_mi_stream.py
+    - build_phase3_h3_h4_finite_candidate_assembly.py
+  resource_gate_checked_after_evidence_before_spawn: true
+  failure_persistent_write_count: 0
+
+formal_protocol:
+  states:
+    - discover_no_store_R2
+    - registered_build_three_objects_then_publish_build_identity
+    - fresh_replay_append_terminal_clean_then_publish_replay_attestation
+    - fresh_public_validate_science_two_attestations_two_trees_zero_write
+  discovery_persistent_write_count: 0
+  registered_build_shared_object_count: 3
+  registered_build_attestation_write_count: 1
+  fresh_replay_shared_clean_write_count: 1
+  fresh_replay_attestation_write_count: 1
+  public_replay_write_count: 0
+  fresh_target_unread_recomputation_each_state: true
+  R1_formal_helper_state_machine_reused: true
+  shared_four_science_objects_and_roots_unchanged: true
+  same_kernel_process_build_and_replay_forbidden: true
+  public_kernel_process_distinct_from_build_and_replay: true
+  output_roots_absent_or_exact_empty_real_0755_before_execution: true
+  output_root_parents_and_ancestors_real_non_symlink: true
+  output_roots_rechecked_after_recomputation_before_write_or_claim: true
+  attestation_canonical_encoding: compact_JSON_plus_LF
+  attestation_tree_required_directory_mode: "0755"
+  attestation_tree_required_file_mode: "0644"
+  public_two_tree_strong_zero_write_required: true
+
+artifact_plan:
+  formal_root: artifacts/phase3-h1-h2-current-formula-rational-function-theorem
+  attestation_root: artifacts/phase3-h1-h2-cached-rational-function-formal-successor-r2-attestations
+  object_order:
+    - Phase3H1H2RationalChartDegreeContract
+    - Phase3H1H2CurrentFormulaRationalCandidateMaps
+    - Phase3H1H2BDKRationalFunctionComparison
+    - Phase3H1H2RationalFunctionTheoremCleanReplay
+  attestation_object_order:
+    - Phase3H1H2CachedRationalFunctionFormalBuildExecutionIdentity
+    - Phase3H1H2CachedRationalFunctionFormalReplayExecutionAttestation
+
+promotion_registry:
+  state: AWAITING_REGISTERED_CACHE_EVIDENCE_AND_EXPLICIT_R2_PROMOTION
+  cached_path_integration_authorized: false
+  registered_live_cache_gate_sha256: UNREGISTERED
+  cache_evidence_consumed_after_live_reverification: false
+
+formal_registration:
+  state: AWAITING_LIVE_R1_PREDECESSOR_R0
+  registered_no_store_total_root_sha256: UNREGISTERED
+  registered_roots:
+    contract_sha256: UNREGISTERED
+    candidate_maps_sha256: UNREGISTERED
+    comparison_sha256: UNREGISTERED
+    clean_replay_sha256: UNREGISTERED
+  registered_attestation_roots:
+    build_execution_identity_sha256: UNREGISTERED
+    replay_execution_attestation_sha256: UNREGISTERED
+  formal_artifact_write_authorized: false
+  clean_append_authorized: false
+
+claim_boundary:
+  code_ready: true
+  cached_successor_path_active: false
+  cache_evidence_reverified_live: false
+  target_or_benchmark_imported_before_freeze: false
+  formal_CAS_written: false
+  successor_scoped_identity_attestation_complete: false
+  H1_H2_function_theorem_complete_via_cached_path: false
+  scientific_full_numerator_certificate: false
+  public_zero_write_replay_complete: false

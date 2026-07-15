@@ -1,0 +1,42 @@
+{
+  "artifact_type": "FullBasisAffineCandidateCurrentFormulaCoordinateBridgeCertificate",
+  "content_hash": "ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46",
+  "payload": {
+    "active_orbit_mismatch_count": 0,
+    "alpha_sha256": "e3577b69d15a023e9dd145f390cfd9a0bb12082d5cbba0a87582c2292e26e9cf",
+    "claim_boundary": {
+      "Kira_MI_or_BDK_target_opened": false,
+      "amplitude_or_integration_certified": false,
+      "full_numerator_certified": false,
+      "generic_Stage_S_certified": false,
+      "old_72_column_ansatz_completeness_claimed": false,
+      "representative_equivalence_only": true
+    },
+    "duplicate_full_basis_image_key_count": 0,
+    "forced_zero_nonzero_count": 0,
+    "formula_embedding_rank": 72,
+    "intercept_residual_count": 0,
+    "kernel_coordinates_207_sha256": "05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9",
+    "known_affine_vector_sha256": "2881d9087f96baa79a22d1a922cc05c0716c15f2a6c8c9e794e2970c9fe057d0",
+    "known_vector_10724_sha256": "0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3",
+    "live_D5_member_check_count": 10724,
+    "live_intercept_coordinate_check_count": 1127,
+    "live_slope_coordinate_check_count": 1127,
+    "missing_symbolic_term_count": 0,
+    "pretarget_freeze_artifact_sha256": "b1a7a90a6605450533a7b3e09497f1994405417f24f6fff72235961d1f91478f",
+    "projected_affine_vector_sha256": "4be943b92c8b80cabbe710cf234277eac5e6226824ac604bc80b01159b24fad3",
+    "projection_1127_sha256": "29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26",
+    "schema_version": 1,
+    "slope_residual_count": 0,
+    "status": "KNOWN_REPRESENTATIVE_IN_FROZEN_AFFINE_FAMILY_VERIFIED",
+    "symbolic_term_count": 6502
+  },
+  "schema_version": 1,
+  "spec_hash": "92ff0c1cca774e558806f2a2ad60680233b747036ecf469784108dfb7aa90fc6",
+  "upstream_hashes": [
+    "05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9",
+    "0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3",
+    "29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26",
+    "b1a7a90a6605450533a7b3e09497f1994405417f24f6fff72235961d1f91478f"
+  ]
+}

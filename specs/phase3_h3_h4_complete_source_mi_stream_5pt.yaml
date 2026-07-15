@@ -1,0 +1,122 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-complete-source-mi-stream-v1
+status: PHASE3_H3_H4_COMPLETE_SOURCE_MI_STREAM_NO_STORE_REGISTERED
+scope: answer_blind_complete_31_graph_H3_H4_source_522_zero_fill_and_symbolic_MI_reduction
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_complete_source_mi_stream.py
+  module_sha256: 8547beb8539be0757be282f3960d953585a2fc9d3bc62a6fded7a7600da8667e
+  script_path: scripts/build_phase3_h3_h4_complete_source_mi_stream.py
+  script_sha256: 60afc7371450f89a6eab5e7fe517ffd61e040098e915532c550730d76f58cd2a
+  test_path: tests/test_phase3_h3_h4_complete_source_mi_stream.py
+  test_sha256: 5b5898ead6c86e189714c3f546c347a7efbf9da145856ea987013d00a46b281e
+  documentation_path: docs/PHASE3_H3_H4_COMPLETE_SOURCE_MI_STREAM.md
+  documentation_sha256: b7e55484567db59ca9d16d973c7d8c0ae7341a2b81a6098814ebf6b1b8df87ea
+  predecessor_spec_path: specs/phase3_h3_h4_frozen_profile_adapter_522_reader_5pt.yaml
+  predecessor_spec_sha256: 4b1834e921372bb780c2d5970531d6960249cf81e5dd81d54c143bbbf4e2629a
+  predecessor_module_path: src/autobcj_minireplay/phase3_h3_h4_frozen_profile_adapter_522_reader.py
+  predecessor_module_sha256: adddc95e803cb32eca98f1b52f9615e84a3efce0ce049b532538b3b296e48613
+  immutable_source_core_path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+  immutable_source_core_sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  canonical_parser_path: src/autobcj_minireplay/symbolic_dynamic_kira_reduction.py
+  canonical_parser_sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015
+  graph_registry_module_path: src/autobcj_minireplay/graph_color_registry.py
+  graph_registry_module_sha256: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25
+  graph_registry_spec_path: specs/graph_color_registry_5pt.yaml
+  graph_registry_spec_sha256: c126e25b43adf31b0fc5f8134eac0b3fbfaadda4069b3f008d456f4c1f80cb59
+  conventions_spec_path: specs/conventions_5pt.yaml
+  conventions_spec_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  numeric_family_module_path: src/autobcj_minireplay/amplitude_profile_integrand_family.py
+  numeric_family_module_sha256: 9780540ab0476bd2974ddb3bafef89b72b16f4552b55877dd262c9cc28023e70
+  integrand_bridge_module_path: src/autobcj_minireplay/integrand_reduction_bridge.py
+  integrand_bridge_module_sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6
+  integrand_polynomial_module_path: src/autobcj_minireplay/integrand_polynomial.py
+  integrand_polynomial_module_sha256: e15f7493ae8f2687c4025c80de4638d4953bdc196211d23d0cd6226cb5115bb2
+  graph_assembly_path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+  graph_assembly_file_sha256: c60d4af61dcc916a8ecd0ee4c8cf3098e77f477f354976c288693ca23830f3fc
+  graph_assembly_content_hash: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  forbidden_direct_imports:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.scalar_integrals
+
+registered_predecessor:
+  stage_id: 5pt-phase3-h3-h4-frozen-profile-adapter-522-reader-v1
+  registered_status: PHASE3_H3_H4_FROZEN_PROFILE_ADAPTER_522_READER_NO_STORE_REGISTERED
+  adapter_proof_root_sha256: cec43076326c686b3a84afd7f83ea741ed95fd79364c0f219ab52a8252e411f7
+  reader_proof_root_sha256: 84a389d2c7dd6f1b0fc79cd29047bf4705e5ed518f4929f21e5494ec87fbc436
+  no_store_proof_root_sha256: 68291d797fba79112ce1b660139a15cb02a324ccc12ef89b66748f47caa02d30
+  live_no_store_invocation_required: true
+  old_472_reader_forbidden: true
+
+execution:
+  point_count: 12
+  profile_count: 24
+  regular_graph_count_per_profile: 31
+  formal_source_count: 522
+  shifted_master_count: 11
+  default_source_workers: 24
+  default_reader_workers: 16
+  master_polynomial_cache_entries: 128
+  actual_support_before_formal_lookup: true
+  explicit_zero_fill_in_formal_order: true
+  promoted_outside_50_zero_assumption_forbidden: true
+
+exact_arithmetic:
+  complex_point_field: Q
+  physical_point_field: Q(i)
+  loop_polynomial_ring: Q(i)[Y1,Y2,Y3,Y4,Y5]
+  reader_field: Frac(Q[d])
+  candidate_MI_field: Frac(Q(i)[d])
+  dimension_symbol: d
+  floating_point_used: false
+
+source_spin_profile:
+  state_count_symbol: u=D_spin-2
+  state_count_value: 2
+  D_spin: 4
+  source_scheme: FDH
+  FDH_only: true
+  HV_source_not_computed: true
+  affine_u_source_not_computed: true
+  loop_dimension_symbol: d
+  loop_dimension_preserved: true
+  complete_scheme_pipeline_claim: false
+
+no_store_contract:
+  proof_status: PHASE3_H3_H4_COMPLETE_SOURCE_MI_STREAM_NO_STORE_VERIFIED
+  support_blocker_status: PHASE3_H3_H4_SOURCE_SUPPORT_OUTSIDE_522_BLOCKER
+  denominator_blocker_status: PHASE3_H3_H4_SOURCE_OR_MI_DENOMINATOR_BLOCKER
+  persistent_artifact_count: 0
+  external_target_read: false
+  master_integrals_evaluated: false
+  external_field_expansion: false
+  formal_CAS_written: false
+  old_472_table_read: false
+  H1_H2_engine_modified: false
+
+registration:
+  registration_state: REGISTERED_NO_STORE
+  no_store_registration_authorized: true
+  ordered_profile_source_roots_sha256: 1bee3330fe8f778e1bd92da58398de6b6010a77d7cee266689945db4062b6467
+  ordered_profile_MI_roots_sha256: 33c223eb3cc6e58da381e802e4c3e7bb0d2397b7ee60adda322640d6883baef9
+  independent_finite_field_crosscheck_root_sha256: 58f5f0789d5cc7f37554f58e6daa0fec5b345eda7f2d4fcdfcb95bcd69efb557
+  input_snapshots_sha256: 8b7771ef25dae5aad32fd5b768b3312019b970af8b8b7ab2683f72bb65d554a1
+  registered_total_root_sha256: fbd4c526dcc58ae42f54e068dbd86eb85328d0708099cf014e50bedac4e4f378
+  formal_promotion_authorized: false
+  formal_artifact_root: FORBIDDEN_REGISTERED_NO_STORE
+
+claim_boundary:
+  status: PHASE3_H3_H4_COMPLETE_SOURCE_MI_STREAM_NO_STORE_REGISTERED
+  registered_no_store_proof: true
+  complete_31_graph_522_source_stream_implemented: true
+  candidate_MI_vector_computed_symbolically: true
+  candidate_MI_vector_formally_frozen: false
+  master_integrals_evaluated: false
+  amplitude_assembled: false
+  residue_or_spurious_gate_executed: false
+  external_target_read: false
+  formal_CAS_written: false

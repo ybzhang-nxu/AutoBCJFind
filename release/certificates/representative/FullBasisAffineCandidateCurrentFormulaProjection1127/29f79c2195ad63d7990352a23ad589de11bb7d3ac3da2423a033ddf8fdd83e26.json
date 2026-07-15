@@ -1,0 +1,1157 @@
+{
+  "artifact_type": "FullBasisAffineCandidateCurrentFormulaProjection1127",
+  "content_hash": "29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26",
+  "payload": {
+    "affine_vector_sha256": "4be943b92c8b80cabbe710cf234277eac5e6226824ac604bc80b01159b24fad3",
+    "coordinate_count": 1127,
+    "forced_zero_nonzero_count": 0,
+    "live_D5_member_check_count": 10724,
+    "negative_stabilizer_orbit_count": 53,
+    "nonzero_record_count": 161,
+    "records": [
+      {
+        "coordinate_index": 4,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 10,
+        "intercept_denominator": 2,
+        "intercept_numerator": -1,
+        "slope_denominator": 4,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 26,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 27,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 28,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 29,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 32,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 34,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 59,
+        "intercept_denominator": 1,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 61,
+        "intercept_denominator": 1,
+        "intercept_numerator": 2,
+        "slope_denominator": 1,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 62,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 73,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 102,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 16,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 109,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 111,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 119,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 136,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 138,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 142,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 144,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 145,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 147,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 150,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 162,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 166,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 168,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 181,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 182,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 193,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 207,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 219,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 220,
+        "intercept_denominator": 16,
+        "intercept_numerator": -3,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 236,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 237,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 239,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 253,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 261,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 266,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 276,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 286,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 287,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 293,
+        "intercept_denominator": 1,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 301,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 312,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 314,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 332,
+        "intercept_denominator": 16,
+        "intercept_numerator": 3,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 334,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 337,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 339,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 345,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 349,
+        "intercept_denominator": 2,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 350,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 354,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 359,
+        "intercept_denominator": 2,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 363,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 364,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 366,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 368,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 371,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 374,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 378,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 392,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 401,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 402,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 405,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 408,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 431,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 433,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 442,
+        "intercept_denominator": 2,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 445,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 474,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 475,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 482,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 491,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 495,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 497,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 502,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 516,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 526,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 551,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 553,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 8,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 557,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 565,
+        "intercept_denominator": 32,
+        "intercept_numerator": -1,
+        "slope_denominator": 64,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 567,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 585,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 596,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 598,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 607,
+        "intercept_denominator": 2,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 611,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 649,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 661,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 664,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 665,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 16,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 667,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 675,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 687,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 703,
+        "intercept_denominator": 2,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 704,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 724,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 729,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 732,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 734,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 738,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 741,
+        "intercept_denominator": 32,
+        "intercept_numerator": -1,
+        "slope_denominator": 64,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 759,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 763,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 774,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 776,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 782,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 8,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 791,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 792,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 796,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 803,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 807,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 812,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 827,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 833,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 844,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 854,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 859,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 864,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 866,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 876,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 878,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 887,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 888,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 894,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 899,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 902,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 904,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 32,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 908,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 918,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 931,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 943,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 953,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 961,
+        "intercept_denominator": 2,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 967,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 997,
+        "intercept_denominator": 16,
+        "intercept_numerator": 3,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 999,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1007,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1008,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1013,
+        "intercept_denominator": 4,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1019,
+        "intercept_denominator": 32,
+        "intercept_numerator": -3,
+        "slope_denominator": 64,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 1031,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1037,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 16,
+        "slope_numerator": 1
+      },
+      {
+        "coordinate_index": 1038,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1045,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1047,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1048,
+        "intercept_denominator": 1,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1057,
+        "intercept_denominator": 2,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1059,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 16,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 1060,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 32,
+        "slope_numerator": -1
+      },
+      {
+        "coordinate_index": 1073,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1079,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1085,
+        "intercept_denominator": 8,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1089,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1092,
+        "intercept_denominator": 4,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1108,
+        "intercept_denominator": 16,
+        "intercept_numerator": 1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1119,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1122,
+        "intercept_denominator": 8,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      },
+      {
+        "coordinate_index": 1126,
+        "intercept_denominator": 16,
+        "intercept_numerator": -1,
+        "slope_denominator": 1,
+        "slope_numerator": 0
+      }
+    ],
+    "records_sha256": "d5d939495e63cd356ce0b2984383581817380eaf2faa9e11e53d1b28df9908ed",
+    "schema_version": 1,
+    "status": "KNOWN_FULL_VECTOR_IN_REQUIRED_D5_CHARACTER",
+    "symmetry_projection": {
+      "active_coordinate_count": 1127,
+      "active_orbit_mismatch_count": 0,
+      "checked_full_basis_member_count": 10724,
+      "forced_zero_nonzero_count": 0,
+      "projection_used_only_after_full_vector_D5_verification": true
+    }
+  },
+  "schema_version": 1,
+  "spec_hash": "92ff0c1cca774e558806f2a2ad60680233b747036ecf469784108dfb7aa90fc6",
+  "upstream_hashes": [
+    "0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3",
+    "86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b"
+  ]
+}

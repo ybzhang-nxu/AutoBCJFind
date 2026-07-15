@@ -1,0 +1,138 @@
+schema_version: 1
+stage_id: 5pt-external-bubble-lsz-amputation-projection-v1
+
+upstream:
+  integrand_bridge:
+    path: artifacts/integrand-reduction-bridge/integrand_reduction_bridge_certificate.json
+    artifact_type: five_point_graph_summed_unreduced_integral_target
+    spec_sha256: 36acf1d6dadef5477d4f2cf3061956466d6271871b1ed93098bdd067febbc00c
+    content_sha256: 456ab7d0fa983ebdcc230dda5ef34db5f946d48a5d18377a4e334c7afdcf576c
+  tensor_leading:
+    path: artifacts/external-bubble-tensor-leading/certificates/ExternalBubbleTensorLeadingCertificate.json
+    artifact_type: external_bubble_tensor_leading_certificate
+    spec_sha256: 622d3ea3f27d2d63105765a4487ef4f2eeb66e80a46bf2aef6a33520d9a93d67
+    content_sha256: a93d5a054e74a50f60199db4985deecd24f8b82f35d81a2bc49c8fe2ec85f0df
+  graph_registry:
+    spec_path: specs/graph_color_registry_5pt.yaml
+    spec_sha256: 1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217
+    registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  helicity_points:
+    path: artifacts/helicity-kinematics/artifacts/kinematics_point_manifest.json
+    artifact_type: ExactHelicityKinematicsPointManifest
+    content_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+
+scope:
+  color_channel: R_12345
+  graph_universe: 297_complete_labeled_one_loop_cubic_graphs
+  projection_input: 56_nonzero_R_12345_graph_components
+  projected_output: 31_graph_LSZ_amputated_R_12345_integrand
+  helicity_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  point_id: seed-3101-sheet-positive
+  dimension_profile: {D_mom_ext: 4, D_pol_ext: 4, D_loop: 6, D_spin: 8}
+  state_count_u: 6
+  formula_shaped_ansatz_only: true
+  ring_basis_coefficient_not_single_trace_partial_amplitude: true
+
+primary_sources:
+  - source_id: bern_davies_dennen_huang_nohle_2013
+    title: Color-Kinematics Duality for Pure Yang-Mills and Gravity at One and Two Loops
+    arxiv: 1303.6605v4
+    url: https://arxiv.org/pdf/1303.6605v4
+    pdf_sha256: 9d8a8ef81d3331d9a894b0472a638bced0a06f47dcfc8b6be229eba91c5cc864
+    references: [Section_III, Equation_3.2, auxiliary_condition_4, pages_7_8]
+    scoped_use: >-
+      external-bubble integration-zero claims require an auxiliary numerator
+      condition and do not license dropping the present nonzero leading residue
+  - source_id: nohle_2013
+    title: Color-Kinematics Duality in One-Loop Four-Gluon Amplitudes with Matter
+    arxiv: 1309.7416v2
+    url: https://arxiv.org/pdf/1309.7416v2
+    pdf_sha256: 13e3360e7da10540430acc4b0ad23ad22f9a8bf531130ee655cef57db00fea0b
+    references: [Section_III, Equations_3.1_to_3.3, Section_V_C, pages_7_8_19]
+    scoped_use: >-
+      the off-shell-last prescription is safe only after the stated numerator
+      factors and current-conservation reduction; those hypotheses are absent here
+  - source_id: runkel_szor_vesga_weinzierl_2020
+    title: Integrands of Loop Amplitudes within Loop-Tree Duality
+    arxiv: 1906.02218v2
+    url: https://arxiv.org/pdf/1906.02218v2
+    pdf_sha256: 737e157baf7081ff9a8c21becf726bfec6fd00de5696dab5faf52b529e949149
+    references: [Equation_12, Equation_17, Section_III_pages_5_6]
+    scoped_use: >-
+      LSZ defines the loop amplitude on the graph set with external-line
+      self-energy corrections omitted, with external field factors handled separately
+  - source_id: bern_dixon_kosower_1993
+    title: One-Loop Corrections to Five-Gluon Amplitudes
+    arxiv: hep-ph/9302280v1
+    url: https://arxiv.org/pdf/hep-ph/9302280v1
+    pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+    references: [page_3_paragraph_before_Equation_4, reference_10_Parke_Taylor]
+    scoped_use: all-plus five-gluon tree amplitude vanishes identically
+  - source_id: lehmann_symanzik_zimmermann_1955
+    title: On the Formulation of Quantized Field Theories
+    doi: 10.1007/BF02731765
+    inspire_url: https://inspirehep.net/literature/3553
+    bibliographic_pin: Nuovo_Cimento_1_1955_205_225
+    scoped_use: S-matrix elements are pole residues with external-state normalization
+
+projection_contract:
+  name: P_LSZ
+  domain_order: lexicographically_sorted_nonzero_R_12345_graph_ids
+  diagonal_action:
+    regular_graph: 1
+    external_line_self_energy_1PR_graph: 0
+  required_topology_checks:
+    registry_topology_family: external_bubble
+    loop_core_length: 2
+    corner_sizes: [1, 4]
+    graph_is_1PR_after_cutting_unique_on_shell_tree_edge: true
+    external_family_count: 5
+    graphs_per_external_leg: 5
+  input_retention: >-
+    all 25 removed graph records and all five residue families remain hash-bound
+    evidence inputs; projection removes them only from the amputated observable output
+  output_identity: exact_existing_31_graph_regular_integrand_target
+
+lsz_field_factor_contract:
+  one_loop_formula: >-
+    A_LSZ^(1)=P_LSZ(A_graph^(1))+(1/2 sum_i delta_Z_i) A_tree^(0)
+  multiplicative_tree_counterterms: proportional_to_A_tree_0
+  all_plus_tree_status: identically_zero
+  require_exact_tree_backend_checks: true
+  tree_check_point_ids: [seed-3101-sheet-positive, seed-3101-sheet-negative]
+  tree_check_reference_offsets: [1, 2]
+  all_plus_authorization: projected_term_only_because_every_tree_proportional_term_is_zero
+  mhv_authorization: blocked
+  mhv_blocker: >-
+    nonzero MHV tree requires a scheme-specific renormalized external-field
+    factor and its explicit bridge, which this stage does not supply
+
+claim_boundary:
+  authorized_status: ALL_PLUS_LSZ_AMPUTATED_PROJECTION_AUTHORIZED
+  scoped_external_bubble_prescription_complete: true
+  gate1a_external_bubble_blocker_resolved: true
+  unregulated_graph_sum_integration_equivalence: false
+  external_bubbles_scaleless_or_IBP_zero: false
+  offshell_cancellation_proved: false
+  offshell_green_function_lineage_proved: false
+  generalized_gauge_projection_equivalence_proved: false
+  projected_integrand_gauge_invariance_complete: false
+  mhv_external_bubble_prescription_complete: false
+  single_trace_partial_amplitude_complete: false
+  formula_shaped_ansatz_only: true
+  general_ansatz_complete: false
+  scheme_interpolation_complete: false
+  ibp_complete: false
+  integration_complete: false
+  helicity_amplitude_benchmark_complete: false
+  gate1a_complete: false
+  gate1b_complete: false
+  gate1_complete: false
+
+artifact_chain:
+  - ExternalBubbleLSZStageSpec
+  - PrimarySourceEvidence
+  - GraphAndTreeInputEvidence
+  - LSZLinearProjection
+  - ScopedLSZAuthorizationCertificate

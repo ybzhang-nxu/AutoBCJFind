@@ -1,0 +1,154 @@
+{
+  "artifact_type": "FivePointPentagonDimensionShiftCertificate",
+  "content_hash": "9f6e4058b456484602fde2db48d5718769d3bee403e705c0f12097b98d5a8f80",
+  "payload": {
+    "boundary": {
+      "generic_nonzero_adjacent_invariants_required": true,
+      "independent_second_dimension_recurrence_implementation": false,
+      "singular_kinematics_require_limits": true
+    },
+    "certificate_id": "FivePointPentagonDimensionShiftCertificate-v1",
+    "generated_coefficients": {
+      "BDK_box_coefficients": [
+        "(s12*s23 - s12*s51 - s23*s34 + s34*s45 - s45*s51)/(2*s12*s45*s51)",
+        "(-s12*s23 - s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s23*s51)",
+        "(-s12*s23 + s12*s51 - s23*s34 + s34*s45 - s45*s51)/(2*s12*s23*s34)",
+        "(s12*s23 - s12*s51 - s23*s34 - s34*s45 + s45*s51)/(2*s23*s34*s45)",
+        "(-s12*s23 + s12*s51 + s23*s34 - s34*s45 - s45*s51)/(2*s34*s45*s51)"
+      ],
+      "c0": "(-s12**2*s23**2 + 2*s12**2*s23*s51 - s12**2*s51**2 + 2*s12*s23**2*s34 - 2*s12*s23*s34*s45 - 2*s12*s23*s34*s51 - 2*s12*s23*s45*s51 - 2*s12*s34*s45*s51 + 2*s12*s45*s51**2 - s23**2*s34**2 + 2*s23*s34**2*s45 - 2*s23*s34*s45*s51 - s34**2*s45**2 + 2*s34*s45**2*s51 - s45**2*s51**2)/(s12*s23*s34*s45*s51)",
+      "c_i": [
+        "(s12*s23 - s12*s51 - s23*s34 + s34*s45 - s45*s51)/(s12*s45*s51)",
+        "(-s12*s23 - s12*s51 + s23*s34 - s34*s45 + s45*s51)/(s12*s23*s51)",
+        "(-s12*s23 + s12*s51 - s23*s34 + s34*s45 - s45*s51)/(s12*s23*s34)",
+        "(s12*s23 - s12*s51 - s23*s34 - s34*s45 + s45*s51)/(s23*s34*s45)",
+        "(-s12*s23 + s12*s51 + s23*s34 - s34*s45 - s45*s51)/(s34*s45*s51)"
+      ],
+      "project_recurrence_terms": [
+        {
+          "coefficient": "(-s12*s23 + s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s45*s51)",
+          "target_master": "B4_hat1"
+        },
+        {
+          "coefficient": "(s12*s23 + s12*s51 - s23*s34 + s34*s45 - s45*s51)/(2*s12*s23*s51)",
+          "target_master": "B4_hat2"
+        },
+        {
+          "coefficient": "(s12*s23 - s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s23*s34)",
+          "target_master": "B4_hat3"
+        },
+        {
+          "coefficient": "(-s12*s23 + s12*s51 + s23*s34 + s34*s45 - s45*s51)/(2*s23*s34*s45)",
+          "target_master": "B4_hat4"
+        },
+        {
+          "coefficient": "(s12*s23 - s12*s51 - s23*s34 + s34*s45 + s45*s51)/(2*s34*s45*s51)",
+          "target_master": "B4_hat5"
+        },
+        {
+          "coefficient": "(D_loop*s12**2*s23**2 - 2*D_loop*s12**2*s23*s51 + D_loop*s12**2*s51**2 - 2*D_loop*s12*s23**2*s34 + 2*D_loop*s12*s23*s34*s45 + 2*D_loop*s12*s23*s34*s51 + 2*D_loop*s12*s23*s45*s51 + 2*D_loop*s12*s34*s45*s51 - 2*D_loop*s12*s45*s51**2 + D_loop*s23**2*s34**2 - 2*D_loop*s23*s34**2*s45 + 2*D_loop*s23*s34*s45*s51 + D_loop*s34**2*s45**2 - 2*D_loop*s34*s45**2*s51 + D_loop*s45**2*s51**2 - 4*s12**2*s23**2 + 8*s12**2*s23*s51 - 4*s12**2*s51**2 + 8*s12*s23**2*s34 - 8*s12*s23*s34*s45 - 8*s12*s23*s34*s51 - 8*s12*s23*s45*s51 - 8*s12*s34*s45*s51 + 8*s12*s45*s51**2 - 4*s23**2*s34**2 + 8*s23*s34**2*s45 - 8*s23*s34*s45*s51 - 4*s34**2*s45**2 + 8*s34*s45**2*s51 - 4*s45**2*s51**2)/(2*s12*s23*s34*s45*s51)",
+          "target_master": "P5_Dplus2"
+        }
+      ]
+    },
+    "kinematic_matrix": {
+      "S": [
+        [
+          "0",
+          "0",
+          "-s12/2",
+          "-s45/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-s23/2",
+          "-s51/2"
+        ],
+        [
+          "-s12/2",
+          "0",
+          "0",
+          "0",
+          "-s34/2"
+        ],
+        [
+          "-s45/2",
+          "-s23/2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-s51/2",
+          "-s34/2",
+          "0",
+          "0"
+        ]
+      ],
+      "basis": [
+        "q1=0",
+        "q2=k1",
+        "q3=k1+k2",
+        "q4=k1+k2+k3",
+        "q5=-k5"
+      ],
+      "determinant": "(-s12*s23*s34*s45*s51)/(16)",
+      "invariant_order": [
+        "s12",
+        "s23",
+        "s34",
+        "s45",
+        "s51"
+      ],
+      "invertibility_domain": "s12*s23*s34*s45*s51 != 0"
+    },
+    "normalization_map": {
+      "BDK_to_project_n_point_factor": "(-1)^n",
+      "derivation": "BDK eq.(6) and (2*pi)^D normalization give I_BDK,n^D=(-1)^n I_project,n^D; therefore the pinched (n-1)-point terms change sign while the n-point D+2 term does not",
+      "mu_R_policy": "pure integral recurrence; common dimensional-regularization scale factors are external",
+      "project_measure": "d^D ell/(i*pi^(D/2))"
+    },
+    "project_recurrence": "P5_sameD = sum_i[-c_i/2 * B4_hati] + (4-D_loop)*c0/2 * P5_Dplus2",
+    "schema_version": 1,
+    "source": {
+      "arxiv_id": "hep-ph/9212308v1",
+      "authors": [
+        "Z. Bern",
+        "L. Dixon",
+        "D. A. Kosower"
+      ],
+      "equations": [
+        "(4)",
+        "(6)-(9)",
+        "(14)-(19)"
+      ],
+      "pdf_sha256": "065d5ddb0bca8c3b1bf18bb925dc6e753e022b0a6e7e334c166761c52283fa05",
+      "pdf_url": "https://arxiv.org/pdf/hep-ph/9212308v1",
+      "role": "normalization, Feynman-parameter representation, S matrix, and exact D-to-D+2 recurrence",
+      "title": "Dimensionally Regulated One-Loop Integrals",
+      "url": "https://arxiv.org/abs/hep-ph/9212308"
+    },
+    "source_formula": {
+      "BDK_parameter_integrals": "I_n^D = 1/2*(sum_i c_i I_(n-1,i)^D + (n-1-D)*c0*I_n^(D+2))",
+      "S_ij": "-(q_i-q_j)^2/2 for massless internal lines",
+      "c0": "sum_i c_i",
+      "c_i": "sum_j (S^-1)_ij"
+    },
+    "status": "EXACT_DIMENSION_RECURRENCE_GENERATED_AND_NORMALIZATION_MAPPED",
+    "symbolic_audits": {
+      "S_times_c_equals_one": true,
+      "coefficient_generation_used_expected_values": false,
+      "dimension_at_D_loop_4_minus_2epsilon": "shifted coefficient = epsilon*c0",
+      "matrix_rank": 5
+    }
+  },
+  "schema_version": 1,
+  "spec_hash": "e1f959aba11575d5a15bbdd06a8919c4e71ed3a1908909995eba458f2a6793dd",
+  "upstream_hashes": [
+    "4207c2ebb37c400cf31d36930e056bd9c68273436eca8eee199edf24e2e383e2"
+  ]
+}

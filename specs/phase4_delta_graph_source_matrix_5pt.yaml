@@ -1,0 +1,159 @@
+schema_version: 1
+stage_id: 5pt-phase4-delta-graph-source-matrix-pilot-v1
+scope: projected_strict_B6_direct_delta_all_12_ring_affine_source_matrix_pilot_only
+
+unpromoted_upstreams:
+  pair:
+    stage_spec_path: specs/phase4_b6_reference_pair_5pt.yaml
+    stage_spec_raw_sha256: 7f88dae631434865e6cd5af7c0e40d605435d2f8fdf4a384a45b869c82c49e73
+    stage_spec_scientific_sha256: f68b6dfe59df7b910f6aa06d8f08c2403ce38fe74305d14454e5918796448c0f
+    cli_path: scripts/build_phase4_b6_reference_pair.py
+    cli_sha256: 764d3ac990a780e650a8f1b6642cee322e2d62696cf2fb99cbe928fb50d33349
+    formal_artifact_root: artifacts/phase4-b6-reference-pair
+    registered_results:
+      pretarget_sha256: 34758615c9845810ae5774720defc763edf993be0410d57c499f315e1b63b414
+      target_sha256: 4d9680ad4ee718fb3196e1a7af36384eabd6c94490824af6cfa8bec31cbe4cdc
+      vectors_sha256: b8a770d3aecc40b3a286206effcb67514cd5d6ad74cecf186023cdec60da490f
+      certificate_sha256: 0c8e2f08a60d16a52fcbf164c9647898563a7e51975170d674453b170b8d56ff
+      clean_replay_sha256: 8976577ae0ec9c17a43ed3b0303125d15e9be726b48109c18b65c5cd7707016e
+      column_order_sha256: fe38104f5bc2e6257b5aa89599584cd7c3970d4e9d58eb5848c1672ac0f449ad
+      q_column_order_sha256: e0ec6dc8cba8cb31c2c42ca380ea4d796f670be31c12e5526864895619a80509
+      reference_coefficients_sha256: 3eda2790b980775dd8e2144688bcdaac332e5cb647fd9fab482c3b6d5cf03459
+      delta_coefficients_sha256: 8b54ea27dd1ce8b3aaa13ad68bf4c276477d64945dfee26778e21b0bd9927920
+      strict_vector_sha256: 2881d9087f96baa79a22d1a922cc05c0716c15f2a6c8c9e794e2970c9fe057d0
+      reference_vector_sha256: 0db775dfef1e46f5caa3c7bb406f01922fa9e1d6b90a563fdf4369f2538fc237
+      delta_vector_sha256: bbd505eac1a7ddf9571528f3d5c6a02d801c6623f40fb5c0f3cd567593940182
+    registration_complete: false
+    formal_stage_blocked: true
+  global_lsz:
+    stage_spec_path: specs/phase4_global_difference_lsz_5pt.yaml
+    stage_spec_raw_sha256: cf30abe61b0ac860142dcfbc65fadb3c094f63d0c721959d90a31d17c38d1d28
+    stage_spec_scientific_sha256: ad8545283529cb88b3649bb4bd831153fb9e36ab2d578c16a27cc30d1aaaf634
+    cli_path: scripts/build_phase4_global_difference_lsz.py
+    cli_sha256: 1df71ffd739d132979f6dcec45f6b5a4487f081d2942d6179a97e18f8209d82e
+    formal_artifact_root: artifacts/phase4-global-difference-lsz
+    registered_results:
+      projector_sha256: 711d77efbe12a5f573e1c5b5c3c6fc25ca42bed119a784ea58b8519ff439f4c3
+      certificate_sha256: 6326f500968889b9d7ad5094a3bbac44815357879b3cc9b152e113e0ed1fea84
+      clean_replay_sha256: 4d0b6d2968c7a0863e8873e768b75ab1f08c5e0c0c63938fd9279fdee4b6c8ba
+    registration_complete: false
+    formal_stage_blocked: true
+
+live_lift_and_routing:
+  graph_assembly_spec_path: specs/graph_color_assembly_5pt.yaml
+  graph_assembly_spec_raw_sha256: 7abfdcc10144b95fda1503663fd4af955b9954a21ce8885279239e176a216006
+  graph_assembly_spec_scientific_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+  graph_assembly_module_path: src/autobcj_minireplay/graph_color_assembly.py
+  graph_assembly_module_sha256: ebad7569e3693055e5086e68239709bb379f3705065ebaafc83240b586fefb69
+  graph_assembly_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  integrand_polynomial_module_path: src/autobcj_minireplay/integrand_polynomial.py
+  integrand_polynomial_module_sha256: e15f7493ae8f2687c4025c80de4638d4953bdc196211d23d0cd6226cb5115bb2
+  routing_module_path: src/autobcj_minireplay/integrand_reduction_bridge.py
+  routing_module_sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6
+  helicity_module_path: src/autobcj_minireplay/helicity_kinematics.py
+  helicity_module_sha256: b770fa0d641d979adc9c489421791a35b164aa55269b789fbbe1314c987974ee
+  descendant_lift_shape: [297, 120]
+  descendant_lift_rank: 120
+  descendant_lift_nonzero_entries: 2772
+  ring_channel_count: 12
+  natural_ring_routing_required: true
+  graph_origin_P_LSZ_precedes_scalarization: true
+
+delta_oracle:
+  oracle_id: independent_strict_minus_B6_14Q_polynomial_oracle_v1
+  term_count: 14
+  coefficient_records:
+    - {name: B6_Q_A1B1C1_contact, numerator: -1, denominator: 8}
+    - {name: B6_Q_A1B1C3_contact, numerator: -1, denominator: 8}
+    - {name: B6_Q_A1B1C5_contact, numerator: 1, denominator: 4}
+    - {name: B6_Q_A1B2C1_contact, numerator: 1, denominator: 4}
+    - {name: B6_Q_A1B4C3_contact, numerator: -1, denominator: 8}
+    - {name: B6_Q_A1B5C3_contact, numerator: 1, denominator: 4}
+    - {name: B6_Q_A4B1C1_contact, numerator: -1, denominator: 8}
+    - {name: B6_Q_A4B1C3_contact, numerator: 1, denominator: 8}
+    - {name: B6_Q_A4B2C1_contact, numerator: 1, denominator: 4}
+    - {name: B6_Q_A4B2C3_contact, numerator: 1, denominator: 4}
+    - {name: B6_Q_A4B2C5_contact, numerator: -1, denominator: 4}
+    - {name: B6_Q_A4B4C1_contact, numerator: -1, denominator: 8}
+    - {name: B6_Q_A4B5C1_contact, numerator: 1, denominator: 4}
+    - {name: B6_Q_A5B1C3_contact, numerator: -1, denominator: 4}
+  coefficient_records_sha256: 8b54ea27dd1ce8b3aaa13ad68bf4c276477d64945dfee26778e21b0bd9927920
+  not_generated_by_subtracting_runtime_polynomials: true
+
+profile_schedule:
+  helicity_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  reference_offset: 1
+  construction_point_manifest_path: artifacts/helicity-kinematics/artifacts/kinematics_point_manifest.json
+  construction_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+  construction_point_id: seed-3101-sheet-positive
+  construction_prime: 1000033
+  u_definition: u=D_spin-2
+  construction_u: [0, 1]
+  fresh_holdouts:
+    - {profile_id: fresh-prime-1000249-u3, prime: 1000249, seed: 51001, u: 3, ring_id: R_12354}
+    - {profile_id: fresh-prime-1000273-u7, prime: 1000273, seed: 52003, u: 7, ring_id: R_13524}
+
+coverage_contract:
+  inventory_artifact_path: artifacts/amplitude-profile-integrand-family/AmplitudeProfileIntegrandFamilyData.json
+  inventory_artifact_sha256: c54c379562e40c9e97630b0a64a7d7b9b1975dfc9608f302a14c6fefb2c50e5d
+  inventory_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+  inventory_count: 472
+  coverage_precedes_classification: true
+  required_scaleless_count_after_coverage: 296
+  required_ordinary_count_after_coverage: 176
+  outside_inventory_action: emit_one_blocker_never_expand_Kira_never_delete
+  regular_origin_contact_bubbles_and_tadpoles_retained: true
+  formal_external_origin_count_global: 75
+  formal_external_origins_projected_out_before_scalarization: true
+
+negative_controls:
+  routing_poison_required: true
+  color_coefficient_poison_required: true
+  symmetry_factor_poison_required: true
+  tree_denominator_poison_required: true
+  all_must_fail_closed: true
+
+claim_boundary:
+  status: PHASE4_DELTA_GRAPH_SOURCE_MATRIX_FROZEN_FORMAL_UPSTREAMS_BLOCKED
+  formal_stage_blocked: true
+  projected_source_matrix_pilot_only: true
+  pair_registration_complete: false
+  global_LSZ_registration_complete: false
+  formal_stage_complete: false
+  symbolic_Kira_or_IBP_opened: false
+  Kira_inventory_expanded: false
+  outside_472_terms_silently_deleted: false
+  P0: false
+  P1: false
+  P2: false
+  strict_and_B6_equivalence: false
+  integration_complete: false
+  scientific_full_numerator_certificate: false
+
+implementation:
+  module_path: src/autobcj_minireplay/phase4_delta_graph_source_matrix.py
+  module_sha256: 51d86c44fcfc94b3395b0943bbdc90183379b49823905e8c141dee4f1a373e46
+  cli_path: scripts/build_phase4_delta_graph_source_matrix.py
+  cli_sha256: 454c3aa3949bd4a75e5eb92a849297781d0aba5bf9214d1126d0a941a005b89d
+  test_path: tests/test_phase4_delta_graph_source_matrix.py
+  test_sha256: 62a8e53ddb8a410c45709ba83445c6f45eff6e1c7aa339697c32ee2381423343
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution:
+  scratch_only_under_tmp: true
+  no_store_discovery_required: true
+  fresh_process_replay_required: true
+  upstream_chain_parallel_workers: 2
+  profile_parallel_workers: 14
+
+formal_CAS:
+  authorized_to_write_formal_CAS: false
+  formal_artifact_root: artifacts/phase4-delta-graph-source-matrix
+
+registered_results:
+  matrix_or_blocker_type: Phase4DeltaGraphSourceCoverageBlocker
+  matrix_or_blocker_sha256: a8ce35bdf8e45e25ea8d7ca322beb656b1d64038ca606b1287c85f7ef13fc446
+  certificate_sha256: cf9d24c429aee57b6f66c6265279a4b4691a741dc6b76f15496e6df989fdb12c
+  clean_replay_sha256: dff9e8c49874dc4c13fe82ab46249ca4073c01df962da47cb41d94c68567e2a8

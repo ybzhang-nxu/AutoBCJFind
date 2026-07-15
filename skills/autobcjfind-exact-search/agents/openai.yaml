@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutoBCJFind Exact Search"
+  short_description: "Run exact constraint-feedback searches"
+  default_prompt: "Use $autobcjfind-exact-search to normalize a StageSpec, run exact diagnostics, and refine the inverse problem."

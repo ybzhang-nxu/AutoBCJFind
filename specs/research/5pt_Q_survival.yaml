@@ -1,0 +1,79 @@
+schema_version: 1
+stage_id: 5pt-Q-survival-minireplay
+project: AutoBCJ-MinReplay
+
+theory:
+  name: pure_yang_mills
+  loops: 1
+  points: 5
+
+prescription:
+  equality: strict_fixed_routing_pointwise
+  state_sum: ordinary_physical
+  routing: fixed_adjacent_loop_routing
+  scaleless: retained
+  surface_terms: not_quotiented
+
+kinematics:
+  external_embedding: four_dimensional_massless
+  cut_dimension_profiles:
+    - {prime: 1000003, D: 6, seed: 0}
+  state_dimension_symbol: Ds
+  reject_degenerate_samples: true
+
+unknowns:
+  master_policy: fixed_leg_master_words
+  sector: routed_Q
+  presentation:
+    generator: A_a_B_b_C_c
+    routes: [1, 2, 3, 4, 5]
+  known_answer_policy: post_audit_only
+
+quotients:
+  kinematic:
+    - on_shell
+    - momentum_conservation
+    - transversality
+  prescription_trivial: []
+
+symmetries:
+  - canonical_box_involution
+  - rooted_reflection
+
+constraints:
+  filtration:
+    - maximal
+    - adjacent_boxes
+    - balanced_triples
+    - three_leg_corner_triples
+    - doubles
+
+analysis:
+  finite_field_rank: true
+  left_obstruction: true
+  right_ambiguity: true
+  cut_visibility_barcode: true
+  reconstruction: true
+
+replay:
+  mode: standard
+  sample_count: 64
+
+acceptance:
+  presentation_dimension: 125
+  quotient_dimension: 64
+  presentation_kernel_dimension: 61
+  symmetry_dimensions:
+    T_even: 36
+    T_odd: 28
+    reflection_orbits_odd: 16
+  final_physical_nullity: 0
+  required_rank_barcode:
+    - [maximal, 0]
+    - [adjacent_boxes, 36]
+    - [balanced_triples, 36]
+    - [three_leg_corner_triples, 64]
+    - [doubles, 64]
+  minimal_odd_coefficients: [1, 1, -1, 1, -1, -1, -1, 1, 1, 1]
+  holdout_required: true
+  floating_proofs: forbidden

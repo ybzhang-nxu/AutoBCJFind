@@ -1,0 +1,306 @@
+schema_version: 1
+stage_id: 5pt-phase3-h6-full-color-amplitude-hard-gate-production-v1
+status: BLOCKED_ON_TWELVE_INTEGRATED_RING_FUNCTION_AND_POST_IBP_ROUTE_ROOT_PAIRS
+scope: target_unread_integrated_function_level_full_color_amplitude_hard_gate
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h6_full_color_amplitude_hard_gate_production.py
+  module_sha256: cb8575471c0e87321a238a593dc8de262a5e6d7f2b421bf13fc85260ef1fc54e
+  script_path: scripts/build_phase3_h6_full_color_amplitude_hard_gate_production.py
+  script_sha256: 594778e6154483840fd41f303d1235720c06c6e21cadf49fc01f6ea3d4b41a29
+  test_path: tests/test_phase3_h6_full_color_amplitude_hard_gate_production.py
+  test_sha256: 8e1b8742d0243af85ee3efab27d06bf5c03ac1a53f372a2ccabcf5b1dc07d786
+  documentation_path: docs/PHASE3_H6_FULL_COLOR_AMPLITUDE_HARD_GATE_PRODUCTION.md
+  documentation_sha256: 5b204dacac783e985654a7f0330b9d5d47981d84810de88d2749afb645c49202
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  readiness_module_path: src/autobcj_minireplay/phase3_h6_subleading_trace_full_color_successor.py
+  readiness_module_sha256: 014ce59ec610f4cbca374bb1fe89e2407fdd81a5881c9fb4e97765c09c3ae90a
+  readiness_spec_path: specs/phase3_h6_subleading_trace_full_color_successor_5pt.yaml
+  readiness_spec_sha256: 07d054f1c12e8f469d9a5bb6c8b15fb77f54ee2301f82fd0b36cc0b70bd7bdcc
+  dictionary_module_path: src/autobcj_minireplay/full_basis_all_ring_physical_descriptor_dictionary_extension_promotion.py
+  dictionary_module_sha256: 2785cf22bc994e166ded6a0bfcce432c64f50d78654451157e754e62534c8c0e
+  dictionary_spec_path: specs/full_basis_all_ring_physical_descriptor_dictionary_extension_promotion_5pt.yaml
+  dictionary_spec_sha256: 8c593caad3b74d9d80dc266bfe1bab3b584b1aa0ffaed6d691f9343474b6bf20
+
+readiness_contract:
+  stage_spec_path: specs/phase3_h6_subleading_trace_full_color_successor_5pt.yaml
+  stage_spec_raw_sha256: 07d054f1c12e8f469d9a5bb6c8b15fb77f54ee2301f82fd0b36cc0b70bd7bdcc
+  stage_spec_scientific_sha256: 5fe21b15e5304d277442dc613bef7855aad1b2b8ee12931879f1407391a6006e
+  no_store_total_root_sha256: 64bada38d04c01ea8076a8311aa8337f9f5e98a21b25436c8e15444213164626
+  required_no_store_status: BLOCKED_ON_INTEGRATED_TWELVE_RING_FUNCTION_FAMILY_AND_POST_IBP_FULL_COLOR_ROUTE_LEDGER
+  required_ordered_blockers:
+    - INTEGRATED_TWELVE_RING_FUNCTION_FAMILY_ROOT_PENDING
+    - POST_IBP_297_GRAPH_TO_TWELVE_RING_ROUTE_LEDGER_ROOT_PENDING
+  required_H6_final_hard_gate_complete: false
+
+registered_ring_dictionary:
+  promotion_path: artifacts/full-basis-all-ring-physical-descriptor-dictionary-extension-promotion/FullBasisAllRingPhysicalDescriptorDictionaryExtensionPromotion/9e77c242f2a5675740970683b131c267b2414ad40f34e34cf4915564c5b0c075.json
+  promotion_sha256: 9e77c242f2a5675740970683b131c267b2414ad40f34e34cf4915564c5b0c075
+  promotion_type: FullBasisAllRingPhysicalDescriptorDictionaryExtensionPromotion
+  clean_replay_path: artifacts/full-basis-all-ring-physical-descriptor-dictionary-extension-promotion/FullBasisAllRingPhysicalDescriptorDictionaryExtensionPromotionCleanReplay/3844b5dfea6656dd985a33620a6bd4d16aa1a7e27522b6a2e76e7a3008b7c5cc.json
+  clean_replay_sha256: 3844b5dfea6656dd985a33620a6bd4d16aa1a7e27522b6a2e76e7a3008b7c5cc
+  clean_replay_type: FullBasisAllRingPhysicalDescriptorDictionaryExtensionPromotionCleanReplay
+  required_status: FULL_BASIS_ALL_RING_PHYSICAL_DESCRIPTOR_DICTIONARY_EXTENSION_PROMOTED_READY
+  extension_sha256: d50a36089a4d3a61e2c342b0b2170fdc507e6cc6f0ed4bed2490e0a0262519f7
+  extension_clean_replay_sha256: 749a4343b42595a1ad99c05f14930551ebdeb73e2bbeff0e0294e813f16567b4
+  dictionary_ready: true
+
+integrated_input_registry:
+  function_family:
+    ready: false
+    artifact_path: DRAFT_PENDING_INTEGRATED_TWELVE_RING_FUNCTION_FAMILY
+    artifact_sha256: DRAFT_PENDING_INTEGRATED_TWELVE_RING_FUNCTION_FAMILY
+    artifact_type: Phase3IntegratedTwelveRingFunctionFamily
+  global_post_IBP_route_ledger:
+    ready: false
+    artifact_path: DRAFT_PENDING_GLOBAL_POST_IBP_ROUTE_LEDGER
+    artifact_sha256: DRAFT_PENDING_GLOBAL_POST_IBP_ROUTE_LEDGER
+    artifact_type: Phase3PostIBPFullColorRouteLedger
+  ordered_ring_channels:
+    - ring_ordinal: 0
+      ring_id: R_12345
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 1
+      ring_id: R_12354
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 2
+      ring_id: R_12435
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 3
+      ring_id: R_12453
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 4
+      ring_id: R_12534
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 5
+      ring_id: R_12543
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 6
+      ring_id: R_13245
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 7
+      ring_id: R_13254
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 8
+      ring_id: R_13425
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 9
+      ring_id: R_13524
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 10
+      ring_id: R_14235
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+    - ring_ordinal: 11
+      ring_id: R_14325
+      functional_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_FUNCTION_ROOT
+        artifact_type: Phase3IntegratedRingChannelFunctionalMIAmplitude
+      route_root:
+        ready: false
+        artifact_path: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_sha256: DRAFT_PENDING_RING_ROUTE_ROOT
+        artifact_type: Phase3RingChannelPostIBPFunctionRoute
+
+amplitude_hard_gate_contract:
+  graph_count: 297
+  ring_count: 12
+  leading_trace_count: 12
+  subleading_trace_count: 10
+  trace_count: 22
+  ring_basis_order:
+    - R_12345
+    - R_12354
+    - R_12435
+    - R_12453
+    - R_12534
+    - R_12543
+    - R_13245
+    - R_13254
+    - R_13425
+    - R_13524
+    - R_14235
+    - R_14325
+  exact_rational_function_coordinates_required: true
+  direct_post_IBP_trace_commitment_count: 22
+  COP_U1_coefficient_check_count: 120
+  registered_explicit_ring_trace_index_check_count: 336
+  registered_explicit_amplitude_probe_check_count: 84
+  explicit_function_color_groups: [2, 3]
+  structural_algebra_is_not_integrated_function_equality: true
+  external_target_forbidden: true
+  known_answer_forbidden: true
+  superseded_root_forbidden: true
+
+execution:
+  process_start_method: fork
+  worker_count: 12
+  parallel_partition: one_immutable_function_route_pair_per_ring
+  read_only_upstream_cache: true
+  minimum_mem_available_gib: 96
+  maximum_swap_used_bytes: 1048576
+  conflicting_command_tokens:
+    - build_phase3_h1_h2_current_formula_rational_function_theorem.py
+    - build_stage_s_current_formula_functional_equivalence.py
+    - build_phase3_h3_h4_finite_candidate_assembly.py
+    - build_phase3_h3_h4_mixed_sign_target_extension.py
+  execution_tuning_has_no_effect_on_scientific_payload: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h6-full-color-amplitude-hard-gate-production
+  ordered_artifact_types:
+    - Phase3H6FullColorAmplitudeHardGateContract
+    - Phase3H6FullColorRingChannelFunctionAudit
+    - Phase3H6FullColorIntegratedTraceFunctionAssembly
+    - Phase3H6FullColorAmplitudeHardGateReady
+    - artifact_bundle_manifest
+    - Phase3H6FullColorAmplitudeHardGateCleanReplay
+  ring_audit_object_count: 12
+  content_addressed_create_once: true
+  build_manifest_root_last: true
+  clean_replay_separate_fresh_run_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_BUILD
+  ordered_ring_audit_sha256s:
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+    - DRAFT_PENDING_BUILD
+  assembly_sha256: DRAFT_PENDING_BUILD
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_TWELVE_INTEGRATED_RING_FUNCTION_AND_POST_IBP_ROUTE_ROOT_PAIRS
+  readiness_contract_ready: false
+  registered_ring_dictionary_ready: true
+  integrated_ring_function_root_count_ready: 0
+  post_IBP_ring_route_root_count_ready: 0
+  integrated_function_equality_verified: false
+  leading_and_subleading_trace_functions_constructed: false
+  exact_basis_transform_verified: false
+  functional_COP_U1_decoupling_verified: false
+  explicit_color_index_function_equality_verified: false
+  structural_algebra_used_as_integrated_function_substitute: false
+  external_target_read: false
+  known_answer_consumed: false
+  superseded_root_consumed: false
+  H6_final_hard_gate_complete: false
+  registered_formal_hard_gate: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

@@ -1,0 +1,135 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-laurent-pole-log-pretarget-v1
+status: PHASE3_H3_H4_LAURENT_POLE_LOG_PRETARGET_NO_STORE_REGISTERED
+scope: target_unread_exact_FDH_HV_coefficient_Laurent_and_residue_readiness
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_laurent_pole_log_pretarget.py
+  module_sha256: 455bc73e99c319d0ed7b96364e22cf8ce7459383111e03e94a1dc5e2512568b3
+  script_path: scripts/build_phase3_h3_h4_laurent_pole_log_pretarget.py
+  script_sha256: d095c22c29144c3310c6a11e9efd961196b4f33eb8c21bbc597676508379be98
+  test_path: tests/test_phase3_h3_h4_laurent_pole_log_pretarget.py
+  test_sha256: de063f1a03c170b2aecd3a3c09bd1046dfe9b35d4fa3f9fa61208091592b990c
+  documentation_path: docs/PHASE3_H3_H4_LAURENT_POLE_LOG_PRETARGET.md
+  documentation_sha256: c7f6741783eebaa3530ee3e7e2fd7adddcdd50cb4cbe88ecfae5e44ef02daa60
+  affine_spec_path: specs/phase3_h3_h4_affine_u_hv_source_mi_stream_5pt.yaml
+  affine_spec_sha256: 81bb7ef4da50851b55046f996119a5f19d5f09e5157cbf5b529653335147f603
+  affine_module_path: src/autobcj_minireplay/phase3_h3_h4_affine_u_hv_source_mi_stream.py
+  affine_module_sha256: 576d793f17865bf88cdaade03dd5f203eaf5a514c44c5f9bd8ae5e39c8fb4629
+  reader_spec_path: specs/phase3_h3_h4_frozen_profile_adapter_522_reader_5pt.yaml
+  reader_spec_sha256: 4b1834e921372bb780c2d5970531d6960249cf81e5dd81d54c143bbbf4e2629a
+  validation_protocol_path: specs/phase3_h1_h4_validation_protocol_selection_stage_5pt.yaml
+  validation_protocol_sha256: c4f272408d922896a08801bba3bd7277aafdf92a7504472d5c7e463b65980df8
+  conventions_spec_path: specs/conventions_5pt.yaml
+  conventions_spec_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  box_formula_source_path: src/autobcj_minireplay/mhv_pole_scheme_gate.py
+  box_formula_source_sha256: 9a64ffe79c1c6c0aa5d675713a6eb0898dd8b608293724a702cef8a6988af818
+  bubble_formula_source_path: src/autobcj_minireplay/nonadjacent_mhv_bubble_eps1_projection.py
+  bubble_formula_source_sha256: 8f1b0401f376bbc77367a5c36671209ceb4995e652b29b8a13c2183aa642a77b
+  bubble_certificate_path: artifacts/nonadjacent-mhv-bubble-eps1-projection/certificates/NonadjacentMHVBubbleEpsilonOneProjectionCertificate.json
+  bubble_certificate_sha256: 604e0e4cd67e7b274f727c1095519f182c58cbee866bc9591c982e2910831d8a
+  scalar_certificate_path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+  scalar_certificate_sha256: 228fb9276358698480ae32ac7e61d0eac4ea6ddd0b08868b88794ce8b9f8c189
+  p5_conditional_theorem_path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonNLOOmissionConditionalTheoremCertificate.json
+  p5_conditional_theorem_sha256: 31818b4731a6deca32ee2bcdf9996e34c25f877f55358ba6a1b8fd44b931c246
+  p5_holomorphy_path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonSixDimensionalFinitenessCertificate.json
+  p5_holomorphy_sha256: a46833d72f28e7480f051b7f1b15cfb16d111dfb1afe6096f04689b2a1fa4a67
+  forbidden_target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+
+registered_affine_predecessor:
+  stage_id: 5pt-phase3-h3-h4-affine-u-hv-source-mi-stream-v1
+  status: PHASE3_H3_H4_AFFINE_U_HV_SOURCE_MI_STREAM_NO_STORE_REGISTERED
+  scientific_spec_sha256: 1fef3841680979af87a1534da71e794ef29165a95dbd13b1b09118daeadf0631
+  ordered_profile_affine_source_roots_sha256: 9b79fffe81f3459d52421d00e4fa5833ab097e1b7bb686d004e19bd8a1a20a15
+  ordered_profile_HV_source_roots_sha256: c191454e8d49f225803635f7c590606286ac244d2dcb1d73ab668c1b7b5c507a
+  ordered_profile_affine_MI_roots_sha256: 894a572f62b1365aef3aab2937e20ca214f0663ddb0668de5af71fbc63a69724
+  ordered_profile_HV_MI_roots_sha256: b99c0f0001eded5ef4fa44eb67a3f9eba5e016a3556c9c1a3a7eebdf0c01e80f
+  third_u_holdout_root_sha256: d8492d80bb301b4ce5177f13accdfc1ced8d4e9c17844efacb91d163aebbe8ca
+  P5_valuation_audit_root_sha256: 3d7315dbcc8b63c55e6c51646c6cebdd55bf5b8e410e26b08a8e7a1115740088
+  input_snapshots_sha256: 95718f446a5519ffe8878682e47762e481eba3cb20a55fcbe5d753466e8f23a1
+  total_root_sha256: f11f71aa4cb17047252efc711ff1ede2020480d04d653fbd8562377ea98af269
+  live_registered_replay_required: true
+
+execution:
+  point_count: 12
+  profile_count: 24
+  scheme_order: [FDH, HV]
+  master_order: [P5_Dplus2, B4_hat1, B4_hat2, B4_hat3, B4_hat4, B4_hat5, U2_13, U2_24, U2_35, U2_14, U2_25]
+  default_source_workers: 24
+  default_reader_workers: 16
+  master_polynomial_cache_entries: 128
+  registered_reducer_tee_call_count: 1
+
+laurent_contract:
+  D_loop_substitution: d=4-2*epsilon
+  orders: [-2, -1, 0]
+  one_mass_box: 2/(s*t)*(epsilon^-2+(L_M-L_s-L_t)*epsilon^-1+F_box)+O(epsilon)
+  massless_bubble_exact: exp(-epsilon*L_s)/(epsilon*(1-2*epsilon))
+  massless_bubble_epsilon1: 4-2*L_s+L_s^2/2
+  box_coefficient_minimum_valuation: 0
+  bubble_coefficient_minimum_valuation: -1
+  box_finite_functions_retained_formally: true
+  bubble_squared_logs_retained_formally: true
+  numerical_MI_evaluation: false
+
+p5_contract:
+  actual_coefficient_minimum_epsilon_valuation: 1
+  conditional_implication: coefficient_O_epsilon_times_holomorphic_P5_is_O_epsilon
+  current_holomorphy_domain: generic_Euclidean_only
+  frozen_complex_or_physical_domain_extension_present: false
+  P5_formal_remainder_retained: true
+  P5_omission_authorized: false
+
+residue_readiness_contract:
+  factor_alphabet_sha256: e22da45ee5df357beaa0111d88bac82e5bfdce4c655dc513b3fecc2e7ffc43fb
+  dimension_factor_ids: [f01, f02, f03, f04]
+  kinematic_factor_ids: [f05, f06, f07, f08, f09, f10, f11, f12, f13, f14, f15, f16, f17, f18, f19]
+  pointwise_nonzero_factor_check: true
+  point_specialized_vectors_can_prove_functional_residues: false
+  kinematic_residue_or_spurious_cancellation_executed: false
+
+no_store_contract:
+  proof_status: PHASE3_H3_H4_TARGET_UNREAD_COEFFICIENT_LAURENT_PRETARGET_VERIFIED
+  coefficient_blocker_status: H3_H4_LAURENT_COEFFICIENT_VALUATION_BLOCKER
+  persistent_artifact_count: 0
+  input_snapshot_commitment_kind: content_only_registration_normalized_active_spec_scientific_v1
+  external_target_or_target_value_read: false
+  numerical_MI_evaluation: false
+  amplitude_assembled: false
+  kinematic_residue_or_spurious_gate_executed: false
+  P5_omission_authorized: false
+  formal_CAS_written: false
+
+registration:
+  registration_state: REGISTERED_NO_STORE
+  no_store_registration_authorized: true
+  scientific_spec_sha256: 5515997c6f62ff742373793df32b0082d08ae5da10df19695819176d44caeeb5
+  input_snapshots_sha256: 87fbcba34d927f3ec89196351923e39f6945a7da5443957548d2b8fb7f6bf0e7
+  registered_reducer_tee_evidence_sha256: 305320d756f2678ed414fb6f07c8f7a35d638d604571616c65b26fb4684fba13
+  ordered_profile_coefficient_Laurent_roots_sha256: 1b94ea8f5ab8d7c9b34446ad14cfaed6887a9b3cc458139d0c9f31c4ab7dbc3c
+  ordered_profile_box_bubble_formal_roots_sha256: 7a4155aa67094f46d0d26a70a0b2f3c7ddb128b2e1824e81dbc22255605ecb12
+  ordered_profile_P5_conditional_roots_sha256: f7b5a63f65680325f4a6f0ba8746164efc718f7c370f9dcc4d5aaa6a474f7d70
+  ordered_profile_universal_pole_scheme_audit_roots_sha256: fb1475a7ea1702f8bea9a2df21e9eac264fff949c16b654460d4b553084b47f9
+  residue_readiness_root_sha256: 379c210e4453960ecfe3532b1ae5003685cbb61895dc561f5fc21333a4b1c5fe
+  target_independent_evidence_sha256: 12cbfb35cabcaf6695e7314fadcc39fa893f4e49aba6459cb2aa15bfebfefca8
+  registered_total_root_sha256: 1d7fbc73508cf05492045524b5c5881cda846dde1b8e24ff3bbc8e29e3d49b96
+  formal_promotion_authorized: false
+  formal_artifact_root: FORBIDDEN_REGISTERED_NO_STORE
+
+claim_boundary:
+  status: PHASE3_H3_H4_LAURENT_POLE_LOG_PRETARGET_NO_STORE_REGISTERED
+  registered_no_store_proof: true
+  coefficient_Laurent_expansion_computed: true
+  box_bubble_formal_projection_computed: true
+  universal_pole_and_scheme_algebra_checked: true
+  full_11MI_Laurent_series_unconditionally_complete: false
+  P5_omission_authorized: false
+  complex_box_functions_numerically_evaluated: false
+  kinematic_residue_or_spurious_gate_executed: false
+  external_target_read: false
+  amplitude_complete: false
+  formal_CAS_written: false

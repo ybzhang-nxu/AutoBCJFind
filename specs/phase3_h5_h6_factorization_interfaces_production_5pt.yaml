@@ -1,0 +1,174 @@
+schema_version: 1
+stage_id: 5pt-phase3-h5-h6-factorization-interfaces-production-v1
+status: BLOCKED_ON_REGISTERED_H5_H6_FUNCTION_AND_ROUTE_ROOTS
+scope: target_unread_exact_H5_H6_functional_interfaces_for_adjacent_soft_factorization
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h5_h6_factorization_interfaces_production.py
+  module_sha256: 855403d36012f7d6c9d6443023c5ee211f24c941292e58ebeefed8073f108f54
+  script_path: scripts/build_phase3_h5_h6_factorization_interfaces_production.py
+  script_sha256: a96d35dff1ae6292c1e3ef041c08d85f52906bb569143a03843e04b7b8dfc671
+  test_path: tests/test_phase3_h5_h6_factorization_interfaces_production.py
+  test_sha256: a7ea84e65f9e83214f6c9490e71ced98d5cd9dc8f6c001aabe18ebfc84fffbb0
+  documentation_path: docs/PHASE3_H5_H6_FACTORIZATION_INTERFACES_PRODUCTION.md
+  documentation_sha256: 330c7d2dbddc88e02eb2546ee8a4eb98cdc106cbaa85d854edddce58c75ce60f
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  adjacent_consumer_module_path: src/autobcj_minireplay/phase3_adjacent_factorization_hard_gate_production.py
+  adjacent_consumer_module_sha256: dc77108abffbde672e56133479496149b0944043646890cd2c18d57d6522bb33
+  adjacent_consumer_spec_path: specs/phase3_adjacent_factorization_hard_gate_production_5pt.yaml
+  adjacent_consumer_spec_sha256: efb25ea690ed5f6deb49f908dce46359a2cfd924fc749539246c3916511c9cbe
+
+future_input_registry:
+  exact_function_roots:
+    - {function_ordinal: 0, function_id: H1, ready: false, artifact_path: DRAFT_PENDING_H1_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H1_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 1, function_id: H2, ready: false, artifact_path: DRAFT_PENDING_H2_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H2_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 2, function_id: H3, ready: false, artifact_path: DRAFT_PENDING_H3_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H3_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 3, function_id: H4, ready: false, artifact_path: DRAFT_PENDING_H4_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H4_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+  H5_integrated_symmetry_routing_hard_gate:
+    ready: false
+    producer_stage_spec_path: specs/phase3_h5_integrated_symmetry_routing_hard_gate_successor_5pt.yaml
+    producer_stage_spec_sha256: 4f7897f8dccd0b45ebbe2aa25ea20443ea32d47f20d5b0a3548aab4531f163db
+    required_producer_status: PHASE3_H5_INTEGRATED_SYMMETRY_ROUTING_HARD_GATE_REGISTERED
+    ready_artifact: {ready: false, artifact_path: DRAFT_PENDING_H5_INTEGRATED_READY, artifact_sha256: DRAFT_PENDING_H5_INTEGRATED_READY, artifact_type: Phase3H5IntegratedSymmetryRoutingReady}
+    clean_replay_artifact: {ready: false, artifact_path: DRAFT_PENDING_H5_INTEGRATED_CLEAN, artifact_sha256: DRAFT_PENDING_H5_INTEGRATED_CLEAN, artifact_type: Phase3H5IntegratedSymmetryRoutingCleanReplay}
+  ordered_H5_exact_route_function_audits:
+    - {family_ordinal: 0, family_id: H1, ready: false, artifact_path: DRAFT_PENDING_H5_H1_EXACT_ROUTE_AUDIT, artifact_sha256: DRAFT_PENDING_H5_H1_EXACT_ROUTE_AUDIT, artifact_type: Phase3H5FamilyExactRoutingAudit}
+    - {family_ordinal: 1, family_id: H2, ready: false, artifact_path: DRAFT_PENDING_H5_H2_EXACT_ROUTE_AUDIT, artifact_sha256: DRAFT_PENDING_H5_H2_EXACT_ROUTE_AUDIT, artifact_type: Phase3H5FamilyExactRoutingAudit}
+    - {family_ordinal: 2, family_id: H3, ready: false, artifact_path: DRAFT_PENDING_H5_H3_EXACT_ROUTE_AUDIT, artifact_sha256: DRAFT_PENDING_H5_H3_EXACT_ROUTE_AUDIT, artifact_type: Phase3H5FamilyExactRoutingAudit}
+    - {family_ordinal: 3, family_id: H4, ready: false, artifact_path: DRAFT_PENDING_H5_H4_EXACT_ROUTE_AUDIT, artifact_sha256: DRAFT_PENDING_H5_H4_EXACT_ROUTE_AUDIT, artifact_type: Phase3H5FamilyExactRoutingAudit}
+  H6_full_color_amplitude_hard_gate:
+    ready: false
+    producer_stage_spec_path: specs/phase3_h6_full_color_amplitude_hard_gate_production_5pt.yaml
+    producer_stage_spec_sha256: d4465afb680de8c295c6282f35ce4ffd949385eb5614f0331342ba06e6b57750
+    required_producer_status: PHASE3_H6_FULL_COLOR_AMPLITUDE_HARD_GATE_REGISTERED
+    ready_artifact: {ready: false, artifact_path: DRAFT_PENDING_H6_FULL_COLOR_READY, artifact_sha256: DRAFT_PENDING_H6_FULL_COLOR_READY, artifact_type: Phase3H6FullColorAmplitudeHardGateReady}
+    clean_replay_artifact: {ready: false, artifact_path: DRAFT_PENDING_H6_FULL_COLOR_CLEAN, artifact_sha256: DRAFT_PENDING_H6_FULL_COLOR_CLEAN, artifact_type: Phase3H6FullColorAmplitudeHardGateCleanReplay}
+  H6_integrated_twelve_ring_function_family:
+    {ready: false, artifact_path: DRAFT_PENDING_H6_TWELVE_RING_FUNCTION_FAMILY, artifact_sha256: DRAFT_PENDING_H6_TWELVE_RING_FUNCTION_FAMILY, artifact_type: Phase3IntegratedTwelveRingFunctionFamily}
+  H6_post_IBP_full_color_route_ledger:
+    {ready: false, artifact_path: DRAFT_PENDING_H6_POST_IBP_ROUTE_LEDGER, artifact_sha256: DRAFT_PENDING_H6_POST_IBP_ROUTE_LEDGER, artifact_type: Phase3PostIBPFullColorRouteLedger}
+  H6_twenty_two_trace_function_assembly:
+    {ready: false, artifact_path: DRAFT_PENDING_H6_TWENTY_TWO_TRACE_ASSEMBLY, artifact_sha256: DRAFT_PENDING_H6_TWENTY_TWO_TRACE_ASSEMBLY, artifact_type: Phase3H6FullColorIntegratedTraceFunctionAssembly}
+
+interface_record_contract:
+  adjacent_request_count: 20
+  soft_request_count: 20
+  ordered_adjacent_request_ids:
+    - H3_positive::f05
+    - H3_positive::f11
+    - H3_positive::f16
+    - H3_positive::f18
+    - H3_positive::f19
+    - H3_parity_swap::f05
+    - H3_parity_swap::f11
+    - H3_parity_swap::f16
+    - H3_parity_swap::f18
+    - H3_parity_swap::f19
+    - H4_positive::f05
+    - H4_positive::f11
+    - H4_positive::f16
+    - H4_positive::f18
+    - H4_positive::f19
+    - H4_parity_swap::f05
+    - H4_parity_swap::f11
+    - H4_parity_swap::f16
+    - H4_parity_swap::f18
+    - H4_parity_swap::f19
+  ordered_soft_request_ids:
+    - H3_positive::soft_leg_1
+    - H3_positive::soft_leg_2
+    - H3_positive::soft_leg_3
+    - H3_positive::soft_leg_4
+    - H3_positive::soft_leg_5
+    - H3_parity_swap::soft_leg_1
+    - H3_parity_swap::soft_leg_2
+    - H3_parity_swap::soft_leg_3
+    - H3_parity_swap::soft_leg_4
+    - H3_parity_swap::soft_leg_5
+    - H4_positive::soft_leg_1
+    - H4_positive::soft_leg_2
+    - H4_positive::soft_leg_3
+    - H4_positive::soft_leg_4
+    - H4_positive::soft_leg_5
+    - H4_parity_swap::soft_leg_1
+    - H4_parity_swap::soft_leg_2
+    - H4_parity_swap::soft_leg_3
+    - H4_parity_swap::soft_leg_4
+    - H4_parity_swap::soft_leg_5
+  scheme_profiles: [FDH, HV]
+  epsilon_orders: [-2, -1, 0]
+  feynman_prescription: +i0
+  parity_routes: [P0, P1]
+  normalization_scheme_root_sha256: ae60a431b0264447793d55ede00b4552979c2dfe13a8a1f4de06c44e481ed093
+  target_read_count: 0
+  known_answer_read_count: 0
+  superseded_root_read_count: 0
+  structural_D5_substitution_forbidden: true
+  structural_color_substitution_forbidden: true
+
+execution:
+  worker_count: 4
+  minimum_MemAvailable_bytes: 17179869184
+  maximum_SwapUsed_bytes: 1048576
+  conflicting_process_tokens:
+    - build_phase3_h1_h2_current_formula_rational_function_theorem.py
+    - build_phase3_h1_h2_rational_function_formal_successor.py
+    - build_phase3_h3_h4_full_functional_522_source_mi_stream.py
+    - build_phase3_h5_integrated_symmetry_routing_hard_gate_successor.py
+    - build_phase3_h6_twelve_ring_integrated_function_family_production.py
+    - build_phase3_h6_full_color_amplitude_hard_gate_production.py
+    - build_stage_s
+  execution_tuning_science_independent: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h5-h6-factorization-interfaces-production
+  ordered_artifact_types:
+    - Phase3H5H6FactorizationInterfaceContract
+    - Phase3H5FactorizationFunctionalInterfaceAudit
+    - Phase3H5FactorizationFunctionalInterface
+    - Phase3H6FactorizationFullColorInterfaceAudit
+    - Phase3H6FactorizationFullColorInterface
+    - Phase3H5H6FactorizationInterfacesReady
+    - Phase3H5H6FactorizationInterfacesPublicationManifest
+    - Phase3H5H6FactorizationInterfacesCleanReplay
+  build_object_count: 7
+  registered_object_count: 8
+  content_addressed_create_once: true
+  publication_manifest_root_last: true
+  fresh_replay_separate_process_clean_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_BUILD
+  H5_audit_sha256: DRAFT_PENDING_BUILD
+  H5_interface_sha256: DRAFT_PENDING_BUILD
+  H6_audit_sha256: DRAFT_PENDING_BUILD
+  H6_interface_sha256: DRAFT_PENDING_BUILD
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_REGISTERED_H5_H6_FUNCTION_AND_ROUTE_ROOTS
+  exact_function_root_count_ready: 0
+  H5_registered_hard_gate_ready: false
+  H5_exact_route_audit_count_ready: 0
+  H6_registered_hard_gate_ready: false
+  H6_twelve_ring_function_family_ready: false
+  H6_post_IBP_route_ledger_ready: false
+  H6_twenty_two_trace_assembly_ready: false
+  adjacent_interface_record_count: 0
+  soft_interface_record_count: 0
+  structural_D5_used_as_function_substitute: false
+  structural_color_used_as_function_substitute: false
+  external_target_read: false
+  known_answer_consumed: false
+  superseded_root_consumed: false
+  interfaces_complete: false
+  registered_formal_interfaces: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

@@ -1,0 +1,117 @@
+schema_version: 1
+selection_id: 5pt-phase3-h1-h4-validation-protocol-selection-v1
+freeze_scope: answer_blind_candidate_and_external_target_unread_validation_point_requests
+
+freeze_order:
+  prime_seed_and_label_contract_written_before_any_selected_point_construction: true
+  prime_seed_and_label_contract_written_before_any_candidate_amplitude_evaluation: true
+  prime_seed_and_label_contract_written_before_any_BDK_target_module_value_or_artifact_read: true
+  candidate_Q_lift_map_or_BDK_target_result_used_to_select_any_prime_seed_or_label: false
+  retry_replacement_or_adaptive_selection_permitted: false
+  developer_shell_benchmark_verifier_source_read: true
+  developer_shell_BDK_target_module_value_or_artifact_read: false
+  scientific_build_must_run_in_fresh_repository_python_subprocess: true
+
+prime_selection:
+  algorithm: first_five_primes_congruent_to_1_mod_8_below_2130000000_in_descending_order_after_excluding_frozen_forbidden_union
+  deterministic_primality_test: miller_rabin_32bit_bases_2_3_5_7_11
+  candidate_upper_bound_exclusive: 2130000000
+  required_prime_count: 5
+  selected: [2129999953, 2129999873, 2129999777, 2129999681, 2129999561]
+  forbidden_role_sets:
+    layered_reconstruction_primes: [1000033, 1000121, 1100009]
+    layered_validation_primes: [2000081, 3000017]
+    dynamic_and_symbolic_Kira_primes: [1000033]
+    StageS_fixed_profile_primes: [1000273]
+    StageS_structural_rank_primes: [1000211, 1000249]
+    StageS_physical_helicity_matrix_primes: [2147483497, 2147483489]
+    legacy_or_graph_training_primes: [1000003, 1000037, 1000081, 1000099]
+    finite_benchmark_CRT_or_holdout_primes:
+      - 2147482577
+      - 2146482641
+      - 2145482593
+      - 2144482609
+      - 2143482641
+      - 2142482609
+      - 2141482529
+      - 2140482593
+      - 2139482497
+      - 2139482369
+      - 2139482161
+      - 2139482153
+      - 2139482633
+  selected_primes_disjoint_from_every_forbidden_role_set: true
+
+seed_selection:
+  algorithm: first_64_bits_big_endian_of_SHA256_label_reduced_mod_2pow31_minus_1
+  modulus: 2147483647
+  complex_generic_records:
+    - {request_index: 0, label: 5pt-phase3-h1-h4-validation-protocol-v1/complex-generic-0, label_sha256: a97458dd6028efbf0a84b92e54fd00e9ab73e099322c7089e5c08b190a4854a6, first_64_bits_unsigned: 12210482197532569535, seed: 856793468}
+    - {request_index: 1, label: 5pt-phase3-h1-h4-validation-protocol-v1/complex-generic-1, label_sha256: 9a92e5ef39fc09ad65b78e364f6fa7f85181cf8eb50f262c31acfbfac692be43, first_64_bits_unsigned: 11138217644073421229, seed: 1864488333}
+    - {request_index: 2, label: 5pt-phase3-h1-h4-validation-protocol-v1/complex-generic-2, label_sha256: 492e3a839e30ad0fb094929a1437cd31766974097e7ae7d2e6b9afdfc7926dea, first_64_bits_unsigned: 5273216550666546447, seed: 814555671}
+    - {request_index: 3, label: 5pt-phase3-h1-h4-validation-protocol-v1/complex-generic-3, label_sha256: adf98f692f304854238cb1a31ef43b3c7e581a7d410136991ae80deaf312b9b7, first_64_bits_unsigned: 12536208719688517716, seed: 186869545}
+    - {request_index: 4, label: 5pt-phase3-h1-h4-validation-protocol-v1/complex-generic-4, label_sha256: d5d46f7fb2548c4aa62ffb9c5338bc54599a929666bdc51b924d7e6b3ca0c799, first_64_bits_unsigned: 15408062819384724554, seed: 1576889164}
+  physical_2to3_request_records:
+    - {request_index: 0, label: 5pt-phase3-h1-h4-validation-protocol-v1/physical-2to3-request-0, label_sha256: a0f9963f277618ba4bd4bf80519cd0cb4cc0f0e4a97a2fc81ef5b60f4e99f919, first_64_bits_unsigned: 11599467513258580154, seed: 1768506682}
+    - {request_index: 1, label: 5pt-phase3-h1-h4-validation-protocol-v1/physical-2to3-request-1, label_sha256: b48fd9fbd8566228284afa6fa6841dcb70b07c89be15e0a9a30b49be59aee808, first_64_bits_unsigned: 13010857524186210856, seed: 1098257954}
+    - {request_index: 2, label: 5pt-phase3-h1-h4-validation-protocol-v1/physical-2to3-request-2, label_sha256: 5737b81b13d7b5d7e16948dcdf1edf16f7556e344d19c8f25ede32f4fc1ed9af, first_64_bits_unsigned: 6284694231455348183, seed: 1111959054}
+    - {request_index: 3, label: 5pt-phase3-h1-h4-validation-protocol-v1/physical-2to3-request-3, label_sha256: 9678763d8221ce9a54c023b61b8669948db0523fffb90bbcbdb3a711114aefdf, first_64_bits_unsigned: 10842546109442805402, seed: 789756695}
+    - {request_index: 4, label: 5pt-phase3-h1-h4-validation-protocol-v1/physical-2to3-request-4, label_sha256: 4e668ce3ee73722f56587868287ed3c8e43004fcbccb069ca7251bebe1f61725, first_64_bits_unsigned: 5649357693168874031, seed: 188779512}
+  forbidden_numeric_role_sets:
+    reconstruction_training_seeds: [3101, 3253, 3469]
+    validation_holdout_seeds: [3671, 3907]
+    dynamic_and_symbolic_Kira_seeds: [3101, 3253]
+    StageS_fixed_profile_seeds: [73100273]
+    StageS_physical_helicity_matrix_seeds: [1505648464, 581807029]
+  forbidden_seed_namespaces:
+    - layered-full-numerator-training-v1
+    - layered-full-numerator-sealed-holdout-v1
+    - 5pt-stage-s-all207-physical-helicity-profile-matrix-v1
+  all_ten_selected_numeric_seeds_are_pairwise_distinct: true
+  selected_numeric_seeds_disjoint_from_every_forbidden_numeric_role_set: true
+
+request_matrix:
+  complex_generic_base_point_requests: 5
+  complex_generic_materialization_required: 5
+  complex_generic_point_claim: exact_rational_complex_generic_not_real_Euclidean_and_not_physical
+  parity_conjugate_pairs:
+    - {pair_id: parity_pair_0, base_request_index: 0, sheets: [positive, parity_conjugate]}
+    - {pair_id: parity_pair_1, base_request_index: 1, sheets: [positive, parity_conjugate]}
+  parity_pair_count: 2
+  complex_generic_evaluation_record_count_including_two_extra_parity_sheets: 7
+  physical_2to3_requests: 5
+  physical_2to3_materialized_at_selection_freeze: 0
+  complex_generic_points_may_count_toward_physical_2to3_quota: false
+  helicity_order:
+    - {helicity_id: H1_all_plus, compact: '+++++', signs: [1, 1, 1, 1, 1]}
+    - {helicity_id: H2_single_minus, compact: '-++++', signs: [-1, 1, 1, 1, 1]}
+    - {helicity_id: H3_adjacent_MHV, compact: '--+++', signs: [-1, -1, 1, 1, 1]}
+    - {helicity_id: H4_nonadjacent_MHV, compact: '-+-++', signs: [-1, 1, -1, 1, 1]}
+  maximum_generation_attempts_per_request: 1
+
+bad_point_policy:
+  action: abort_request_class_and_emit_first_pre_registered_blocker
+  no_retry_no_replacement_no_prime_or_seed_increment: true
+  complex_generic_reject_if:
+    - fixed_SHA_stream_first_attempt_cannot_solve_the_last_two_tilde_spinors
+    - exact_momentum_conservation_or_masslessness_fails
+    - any_of_ten_angle_square_or_pair_Mandelstam_letters_is_zero
+    - first_four_Gram_determinant_or_tr5_is_zero
+    - parity_pair_does_not_preserve_all_pair_Mandelstams_and_flip_tr5
+  physical_2to3_reject_if:
+    - exact_real_Minkowski_masslessness_or_momentum_conservation_fails
+    - incoming_or_outgoing_energy_sign_contract_fails
+    - physical_region_channel_sign_contract_fails
+    - point_level_spinor_reality_or_conjugacy_contract_fails
+    - continuous_Euclidean_to_physical_Feynman_plus_i0_path_certificate_is_absent
+  candidate_or_target_outcome_may_not_trigger_retry: true
+
+unread_boundary:
+  Q_lift_candidate_maps_read: false
+  BDK_target_modules_read: false
+  BDK_target_values_read: false
+  BDK_target_artifacts_read: false
+  Kira_outputs_or_modules_read: false
+  benchmark_target_values_or_artifacts_read: false
+  benchmark_verifier_source_read_in_developer_shell: true
+  convention_and_exact_kinematics_source_certificates_may_be_reused_read_only: true

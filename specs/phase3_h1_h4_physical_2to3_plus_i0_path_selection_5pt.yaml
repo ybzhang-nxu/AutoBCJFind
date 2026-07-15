@@ -1,0 +1,66 @@
+schema_version: 1
+selection_id: 5pt-phase3-h1-h4-physical-2to3-plus-i0-path-selection-v1
+freeze_scope: deterministic_no_retry_remediation_of_the_five_frozen_physical_requests
+
+upstream_selection:
+  selection_yaml_path: specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+  selection_yaml_raw_sha256: b597930fde488a077e55e832ca2359e4a083d908b3b8a573e17335d765a5d259
+  selection_yaml_canonical_sha256: 0010c3a3946c3a6af26f15cd44c06a5d18006ac83d8fa40a33f497c34ad613dc
+  selection_artifact_path: artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+  selection_artifact_sha256: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+  superseded_selection_artifact_sha256: fc91a6bb95cdb548cf570841c488727e7b5195d5ce08406926ffed3e3fabcfef
+  upstream_only_convention_correction: true
+  seed_t_E_eta_and_no_retry_fields_changed_by_correction: false
+  physical_requests: 5
+  physical_materialized_upstream: 0
+
+seed_to_family_parameter:
+  rule: t_equals_one_half_plus_one_plus_seed_mod_97_over_1000
+  denominator: 1000
+  records:
+    - {request_index: 0, request_id: physical_2to3_request_0, seed: 1768506682, seed_mod_97: 63, t: 141/250}
+    - {request_index: 1, request_id: physical_2to3_request_1, seed: 1098257954, seed_mod_97: 92, t: 593/1000}
+    - {request_index: 2, request_id: physical_2to3_request_2, seed: 1111959054, seed_mod_97: 39, t: 27/50}
+    - {request_index: 3, request_id: physical_2to3_request_3, seed: 789756695, seed_mod_97: 58, t: 559/1000}
+    - {request_index: 4, request_id: physical_2to3_request_4, seed: 188779512, seed_mod_97: 52, t: 553/1000}
+  all_parameters_pairwise_distinct: true
+  generation_attempts_per_request: 1
+  retry_replacement_or_parameter_adjustment_permitted: false
+
+tight_frame_family:
+  incoming_lambda_actual: [[3, 0], [0, 3]]
+  outgoing_first_spinor_row: [1, 2, 2]
+  outgoing_second_spinor_row: a_times_[2_1_minus2]_plus_i_b_times_[minus2_2_minus1]
+  a: (1-t^2)/(1+t^2)
+  b: 2*t/(1+t^2)
+  outgoing_tilde_rule: tilde_lambda_equals_complex_conjugate_lambda
+  all_outgoing_incoming_tilde_rule: tilde_lambda_equals_minus_complex_conjugate_lambda
+  exact_identity: sum_outgoing_lambda_lambda_dagger_equals_9_times_identity_equals_sum_actual_incoming
+
+path_selection:
+  adjacent_invariant_order: [s12, s23, s34, s45, s51]
+  Euclidean_origin: [-101, -103, -107, -109, -113]
+  imaginary_lift_eta: [2, 3, 5, 7, 11]
+  path_parameter: x_in_closed_interval_0_1
+  formula: z_i(x)=(1-x)*E_i+x*P_i+i*eta_i*x*(1-x)
+  endpoint_limit: x_to_1_minus_gives_P_with_positive_imaginary_approach
+  checked_factors: [f05, f06, f07, f08, f09, f10, f11, f12, f13, f14, f15, f16, f17, f18, f19]
+  dimension_only_factors_not_path_polynomials: [f01, f02, f03, f04]
+  gram_polynomial: det_of_first_four_2ki_dot_kj_matrix_from_five_adjacent_invariants
+  nonzero_proof: primitive_gcd_of_real_and_imaginary_Q_polynomials_equals_1_and_both_endpoints_nonzero
+  parity_transport: nonzero_Gram_path_uniquely_lifts_both_initial_sqrt_sheets_and_endpoint_pair_is_plus_minus_physical_tr5
+  generation_attempts_per_path: 1
+  retry_eta_origin_path_or_seed_adjustment_permitted: false
+
+failure_policy:
+  action: emit_first_request_or_path_blocker_and_store_no_success_certificate
+  bad_point_or_path_result_may_not_change_any_seed_t_E_or_eta: true
+  all_five_no_store_gate_required_before_formal_authorization: true
+  formal_CAS_promotion_authorized_at_selection_freeze: false
+
+unread_boundary:
+  candidate_numerator_or_Q_lift_map_read: false
+  MI_vector_read: false
+  Kira_module_table_or_output_read: false
+  external_target_module_value_or_artifact_read: false
+  only_frozen_selection_artifact_and_convention_sources_may_be_consumed: true

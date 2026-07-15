@@ -1,0 +1,214 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-postfreeze-external-target-comparison-v1
+status: DRAFT_PHASE3_H3_H4_POSTFREEZE_TARGET_BLOCKER_UNREGISTERED
+scope: postfreeze_branch_aware_external_target_capability_and_ball_comparison
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_postfreeze_external_target_comparison.py
+  module_sha256: ea4f43d5488c4e56ca9f16df04bf6760856a187de49ff7daf65dd16bcbb208be
+  script_path: scripts/build_phase3_h3_h4_postfreeze_external_target_comparison.py
+  script_sha256: 6ad4a57c2e1a984fd3c161fa96025eeace8b5e37dd7be7d0b71f9f5bae308cd9
+  test_path: tests/test_phase3_h3_h4_postfreeze_external_target_comparison.py
+  test_sha256: eedc4f6de27ecd3adb5f1f15ca0a479ebdabb0b66c5a3d3138de9011ff3481b3
+  documentation_path: docs/PHASE3_H3_H4_POSTFREEZE_EXTERNAL_TARGET_COMPARISON.md
+  documentation_sha256: efc6396721c8dfe92e9ef3f7ca61b806826e9592046ed65aabeba19a639d8c04
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  adjacent_target_path: src/autobcj_minireplay/bdk_adjacent_mhv_target.py
+  adjacent_target_sha256: add75c0e16b1ee461c5d2a289bd9f16e27a0f14d6cb1d41205d8935d352be48e
+  nonadjacent_target_path: src/autobcj_minireplay/bdk_nonadjacent_mhv_target.py
+  nonadjacent_target_sha256: 9397281b0b82590b3a4d5144a53e28ad87cacc091c55c6e904617ef560cbaad6
+  adjacent_historical_certificate_path: artifacts/gate1b-euclidean-finite-smoke/certificates/Gate1bEuclideanFiniteSmokeCertificate.json
+  adjacent_historical_certificate_file_sha256: a14679d9aa318ea0139490d7b6f5bef7c9dce374dc8069062bb19c85daa1ec94
+  adjacent_historical_certificate_content_sha256: 80adf612f52b94292ebbbf849d800c53c26a94d7a934203176939d6850097855
+  nonadjacent_historical_certificate_path: artifacts/nonadjacent-mhv-euclidean-finite-benchmark/certificates/NonadjacentMHVEuclideanFiniteBenchmarkCertificate.json
+  nonadjacent_historical_certificate_file_sha256: b83e25429526f49a15aed87269b5c51d5d29d5f6e5d631cd082cb1c35b5f8e1a
+  nonadjacent_historical_certificate_content_sha256: 8828ee54e59690861b9eaac8e4d7f25ca59f55893ab3e52d51ac4ad37e2bb901
+
+registered_finite_candidate:
+  stage_id: 5pt-phase3-h3-h4-finite-candidate-assembly-v1
+  scientific_spec_sha256: 9dba272472867fa4d324916831288bbbb9dffcbfeb8f19a79e1b06c1ef1446da
+  manifest_sha256: PENDING_FINITE_FORMAL_REGISTRATION
+  ready_sha256: PENDING_FINITE_FORMAL_REGISTRATION
+  ordered_prediction_chunks_sha256: PENDING_FINITE_FORMAL_REGISTRATION
+  clean_replay_sha256: PENDING_FINITE_FORMAL_REGISTRATION
+  prediction_artifact_type: Phase3H3H4FinitePredictionChunk
+  prediction_count: 48
+  formal_registration_required_before_execution: true
+
+endpoint_contract:
+  request_order: endpoint_then_helicity_then_scheme
+  helicity_order: [H3_adjacent_MHV, H4_nonadjacent_MHV]
+  scheme_order: [FDH, HV]
+  point_count: 12
+  request_count: 48
+  ordered_endpoints:
+    - point_ordinal: 0
+      point_id: complex_generic_0
+      point_class: complex_base
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 1
+      point_id: complex_generic_1
+      point_class: complex_base
+      adjacent_invariant_signs: "-+--+"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 2
+      point_id: complex_generic_2
+      point_class: complex_base
+      adjacent_invariant_signs: "-+--+"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 3
+      point_id: complex_generic_3
+      point_class: complex_base
+      adjacent_invariant_signs: "-+--+"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 4
+      point_id: complex_generic_4
+      point_class: complex_base
+      adjacent_invariant_signs: "--+-+"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 5
+      point_id: complex_generic_0_parity_conjugate
+      point_class: complex_parity
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 6
+      point_id: complex_generic_1_parity_conjugate
+      point_class: complex_parity
+      adjacent_invariant_signs: "-+--+"
+      requested_sheet: complex_mixed_sign_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 7
+      point_id: physical_2to3_request_0
+      point_class: physical_2to3
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: physical_2to3_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 8
+      point_id: physical_2to3_request_1
+      point_class: physical_2to3
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: physical_2to3_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 9
+      point_id: physical_2to3_request_2
+      point_class: physical_2to3
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: physical_2to3_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 10
+      point_id: physical_2to3_request_3
+      point_class: physical_2to3
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: physical_2to3_Feynman_+i0
+      all_adjacent_invariants_negative: false
+    - point_ordinal: 11
+      point_id: physical_2to3_request_4
+      point_class: physical_2to3
+      adjacent_invariant_signs: "+-++-"
+      requested_sheet: physical_2to3_Feynman_+i0
+      all_adjacent_invariants_negative: false
+
+external_target_contract:
+  read_boundary: spawn_child_only_after_request_manifest_is_frozen_and_verified
+  target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+  adjacent_H3:
+    helicity_id: H3_adjacent_MHV
+    schemes: [FDH]
+    sheet: all_adjacent_invariants_negative_Euclidean
+    prescription: +i0
+    mu_squared: 1
+  nonadjacent_H4:
+    helicity_id: H4_nonadjacent_MHV
+    schemes: [FDH, HV]
+    sheet: all_adjacent_invariants_negative_Euclidean
+    prescription: +i0
+    mu_squared: 1
+  unsupported_priority: [FORMULA_CAPABILITY_MISSING, BRANCH_SHEET_DOMAIN_UNSUPPORTED]
+  evaluator_call_policy: call_only_when_capability_is_SUPPORTED
+  registered_target_modules_only: true
+  unregistered_future_target_policy: ignore_without_pin_import_or_capability_credit
+
+comparison_contract:
+  precision_bits: [192, 224]
+  absolute_tolerance_by_bits: {"192": "1e-24", "224": "1e-32"}
+  relative_tolerance_by_bits: {"192": "1e-24", "224": "1e-32"}
+  both_absolute_and_relative_required: true
+  prediction_ball_not_midpoint_required: true
+  target_normalization:
+    global_i_stripped: true
+    c_Gamma_stripped: true
+    leading_color: pure_gluon_A^[1]_{5;1}
+    renormalization: MSbar
+    mu_squared: 1
+  branch_and_sheet_exact_match_required: true
+  scheme_exact_match_required: true
+
+historical_benchmarks:
+  adjacent:
+    point_id: bdk-adjacent-mhv-euclidean-q1
+    schemes: [FDH]
+    sheet: all_adjacent_invariants_negative_Euclidean
+    role: historical_independent_benchmark_only
+    endpoint_point_id_match: false
+  nonadjacent:
+    point_id: bdk-nonadjacent-mhv-euclidean-q5
+    schemes: [FDH, HV]
+    sheet: all_adjacent_invariants_negative_Euclidean
+    role: historical_independent_benchmark_only
+    endpoint_point_id_match: false
+  counted_toward_endpoint_coverage: false
+
+execution_contract:
+  pretarget_reads: [finite_manifest, 48_finite_prediction_chunks]
+  postfreeze_process_start_method: spawn
+  expected_formula_blocker_count: 12
+  expected_branch_blocker_count: 36
+  expected_comparable_count: 0
+  expected_evaluator_call_count: 0
+  expected_numeric_target_value_count: 0
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h3-h4-postfreeze-external-target-comparison
+  request_manifest_root_last_before_target_access: true
+  final_manifest_root_last: true
+  clean_replay_separate_fresh_invocation: true
+  registered_replay_zero_write: true
+  recursive_inventory_exact: true
+  content_addressed_create_once: true
+
+formal_blocker_registry:
+  formal_blocker_build_authorized: false
+  formal_blocker_replay_authorized: false
+  contract_sha256: PENDING_BLOCKER_BUILD
+  input_evidence_sha256: PENDING_BLOCKER_BUILD
+  ordered_request_chunks_sha256: PENDING_BLOCKER_BUILD
+  request_ready_sha256: PENDING_BLOCKER_BUILD
+  request_manifest_sha256: PENDING_BLOCKER_BUILD
+  target_audit_sha256: PENDING_BLOCKER_BUILD
+  ordered_outcome_chunks_sha256: PENDING_BLOCKER_BUILD
+  blocker_ready_sha256: PENDING_BLOCKER_BUILD
+  final_manifest_sha256: PENDING_BLOCKER_BUILD
+  clean_replay_sha256: PENDING_BLOCKER_REPLAY
+
+claim_boundary:
+  status: DRAFT_PHASE3_H3_H4_POSTFREEZE_TARGET_BLOCKER_UNREGISTERED
+  formal_blocker_evidence_registered: false
+  request_content_frozen: false
+  target_capability_audit_complete: false
+  numeric_target_values_read: false
+  comparable_endpoint_scheme_count: 0
+  external_target_comparison_complete: false
+  formal_external_target_comparison: false
+  target_comparison_promotion: false
+  H3_H4_amplitude_finite_gate: false
+  old_benchmarks_substitute_for_48_endpoints: false

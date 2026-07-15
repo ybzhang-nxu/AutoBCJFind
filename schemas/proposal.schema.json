@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "proposal.schema.json",
+  "title": "AutobcjFind Proposal v1",
+  "description": "A typed public-harness proposal. Integer rational inputs are accepted; normalized mappings serialize them as canonical rational strings.",
+  "oneOf": [
+    {
+      "title": "Obstruction-guided column proposal",
+      "type": "object",
+      "required": ["id", "action", "name"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmptyString"},
+        "action": {"const": "add_column"},
+        "skill": {"const": "obstruction-column", "default": "obstruction-column"},
+        "name": {"$ref": "#/$defs/nonEmptyString"},
+        "coefficients": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/exactRational"},
+          "default": []
+        },
+        "rationale": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    {
+      "title": "Kernel-guided row proposal",
+      "type": "object",
+      "required": ["id", "action", "name", "rhs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmptyString"},
+        "action": {"const": "add_row"},
+        "skill": {"const": "kernel-row", "default": "kernel-row"},
+        "name": {"$ref": "#/$defs/nonEmptyString"},
+        "coefficients": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/exactRational"},
+          "default": []
+        },
+        "rhs": {"$ref": "#/$defs/exactRational"},
+        "rationale": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    {
+      "title": "Evaluator-triggered affine acceptance",
+      "type": "object",
+      "required": ["id", "action"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmptyString"},
+        "action": {"const": "accept"},
+        "skill": {"const": "accept-affine", "default": "accept-affine"},
+        "rationale": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": ".*\\S.*"
+    },
+    "canonicalRationalString": {
+      "type": "string",
+      "pattern": "^(?:0|-?[1-9][0-9]*|-?[1-9][0-9]*/[1-9][0-9]*)$",
+      "description": "The Python validator additionally reduces fractions to lowest terms."
+    },
+    "exactRational": {
+      "oneOf": [
+        {"type": "integer"},
+        {"$ref": "#/$defs/canonicalRationalString"}
+      ]
+    }
+  }
+}

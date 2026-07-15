@@ -1,0 +1,177 @@
+{
+  "artifact_type": "certificate:RankFiltrationCertificate",
+  "content_hash": "99471c1a9b539860fbdd8ffc06fbf914f56b55faf92031ddad04d55d9fa84987",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:21Z"
+  },
+  "payload": {
+    "certificate_type": "RankFiltrationCertificate",
+    "claims": {
+      "cut_families": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "final_physical_nullity": 0,
+      "first_visible_family": "three_leg_corner_triple_113",
+      "full125_nullity": 61,
+      "master_feature_ranks": {
+        "odd28": 28,
+        "physical64": 64,
+        "reflection16": 16
+      },
+      "no_additional_master_kernel_beyond_transversality": true,
+      "profile": {
+        "D": 6,
+        "prime": 1000003
+      },
+      "rank_signature": [
+        0,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "records_hash": "7fe5c37e6d59ca4f02793a138316a201b0b90e5ffc9cf4c0a5a5347950cab264",
+      "sample_count": 64,
+      "sector_rank_signatures": {
+        "Q_even_36": [
+          0,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "Q_odd_28": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          28,
+          28,
+          28,
+          28,
+          28
+        ],
+        "Q_reflection_16": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "semantic_checks": {
+        "final_rank_full": true,
+        "odd_first_visible_at_three_leg_corner": true,
+        "rank_signature_expected": true,
+        "signature_length_matches_cut_types": true
+      },
+      "space_id": "YM5_Q_physical_64"
+    },
+    "notes": "Finite-field replay of the cut-visibility barcode 0 -> 36 -> 64.",
+    "producer": "autobcj-minireplay",
+    "schema_version": 1,
+    "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+    "stage_id": "5pt-Q-survival-minireplay"
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8"
+  ]
+}

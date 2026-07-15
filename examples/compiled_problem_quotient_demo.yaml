@@ -1,0 +1,27 @@
+schema_version: 1
+stage_spec_hash: 2b65b29550f758224bae3783e091130eced35ea5e26ea732794772b16f3a980b
+coefficient_field: Q
+compiler_id: autobcjfind.reference-linear-compiler.v1
+routing_table_id: quotient-demo-routing.v1
+active_contact_sectors:
+  - base
+quotient_implementation: exact-left-action.v1
+variables:
+  - x
+  - gauge
+equations:
+  - defining-cut
+matrix:
+  - [1, 0]
+target:
+  - 1
+quotient_rows:
+  - physical-coordinate
+quotient_matrix:
+  - [1, 0]
+test_rows:
+  - held-out-double-cut
+test_matrix:
+  - [2, 0]
+test_target:
+  - 2

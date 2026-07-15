@@ -1,0 +1,46 @@
+schema_version: 1
+stage_id: 5pt-gate1b-mhv-completion-v1
+
+upstream:
+  pole_scheme:
+    manifest_path: artifacts/mhv_ten_point_pole_scheme_gate_bundle.json
+    manifest_sha256: b9a040f31c4199493aeb7e7d437ab6f49832d0cdc63fe2c1cd5e2395825f1952
+    spec_sha256: d6b30ebd04b757cfd63865a127029043c20eec123c96f29f7fc69f3d4ab1aaed
+    certificate_path: artifacts/mhv-ten-point-pole-scheme-gate/certificates/MHVTenPointPoleSchemeGateCertificate.json
+    certificate_sha256: 45ad3dbb286bf1079194dbea8ea823b6f94d03c2a966ad1dcbe8f5e47f85edd4
+    prediction_sha256: e1385aeabb7e05766f37b4ddf01a9723700a10ad30108810ad189a3e8d1a162e
+    target_snapshot_sha256: 6304126f803367921998ae1365a29b9f997e142b20c4fbedc3dc40d14af78659
+  euclidean_finite:
+    manifest_path: artifacts/gate1b_euclidean_finite_smoke_bundle.json
+    manifest_sha256: 9a0b02131c2fc5550d488e7f3ba604a186f4981df0968d3dea2a9a3dccebb1f8
+    spec_sha256: 52a1902d471524718d7422e467fef0f9ffa4b81eab5538352997b76dbc5cfa60
+    certificate_path: artifacts/gate1b-euclidean-finite-smoke/certificates/Gate1bEuclideanFiniteSmokeCertificate.json
+    certificate_sha256: 80adf612f52b94292ebbbf849d800c53c26a94d7a934203176939d6850097855
+    prediction_sha256: 5bb59f75b8bef6a1b21a3c22b5eb70503c042224baa78c7a98235fa6e4692d63
+    target_snapshot_sha256: 5217f474c0e4805a06603b62fef083739ff34f155e90547161781eff648cac7b
+  shared_formula_coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+  shared_symbolic_kira_table_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  shared_convention_spec_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+
+acceptance:
+  helicity_class: adjacent_MHV_--+++
+  require_ten_point_FDH_bare_poles: true
+  require_ten_point_bare_to_MSbar_bridge: true
+  require_ten_point_direct_FDH_to_HV_bridge: true
+  require_P5_no_pole: true
+  require_one_exact_rational_Euclidean_point: true
+  require_eight_prime_CRT_and_fresh_prime_holdout: true
+  require_QCDLoop_quadruple_absolute_and_relative_tolerance: true
+  require_QCDLoop_double_holdout: true
+  require_post_freeze_BDK_finite_target: true
+  require_same_formula_and_reduction_lineage: true
+
+claim_boundary:
+  gate1b_complete: true
+  gate1a_complete: false
+  gate1_complete: false
+  function_level_MHV_finite_reconstruction_complete: false
+  non_Euclidean_branch_complete: false
+  exact_in_epsilon_amplitude_complete: false
+  general_ansatz_complete: false
+  phase2_authorized_by_this_certificate_alone: false

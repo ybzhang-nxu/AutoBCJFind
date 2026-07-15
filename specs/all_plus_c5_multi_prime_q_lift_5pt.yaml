@@ -1,0 +1,182 @@
+schema_version: 1
+stage_id: 5pt-all-plus-c5-multi-prime-Q-lift-v1
+
+upstream:
+  single_prime_C5_certificate:
+    path: artifacts/all-plus-ten-point-c5-reconstruction/certificates/AllPlusTenPointC5FinalCertificate.json
+    artifact_type: AllPlusTenPointC5FinalCertificate
+    spec_sha256: ce16c1908d71eda8428c8767388eb3024ede016b3f30990b58fb97d2b4355bf6
+    content_sha256: 83a747bcc76d5ad147539aa2f8d133cce2fddb6055cfed22cfd7f5f19abe6a6c
+  path_B_10pt_certificate:
+    path: artifacts/path-b-cut-extraction-10pt/PathAPathBAgreementCertificate.json
+    artifact_type: PathAPathBRegularIBPAgreementCertificate
+    spec_sha256: 582ed94e6e1e5c304fa3dfa3c4417fc627b5af0df86f3b401524bd96286e5c20
+    content_sha256: 765396224af0689abac13d8ca0eeb59cec3623486416f618ebd459ec221d9ec3
+  symbolic_reduction_table:
+    path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionTable.json
+    artifact_type: SymbolicDynamicKiraReductionTable
+    spec_sha256: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+    content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  symbolic_reduction_certificate:
+    path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionCertificate.json
+    artifact_type: SymbolicDynamicKiraReductionCertificate
+    spec_sha256: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+    content_sha256: b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+  symbolic_reduction_manifest:
+    path: artifacts/symbolic_dynamic_kira_5pt_reduction_bundle.json
+    artifact_type: artifact_bundle_manifest
+    spec_sha256: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+    content_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+  graph_color_assembly:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    artifact_type: five_point_formula_shaped_graph_color_assembly_certificate
+    spec_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  shifted_pentagon_theorem:
+    path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonNLOOmissionConditionalTheoremCertificate.json
+    artifact_type: ShiftedPentagonNLOOmissionConditionalTheoremCertificate
+    spec_sha256: 48077f2e9be1a7b799748293b354e99b67da10a72773d673b06d045d88db700e
+    content_sha256: ed71ad19b09450f33f6c09ef3181b309d8a3f2e87776323637b7603eff12a554
+  scalar_toolchain:
+    path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+    artifact_type: ScalarIntegralToolchainCertificate
+    spec_sha256: c7fba8be0eac5a7c773b737b58a1b9ddca8c7775c928b40f2ae6db3ffa288709
+    content_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  all_plus_target_anchor:
+    path: artifacts/all-plus-benchmark/AllPlusPostAuditTargetCertificate.json
+    artifact_type: five_point_all_plus_post_audit_target_certificate
+    spec_sha256: 55531d32d41bb3aecb9a129b7da1641c46dc994dff964e3d9b4d0005bc400fa3
+    content_sha256: 5c55f2a05267af9fb4a6660f34e5bec8fa3cd9cbc1566bbd023c4dc7286a703e
+  conventions:
+    path: specs/conventions_5pt.yaml
+    canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  graph_registry:
+    spec_path: specs/graph_color_registry_5pt.yaml
+    spec_sha256: 1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217
+    registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  live_source_modules:
+    helicity_kinematics_sha256: 0b20ce67c17e19b9ce36fee42311e3c4ac687135570123e70829d88406e3ff4d
+    amplitude_profile_worker_sha256: 67347bc7d53e8421e4e0f5503eb97f6a41aa06f7e90691e2a7ced43d8bff16d7
+    symbolic_reweight_sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015
+    NLO_smoke_API_sha256: 83ca1eb1cb25b850a23634a376ed5d04684df9ca39548ba2317b459cf88563cc
+    post_audit_target_module_sha256: 7f2f151510cc9a6808c1433ef87c65a79d9adecbbc0a76d9900d247408d7cc25
+
+prime_plan:
+  reconstruction_primes: [1000033, 1000121, 1100009]
+  validation_primes: [2000081, 3000017]
+  reused_single_prime: 1000033
+  generated_primes: [1000121, 1100009, 2000081, 3000017]
+  required_congruence_modulo: 8
+  required_congruence_residue: 1
+  canonical_roots:
+    square_root_two: canonical_smallest_modular_square_root_of_2
+    imaginary_unit: canonical_smallest_modular_square_root_of_minus_1
+  base_seeds: [3101, 3253, 3469, 3671, 3907]
+  parity_sheets: [positive, negative]
+  max_attempts_per_seed: 512
+  bad_prime_policy:
+    fixed_list_no_replacement: true
+    on_composite_or_non_1_mod_8: FIXED_PRIME_PROFILE_BLOCKER
+    on_noncanonical_root: FIXED_PRIME_ROOT_BLOCKER
+    on_no_generic_point_within_attempts: FIXED_PRIME_BAD_POINT_BLOCKER
+    silent_skip_or_substitution: false
+
+parallel_execution:
+  maximum_physical_workers: 64
+  affine_task_shape: one_point_one_u
+  affine_u_values: [0, 1, 2, 6]
+  symbolic_task_shape: one_prime_seed_parity_pair
+  deterministic_result_order: prime_then_seed_then_positive_negative
+  oversubscription_beyond_physical_worker_cap: false
+
+kinematic_and_affine_contract:
+  point_count_per_prime: 10
+  helicities: [1, 1, 1, 1, 1]
+  primary_reference_offset: 1
+  alternate_reference_offset: 2
+  little_group_scales: [2, 3, 5, 7, 11]
+  required_audits:
+    - exact_masslessness_and_momentum_conservation
+    - all_pair_spinor_invariant_relations
+    - tr5_Gram_and_Levi_Civita_relations
+    - parity_pair_invariants_and_tr5_flip
+    - polarization_transversality_normalization_reference_and_little_group
+    - MHV_tree_Parke_Taylor_reference_and_five_leg_Ward
+    - all_plus_tree_zero_reference_and_five_leg_Ward
+  affine_construction_u: [0, 1]
+  direct_holdout_u: [2, 6]
+  required_graph_count: 56
+  required_regular_graph_count: 31
+  required_external_graph_count: 25
+  required_source_union_count: 472
+  known_answer_consumed_by_workers: false
+
+per_prime_reconstruction:
+  basis_order:
+    - cyclic_sum_s_i_squared
+    - cyclic_sum_s_i_s_i_plus_1
+    - cyclic_sum_s_i_s_i_plus_2
+    - tr5
+  strip_operation: PT_stripped=normalized_finite*angle12*angle23*angle34*angle45*angle51
+  training_seeds: [3101, 3253, 3469]
+  sealed_holdout_seeds: [3671, 3907]
+  required_training_rank: 4
+  required_training_nullity: 0
+  holdout_values_visible_to_solver: false
+
+Q_lift_contract:
+  CRT_prime_order: [1000033, 1000121, 1100009]
+  coefficient_count: 4
+  numerator_bound_A: 1000000
+  denominator_bound_B: 1000000
+  require_2AB_less_than_CRT_modulus: true
+  validation_primes_participate_in_CRT_or_solve: false
+  coefficient_recovery: componentwise_bounded_extended_Euclidean_after_CRT
+  all_prediction_and_validation_commitments_frozen_before_CRT: true
+
+bounded_function_class:
+  class_id: C5_dimension_four_PT_stripped_no_extra_Mandelstam_denominator_bound_1e6
+  assumptions:
+    - PT_stripped_answer_lies_in_predeclared_four_column_C5_basis
+    - no_additional_Mandelstam_denominators
+    - reduced_Q_coefficient_numerators_have_absolute_value_at_most_1000000
+    - reduced_Q_coefficient_denominators_are_positive_and_at_most_1000000
+    - coefficient_vector_is_prime_and_kinematics_independent
+  role: predeclared_Gate_test_function_class
+  assumptions_promoted_to_general_locality_theorem: false
+
+post_audit_policy:
+  import_target_function: local_import_only_after_pre_target_certificate
+  function: all_plus_benchmark.all_plus_target
+  compare_generated_new_points_only: true
+  generated_point_count: 40
+  target_used_for_prediction_reconstruction_CRT_or_validation: false
+
+claim_boundary:
+  authorized_status: ALL_PLUS_C5_MULTI_PRIME_Q_LIFT_VERIFIED_WITHIN_DECLARED_BOUNDED_FUNCTION_CLASS
+  five_prime_prediction_commitments_complete: true
+  three_prime_CRT_Q_lift_complete: true
+  two_independent_validation_primes_complete: true
+  new_point_post_audit_target_residuals_zero: true
+  path_B_10pt_anchor_bound: true
+  single_prime_C5_anchor_bound: true
+  gate1a_criteria_satisfied_within_declared_bounded_class: true
+  no_extra_denominator_assumption_proved_generally: false
+  general_locality_theorem: false
+  unbounded_Q_function_class_complete: false
+  global_unconditional_gate1a_complete: false
+  gate1_complete: false
+
+artifact_chain:
+  - AllPlusC5MultiPrimeStageSpec
+  - AllPlusC5MultiPrimeInputEvidence
+  - AllPlusC5GeneratedPointAudit
+  - AllPlusC5GeneratedAffineFamilyCommitment
+  - AllPlusC5FivePrimePredictionCommitment
+  - AllPlusC5ReconstructionTrainingSolutions
+  - AllPlusC5ReconstructionSealedHoldouts
+  - AllPlusC5CRTQLift
+  - AllPlusC5ValidationPrimeAudit
+  - AllPlusC5MultiPrimePreTargetCertificate
+  - AllPlusC5NewPointPostAuditTarget
+  - AllPlusC5MultiPrimeFinalCertificate

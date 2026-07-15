@@ -1,0 +1,46 @@
+schema_version: 1
+stage_id: 5pt-gate1-completion-v1
+
+upstream:
+  gate1a:
+    manifest_path: artifacts/gate1a_completion_bundle.json
+    manifest_sha256: 501775f03e8785a823248b3da44aae1158920c315e1970175c2a8b440ee533c3
+    spec_sha256: 44937e4e99df698ee727fb5933fc9da45c10178112241640522fdc8857c6cbfa
+    certificate_path: artifacts/gate1a-completion/certificates/Gate1aCompletionCertificate.json
+    certificate_sha256: 9db4f62e7019fd62b6d9efe39d8da7f76bdd00c4b078b3a754e998484cdb11dd
+  gate1b:
+    manifest_path: artifacts/gate1b_completion_bundle.json
+    manifest_sha256: 71132b0d059628cafdb611a9910ab6b9be9f782a19c99b91a1350724ea4f3481
+    spec_sha256: 79c0869f4e41336310060a52fe8d8f4a3fd022bfbb9d20e9fbc89f6a050dc3fa
+    certificate_path: artifacts/gate1b-completion/certificates/Gate1bCompletionCertificate.json
+    certificate_sha256: 2f30b7e52c80cc238778fc6e730d31ec9fff96b0c6c382ed01f2a5a9d3c00db3
+
+authorization_scope:
+  decision_gate_id: plan_v2_phase2_entry_after_gate1a_and_gate1b
+  gate1a_function_class_id: C5_dimension_four_PT_stripped_no_extra_Mandelstam_denominator_bound_1e6
+  gate1b_benchmark_scope: adjacent_MHV_poles_scheme_and_one_Euclidean_finite_point
+  phase2_authorization: construct_and_solve_the_declared_full_contact_ansatz
+  authorization_is_not_a_locality_or_full_numerator_theorem: true
+
+acceptance:
+  require_bounded_Gate1a_completion: true
+  require_Gate1b_MHV_pole_scheme_completion: true
+  require_Gate1b_Euclidean_finite_completion: true
+  require_same_formula_coefficient: true
+  require_same_symbolic_Kira_table: true
+  require_same_convention_spec: true
+  require_unconditional_and_locality_claims_remain_false: true
+
+claim_boundary:
+  gate1a_complete_within_declared_bounded_function_class: true
+  gate1b_complete: true
+  gate1_complete: true
+  phase2_authorized_within_declared_plan_scope: true
+  global_unconditional_gate1a_complete: false
+  no_extra_denominator_assumption_proved_generally: false
+  general_locality_theorem: false
+  unbounded_Q_function_class_complete: false
+  general_ansatz_complete: false
+  full_numerator_reconstruction_complete: false
+  phase2_result_complete: false
+  phase3_complete: false

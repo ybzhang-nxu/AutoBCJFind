@@ -1,0 +1,98 @@
+{
+  "artifact_type": "replay_summary",
+  "content_hash": "cf9f7b4fdc3e1f2c48c70c9418fd26d22aba0c1a9d11bb4231271976cc62754c",
+  "payload": {
+    "all_semantic_checks_passed": true,
+    "certificate_count": 6,
+    "certificate_paths": [
+      "certificates/SpaceQuotientCertificate.json",
+      "certificates/SymmetryCertificate.json",
+      "certificates/RankFiltrationCertificate.json",
+      "certificates/ReconstructionCertificate.json",
+      "certificates/HoldoutCertificate.json",
+      "certificates/ExpressionCertificate.json"
+    ],
+    "coefficient_hash": "1731a265a6578cf419f000363d1a355d46ebcce7528b717de8a3c1552272c8a3",
+    "gate0_full_raw_target": false,
+    "highlights": {
+      "first_visible_family": "three_leg_corner_triple_113",
+      "holdout": {
+        "all_passed": true,
+        "checked": 13
+      },
+      "minimal_odd_coefficients": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "rank_signature": [
+        0,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "space": {
+        "physical_dimension": 64,
+        "presentation_dimension": 125,
+        "presentation_kernel_dimension": 61
+      },
+      "symmetry": {
+        "T_even_dimension": 36,
+        "T_odd_dimension": 28,
+        "reflection_orbit_dimension": 16
+      }
+    },
+    "run_manifest_path": "manifests/run_manifest.json",
+    "schema_version": 2,
+    "semantic_checks": {
+      "ExpressionCertificate.degree_exactly_two": true,
+      "ExpressionCertificate.strict_has_10_odd_terms": true,
+      "ExpressionCertificate.strict_has_22_routed_monomials": true,
+      "ExpressionCertificate.strict_has_6_reflection_orbits": true,
+      "HoldoutCertificate.all_selected_holdouts_pass": true,
+      "HoldoutCertificate.one_row_per_topology": true,
+      "RankFiltrationCertificate.final_rank_full": true,
+      "RankFiltrationCertificate.odd_first_visible_at_three_leg_corner": true,
+      "RankFiltrationCertificate.rank_signature_expected": true,
+      "RankFiltrationCertificate.signature_length_matches_cut_types": true,
+      "ReconstructionCertificate.full64_unique_if_requested": true,
+      "ReconstructionCertificate.minimal_coefficients_expected": true,
+      "ReconstructionCertificate.minimal_rank10": true,
+      "ReconstructionCertificate.reflection_unique": true,
+      "SpaceQuotientCertificate.all_relations_reduce_to_zero": true,
+      "SpaceQuotientCertificate.dimension_balance": true,
+      "SpaceQuotientCertificate.unique_pivots": true
+    },
+    "solve_artifact_hash": "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80",
+    "solve_artifact_path": "solve/QCoefficientSolveArtifact.json",
+    "stage_id": "5pt-Q-survival-minireplay",
+    "status": "VERIFIED",
+    "target_kind": "legacy_common_sector_residual"
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "34264806ee7027179f45e6a87b2351a328f74bf676611f6013a292bf0d08829c",
+    "434ad830f5cdd63c0667698e08753003824ef8dd999c6ba862578bd6ccef6327",
+    "99471c1a9b539860fbdd8ffc06fbf914f56b55faf92031ddad04d55d9fa84987",
+    "9cab7a537891e07fadc06b7e0cde103d11f7cf486e9881128eda56dd3e5e9570",
+    "a9649ab926dfc32192736d92b559a6d14efce8bb8f91b14a395c432538d301e6",
+    "ed582db46ae1dce18001c0f97d24c9be79bd9e9b1b84be9033d93d8467eb48ff"
+  ]
+}

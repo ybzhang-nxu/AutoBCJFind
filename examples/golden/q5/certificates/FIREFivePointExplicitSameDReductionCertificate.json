@@ -1,0 +1,1159 @@
+{
+  "artifact_type": "FIREFivePointExplicitSameDReductionCertificate",
+  "content_hash": "d9f532985ea56616c326736c1689b0e637722945ea3cdd980becb310a4e0eed8",
+  "payload": {
+    "backend_independence": {
+      "ibp_generation": "Wolfram FIRE PrepareIBP from propagators and scalar products",
+      "kira_coefficients_read_before_fire_certificate": false,
+      "kira_equations_read_before_fire_certificate": false,
+      "kira_used_only_by_downstream_post_audit": true,
+      "reducer": "FIRE 6.5.2 with in-process FLINT"
+    },
+    "certificate_id": "FIRE_FIVE_POINT_EXPLICIT_SAME_D_REDUCTION_V1",
+    "denominator_convention": {
+      "coefficient_map": "c_Y=(-1)^(N_source+N_target)*c_FIRE",
+      "derived_per_term": true,
+      "fire": "D_i=-Y_i",
+      "project_and_kira": "Y_i"
+    },
+    "generic_coefficient_syntax_audit": {
+      "all_coefficients_exact_and_finite": true,
+      "coefficient_count": 26,
+      "point": {
+        "d": {
+          "denominator": 3,
+          "numerator": 13
+        },
+        "s12": {
+          "denominator": 1,
+          "numerator": -2
+        },
+        "s23": {
+          "denominator": 1,
+          "numerator": -3
+        },
+        "s34": {
+          "denominator": 1,
+          "numerator": -5
+        },
+        "s45": {
+          "denominator": 1,
+          "numerator": -7
+        },
+        "s51": {
+          "denominator": 1,
+          "numerator": -11
+        }
+      }
+    },
+    "identity_entry_count": 11,
+    "independent_residual_audit": {
+      "audit_id": "fire_sign_bridged_T3_123_vs_beta_integral_U2_13",
+      "denominator_sign_bridge": {
+        "bridged_coefficient": "(6-2*d)/(d*s12-4*s12)",
+        "fire_denominators": "D_i=-Y_i",
+        "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+        "multiplicative_sign": -1,
+        "project_denominators": "Y_i",
+        "sign_exponent": 5,
+        "source_positive_power": 3,
+        "target_positive_power": 2
+      },
+      "exact_ratio_residual": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "independent_expected_ratio": {
+        "denominator": 7,
+        "numerator": 30
+      },
+      "independent_input": "closed Feynman-parameter beta integrals including the (-1)^n propagator prefactor; neither FIRE nor Kira coefficients construct the scalar integrals",
+      "numeric_residual_bucket": "less_than_1e-14",
+      "observed_bridged_fire_coefficient": {
+        "denominator": 7,
+        "numerator": 30
+      },
+      "point": {
+        "d": {
+          "denominator": 2,
+          "numerator": 9
+        },
+        "s12": {
+          "denominator": 5,
+          "numerator": -7
+        },
+        "s23": {
+          "denominator": 1,
+          "numerator": -3
+        },
+        "s34": {
+          "denominator": 1,
+          "numerator": -5
+        },
+        "s45": {
+          "denominator": 1,
+          "numerator": -7
+        },
+        "s51": {
+          "denominator": 1,
+          "numerator": -11
+        }
+      },
+      "status": "DENOMINATOR_SIGN_AND_FEYNMAN_PARAMETER_RESIDUAL_VERIFIED"
+    },
+    "interpretation": "This is an independent same-D scalar-family reduction. It neither certifies the shifted-D pentagon nor silently identifies it with P5_sameD.",
+    "nontrivial_entry_count": 10,
+    "observed_master_count": 11,
+    "observed_masters": [
+      {
+        "indices": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "master_id": "B4_hat1"
+      },
+      {
+        "indices": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "master_id": "B4_hat2"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "master_id": "B4_hat3"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "master_id": "B4_hat4"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "master_id": "B4_hat5"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "master_id": "P5_sameD"
+      },
+      {
+        "indices": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "master_id": "U2_13"
+      },
+      {
+        "indices": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "master_id": "U2_14"
+      },
+      {
+        "indices": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "master_id": "U2_24"
+      },
+      {
+        "indices": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "master_id": "U2_25"
+      },
+      {
+        "indices": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "master_id": "U2_35"
+      }
+    ],
+    "reduction_entries": [
+      {
+        "candidate_id": "P5_Dplus2",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "P5_sameD",
+        "source_indices": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "pentagon",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 10,
+              "source_positive_power": 5,
+              "target_positive_power": 5
+            },
+            "master_indices": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "P5_sameD"
+          }
+        ]
+      },
+      {
+        "candidate_id": "B4_hat1",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "B4_hat1",
+        "source_indices": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 8,
+              "source_positive_power": 4,
+              "target_positive_power": 4
+            },
+            "master_indices": [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "B4_hat1"
+          }
+        ]
+      },
+      {
+        "candidate_id": "B4_hat2",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "B4_hat2",
+        "source_indices": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 8,
+              "source_positive_power": 4,
+              "target_positive_power": 4
+            },
+            "master_indices": [
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "B4_hat2"
+          }
+        ]
+      },
+      {
+        "candidate_id": "B4_hat3",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "B4_hat3",
+        "source_indices": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 8,
+              "source_positive_power": 4,
+              "target_positive_power": 4
+            },
+            "master_indices": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "B4_hat3"
+          }
+        ]
+      },
+      {
+        "candidate_id": "B4_hat4",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "B4_hat4",
+        "source_indices": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 8,
+              "source_positive_power": 4,
+              "target_positive_power": 4
+            },
+            "master_indices": [
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "B4_hat4"
+          }
+        ]
+      },
+      {
+        "candidate_id": "B4_hat5",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "B4_hat5",
+        "source_indices": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 8,
+              "source_positive_power": 4,
+              "target_positive_power": 4
+            },
+            "master_indices": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "B4_hat5"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_123",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_123",
+        "source_indices": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s12-4*s12)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s12-4*s12)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s12-4*s12)",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_124",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_124",
+        "source_indices": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "(-2*d+6)/(d*s23-d*s45-4*s23+4*s45)",
+            "target_master": "U2_14"
+          },
+          {
+            "coefficient": "(6-2*d)/(d*s23-d*s45-4*s23+4*s45)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s23-d*s45-4*s23+4*s45)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_125",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_125",
+        "source_indices": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s51-4*s51)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s51-4*s51)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s51-4*s51)",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_134",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_134",
+        "source_indices": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s12-d*s45-4*s12+4*s45)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s12-d*s45-4*s12+4*s45)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)",
+            "target_master": "U2_13"
+          },
+          {
+            "coefficient": "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "(-2*d+6)/(d*s12-d*s45-4*s12+4*s45)",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_135",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_135",
+        "source_indices": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s12-d*s34-4*s12+4*s34)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s12-d*s34-4*s12+4*s34)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)",
+            "target_master": "U2_13"
+          },
+          {
+            "coefficient": "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "(-2*d+6)/(d*s12-d*s34-4*s12+4*s34)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_145",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_145",
+        "source_indices": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s45-4*s45)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s45-4*s45)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s45-4*s45)",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_234",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_234",
+        "source_indices": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s23-4*s23)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s23-4*s23)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s23-4*s23)",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_235",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_235",
+        "source_indices": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "(-2*d+6)/(d*s34-d*s51-4*s34+4*s51)",
+            "target_master": "U2_25"
+          },
+          {
+            "coefficient": "(6-2*d)/(d*s34-d*s51-4*s34+4*s51)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s34-d*s51-4*s34+4*s51)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_245",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_245",
+        "source_indices": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s23-d*s51-4*s23+4*s51)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s23-d*s51-4*s23+4*s51)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)",
+            "target_master": "U2_24"
+          },
+          {
+            "coefficient": "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "(-2*d+6)/(d*s23-d*s51-4*s23+4*s51)",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "candidate_id": "T3_345",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "T3_345",
+        "source_indices": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(6-2*d)/(d*s34-4*s34)",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "(6-2*d)/(d*s34-4*s34)",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": -1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 5,
+              "source_positive_power": 3,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "(2*d-6)/(d*s34-4*s34)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "candidate_id": "U2_13",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "U2_13",
+        "source_indices": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 4,
+              "source_positive_power": 2,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "candidate_id": "U2_24",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "U2_24",
+        "source_indices": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 4,
+              "source_positive_power": 2,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "candidate_id": "U2_35",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "U2_35",
+        "source_indices": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 4,
+              "source_positive_power": 2,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "candidate_id": "U2_14",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "U2_14",
+        "source_indices": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 4,
+              "source_positive_power": 2,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "candidate_id": "U2_25",
+        "derivation": "FIRE_6_5_2_DIRECT_IBP_FLINT_BACK_SUBSTITUTION",
+        "source_dimension": "D_loop",
+        "source_id": "U2_25",
+        "source_indices": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "denominator_sign_bridge": {
+              "bridged_coefficient": "1",
+              "fire_denominators": "D_i=-Y_i",
+              "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+              "multiplicative_sign": 1,
+              "project_denominators": "Y_i",
+              "sign_exponent": 4,
+              "source_positive_power": 2,
+              "target_positive_power": 2
+            },
+            "master_indices": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "raw_fire_coefficient": "1",
+            "target_master": "U2_25"
+          }
+        ]
+      }
+    ],
+    "run_evidence": {
+      "back_substitution_completed": true,
+      "flint_initialized": true,
+      "fthreads": 64,
+      "level_threads": 4,
+      "reported_master_count": 11,
+      "reported_total_seconds": "0.372154",
+      "substituted_points": 178,
+      "tables_saved": true,
+      "threads": 32,
+      "total_equations": 1488,
+      "used_equations": 1237
+    },
+    "schema_version": 1,
+    "scope": {
+      "dimension": "same D_loop only",
+      "family": "pentagon_adjacent_5pt",
+      "shifted_D_pentagon_certified": false,
+      "source_count": 21
+    },
+    "source_count": 21,
+    "status": "FIRE_SAME_D_EXPLICIT_REDUCTION_COMPLETE",
+    "triangle_entry_count": 10,
+    "triangle_zero_claim_count": 0
+  },
+  "schema_version": 1,
+  "spec_hash": "e1f959aba11575d5a15bbdd06a8919c4e71ed3a1908909995eba458f2a6793dd",
+  "upstream_hashes": [
+    "8f5b557669815c7fd331fb8deb1ac1577b583c60a75266ca429f6d52861f4053"
+  ]
+}

@@ -1,0 +1,318 @@
+schema_version: 1
+spec_id: 5pt-canonical-integral-basis-v1
+
+coefficient_field:
+  field_id: five_point_parity_quadratic_field
+  expression: "Frac(Q(D_loop,D_spin,s12,s23,s34,s45,s51)[tr5]/(tr5^2-Delta5))"
+  epsilon_symbol: epsilon
+  loop_dimension: "D_loop=4-2*epsilon"
+
+routing:
+  family_id: pentagon_adjacent_5pt
+  loop_momentum: ell_1
+  external_order: [k1, k2, k3, k4, k5]
+  momentum_conservation: "k1+k2+k3+k4+k5=0"
+  extra_dimensional_convention: "tilde(ell)^2=-mu^2"
+  denominator_definition: "Y_i=(bar(ell_i))^2-mu^2=ell_i^2"
+  denominators:
+    - {id: Y1, route: ell_1, shift_from_ell_1: "0"}
+    - {id: Y2, route: ell_2, shift_from_ell_1: "k1"}
+    - {id: Y3, route: ell_3, shift_from_ell_1: "k1+k2"}
+    - {id: Y4, route: ell_4, shift_from_ell_1: "k1+k2+k3"}
+    - {id: Y5, route: ell_5, shift_from_ell_1: "k1+k2+k3+k4=-k5"}
+  crossing_maps:
+    - map_id: cyclic_c1
+      order: 5
+      external_leg_map: {k1: k2, k2: k3, k3: k4, k4: k5, k5: k1}
+      denominator_map: {Y1: Y2, Y2: Y3, Y3: Y4, Y4: Y5, Y5: Y1}
+      loop_route: "ell_i -> ell_(i+1)"
+    - map_id: reflection_r
+      order: 2
+      external_leg_map: {k1: k5, k2: k4, k3: k3, k4: k2, k5: k1}
+      denominator_map: {Y1: Y1, Y2: Y5, Y3: Y4, Y4: Y3, Y5: Y2}
+      loop_route: "reverse orientation, then canonically reroute to ell_1"
+
+candidate_masters:
+  status: CANDIDATE_NOT_IBP_CERTIFIED
+  status_reason: "The five-point family has not yet been run through an actual IBP rank computation."
+  masters:
+    - id: P5_Dplus2
+      topology: pentagon
+      propagators: [Y1, Y2, Y3, Y4, Y5]
+      powers: [1, 1, 1, 1, 1]
+      dimension: "D_loop+2"
+      shifted: true
+      crossing_orbit: pentagon_1
+    - id: B4_hat1
+      topology: box
+      propagators: [Y2, Y3, Y4, Y5]
+      powers: [0, 1, 1, 1, 1]
+      dimension: D_loop
+      shifted: false
+      crossing_orbit: boxes_5
+    - id: B4_hat2
+      topology: box
+      propagators: [Y1, Y3, Y4, Y5]
+      powers: [1, 0, 1, 1, 1]
+      dimension: D_loop
+      shifted: false
+      crossing_orbit: boxes_5
+    - id: B4_hat3
+      topology: box
+      propagators: [Y1, Y2, Y4, Y5]
+      powers: [1, 1, 0, 1, 1]
+      dimension: D_loop
+      shifted: false
+      crossing_orbit: boxes_5
+    - id: B4_hat4
+      topology: box
+      propagators: [Y1, Y2, Y3, Y5]
+      powers: [1, 1, 1, 0, 1]
+      dimension: D_loop
+      shifted: false
+      crossing_orbit: boxes_5
+    - id: B4_hat5
+      topology: box
+      propagators: [Y1, Y2, Y3, Y4]
+      powers: [1, 1, 1, 1, 0]
+      dimension: D_loop
+      shifted: false
+      crossing_orbit: boxes_5
+    - {id: T3_123, topology: triangle, propagators: [Y1, Y2, Y3], powers: [1, 1, 1, 0, 0], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_124, topology: triangle, propagators: [Y1, Y2, Y4], powers: [1, 1, 0, 1, 0], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_125, topology: triangle, propagators: [Y1, Y2, Y5], powers: [1, 1, 0, 0, 1], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_134, topology: triangle, propagators: [Y1, Y3, Y4], powers: [1, 0, 1, 1, 0], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_135, topology: triangle, propagators: [Y1, Y3, Y5], powers: [1, 0, 1, 0, 1], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_145, topology: triangle, propagators: [Y1, Y4, Y5], powers: [1, 0, 0, 1, 1], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_234, topology: triangle, propagators: [Y2, Y3, Y4], powers: [0, 1, 1, 1, 0], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_235, topology: triangle, propagators: [Y2, Y3, Y5], powers: [0, 1, 1, 0, 1], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_245, topology: triangle, propagators: [Y2, Y4, Y5], powers: [0, 1, 0, 1, 1], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: T3_345, topology: triangle, propagators: [Y3, Y4, Y5], powers: [0, 0, 1, 1, 1], dimension: D_loop, shifted: false, crossing_orbit: triangles_10}
+    - {id: U2_13, topology: bubble, propagators: [Y1, Y3], powers: [1, 0, 1, 0, 0], dimension: D_loop, shifted: false, crossing_orbit: non_scaleless_bubbles_5}
+    - {id: U2_24, topology: bubble, propagators: [Y2, Y4], powers: [0, 1, 0, 1, 0], dimension: D_loop, shifted: false, crossing_orbit: non_scaleless_bubbles_5}
+    - {id: U2_35, topology: bubble, propagators: [Y3, Y5], powers: [0, 0, 1, 0, 1], dimension: D_loop, shifted: false, crossing_orbit: non_scaleless_bubbles_5}
+    - {id: U2_14, topology: bubble, propagators: [Y1, Y4], powers: [1, 0, 0, 1, 0], dimension: D_loop, shifted: false, crossing_orbit: non_scaleless_bubbles_5}
+    - {id: U2_25, topology: bubble, propagators: [Y2, Y5], powers: [0, 1, 0, 0, 1], dimension: D_loop, shifted: false, crossing_orbit: non_scaleless_bubbles_5}
+
+sectors:
+  integrand:
+    role: overcomplete_source
+    families: [pentagon_residues, box_residues, triangle_residues, bubble_residues]
+  spurious:
+    role: quotient_kernel_candidate
+    basis_status: NOT_GENERATED
+    proof_required: true
+  surface:
+    role: quotient_kernel_candidate
+    basis_status: NOT_GENERATED
+    proof_required: true
+  scaleless:
+    role: quotient_kernel
+    families:
+      - {id: S2_12, propagators: [Y1, Y2], reason: massless_external_momentum}
+      - {id: S2_23, propagators: [Y2, Y3], reason: massless_external_momentum}
+      - {id: S2_34, propagators: [Y3, Y4], reason: massless_external_momentum}
+      - {id: S2_45, propagators: [Y4, Y5], reason: massless_external_momentum}
+      - {id: S2_51, propagators: [Y5, Y1], reason: massless_external_momentum}
+  external_bubble:
+    role: regulated_or_quotiented
+    families: [S2_12, S2_23, S2_34, S2_45, S2_51]
+    zero_claim_requires: scaleless_certificate
+  tadpole:
+    role: quotient_kernel
+    families:
+      - {id: Tad1_1, propagators: [Y1]}
+      - {id: Tad1_2, propagators: [Y2]}
+      - {id: Tad1_3, propagators: [Y3]}
+      - {id: Tad1_4, propagators: [Y4]}
+      - {id: Tad1_5, propagators: [Y5]}
+    zero_claim_requires: scaleless_certificate
+
+quotient:
+  quotient_id: Q_int_5pt
+  ambient_space: graph_summed_integrands_with_declared_power_counting
+  relation_generators:
+    - IBP_total_derivatives
+    - scaleless_families
+    - propagator_identities
+  equality_target: canonical_non_scaleless_master_vector
+  kernel_witness_required: true
+  direct_overcomplete_comparison: FORBIDDEN
+
+ibp_ordering:
+  ordering_id: kira_5pt_order_v1
+  topology_priority: [pentagon, box, triangle, bubble]
+  sector_priority: higher_number_of_positive_indices_first
+  index_order:
+    - total_positive_power
+    - total_numerator_power
+    - lexicographic_powers_Y1_to_Y5
+  canonical_master_order:
+    - P5_Dplus2
+    - B4_hat1
+    - B4_hat2
+    - B4_hat3
+    - B4_hat4
+    - B4_hat5
+    - T3_123
+    - T3_124
+    - T3_125
+    - T3_134
+    - T3_135
+    - T3_145
+    - T3_234
+    - T3_235
+    - T3_245
+    - T3_345
+    - U2_13
+    - U2_24
+    - U2_35
+    - U2_14
+    - U2_25
+
+dimension_shift:
+  normalization_id: normalized_i_pi_D_over_2
+  loop_measure: "mu_R^(2*epsilon) d^D_loop ell/(i*pi^(D_loop/2))"
+  extra_dimensional_sign: "tilde(ell)^2=-mu^2"
+  mu_power_definition: "mu^(2r)=(-tilde(ell)^2)^r"
+  formula: "I_n^D[mu^(2r)]=(-epsilon)_r I_n^(D+2r)"
+  pochhammer_definition: "(-epsilon)_r=product_{j=0}^{r-1}(-epsilon+j)"
+  maps:
+    - {r: 0, factor: "1", dimension_shift: 0}
+    - {r: 1, factor: "-epsilon", dimension_shift: 2}
+    - {r: 2, factor: "(-epsilon)*(1-epsilon)", dimension_shift: 4}
+  pentagon_mu2_target: P5_Dplus2
+  recurrence_status: SCHEMA_FROZEN_NOT_NUMERICALLY_AUDITED
+
+epsilon_precision:
+  exact_in_epsilon:
+    precision_id: EXACT_IN_EPSILON
+    equality_status: EXACT_IN_EPSILON
+    coefficient_representation: rational_function_in_epsilon
+    truncation: none
+    basis_id: exact_candidate_5pt_v1
+    master_ids:
+      - P5_Dplus2
+      - B4_hat1
+      - B4_hat2
+      - B4_hat3
+      - B4_hat4
+      - B4_hat5
+      - T3_123
+      - T3_124
+      - T3_125
+      - T3_134
+      - T3_135
+      - T3_145
+      - T3_234
+      - T3_235
+      - T3_245
+      - T3_345
+      - U2_13
+      - U2_24
+      - U2_35
+      - U2_14
+      - U2_25
+    shifted_pentagon_policy: REQUIRED_RETAIN
+  nlo_through_epsilon0:
+    precision_id: NLO_THROUGH_EPS0
+    equality_status: NLO_ORDER_ONLY
+    laurent_depth: {minimum_power: -2, maximum_power: 0}
+    basis_id: nlo_candidate_5pt_v1
+    master_ids:
+      - B4_hat1
+      - B4_hat2
+      - B4_hat3
+      - B4_hat4
+      - B4_hat5
+      - T3_123
+      - T3_124
+      - T3_125
+      - T3_134
+      - T3_135
+      - T3_145
+      - T3_234
+      - T3_235
+      - T3_245
+      - T3_345
+      - U2_13
+      - U2_24
+      - U2_35
+      - U2_14
+      - U2_25
+    omitted_terms:
+      - master_id: P5_Dplus2
+        proposed_order: "O(epsilon)"
+        no_pole_mixing_certificate_sha256: null
+        omission_authorized: false
+    status: BLOCKED_PENDING_SHIFTED_PENTAGON_PROOF
+  result_codes:
+    P0: exact_in_epsilon_canonical_vector_zero
+    P1: nlo_through_epsilon0_only
+    P2: nonzero_canonical_master
+
+overcomplete_to_canonical_map:
+  map_schema_version: 1
+  status: BLOCKED_PENDING_FIVE_POINT_IBP
+  source_space:
+    representation: overcomplete_integrand_coefficients
+    component_key_schema: "family_id:sector_id:numerator_monomial"
+  target_space:
+    representation: canonical_mi_vector
+    basis_id: exact_candidate_5pt_v1
+  sparse_entry_schema:
+    required_fields: [source_component, target_master, coefficient]
+    coefficient_field: five_point_parity_quadratic_field
+  structural_identity_seed:
+    status: NOT_A_REDUCTION_CERTIFICATE
+    entries:
+      - {source_component: canonical:P5_Dplus2, target_master: P5_Dplus2, coefficient: "1"}
+      - {source_component: canonical:B4_hat1, target_master: B4_hat1, coefficient: "1"}
+      - {source_component: canonical:B4_hat2, target_master: B4_hat2, coefficient: "1"}
+      - {source_component: canonical:B4_hat3, target_master: B4_hat3, coefficient: "1"}
+      - {source_component: canonical:B4_hat4, target_master: B4_hat4, coefficient: "1"}
+      - {source_component: canonical:B4_hat5, target_master: B4_hat5, coefficient: "1"}
+      - {source_component: canonical:T3_123, target_master: T3_123, coefficient: "1"}
+      - {source_component: canonical:T3_124, target_master: T3_124, coefficient: "1"}
+      - {source_component: canonical:T3_125, target_master: T3_125, coefficient: "1"}
+      - {source_component: canonical:T3_134, target_master: T3_134, coefficient: "1"}
+      - {source_component: canonical:T3_135, target_master: T3_135, coefficient: "1"}
+      - {source_component: canonical:T3_145, target_master: T3_145, coefficient: "1"}
+      - {source_component: canonical:T3_234, target_master: T3_234, coefficient: "1"}
+      - {source_component: canonical:T3_235, target_master: T3_235, coefficient: "1"}
+      - {source_component: canonical:T3_245, target_master: T3_245, coefficient: "1"}
+      - {source_component: canonical:T3_345, target_master: T3_345, coefficient: "1"}
+      - {source_component: canonical:U2_13, target_master: U2_13, coefficient: "1"}
+      - {source_component: canonical:U2_24, target_master: U2_24, coefficient: "1"}
+      - {source_component: canonical:U2_35, target_master: U2_35, coefficient: "1"}
+      - {source_component: canonical:U2_14, target_master: U2_14, coefficient: "1"}
+      - {source_component: canonical:U2_25, target_master: U2_25, coefficient: "1"}
+  ibp_reduction_entries: null
+  reduction_certificate_sha256: null
+  comparison_policy: APPLY_CERTIFIED_MAP_BEFORE_COMPARISON
+  direct_overcomplete_comparison: FORBIDDEN
+
+ibp_backend:
+  deployment_status: DEPLOYED_UPSTREAM_TESTS_PASSED
+  project_family_status: NOT_YET_RUN
+  master_list_status: CANDIDATE_NOT_IBP_CERTIFIED
+  rank_certificate_sha256: null
+  dual_reduction:
+    status: BLOCKED
+    blocker: "No five-point-family IBP rank or reduction certificate exists yet."
+  primary:
+    name: Kira
+    version: "3.1"
+    git_commit: 5760f42f8decd7eb5474c780db75b5e5e7b450a0
+    binary_sha256: ff7f5c1150905b813a63d85d47f986bd14a06516b1c32b7ab2c5ad4449c787ba
+  dependencies:
+    FireFly:
+      version: 2.0.3
+      git_commit: 72e9e3cd1b05e2ba56edd7dbe0725251df8cb256
+      library_sha256: 584ec7f94f21ca96a8484780d92edcc4f0849cee82b57308cf66b44a151ae5a3
+    FLINT:
+      version: 2.8.4
+      library_sha256: 7628e799c38af9929533ff352622b22bf13527416a102c26afa9a4d21dff6117
+    Fermat:
+      version: 7.9b
+      binary_sha256: cca7f136820e21be0b9f8a23a0efe9289ce62e59d0e88702150809d9815dfc2d

@@ -1,0 +1,103 @@
+schema_version: 1
+stage_id: 5pt-phase4-b6-reference-pair-v1
+scope: source_pinned_strict_and_B6_reference_72_column_pair_with_10724_coordinate_audit_only
+
+strict_upstreams:
+  current_formula_solve_sha256: 4ff8b4f08fb3368160d059e6103f93dbad3be3df0bb7ee7831a2e8fe6ecc659e
+  current_formula_coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+  graph_assembly_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  coordinate_known_vector_sha256: 0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3
+  coordinate_projection_sha256: 29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26
+  coordinate_kernel_sha256: 05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9
+  coordinate_certificate_sha256: ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46
+  coordinate_clean_sha256: ad70cd34a844feab3f2dc3b2c21db2cba77a286e0b8963845b7f88d92163af0d
+  strict_affine_vector_sha256: 2881d9087f96baa79a22d1a922cc05c0716c15f2a6c8c9e794e2970c9fe057d0
+
+lazy_target:
+  module_name: autobcj_minireplay.phase4_b6_reference_target
+  module_path: src/autobcj_minireplay/phase4_b6_reference_target.py
+  module_sha256: f9f07cd3b374584063943569a26572d76411eb7aca224ca1c3d31c059e625f4c
+  source_arxiv: "2509.25129"
+  source_version: v1
+  local_pdf_path: references/cao-he-zhang-zhu-2509.25129v1.pdf
+  pdf_sha256: 69c3d1fafe31e77695982f78175785079919fc2527b3993792f924ff4685a220
+  equation_refs: ["(B1)", "(B2)", "(B3)", "(B4)", "(B5)", "(B6)"]
+
+pretarget_contract:
+  fresh_process_required: true
+  artifact_stored_before_target_open: true
+  forbidden_modules:
+    - autobcj_minireplay.phase4_b6_reference_target
+    - autobcj_minireplay.stage04i.legacy_q_data
+    - autobcj_minireplay.stage04i.five_point
+  forbidden_file_read_count: 0
+
+posttarget_contract:
+  complete_reference_column_count: 72
+  common_column_count: 8
+  q_column_count: 64
+  required_delta_nonzero_q_column_count: 14
+  ambient_coordinate_count: 10724
+  reference_target_must_precede_runtime_holdout_imports: true
+
+holdouts:
+  - {prime: 1000081, dimension: 6, seed: 91001}
+  - {prime: 1000099, dimension: 8, seed: 92003}
+
+expected_D5_negative_witness:
+  coordinate_index: 102
+  first_basis_index: 9775
+  basis_index: 7515
+  first_coefficient: 1
+  member_coefficient: 1
+  delta_observed: [[-3, 8], [3, 16]]
+  delta_required: [[-1, 8], [1, 16]]
+  witness_sha256: 34c4ae7ef6e566228b376c2bdc3b563c5670b352aeafc19e60e5bf0d36596124
+  expected_negative_not_stage_failure: true
+
+claim_boundary:
+  status: PHASE4_B6_REFERENCE_PAIR_FROZEN_NO_INTEGRATION_CLAIM
+  graph_sum_complete: false
+  P_LSZ_complete: false
+  Kira_or_IBP_opened: false
+  integration_complete: false
+  prescription_equivalence_complete: false
+  P0: false
+  P1: false
+  P2: false
+  scientific_full_numerator_certificate: false
+
+implementation:
+  pair_module_path: src/autobcj_minireplay/phase4_b6_reference_pair.py
+  pair_module_sha256: e47f350db744c939080daf88277eae01e6e42cae03a0bb672b6e5ddd09e0d5b4
+  target_module_path: src/autobcj_minireplay/phase4_b6_reference_target.py
+  target_module_sha256: f9f07cd3b374584063943569a26572d76411eb7aca224ca1c3d31c059e625f4c
+  cli_path: scripts/build_phase4_b6_reference_pair.py
+  cli_sha256: 764d3ac990a780e650a8f1b6642cee322e2d62696cf2fb99cbe928fb50d33349
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  test_path: tests/test_phase4_b6_reference_pair.py
+  test_sha256: 2dba3e7629a96af7afc3dc5b0fbb3e9edba6d7e55a8c16aed2943a6e16825e5f
+
+execution:
+  scratch_only_under_tmp: true
+  no_store_discovery_required_before_scratch_build: true
+  fresh_process_replay_required: true
+
+formal_CAS:
+  authorized_to_write_formal_CAS: false
+  formal_artifact_root: artifacts/phase4-b6-reference-pair
+
+registered_results:
+  pretarget_sha256: 34758615c9845810ae5774720defc763edf993be0410d57c499f315e1b63b414
+  target_sha256: 4d9680ad4ee718fb3196e1a7af36384eabd6c94490824af6cfa8bec31cbe4cdc
+  vectors_sha256: b8a770d3aecc40b3a286206effcb67514cd5d6ad74cecf186023cdec60da490f
+  certificate_sha256: 0c8e2f08a60d16a52fcbf164c9647898563a7e51975170d674453b170b8d56ff
+  clean_replay_sha256: 8976577ae0ec9c17a43ed3b0303125d15e9be726b48109c18b65c5cd7707016e
+  column_order_sha256: fe38104f5bc2e6257b5aa89599584cd7c3970d4e9d58eb5848c1672ac0f449ad
+  q_column_order_sha256: e0ec6dc8cba8cb31c2c42ca380ea4d796f670be31c12e5526864895619a80509
+  reference_coefficients_sha256: 3eda2790b980775dd8e2144688bcdaac332e5cb647fd9fab482c3b6d5cf03459
+  delta_coefficients_sha256: 8b54ea27dd1ce8b3aaa13ad68bf4c276477d64945dfee26778e21b0bd9927920
+  strict_vector_sha256: 2881d9087f96baa79a22d1a922cc05c0716c15f2a6c8c9e794e2970c9fe057d0
+  reference_vector_sha256: 0db775dfef1e46f5caa3c7bb406f01922fa9e1d6b90a563fdf4369f2538fc237
+  delta_vector_sha256: bbd505eac1a7ddf9571528f3d5c6a02d801c6623f40fb5c0f3cd567593940182

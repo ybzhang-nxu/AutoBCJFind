@@ -1,0 +1,173 @@
+schema_version: 1
+stage_id: 5pt-full-basis-affine-particular-p-lsz-projection-v1
+scope: exact_graph_space_P_LSZ_projection_of_promoted_affine_particular_intercept_and_slope
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_affine_particular_p_lsz_projection.py
+  module_sha256: 42ab398fe99804310e81c7a90ef7cc4cd2051c8e94f611dd2293c34171e0779b
+  script_path: scripts/build_full_basis_affine_particular_p_lsz_projection.py
+  script_sha256: 62ac2c364e921389ca4c220707d1a5bc7b6cbdcf91374798270711faced34e67
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  promotion_module_path: src/autobcj_minireplay/full_basis_affine_particular_support_promotion.py
+  promotion_module_sha256: e6616213105b7b020d49a6749c38ee45ac72f69abf637ee3423156028bf9de4b
+  classifier_module_path: src/autobcj_minireplay/full_basis_residual_support_classification.py
+  classifier_module_sha256: 44ed658d4e56d2bb4d116b7b7da7982ffb276c864ad3581b6d98d3fa625ef015
+  classifier_source_category_ast_sha256: db1137afa97680971b531fe98c90417a60c7f5b59aa5ce865a22363ce9fbe485
+  classifier_build_orbit_images_ast_sha256: c7cebf9d039cc26ce50cc5c9b4471396298de899b94193a99e7663b27738f1e2
+  lsz_module_path: src/autobcj_minireplay/stage_s_lsz_zero_tree_projection.py
+  lsz_module_sha256: 7c96d5a38ec17d8d20d7782b3309ae42aa13557176a7ec02a9ad4e7bacb7528e
+  regular_map_module_path: src/autobcj_minireplay/full_basis_regular_integrand_map.py
+  regular_map_module_sha256: 251f3f14619574fea5080b35c6dd70ea15e9ac3579eea585bfe4fd6100312851
+
+upstream_particular_promotion:
+  stage_spec_path: specs/full_basis_affine_particular_support_promotion_5pt.yaml
+  stage_spec_raw_sha256: 6bcb227318cd9274cb74b82a5dbc9943717ce2262e3f7e1ea6feddb99f06dbc8
+  stage_spec_sha256: e885fd28a539f8e637e4cf22a1b456146a67ddaa84b13af05a6588883a5a5f46
+  artifact_root: artifacts/full-basis-affine-particular-support-promotion
+  certificate_type: FullBasisAffineParticularSupportPromotion
+  certificate_sha256: 17c1014d0a17b959217d4e259a7485b10c8f51c8c2017e9454d9cb2d9fe969fa
+  clean_replay_type: FullBasisAffineParticularSupportPromotionCleanReplay
+  clean_replay_sha256: 3b8321ab3fe4f0983eac879547b8755f15b571672143ee8134d7fdf4e711830f
+  category_support_type: FullBasisAffineParticularCategorySupport
+  category_chunk_type: FullBasisAffineParticularCategorySupportChunk
+  vector_support_type: FullBasisAffineParticularVectorSupport
+  category_record_format:
+    - category_index
+    - physical_source_descriptor_sha256
+    - reduced_numerator
+    - positive_denominator
+  vectors:
+    - vector_kind: AFFINE_INTERCEPT
+      vector_index: 0
+      vector_sha256: 7a2a1793d614479f0c67fa30514d4516b8f88c6ac8664b90ab0b92fe085e784b
+      vector_support_sha256: 9866e4f0e62b2e64a3e06ab8170ddedc166df95c82b67c549c7f8dedc37a908e
+      category_support_sha256: 4836ed39877d293d7e13dddd27613a8e400dd5f004524e99d88995d3a5c1e6ec
+      category_record_count: 909517
+      category_records_sha256: d570205478e4acb5e641f9dab0acd97b465bc7a476a6ff306c9768e5604f54ca
+      category_counts: [315297, 504940, 35820, 53020, 440]
+      ordered_chunk_count: 56
+      ordered_chunk_sha256s_sha256: 17e441dd117a1c1b060324e0954a5c33391985138879765410a772790d314d85
+      ordered_chunk_commitments_sha256: a170eb17b647531a19e96bf56e860ccb7ec78ef5c5c8fc79c67124a982a34d60
+      category1_record_count: 504940
+      category1_records_sha256: 1a49bf4017079b53a63ec88c263c51a5dc08a76ced1d551ca3517a8fdd14edb4
+      retained_record_count: 404577
+      retained_records_sha256: 4640e59d9d17a345924e50c1a785c717a4df950e8fbe7f18a4c9129aac1266ce
+    - vector_kind: AFFINE_SLOPE
+      vector_index: 1
+      vector_sha256: 8a8597d6236fc6634b34c225e16f5064e785076f9a3ee2eb7306cbbcd163fe26
+      vector_support_sha256: 2ef8d546b2e7dde598001240918fc98927b46d1b0179af79e15a23becc253644
+      category_support_sha256: cb27719e9d50afff5044487af483e457263ef1212404d09bdebf0f51450df298
+      category_record_count: 449631
+      category_records_sha256: 9d0c3b0fcda23194fe4858fc67e57d64436974d408a2ff2a4ee9096307148b0a
+      category_counts: [128861, 254840, 26550, 38940, 440]
+      ordered_chunk_count: 28
+      ordered_chunk_sha256s_sha256: 5568c7a831ce6d29172d466aebded2dfd85e4419bf8da62bb3851d4fb751cb35
+      ordered_chunk_commitments_sha256: 3c65c38c6718a07f93b509d5951a8045ed91854f74b2e1e33381663c3492d253
+      category1_record_count: 254840
+      category1_records_sha256: f1d6156f4f1f4b2d18296edf0259e45687bc24ae4c1332e00820adcb67acfa02
+      retained_record_count: 194791
+      retained_records_sha256: 283cf16726c42aa53bcec3a8cb7a75cf04c4bd9ad070cc14865676830e461f31
+
+upstream_P_LSZ:
+  stage_spec_path: specs/stage_s_lsz_zero_tree_projection_5pt.yaml
+  stage_spec_raw_sha256: 688935c3b87591087a4298813086ed4444af6eebf811225ee316294f8a043585
+  stage_spec_sha256: 22e55f18a6395bb02720f76e283abad7ede82a7db7b1026fefea352057df27ad
+  artifact_root: artifacts/stage-s-lsz-zero-tree-projection
+  certificate_type: StageSLSZZeroTreeProjectionCertificate
+  certificate_sha256: 344acd52f185bcb16fb1d2c919b01f14a6c90d147ad11b9426a7a0237eb6c51b
+  clean_replay_type: StageSLSZZeroTreeProjectionCleanReplay
+  clean_replay_sha256: c457e361ed6353eb86e6fcba29cad7de308f93dc0afbebc9b36739df24364e89
+  graph_audit_type: StageSLSZGraphKernelAudit
+  graph_audit_sha256: 1efb1cc1908eb32ff0c0bd794eee3f3a56dc0ff444062e5a426c6fff7f679e3d
+  graph_inventory_artifact_root: artifacts/full-basis-regular-integrand-map
+  graph_inventory_type: FullBasisRegularGraphRouteInventory
+  graph_inventory_sha256: 7a70b4e14db9b85ee50750fec38851b9ce5815e20c8d1718b774af3fd35cd8cd
+  graph_inventory_stage_spec_sha256: 902b0c285e3354ce055bb226285442f48b7d04a22516e081cc7d3879f212f384
+  projection_id: P_LSZ_R_12345_all_plus_u6
+  domain_dimension: 56
+  rank: 31
+  kernel_dimension: 25
+  formal_graph_count: 25
+  formal_graph_ids_sha256: 8914e234aac5b8f7878432411112dbcc9693abd22f5479b5ddd5bd72cfe34cdf
+  formal_graph_records_sha256: f152e295304289c7facd7d6a920af9aae0b6928a16e13570d10b65d06098cbf9
+  compact_formal_graph_projection_records_sha256: 229b385c79a501418e47f4cbfcb320f863b396985826d593c8ae61b0d959591b
+
+category_preimage_contract:
+  classifier_categories:
+    - REGULAR
+    - FORMAL_EXTERNAL_GRAPH
+    - CONTACT_GENERATED_EXTERNAL_BUBBLE
+    - CONTACT_GENERATED_TADPOLE
+    - CONTACT_GENERATED_ZERO_DENOMINATOR
+  formal_external_graph_category_index: 1
+  retained_category_indices: [0, 2, 3, 4]
+  classifier_assigns_category1_only_from_FORMAL_EXTERNAL_BUBBLE_RETAINED: true
+  selected_graph_space_is_live_filtered_from_graph_inventory: true
+  every_category1_preimage_is_in_exact_25_graph_formal_set: true
+  P_LSZ_is_coefficientwise_over_free_descriptor_module: true
+  every_formal_graph_diagonal_entry_is_zero: true
+  projected_category1_output_record_count: 0
+  projected_category1_output_records_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  categories_0_2_3_4_are_retained_coefficientwise_unchanged: true
+  category1_is_not_called_scaleless_IBP_offshell_or_integration_zero: true
+
+execution_contract:
+  live_retranscription_process_count: 2
+  projection_conclusion_must_follow_both_complete_live_category_retranscriptions: true
+  chunk_paths_are_opened_only_from_pinned_category_root_commitments: true
+  all_chunk_offsets_records_hashes_and_sort_keys_live_revalidated: true
+  no_filesystem_artifact_enumeration: true
+  pilot_is_no_store_and_performs_two_independent_live_computations: true
+  formal_CAS_requires_explicit_post_pilot_authorization: true
+
+read_boundary:
+  forbidden_import_prefixes:
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.integrand_polynomial
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.kira_explicit_reduction
+    - autobcj_minireplay.canonical_integral_basis
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.stage04i
+  forbidden_artifact_type_fragments:
+    - LayeredQDsAffineSparseRationalVector
+    - Candidate
+    - MasterIntegral
+    - Kira
+    - Target
+  candidate_numerator_or_Q_lift_vector_artifact_open_count: 0
+  candidate_MI_artifact_open_count: 0
+  Kira_artifact_open_count: 0
+  external_target_artifact_open_count: 0
+
+artifact_plan:
+  vector_projection_type: FullBasisAffineParticularPLSZVectorProjection
+  vector_projection_count: 2
+  certificate_type: FullBasisAffineParticularPLSZProjection
+  clean_replay_type: FullBasisAffineParticularPLSZProjectionCleanReplay
+  certificate_written_after_both_vector_projection_roots: true
+  clean_replay_written_only_after_strict_live_rebuild: true
+  content_addressed_create_once: true
+
+claim_boundary:
+  status: FULL_BASIS_AFFINE_PARTICULAR_P_LSZ_PROJECTED_DIRECT_REDUCTION_PENDING
+  exact_affine_particular_intercept_and_slope_P_LSZ_projected: true
+  all_category1_support_projected_in_graph_space: true
+  categories_0_2_3_4_retained_coefficientwise_unchanged: true
+  category1_called_scaleless_or_IBP_zero: false
+  offshell_cancellation_claim_made: false
+  integration_zero_claim_made: false
+  integration_reduction_complete: false
+  candidate_numerator_or_Q_lift_vector_artifacts_opened: false
+  candidate_MI_artifacts_opened: false
+  Kira_artifacts_opened: false
+  external_target_artifacts_opened: false
+  current_207_dimensional_kernel_eliminated: false
+  full_reconstructed_canonical_candidate_amplitude_certified: false
+  scientific_full_numerator_certificate: false

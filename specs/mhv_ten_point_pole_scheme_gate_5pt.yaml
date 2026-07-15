@@ -1,0 +1,113 @@
+schema_version: 1
+stage_id: 5pt-mhv-ten-point-pole-scheme-gate-v1
+
+upstream:
+  mhv_profile_spec_sha256: c58dc6a6881f17fbb08f21d3f433b55811e89ac3ce6773a2f9655feec0d4fa4b
+  mhv_profile_data_sha256: 231a4c9409c7449a20e86730bcae13dd347d4011803d3c6d6478966b3bea7b12
+  mhv_profile_certificate_sha256: a31e3d161788c1d7ce799f49fa5e07f270cb6e91b2b0068597b8065eb2e7ced9
+  symbolic_kira_spec_sha256: 7a94d58a4c02c5dae67950933461301b5aeb480a1c8b5a4d6f6f72da8ed4b8d6
+  symbolic_kira_table_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  symbolic_kira_certificate_sha256: b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+  symbolic_kira_manifest_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+  helicity_bundle_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  helicity_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+  convention_spec_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  lsz_spec_sha256: ec95117079c2706a34830c75b90a01a91ca3583bbc117c93971c530d3cd07120
+  lsz_certificate_sha256: 84a6b22c0b640d9c3de0de544deaff8f1339ec32ddbaba4c2eb3d30070b6b245
+
+observable:
+  ring_id: R_12345
+  leading_single_trace_id: S_12345
+  ring_to_trace_relation: exact_equal_56_graph_coefficient_vector
+  helicity_id: mhv_adjacent
+  helicities: [-1, -1, 1, 1, 1]
+  point_ids:
+    - seed-3101-sheet-positive
+    - seed-3101-sheet-negative
+    - seed-3253-sheet-positive
+    - seed-3253-sheet-negative
+    - seed-3469-sheet-positive
+    - seed-3469-sheet-negative
+    - seed-3671-sheet-positive
+    - seed-3671-sheet-negative
+    - seed-3907-sheet-positive
+    - seed-3907-sheet-negative
+  external_state_scope: four_dimensional_helicity_states
+  graph_definition: LSZ_amputated_on_shell_graph_set
+  graph_projection_rank: 31
+  graph_projection_kernel_dimension: 25
+  unregulated_56_graph_integration_equivalence_claimed: false
+
+dimension_and_normalization:
+  D_loop: d=4-2*epsilon
+  FDH: D_spin=4_and_u=2
+  HV: D_spin=D_loop_and_u=d-2
+  affine_source_rule: weight(d,u)=c0+c1*u
+  tree_prefactor: ParkeTaylor_12
+  tree_backend_normalization: sqrt(2)^3*A5_T2=ParkeTaylor_--+++
+  loop_normalization: multiply_regular_integral_result_by_sqrt(2)^5
+  scalar_basis: exact_shifted_scalar_5pt_v2
+  scalar_integral_factor: cGamma
+
+prediction_boundary:
+  source_inventory_count_per_point: 472
+  prediction_frozen_before_pole_target_import: true
+  production_forbidden_modules:
+    - autobcj_minireplay.mhv_universal_pole_target
+    - autobcj_minireplay.all_plus_benchmark
+  derive_FDH_from_affine_weights: c0+2*c1
+  derive_HV_from_affine_weights: c0+(d-2)*c1
+  retain_formal_logs: [L_s12, L_s23, L_s34, L_s45, L_s51]
+  retain_formal_finite_basis:
+    - rational_constant
+    - five_single_logs
+    - five_one_mass_box_finite_functions
+    - shifted_six_dimensional_pentagon
+
+post_audit_pole_target:
+  source: ConventionAndSourceSpec_massless_gluon_pole_bridge
+  n: 5
+  b0: 11/3
+  bare_double_pole_times_tree: -5
+  bare_adjacent_log_single_pole_times_tree: 1
+  bare_constant_single_pole_times_tree: -11/3
+  bare_to_MSbar_single_pole_shift_times_tree: -11/2
+  MSbar_constant_single_pole_times_tree: -55/6
+  FDH_to_HV_finite_shift_times_tree: -1/3
+
+primary_sources:
+  - source_id: bern_dixon_kosower_1993
+    arxiv: hep-ph/9302280v1
+    pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+    references: [Equation_6, Equation_7, Equation_10]
+    scoped_use: cGamma_tree_and_MHV_amplitude_conventions
+  - source_id: giele_zanderighi_2008
+    arxiv: 0805.2152v2
+    pdf_sha256: 8eb33f33b88e0f0801927131d4535b1aea076c55a47dcbaa6d2ba409ab9e6699
+    references: [Equation_3.2, Equation_3.3, Equation_3.4]
+    scoped_use: bare_FDH_poles_and_scheme_bridge
+  - source_id: runkel_szor_vesga_weinzierl_2020
+    arxiv: 1906.02218v2
+    pdf_sha256: 737e157baf7081ff9a8c21becf726bfec6fd00de5696dab5faf52b529e949149
+    references: [Equation_17, Section_3_pages_5_6]
+    scoped_use: LSZ_amputated_graph_set_omits_external_line_self_energies
+
+acceptance:
+  require_all_ten_points: true
+  require_both_parity_sheets_per_seed: true
+  require_FDH_bare_double_pole: true
+  require_FDH_bare_single_pole_logs_and_constant: true
+  require_HV_poles_equal_FDH: true
+  require_direct_affine_FDH_to_HV_finite_shift: true
+  require_bare_to_MSbar_bridge: true
+  require_p5_no_pole: true
+  high_precision_Euclidean_finite_smoke_complete: false
+
+claim_boundary:
+  formula_shaped_ansatz_only: true
+  mhv_pole_gate_complete: true
+  scheme_bridge_complete_at_poles_and_FDH_HV_finite_difference: true
+  Euclidean_finite_smoke_complete: false
+  gate1b_complete: false
+  gate1_complete: false
+  general_ansatz_complete: false

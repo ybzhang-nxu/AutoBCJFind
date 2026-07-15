@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stage-S Classification"
+  short_description: "Classify affine kernels in Stage-S"
+  default_prompt: "Use $stage-s-classification to map every ordered kernel direction through the specified Stage-S quotient."

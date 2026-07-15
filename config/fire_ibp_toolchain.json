@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "installed_at": "2026-07-10",
+  "status": "UPSTREAM_CPP_FLINT_AND_WOLFRAM_TESTS_PASSED",
+  "scope": "independent secondary IBP backend; not part of config/ibp_toolchain.json",
+  "backend": {
+    "name": "FIRE",
+    "version": "6.5.2",
+    "official_repository": "https://gitlab.com/feynmanIntegrals/fire.git",
+    "git_tag": "6.5.2",
+    "git_commit": "51bd31ac3496bc0e88399ee32e4429a500fa796d",
+    "official_archive": "$HOME/.cache/fire-6.5.2.tar.gz",
+    "official_archive_sha256": "c8b26fa8924862af3fe4b521b3f3e96bdfc4ac50871d236120a69cf723a0f09c",
+    "install_prefix": "$HOME/.local/opt/fire-6.5.2",
+    "wrapper": "$HOME/.local/bin/fire6",
+    "wrapper_sha256": "6ac5ce592fb2ec7d950275593b4d2fc94489d0661d4e0dc59e2d3e66da71431e",
+    "binary": "$HOME/.local/opt/fire-6.5.2/poly/FIRE6",
+    "binary_sha256": "c00ae1c0e73064b7c79f662ec5c786f3b8ee5328daad2c67809161be3108db5a",
+    "prime_binary": "$HOME/.local/opt/fire-6.5.2/prime/FIRE6",
+    "prime_binary_sha256": "4746bb641d5d706e1a95fe2f782fcf856608dddd8cd6417c20bdf2eb88c1cc26",
+    "build_options": [
+      "--enable_flint",
+      "--enable_tcmalloc",
+      "--enable_zstd",
+      "--enable_lthreads",
+      "--enable_prebuilt_gmp",
+      "--enable_prebuilt_mpfr"
+    ],
+    "compile_mode": "O3 with native-architecture KyotoCabinet dependency"
+  },
+  "fuel": {
+    "git_commit": "ce680c59b299e83e2d023a5c2997688c6104bb68",
+    "flint_git_commit": "49b15d9a8a4507210edf42bb637b940035c48dfd",
+    "flint_library": "$HOME/.local/opt/fire-6.5.2/extra/fuel/usr/lib/libflint.so.18.0.0",
+    "flint_library_sha256": "d3e76afff8a39ad44237cff8a72d6b440e9de3e502782581bbc74cec0f298277",
+    "flint_runpath": "$ORIGIN",
+    "portable_runpath_patch_tool": "patchelf 0.18.0",
+    "portable_runpath_patch_archive_sha256": "64de10e4c6b8b8379db7e87f58030f336ea747c0515f381132e810dbf84a86e7"
+  },
+  "wolfram_frontend": {
+    "name": "Wolfram Engine",
+    "version": "14.2.1",
+    "kernel_launcher": "WolframKernel",
+    "kernel_launcher_sha256": "81b573452d8344c941de99312725a870c5f977f6ccf5d1b203defbbaf8aabcc0",
+    "math_wrapper": "$HOME/.local/bin/math",
+    "fire_package": "$HOME/.local/opt/fire-6.5.2/FIRE6.m",
+    "fire_package_sha256": "86b8cfa7099b120a92c858c705f701d596b30345a16a5031994c1801c7dbb0f7",
+    "noninteractive_license_probe": "PASS"
+  },
+  "fermat": {
+    "selected_for_scientific_run": false,
+    "reason": "FIRE was built and scientifically run with its in-process FLINT backend",
+    "available_version": "7.9b",
+    "available_binary": "$HOME/.local/opt/Ferl7/fer64",
+    "available_binary_sha256": "cca7f136820e21be0b9f8a23a0efe9289ce62e59d0e88702150809d9815dfc2d"
+  },
+  "upstream_verification": {
+    "cpp_command": "make test calc=flint",
+    "cpp_status": "PASS",
+    "cpp_named_checks": 15,
+    "wolfram_command": "make testmath",
+    "wolfram_status": "PASS",
+    "wolfram_stage_checks": 11
+  },
+  "scientific_scope_note": "Installation tests prove deployability. Five-point rank and reductions require the separate strict FIRE artifact bundle."
+}

@@ -1,0 +1,1626 @@
+{
+  "artifact_type": "LayeredQDsAffineSparseRationalVector",
+  "content_hash": "8bbd841fc751a315a4208440157b2994ed834562b3d2fd015b38b577e799ce9f",
+  "payload": {
+    "CRT_denominator_bound_B": 100000000,
+    "CRT_modulus_M": 1100178405778335937,
+    "CRT_numerator_bound_A": 100000000,
+    "all_coordinates_uniquely_reconstructed_within_bound": true,
+    "coordinate_count": 1127,
+    "dense_rational_vector_sha256": "36f9a6817aeb1964d358dea6f43fbf70dbfede9677c2ddac7a2802b95e7d619f",
+    "exact_remap_sha256_by_prime": {
+      "1000033": "ac80bf296ccedd419d800a50752edbef750e52c027f2f21df537e7a8eb6c042f",
+      "1000121": "9c1f049a70f31c94d2c297dd7e5be692f17861f477d35cdcc7606386bc67b80a",
+      "1100009": "a795628878a049f4d6ee3fff2a77574ee9fb322258f91a660c77354416f44a39"
+    },
+    "exact_remap_to_all_reconstruction_primes_verified": true,
+    "free_coordinate_index": 809,
+    "nonzero_entry_count": 143,
+    "reconstruction_prime_order": [
+      1000033,
+      1000121,
+      1100009
+    ],
+    "schema_version": 1,
+    "source_modular_vector_sha256_by_prime": {
+      "1000033": "ac80bf296ccedd419d800a50752edbef750e52c027f2f21df537e7a8eb6c042f",
+      "1000121": "9c1f049a70f31c94d2c297dd7e5be692f17861f477d35cdcc7606386bc67b80a",
+      "1100009": "a795628878a049f4d6ee3fff2a77574ee9fb322258f91a660c77354416f44a39"
+    },
+    "sparse_entries": [
+      {
+        "CRT_residue": 688293171645845996,
+        "coordinate_index": 4,
+        "denominator": 24411,
+        "numerator": 178492,
+        "residues_in_reconstruction_prime_order": [
+          708236,
+          157988,
+          535254
+        ]
+      },
+      {
+        "CRT_residue": 1098285509418387949,
+        "coordinate_index": 14,
+        "denominator": 8137,
+        "numerator": -75238,
+        "residues_in_reconstruction_prime_order": [
+          570613,
+          801120,
+          659158
+        ]
+      },
+      {
+        "CRT_residue": 366726135259445311,
+        "coordinate_index": 16,
+        "denominator": 3,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          333343,
+          666746,
+          733338
+        ]
+      },
+      {
+        "CRT_residue": 366726135259445311,
+        "coordinate_index": 18,
+        "denominator": 3,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          333343,
+          666746,
+          733338
+        ]
+      },
+      {
+        "CRT_residue": 476739468941183790,
+        "coordinate_index": 24,
+        "denominator": 8137,
+        "numerator": -14632,
+        "residues_in_reconstruction_prime_order": [
+          860909,
+          540066,
+          242522
+        ]
+      },
+      {
+        "CRT_residue": 275010799723870632,
+        "coordinate_index": 42,
+        "denominator": 8137,
+        "numerator": 36726,
+        "residues_in_reconstruction_prime_order": [
+          956654,
+          50029,
+          718924
+        ]
+      },
+      {
+        "CRT_residue": 104064230836187695,
+        "coordinate_index": 51,
+        "denominator": 24411,
+        "numerator": 144112,
+        "residues_in_reconstruction_prime_order": [
+          892338,
+          676668,
+          637994
+        ]
+      },
+      {
+        "CRT_residue": 577829148354596087,
+        "coordinate_index": 60,
+        "denominator": 24411,
+        "numerator": 31480,
+        "residues_in_reconstruction_prime_order": [
+          935594,
+          618281,
+          344906
+        ]
+      },
+      {
+        "CRT_residue": 968216488113391142,
+        "coordinate_index": 63,
+        "denominator": 8137,
+        "numerator": 77597,
+        "residues_in_reconstruction_prime_order": [
+          636383,
+          272010,
+          538726
+        ]
+      },
+      {
+        "CRT_residue": 498057087471074121,
+        "coordinate_index": 64,
+        "denominator": 24411,
+        "numerator": -72056,
+        "residues_in_reconstruction_prime_order": [
+          553864,
+          661787,
+          781012
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890625,
+        "coordinate_index": 71,
+        "denominator": 3,
+        "numerator": 1,
+        "residues_in_reconstruction_prime_order": [
+          666689,
+          333374,
+          366670
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890624,
+        "coordinate_index": 72,
+        "denominator": 3,
+        "numerator": -2,
+        "residues_in_reconstruction_prime_order": [
+          666688,
+          333373,
+          366669
+        ]
+      },
+      {
+        "CRT_residue": 834541949932302917,
+        "coordinate_index": 76,
+        "denominator": 24411,
+        "numerator": -38542,
+        "residues_in_reconstruction_prime_order": [
+          741369,
+          411584,
+          469049
+        ]
+      },
+      {
+        "CRT_residue": 1051458858990151054,
+        "coordinate_index": 80,
+        "denominator": 24411,
+        "numerator": -31016,
+        "residues_in_reconstruction_prime_order": [
+          805318,
+          759994,
+          727480
+        ]
+      },
+      {
+        "CRT_residue": 428515680723461460,
+        "coordinate_index": 81,
+        "denominator": 24411,
+        "numerator": -388936,
+        "residues_in_reconstruction_prime_order": [
+          635784,
+          232981,
+          1059257
+        ]
+      },
+      {
+        "CRT_residue": 366726135259445315,
+        "coordinate_index": 90,
+        "denominator": 3,
+        "numerator": 8,
+        "residues_in_reconstruction_prime_order": [
+          333347,
+          666750,
+          733342
+        ]
+      },
+      {
+        "CRT_residue": 294120039167154994,
+        "coordinate_index": 100,
+        "denominator": 24411,
+        "numerator": 233672,
+        "residues_in_reconstruction_prime_order": [
+          148636,
+          106286,
+          559770
+        ]
+      },
+      {
+        "CRT_residue": 211914254392271342,
+        "coordinate_index": 108,
+        "denominator": 24411,
+        "numerator": 153788,
+        "residues_in_reconstruction_prime_order": [
+          643426,
+          751193,
+          1057657
+        ]
+      },
+      {
+        "CRT_residue": 602121318307261816,
+        "coordinate_index": 121,
+        "denominator": 24411,
+        "numerator": 72056,
+        "residues_in_reconstruction_prime_order": [
+          446169,
+          338334,
+          318997
+        ]
+      },
+      {
+        "CRT_residue": 1090804061900498325,
+        "coordinate_index": 126,
+        "denominator": 24411,
+        "numerator": -71636,
+        "residues_in_reconstruction_prime_order": [
+          302043,
+          538508,
+          1012045
+        ]
+      },
+      {
+        "CRT_residue": 608881662449933162,
+        "coordinate_index": 128,
+        "denominator": 24411,
+        "numerator": -91288,
+        "residues_in_reconstruction_prime_order": [
+          122568,
+          334640,
+          636272
+        ]
+      },
+      {
+        "CRT_residue": 968441832918146828,
+        "coordinate_index": 129,
+        "denominator": 309,
+        "numerator": -5012,
+        "residues_in_reconstruction_prime_order": [
+          258892,
+          605235,
+          879279
+        ]
+      },
+      {
+        "CRT_residue": 1065790788572614344,
+        "coordinate_index": 158,
+        "denominator": 24411,
+        "numerator": 513208,
+        "residues_in_reconstruction_prime_order": [
+          199323,
+          552175,
+          608133
+        ]
+      },
+      {
+        "CRT_residue": 522349257423739850,
+        "coordinate_index": 168,
+        "denominator": 24411,
+        "numerator": -31480,
+        "residues_in_reconstruction_prime_order": [
+          64439,
+          381840,
+          755103
+        ]
+      },
+      {
+        "CRT_residue": 975788073553183045,
+        "coordinate_index": 174,
+        "denominator": 8137,
+        "numerator": -20164,
+        "residues_in_reconstruction_prime_order": [
+          353948,
+          67844,
+          102063
+        ]
+      },
+      {
+        "CRT_residue": 467004573375737038,
+        "coordinate_index": 176,
+        "denominator": 8137,
+        "numerator": -48192,
+        "residues_in_reconstruction_prime_order": [
+          366849,
+          945420,
+          489638
+        ]
+      },
+      {
+        "CRT_residue": 190055808330967291,
+        "coordinate_index": 179,
+        "denominator": 24411,
+        "numerator": -105728,
+        "residues_in_reconstruction_prime_order": [
+          256323,
+          429731,
+          1021777
+        ]
+      },
+      {
+        "CRT_residue": 1002288622592454733,
+        "coordinate_index": 184,
+        "denominator": 8137,
+        "numerator": -138560,
+        "residues_in_reconstruction_prime_order": [
+          365486,
+          853472,
+          773788
+        ]
+      },
+      {
+        "CRT_residue": 677972379588034401,
+        "coordinate_index": 185,
+        "denominator": 24411,
+        "numerator": 262520,
+        "residues_in_reconstruction_prime_order": [
+          795580,
+          96946,
+          776880
+        ]
+      },
+      {
+        "CRT_residue": 34387617205721601,
+        "coordinate_index": 189,
+        "denominator": 24411,
+        "numerator": -317920,
+        "residues_in_reconstruction_prime_order": [
+          800718,
+          447954,
+          491884
+        ]
+      },
+      {
+        "CRT_residue": 603743800901502948,
+        "coordinate_index": 190,
+        "denominator": 24411,
+        "numerator": 251576,
+        "residues_in_reconstruction_prime_order": [
+          528519,
+          937529,
+          1011157
+        ]
+      },
+      {
+        "CRT_residue": 513966430686827384,
+        "coordinate_index": 194,
+        "denominator": 24411,
+        "numerator": 245276,
+        "residues_in_reconstruction_prime_order": [
+          305702,
+          786472,
+          845689
+        ]
+      },
+      {
+        "CRT_residue": 27672342024001406,
+        "coordinate_index": 199,
+        "denominator": 24411,
+        "numerator": 56548,
+        "residues_in_reconstruction_prime_order": [
+          848828,
+          718331,
+          682737
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335933,
+        "coordinate_index": 201,
+        "denominator": 1,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          1000029,
+          1000117,
+          1100005
+        ]
+      },
+      {
+        "CRT_residue": 75535578554114588,
+        "coordinate_index": 203,
+        "denominator": 24411,
+        "numerator": 177256,
+        "residues_in_reconstruction_prime_order": [
+          277842,
+          892254,
+          201074
+        ]
+      },
+      {
+        "CRT_residue": 344462068549580985,
+        "coordinate_index": 207,
+        "denominator": 24411,
+        "numerator": -141656,
+        "residues_in_reconstruction_prime_order": [
+          425677,
+          945584,
+          524426
+        ]
+      },
+      {
+        "CRT_residue": 147240295427382058,
+        "coordinate_index": 209,
+        "denominator": 8137,
+        "numerator": -29447,
+        "residues_in_reconstruction_prime_order": [
+          972377,
+          119711,
+          112336
+        ]
+      },
+      {
+        "CRT_residue": 811466641925318047,
+        "coordinate_index": 213,
+        "denominator": 24411,
+        "numerator": 299632,
+        "residues_in_reconstruction_prime_order": [
+          792550,
+          890907,
+          1014088
+        ]
+      },
+      {
+        "CRT_residue": 1079762166467468442,
+        "coordinate_index": 231,
+        "denominator": 8137,
+        "numerator": -80328,
+        "residues_in_reconstruction_prime_order": [
+          797239,
+          211150,
+          823814
+        ]
+      },
+      {
+        "CRT_residue": 700236446297898715,
+        "coordinate_index": 239,
+        "denominator": 8137,
+        "numerator": 26232,
+        "residues_in_reconstruction_prime_order": [
+          703234,
+          818217,
+          985780
+        ]
+      },
+      {
+        "CRT_residue": 738905614793978851,
+        "coordinate_index": 246,
+        "denominator": 8137,
+        "numerator": 14882,
+        "residues_in_reconstruction_prime_order": [
+          332322,
+          597100,
+          248609
+        ]
+      },
+      {
+        "CRT_residue": 798937470780900445,
+        "coordinate_index": 250,
+        "denominator": 8137,
+        "numerator": -130768,
+        "residues_in_reconstruction_prime_order": [
+          378883,
+          764363,
+          558032
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890626,
+        "coordinate_index": 251,
+        "denominator": 3,
+        "numerator": 4,
+        "residues_in_reconstruction_prime_order": [
+          666690,
+          333375,
+          366671
+        ]
+      },
+      {
+        "CRT_residue": 755716337228754928,
+        "coordinate_index": 267,
+        "denominator": 24411,
+        "numerator": -444208,
+        "residues_in_reconstruction_prime_order": [
+          574332,
+          54513,
+          575559
+        ]
+      },
+      {
+        "CRT_residue": 1090804061900498325,
+        "coordinate_index": 274,
+        "denominator": 24411,
+        "numerator": -71636,
+        "residues_in_reconstruction_prime_order": [
+          302043,
+          538508,
+          1012045
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335933,
+        "coordinate_index": 278,
+        "denominator": 1,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          1000029,
+          1000117,
+          1100005
+        ]
+      },
+      {
+        "CRT_residue": 876861704265425585,
+        "coordinate_index": 283,
+        "denominator": 24411,
+        "numerator": -34837,
+        "residues_in_reconstruction_prime_order": [
+          55713,
+          788550,
+          189214
+        ]
+      },
+      {
+        "CRT_residue": 677972379588034401,
+        "coordinate_index": 287,
+        "denominator": 24411,
+        "numerator": 262520,
+        "residues_in_reconstruction_prime_order": [
+          795580,
+          96946,
+          776880
+        ]
+      },
+      {
+        "CRT_residue": 147555778154040064,
+        "coordinate_index": 288,
+        "denominator": 24411,
+        "numerator": 144566,
+        "residues_in_reconstruction_prime_order": [
+          43922,
+          986320,
+          369154
+        ]
+      },
+      {
+        "CRT_residue": 1039695860181902919,
+        "coordinate_index": 289,
+        "denominator": 24411,
+        "numerator": 425056,
+        "residues_in_reconstruction_prime_order": [
+          708369,
+          166356,
+          109428
+        ]
+      },
+      {
+        "CRT_residue": 889075392683185169,
+        "coordinate_index": 295,
+        "denominator": 24411,
+        "numerator": 131260,
+        "residues_in_reconstruction_prime_order": [
+          397790,
+          48473,
+          388440
+        ]
+      },
+      {
+        "CRT_residue": 1085395786586361245,
+        "coordinate_index": 298,
+        "denominator": 24411,
+        "numerator": -19076,
+        "residues_in_reconstruction_prime_order": [
+          360914,
+          541460,
+          538220
+        ]
+      },
+      {
+        "CRT_residue": 1090804061900498325,
+        "coordinate_index": 305,
+        "denominator": 24411,
+        "numerator": -71636,
+        "residues_in_reconstruction_prime_order": [
+          302043,
+          538508,
+          1012045
+        ]
+      },
+      {
+        "CRT_residue": 1065790788572614336,
+        "coordinate_index": 310,
+        "denominator": 24411,
+        "numerator": 317920,
+        "residues_in_reconstruction_prime_order": [
+          199315,
+          552167,
+          608125
+        ]
+      },
+      {
+        "CRT_residue": 823770468264979896,
+        "coordinate_index": 324,
+        "denominator": 24411,
+        "numerator": -15230,
+        "residues_in_reconstruction_prime_order": [
+          583608,
+          684159,
+          29515
+        ]
+      },
+      {
+        "CRT_residue": 463218780655841066,
+        "coordinate_index": 326,
+        "denominator": 8137,
+        "numerator": -166120,
+        "residues_in_reconstruction_prime_order": [
+          508046,
+          547422,
+          707949
+        ]
+      },
+      {
+        "CRT_residue": 809438538682516616,
+        "coordinate_index": 344,
+        "denominator": 24411,
+        "numerator": -315344,
+        "residues_in_reconstruction_prime_order": [
+          189580,
+          891988,
+          148872
+        ]
+      },
+      {
+        "CRT_residue": 835713742917032615,
+        "coordinate_index": 346,
+        "denominator": 8137,
+        "numerator": -38342,
+        "residues_in_reconstruction_prime_order": [
+          578606,
+          344267,
+          480041
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335921,
+        "coordinate_index": 353,
+        "denominator": 1,
+        "numerator": -16,
+        "residues_in_reconstruction_prime_order": [
+          1000017,
+          1000105,
+          1099993
+        ]
+      },
+      {
+        "CRT_residue": 496434604876832989,
+        "coordinate_index": 373,
+        "denominator": 24411,
+        "numerator": -251576,
+        "residues_in_reconstruction_prime_order": [
+          471514,
+          62592,
+          88852
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335933,
+        "coordinate_index": 375,
+        "denominator": 1,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          1000029,
+          1000117,
+          1100005
+        ]
+      },
+      {
+        "CRT_residue": 41598650957904385,
+        "coordinate_index": 380,
+        "denominator": 24411,
+        "numerator": -127616,
+        "residues_in_reconstruction_prime_order": [
+          722234,
+          110655,
+          390322
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890628,
+        "coordinate_index": 381,
+        "denominator": 3,
+        "numerator": 10,
+        "residues_in_reconstruction_prime_order": [
+          666692,
+          333377,
+          366673
+        ]
+      },
+      {
+        "CRT_residue": 1031403171366892751,
+        "coordinate_index": 382,
+        "denominator": 24411,
+        "numerator": 1026416,
+        "residues_in_reconstruction_prime_order": [
+          398646,
+          104229,
+          116257
+        ]
+      },
+      {
+        "CRT_residue": 1085395786586361245,
+        "coordinate_index": 385,
+        "denominator": 24411,
+        "numerator": -19076,
+        "residues_in_reconstruction_prime_order": [
+          360914,
+          541460,
+          538220
+        ]
+      },
+      {
+        "CRT_residue": 27672342024001406,
+        "coordinate_index": 387,
+        "denominator": 24411,
+        "numerator": 56548,
+        "residues_in_reconstruction_prime_order": [
+          848828,
+          718331,
+          682737
+        ]
+      },
+      {
+        "CRT_residue": 1079672028545566172,
+        "coordinate_index": 391,
+        "denominator": 24411,
+        "numerator": 117920,
+        "residues_in_reconstruction_prime_order": [
+          348220,
+          677937,
+          907599
+        ]
+      },
+      {
+        "CRT_residue": 8,
+        "coordinate_index": 395,
+        "denominator": 1,
+        "numerator": 8,
+        "residues_in_reconstruction_prime_order": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "CRT_residue": 834541949932302917,
+        "coordinate_index": 411,
+        "denominator": 24411,
+        "numerator": -38542,
+        "residues_in_reconstruction_prime_order": [
+          741369,
+          411584,
+          469049
+        ]
+      },
+      {
+        "CRT_residue": 467004573375737042,
+        "coordinate_index": 412,
+        "denominator": 8137,
+        "numerator": -15644,
+        "residues_in_reconstruction_prime_order": [
+          366853,
+          945424,
+          489642
+        ]
+      },
+      {
+        "CRT_residue": 396967408057661844,
+        "coordinate_index": 418,
+        "denominator": 8137,
+        "numerator": 113596,
+        "residues_in_reconstruction_prime_order": [
+          479199,
+          583592,
+          678648
+        ]
+      },
+      {
+        "CRT_residue": 998142278184949669,
+        "coordinate_index": 421,
+        "denominator": 24411,
+        "numerator": 373220,
+        "residues_in_reconstruction_prime_order": [
+          710661,
+          322368,
+          227218
+        ]
+      },
+      {
+        "CRT_residue": 508603224333641427,
+        "coordinate_index": 422,
+        "denominator": 24411,
+        "numerator": -174548,
+        "residues_in_reconstruction_prime_order": [
+          89054,
+          55958,
+          879964
+        ]
+      },
+      {
+        "CRT_residue": 498057087471074121,
+        "coordinate_index": 425,
+        "denominator": 24411,
+        "numerator": -72056,
+        "residues_in_reconstruction_prime_order": [
+          553864,
+          661787,
+          781012
+        ]
+      },
+      {
+        "CRT_residue": 448120678737208409,
+        "coordinate_index": 428,
+        "denominator": 24411,
+        "numerator": 250508,
+        "residues_in_reconstruction_prime_order": [
+          797423,
+          222314,
+          989392
+        ]
+      },
+      {
+        "CRT_residue": 34387617205721593,
+        "coordinate_index": 436,
+        "denominator": 24411,
+        "numerator": -513208,
+        "residues_in_reconstruction_prime_order": [
+          800710,
+          447946,
+          491876
+        ]
+      },
+      {
+        "CRT_residue": 217007046979750407,
+        "coordinate_index": 439,
+        "denominator": 8137,
+        "numerator": -117126,
+        "residues_in_reconstruction_prime_order": [
+          512968,
+          881744,
+          174646
+        ]
+      },
+      {
+        "CRT_residue": 896241357474416810,
+        "coordinate_index": 440,
+        "denominator": 24411,
+        "numerator": 305728,
+        "residues_in_reconstruction_prime_order": [
+          594805,
+          444620,
+          878767
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335929,
+        "coordinate_index": 458,
+        "denominator": 1,
+        "numerator": -8,
+        "residues_in_reconstruction_prime_order": [
+          1000025,
+          1000113,
+          1100001
+        ]
+      },
+      {
+        "CRT_residue": 290739867095819321,
+        "coordinate_index": 463,
+        "denominator": 24411,
+        "numerator": 315344,
+        "residues_in_reconstruction_prime_order": [
+          810453,
+          108133,
+          951137
+        ]
+      },
+      {
+        "CRT_residue": 453168402363736351,
+        "coordinate_index": 464,
+        "denominator": 24411,
+        "numerator": 217726,
+        "residues_in_reconstruction_prime_order": [
+          942484,
+          86210,
+          698290
+        ]
+      },
+      {
+        "CRT_residue": 651607037431616110,
+        "coordinate_index": 469,
+        "denominator": 24411,
+        "numerator": -115936,
+        "residues_in_reconstruction_prime_order": [
+          957546,
+          111311,
+          529474
+        ]
+      },
+      {
+        "CRT_residue": 454881022879879747,
+        "coordinate_index": 470,
+        "denominator": 24411,
+        "numerator": -108124,
+        "residues_in_reconstruction_prime_order": [
+          473814,
+          218612,
+          206650
+        ]
+      },
+      {
+        "CRT_residue": 688293171645845996,
+        "coordinate_index": 474,
+        "denominator": 24411,
+        "numerator": 178492,
+        "residues_in_reconstruction_prime_order": [
+          708236,
+          157988,
+          535254
+        ]
+      },
+      {
+        "CRT_residue": 257659249757680811,
+        "coordinate_index": 477,
+        "denominator": 24411,
+        "numerator": -274508,
+        "residues_in_reconstruction_prime_order": [
+          20472,
+          392851,
+          894560
+        ]
+      },
+      {
+        "CRT_residue": 800424746492288158,
+        "coordinate_index": 483,
+        "denominator": 8137,
+        "numerator": -5394,
+        "residues_in_reconstruction_prime_order": [
+          287707,
+          563543,
+          825851
+        ]
+      },
+      {
+        "CRT_residue": 1085395786586361245,
+        "coordinate_index": 486,
+        "denominator": 24411,
+        "numerator": -19076,
+        "residues_in_reconstruction_prime_order": [
+          360914,
+          541460,
+          538220
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890627,
+        "coordinate_index": 499,
+        "denominator": 3,
+        "numerator": 7,
+        "residues_in_reconstruction_prime_order": [
+          666691,
+          333376,
+          366672
+        ]
+      },
+      {
+        "CRT_residue": 12123550495857295,
+        "coordinate_index": 506,
+        "denominator": 24411,
+        "numerator": 61192,
+        "residues_in_reconstruction_prime_order": [
+          893072,
+          726812,
+          282992
+        ]
+      },
+      {
+        "CRT_residue": 806058366611180943,
+        "coordinate_index": 508,
+        "denominator": 24411,
+        "numerator": -233672,
+        "residues_in_reconstruction_prime_order": [
+          851397,
+          893835,
+          540239
+        ]
+      },
+      {
+        "CRT_residue": 212725495689391900,
+        "coordinate_index": 511,
+        "denominator": 24411,
+        "numerator": 48260,
+        "residues_in_reconstruction_prime_order": [
+          684593,
+          550722,
+          303720
+        ]
+      },
+      {
+        "CRT_residue": 814666538152849139,
+        "coordinate_index": 512,
+        "denominator": 24411,
+        "numerator": -65083,
+        "residues_in_reconstruction_prime_order": [
+          232687,
+          822472,
+          790250
+        ]
+      },
+      {
+        "CRT_residue": 275010799723870632,
+        "coordinate_index": 515,
+        "denominator": 8137,
+        "numerator": 36726,
+        "residues_in_reconstruction_prime_order": [
+          956654,
+          50029,
+          718924
+        ]
+      },
+      {
+        "CRT_residue": 8,
+        "coordinate_index": 522,
+        "denominator": 1,
+        "numerator": 8,
+        "residues_in_reconstruction_prime_order": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "CRT_residue": 301240934997435484,
+        "coordinate_index": 523,
+        "denominator": 8137,
+        "numerator": 65672,
+        "residues_in_reconstruction_prime_order": [
+          621142,
+          235750,
+          541969
+        ]
+      },
+      {
+        "CRT_residue": 21678170217499471,
+        "coordinate_index": 525,
+        "denominator": 24411,
+        "numerator": 884,
+        "residues_in_reconstruction_prime_order": [
+          489058,
+          254875,
+          203410
+        ]
+      },
+      {
+        "CRT_residue": 2,
+        "coordinate_index": 531,
+        "denominator": 1,
+        "numerator": 2,
+        "residues_in_reconstruction_prime_order": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "CRT_residue": 439287162390784503,
+        "coordinate_index": 532,
+        "denominator": 8137,
+        "numerator": 41598,
+        "residues_in_reconstruction_prime_order": [
+          793567,
+          960549,
+          398804
+        ]
+      },
+      {
+        "CRT_residue": 231609390327920533,
+        "coordinate_index": 534,
+        "denominator": 8137,
+        "numerator": -83060,
+        "residues_in_reconstruction_prime_order": [
+          254023,
+          273711,
+          903979
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890622,
+        "coordinate_index": 535,
+        "denominator": 3,
+        "numerator": -8,
+        "residues_in_reconstruction_prime_order": [
+          666686,
+          333371,
+          366667
+        ]
+      },
+      {
+        "CRT_residue": 1081294511139807304,
+        "coordinate_index": 537,
+        "denominator": 24411,
+        "numerator": 297440,
+        "residues_in_reconstruction_prime_order": [
+          430570,
+          277011,
+          499750
+        ]
+      },
+      {
+        "CRT_residue": 366726135259445311,
+        "coordinate_index": 542,
+        "denominator": 3,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          333343,
+          666746,
+          733338
+        ]
+      },
+      {
+        "CRT_residue": 764504784614227701,
+        "coordinate_index": 549,
+        "denominator": 24411,
+        "numerator": -90220,
+        "residues_in_reconstruction_prime_order": [
+          853697,
+          49734,
+          658037
+        ]
+      },
+      {
+        "CRT_residue": 238775355119152178,
+        "coordinate_index": 555,
+        "denominator": 8137,
+        "numerator": 7644,
+        "residues_in_reconstruction_prime_order": [
+          451042,
+          669862,
+          294301
+        ]
+      },
+      {
+        "CRT_residue": 554483426581904349,
+        "coordinate_index": 562,
+        "denominator": 8137,
+        "numerator": 10176,
+        "residues_in_reconstruction_prime_order": [
+          639693,
+          497665,
+          41233
+        ]
+      },
+      {
+        "CRT_residue": 404719269341258308,
+        "coordinate_index": 563,
+        "denominator": 24411,
+        "numerator": -157672,
+        "residues_in_reconstruction_prime_order": [
+          94790,
+          445994,
+          74436
+        ]
+      },
+      {
+        "CRT_residue": 1022299241254761959,
+        "coordinate_index": 565,
+        "denominator": 8137,
+        "numerator": 40726,
+        "residues_in_reconstruction_prime_order": [
+          47690,
+          242507,
+          876957
+        ]
+      },
+      {
+        "CRT_residue": 788932161449746851,
+        "coordinate_index": 569,
+        "denominator": 8137,
+        "numerator": -65808,
+        "residues_in_reconstruction_prime_order": [
+          537800,
+          569804,
+          1056471
+        ]
+      },
+      {
+        "CRT_residue": 778431093548130680,
+        "coordinate_index": 573,
+        "denominator": 24411,
+        "numerator": -274384,
+        "residues_in_reconstruction_prime_order": [
+          727103,
+          442179,
+          365622
+        ]
+      },
+      {
+        "CRT_residue": 368348617853686447,
+        "coordinate_index": 576,
+        "denominator": 24411,
+        "numerator": 244616,
+        "residues_in_reconstruction_prime_order": [
+          415697,
+          265824,
+          325493
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890623,
+        "coordinate_index": 579,
+        "denominator": 3,
+        "numerator": -5,
+        "residues_in_reconstruction_prime_order": [
+          666687,
+          333372,
+          366668
+        ]
+      },
+      {
+        "CRT_residue": 567328080452979912,
+        "coordinate_index": 581,
+        "denominator": 8137,
+        "numerator": -47708,
+        "residues_in_reconstruction_prime_order": [
+          124860,
+          490652,
+          754062
+        ]
+      },
+      {
+        "CRT_residue": 798306505327584463,
+        "coordinate_index": 587,
+        "denominator": 24411,
+        "numerator": -125788,
+        "residues_in_reconstruction_prime_order": [
+          235757,
+          31296,
+          44426
+        ]
+      },
+      {
+        "CRT_residue": 244273768355191542,
+        "coordinate_index": 591,
+        "denominator": 24411,
+        "numerator": -46778,
+        "residues_in_reconstruction_prime_order": [
+          841204,
+          200137,
+          684355
+        ]
+      },
+      {
+        "CRT_residue": 594955353516030175,
+        "coordinate_index": 597,
+        "denominator": 24411,
+        "numerator": -102412,
+        "residues_in_reconstruction_prime_order": [
+          249154,
+          942308,
+          928679
+        ]
+      },
+      {
+        "CRT_residue": 944420076731187981,
+        "coordinate_index": 598,
+        "denominator": 8137,
+        "numerator": 81452,
+        "residues_in_reconstruction_prime_order": [
+          95380,
+          485014,
+          653905
+        ]
+      },
+      {
+        "CRT_residue": 131736572860189109,
+        "coordinate_index": 600,
+        "denominator": 309,
+        "numerator": 5012,
+        "residues_in_reconstruction_prime_order": [
+          741141,
+          394886,
+          220730
+        ]
+      },
+      {
+        "CRT_residue": 373486479402116653,
+        "coordinate_index": 602,
+        "denominator": 24411,
+        "numerator": -293536,
+        "residues_in_reconstruction_prime_order": [
+          9738,
+          663048,
+          1050609
+        ]
+      },
+      {
+        "CRT_residue": 844276845497749663,
+        "coordinate_index": 604,
+        "denominator": 24411,
+        "numerator": -84328,
+        "residues_in_reconstruction_prime_order": [
+          235390,
+          6224,
+          221927
+        ]
+      },
+      {
+        "CRT_residue": 4,
+        "coordinate_index": 610,
+        "denominator": 1,
+        "numerator": 4,
+        "residues_in_reconstruction_prime_order": [
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335933,
+        "coordinate_index": 613,
+        "denominator": 1,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          1000029,
+          1000117,
+          1100005
+        ]
+      },
+      {
+        "CRT_residue": 512839706663048813,
+        "coordinate_index": 622,
+        "denominator": 8137,
+        "numerator": -17660,
+        "residues_in_reconstruction_prime_order": [
+          192950,
+          120327,
+          242792
+        ]
+      },
+      {
+        "CRT_residue": 733452270518890630,
+        "coordinate_index": 632,
+        "denominator": 3,
+        "numerator": 16,
+        "residues_in_reconstruction_prime_order": [
+          666694,
+          333379,
+          366675
+        ]
+      },
+      {
+        "CRT_residue": 411885234132489941,
+        "coordinate_index": 634,
+        "denominator": 24411,
+        "numerator": -178492,
+        "residues_in_reconstruction_prime_order": [
+          291797,
+          842133,
+          564755
+        ]
+      },
+      {
+        "CRT_residue": 987145451712870921,
+        "coordinate_index": 636,
+        "denominator": 8137,
+        "numerator": 8140,
+        "residues_in_reconstruction_prime_order": [
+          930350,
+          261677,
+          547099
+        ]
+      },
+      {
+        "CRT_residue": 146834674778821766,
+        "coordinate_index": 640,
+        "denominator": 8137,
+        "numerator": -117640,
+        "residues_in_reconstruction_prime_order": [
+          451764,
+          719994,
+          1039296
+        ]
+      },
+      {
+        "CRT_residue": 15278377762437263,
+        "coordinate_index": 646,
+        "denominator": 8137,
+        "numerator": 48150,
+        "residues_in_reconstruction_prime_order": [
+          608727,
+          391721,
+          651062
+        ]
+      },
+      {
+        "CRT_residue": 366726135259445311,
+        "coordinate_index": 648,
+        "denominator": 3,
+        "numerator": -4,
+        "residues_in_reconstruction_prime_order": [
+          333343,
+          666746,
+          733338
+        ]
+      },
+      {
+        "CRT_residue": 1892896359947988,
+        "coordinate_index": 649,
+        "denominator": 8137,
+        "numerator": 75238,
+        "residues_in_reconstruction_prime_order": [
+          429420,
+          199001,
+          440851
+        ]
+      },
+      {
+        "CRT_residue": 840896673426413998,
+        "coordinate_index": 651,
+        "denominator": 24411,
+        "numerator": 192632,
+        "residues_in_reconstruction_prime_order": [
+          897215,
+          8079,
+          613302
+        ]
+      },
+      {
+        "CRT_residue": 757924716315360915,
+        "coordinate_index": 652,
+        "denominator": 24411,
+        "numerator": -156464,
+        "residues_in_reconstruction_prime_order": [
+          75290,
+          119995,
+          173212
+        ]
+      },
+      {
+        "CRT_residue": 602121318307261816,
+        "coordinate_index": 670,
+        "denominator": 24411,
+        "numerator": 72056,
+        "residues_in_reconstruction_prime_order": [
+          446169,
+          338334,
+          318997
+        ]
+      },
+      {
+        "CRT_residue": 794565781568639650,
+        "coordinate_index": 671,
+        "denominator": 24411,
+        "numerator": -73160,
+        "residues_in_reconstruction_prime_order": [
+          101471,
+          900110,
+          770873
+        ]
+      },
+      {
+        "CRT_residue": 316789726525579603,
+        "coordinate_index": 676,
+        "denominator": 8137,
+        "numerator": 129220,
+        "residues_in_reconstruction_prime_order": [
+          576906,
+          227277,
+          941722
+        ]
+      },
+      {
+        "CRT_residue": 411885234132489941,
+        "coordinate_index": 678,
+        "denominator": 24411,
+        "numerator": -178492,
+        "residues_in_reconstruction_prime_order": [
+          291797,
+          842133,
+          564755
+        ]
+      },
+      {
+        "CRT_residue": 366726135259445315,
+        "coordinate_index": 682,
+        "denominator": 3,
+        "numerator": 8,
+        "residues_in_reconstruction_prime_order": [
+          333347,
+          666750,
+          733342
+        ]
+      },
+      {
+        "CRT_residue": 524106946900834413,
+        "coordinate_index": 683,
+        "denominator": 24411,
+        "numerator": 244370,
+        "residues_in_reconstruction_prime_order": [
+          320327,
+          780941,
+          771607
+        ]
+      },
+      {
+        "CRT_residue": 423558095018835810,
+        "coordinate_index": 684,
+        "denominator": 24411,
+        "numerator": -178016,
+        "residues_in_reconstruction_prime_order": [
+          939764,
+          902441,
+          166587
+        ]
+      },
+      {
+        "CRT_residue": 1044833721730333125,
+        "coordinate_index": 689,
+        "denominator": 24411,
+        "numerator": -113096,
+        "residues_in_reconstruction_prime_order": [
+          302410,
+          563580,
+          834544
+        ]
+      },
+      {
+        "CRT_residue": 709160100566224889,
+        "coordinate_index": 691,
+        "denominator": 8137,
+        "numerator": -67772,
+        "residues_in_reconstruction_prime_order": [
+          156074,
+          613314,
+          392572
+        ]
+      },
+      {
+        "CRT_residue": 726691926376219284,
+        "coordinate_index": 698,
+        "denominator": 24411,
+        "numerator": 293536,
+        "residues_in_reconstruction_prime_order": [
+          990295,
+          337073,
+          49400
+        ]
+      },
+      {
+        "CRT_residue": 1100178405778335929,
+        "coordinate_index": 702,
+        "denominator": 1,
+        "numerator": -8,
+        "residues_in_reconstruction_prime_order": [
+          1000025,
+          1000113,
+          1100001
+        ]
+      },
+      {
+        "CRT_residue": 1,
+        "coordinate_index": 809,
+        "denominator": 1,
+        "numerator": 1,
+        "residues_in_reconstruction_prime_order": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "sparse_entries_sha256": "b29081fe3d5cac182f7ff83778d0e485ebd0f569fbc3a0d3861fe4a0e4d13c8e",
+    "vector_index": 53,
+    "vector_kind": "CANONICAL_KERNEL_DIRECTION"
+  },
+  "schema_version": 1,
+  "spec_hash": "3645380f23d5469661575a4e3af9b7c87fbcaa039329b45ab1536c46d9f394c0",
+  "upstream_hashes": [
+    "14a77f40ed8a337bd4b14c7685c2b2af4260ce9ab53235f61c1be23509e079d8",
+    "27cfbc2c0d190e8bafc64881f33f9629475d5c8b5b1550ebf73d83cd0dc830ea",
+    "408b60483bbb364323794b830124a904e6520fbd55793992eb2a55d13b6b71f1",
+    "44f9c42a63f7977a6c899accf310d0863e7844cbf150c74cd95360f9d403f26f",
+    "52a7f6e6260eedb3de3bf7c5145620863ed8d1d03641640034b86e72ecfd30b7",
+    "6bb104dc6c3899ec3d91c2b1cce68c108008bf550eeb77d7483c814dc24d18fb",
+    "6e72a7292a5695576db563a67bc1bc042dbab5db2c6863af4f499c5fd50b9cd3",
+    "7dc3490963dbb92a35c8ac67572b3a11783ccb4e79e5aa814cd18da38871a98a",
+    "a4fa776faef5afe324c75dba7841954c7f1ae3117bf3d3889a227c426c6b174d",
+    "ac7e40dce2e11d31ef984efcb95a47949c932a63490ea878074201f7178f9c40",
+    "d5c33a1505bd79756c10b399756bdd13807e3542e291568a7aeb120e0342cd7e",
+    "d6d7887d4010181c186c61b6f476e94604e8c8186f3b816cb69daea31fd18a90",
+    "dfe923262471cb7eeb69cf57ca18f02f6c2ba825c452be90c814c25275552c46"
+  ]
+}

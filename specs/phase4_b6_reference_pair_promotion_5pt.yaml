@@ -1,0 +1,83 @@
+schema_version: 1
+stage_id: 5pt-phase4-b6-reference-pair-promotion-v1
+scope: formal_copy_of_frozen_strict_B6_pair_only
+
+source_closure:
+  spec_path: specs/phase4_b6_reference_pair_5pt.yaml
+  spec_raw_sha256: 7f88dae631434865e6cd5af7c0e40d605435d2f8fdf4a384a45b869c82c49e73
+  spec_scientific_sha256: f68b6dfe59df7b910f6aa06d8f08c2403ce38fe74305d14454e5918796448c0f
+  module_path: src/autobcj_minireplay/phase4_b6_reference_pair.py
+  module_sha256: e47f350db744c939080daf88277eae01e6e42cae03a0bb672b6e5ddd09e0d5b4
+  target_module_path: src/autobcj_minireplay/phase4_b6_reference_target.py
+  target_module_sha256: f9f07cd3b374584063943569a26572d76411eb7aca224ca1c3d31c059e625f4c
+  cli_path: scripts/build_phase4_b6_reference_pair.py
+  cli_sha256: 764d3ac990a780e650a8f1b6642cee322e2d62696cf2fb99cbe928fb50d33349
+  test_path: tests/test_phase4_b6_reference_pair.py
+  test_sha256: 2dba3e7629a96af7afc3dc5b0fbb3e9edba6d7e55a8c16aed2943a6e16825e5f
+  pretarget_bytes_sha256: 824738a966894f341d449cd4aae5dd582bf949d1d4a7103833c9f02f96690a34
+  pretarget_sha256: 34758615c9845810ae5774720defc763edf993be0410d57c499f315e1b63b414
+  target_bytes_sha256: e0a7fdbb7db10176db591aef9804644103397d49ea3c0be78ed5c1119892713f
+  target_sha256: 4d9680ad4ee718fb3196e1a7af36384eabd6c94490824af6cfa8bec31cbe4cdc
+  vectors_bytes_sha256: a9dd423913a13556d795725e8ab65aa0864c9666f417998e0f88b26405a5ff4d
+  vectors_sha256: b8a770d3aecc40b3a286206effcb67514cd5d6ad74cecf186023cdec60da490f
+  certificate_bytes_sha256: 3dbc8177cc4ff71effe1d262e5e28cd042a795c152fe28cad00ea26f3a442692
+  certificate_sha256: 0c8e2f08a60d16a52fcbf164c9647898563a7e51975170d674453b170b8d56ff
+  clean_bytes_sha256: af7a5af054bace2121abf4b5d03f4032e26c34d2a1bbd4be7afea3e7e5d08813
+  clean_sha256: 8976577ae0ec9c17a43ed3b0303125d15e9be726b48109c18b65c5cd7707016e
+  source_scratch_object_count: 5
+  old_formal_root_must_remain_absent: artifacts/phase4-b6-reference-pair
+
+live_proof_contract:
+  public_pair_clean_replay_required_before_every_READY: true
+  hash_only_or_clean_only_promotion_forbidden: true
+  scratch_bytes_and_mtimes_unchanged: true
+  fresh_process_pretarget_repeated: true
+  pretarget_precedes_every_lazy_target_open: true
+  forbidden_pretarget_read_count: 0
+  coordinate_count: 10724
+  reference_column_count: 72
+  delta_nonzero_Q_column_count: 14
+  fresh_GF_holdout_count: 2
+
+artifact_plan:
+  formal_root: artifacts/phase4-b6-reference-pair-promotion
+  copied_source_types_in_order:
+    - Phase4B6ReferencePreTargetFreeze
+    - Phase4B6ReferenceTarget
+    - Phase4B6ReferencePairVectors10724
+    - Phase4B6ReferencePairCertificate
+  READY_type: Phase4B6ReferencePairPromotionReady
+  clean_type: Phase4B6ReferencePairPromotionCleanReplay
+  formal_object_count: 6
+  root_last_order: [pretarget, target, vectors, certificate, READY, clean]
+  content_addressed_create_once: true
+  downstream_consumes_only_promotion_root: true
+
+claim_boundary:
+  status: PHASE4_B6_REFERENCE_PAIR_PROMOTED_READY
+  only_frozen_strict_B6_reference_pair_promoted: true
+  graph_sum_complete: false
+  P_LSZ_complete: false
+  Kira_or_IBP_opened: false
+  integration_complete: false
+  prescription_equivalence_complete: false
+  P0: false
+  P1: false
+  P2: false
+  scientific_full_numerator_certificate: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase4_b6_reference_pair_promotion.py
+  module_sha256: c4108a749c18a08868af014de2d619e51b5c16e9cd64ae01472599c6049b2b5d
+  cli_path: scripts/build_phase4_b6_reference_pair_promotion.py
+  cli_sha256: 5fb9e81866c1a8fce2896956003021bc5bf1d5f112684d2e14dd85e29f9d7b90
+  test_path: tests/test_phase4_b6_reference_pair_promotion.py
+  test_sha256: ef972563623f2700bac035d656e8723333f96534d23003effc709640bdea1b5c
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution_gate:
+  no_store_live_proof_registered: true
+  registered_READY_sha256: e4a0ee4ce558cff963c196bf5dec16757166f99ed9d6b2975262ad75b9d7eb88
+  registered_clean_sha256: a9d55ae446ee4f4111d8123d37bd9fb658deb2c73f381280b85dbdabab26e926
+  formal_artifact_write_authorized: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Symmetry Orbits"
+  short_description: "Reduce exact signed symmetry orbits"
+  default_prompt: "Use $symmetry-orbits to reduce a quotient basis into signed cyclic and reflection orbit coordinates."

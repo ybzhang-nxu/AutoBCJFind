@@ -1,0 +1,4 @@
+interface:
+  display_name: "Master Jacobi Routing"
+  short_description: "Compile routed Jacobi descendants exactly"
+  default_prompt: "Use $master-jacobi-routing to compile master numerators into canonically routed Jacobi descendants."

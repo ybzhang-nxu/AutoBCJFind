@@ -1,0 +1,102 @@
+schema_version: 1
+stage_id: 5pt-layered-full-numerator-qds-affine-lift-v1
+
+upstream_production:
+  stage_spec_path: specs/layered_full_numerator_production_5pt.yaml
+  stage_spec_raw_sha256: 3e7ed844ad1f51759e1bc4ed3ae8d87e6274df76cfe74a3e0c7892b95e2d8637
+  stage_spec_canonical_sha256: 20538ae50c060b1cf479d8f4a67cf3a3f277e111d328eb758f16b7c94520b7be
+  production_module_path: src/autobcj_minireplay/layered_full_numerator_production.py
+  production_module_source_sha256: b588ea9d90bf349f25c014dec29c6cd9688a473b8350b17c30616663dfae4616
+  lift_module_path: src/autobcj_minireplay/layered_qds_affine_lift.py
+  lift_module_source_sha256: decdaf870f60400c2d0b2541965a38369ab8770831be2d6596d61130771b9369
+  runner_script_path: scripts/run_layered_qds_affine_lift.py
+  runner_script_source_sha256: 300ddd764886d9a7f6619734947af6ddf66bba636afb31d76e1ac62046dcfd56
+  artifact_dag_module_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_module_source_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  rational_reconstruction_module_path: src/autobcj_minireplay/rational_reconstruction.py
+  rational_reconstruction_module_source_sha256: 6cc42eb62bf62421d17c32e687590f83973805f75846b57d9a6d1cfc1b0b8d63
+  batch_artifact_type: LayeredReconstructionBatchManifest
+  authorized_batch_manifest_sha256: 7dc3490963dbb92a35c8ac67572b3a11783ccb4e79e5aa814cd18da38871a98a
+  candidate_status: MODULAR_AFFINE_CANDIDATE_Q_LIFT_S_PENDING
+  public_group_replay_symbol: replay_reconstruction_group
+
+schedule:
+  group_count: 12
+  logical_cell_count: 36
+  reconstruction_prime_order: [1000033, 1000121, 1100009]
+  D_loop_order: [6, 8]
+  profile_order_by_D_loop:
+    "6": [Dl6-profile-A, Dl6-profile-B]
+    "8": [Dl8-profile-A, Dl8-profile-B]
+  D_spins_by_D_loop:
+    "6": [6, 8, 10]
+    "8": [8, 10, 12]
+  job_order: prime_then_D_loop_then_profile
+  prime_role: RECONSTRUCTION
+  all_twelve_jobs_required_exactly_once: true
+
+canonical_affine_gauge:
+  gauge_id: frozen-orbit-order-final-rref-free-zero-unit-kernel-v1
+  rule: row_reduced_normalized_in_frozen_orbit_coordinate_order
+  orbit_coordinate_count: 1127
+  orbit_coordinates_sha256: 789f05b67ddb8fb33bb215e9c28f9c9c34833af0d1c65c30fb122b948f8e48c3
+  production_final_pivots_common_across_all_12_groups: true
+  particular_free_coordinates_all_zero: true
+  kernel_free_coordinate_submatrix_is_ordered_identity: true
+  same_prime_four_jobs_have_identical_kernel: true
+  cross_prime_pivot_and_free_pattern_identical: true
+  arbitrary_RREF_particular_or_kernel_CRT_forbidden: true
+
+D_spin_affine_reconstruction:
+  coefficient_domain: Q[D_spin]
+  maximum_degree: 1
+  fit_D_spins: [6, 8, 10]
+  required_fourth_point_D_spin: 12
+  overlap_D_spins: [8, 10]
+  same_affine_vector_required_across_D_loop_and_profiles: true
+  second_finite_difference_zero_in_each_of_four_job_triples: true
+  exact_resubstitution_at_all_12_cells_per_prime: true
+  kernel_is_D_spin_independent: true
+
+bounded_rational_reconstruction:
+  algorithm: componentwise_bounded_extended_Euclidean_after_CRT
+  CRT_numerator_bound_A: 100000000
+  CRT_denominator_bound_B: 100000000
+  CRT_modulus_M: 1100178405778335937
+  two_A_B: 20000000000000000
+  require_M_strictly_greater_than_2AB: true
+  bounds_registered_before_batch_access: true
+  apply_to_affine_intercept_slope_and_every_canonical_kernel_entry: true
+  exact_remap_to_every_reconstruction_prime_and_D_spin_required: true
+  failure_status: Q_DS_AFFINE_LIFT_BLOCKED
+
+content_addressed_storage:
+  subdirectory: qds-affine-cas
+  rational_vector_artifact_type: LayeredQDsAffineSparseRationalVector
+  manifest_artifact_type: LayeredQDsAffineLiftManifest
+  clean_replay_artifact_type: LayeredQDsAffineLiftCleanReplay
+  blocker_artifact_type: LayeredQDsAffineLiftBlocker
+  sparse_rational_vectors_only: true
+  create_once_atomic_hardlink: true
+
+parallel_live_closure:
+  worker_count: 12
+  child_thread_count: 1
+  public_group_replay_symbol: replay_reconstruction_group
+  strict_batch_structure_checked_before_workers: true
+  stored_clean_replay_hashes_must_match_live_results: true
+  default_verifier_always_rebuilds_live: true
+
+hard_blocks:
+  validation_primes_or_seed_namespaces_accessible: false
+  sealed_validation_opened: false
+  S_layer_opened: false
+  known_numerator_formula_or_benchmark_accessible: false
+
+claim_boundary:
+  allowed_status: Q_DS_AFFINE_CANONICAL_GAUGE_LIFT_S_PENDING
+  scientific_full_numerator_certificate: false
+  sealed_validation_opened: false
+  S_layer_opened: false
+  known_numerator_formula_or_benchmark_consumed: false
+  remaining_affine_kernel_dimension_may_be_nonzero: true

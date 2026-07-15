@@ -1,0 +1,90 @@
+schema_version: 1
+stage_id: 5pt-nonadjacent-mhv-ten-point-pole-scheme-prediction-v1
+
+upstream:
+  profile_spec_sha256: 29eb27da759abea6b3c166aa70407dde62942b8b7fdcba7b0e9c16620d2bbe92
+  profile_data_sha256: 11f44a067e2b7b296728cb306a51c55ed117db04d79a7767a181e1a72554b926
+  profile_certificate_sha256: fe9aac27609e1ac06174e3895285907e948b58e5bf744acb14d874ff4c35cae5
+  path_b_spec_sha256: 6c9e8de892c59d3b9df3810891361c3107f448674984b62ab5eabfc7f2f76204
+  path_b_input_sha256: 5f0fcf50d7a2daae30c59483ce47656ffbca5cc6ba843ab06b5963fbc0ad85cd
+  path_b_extraction_sha256: cebeb9e24671bb1f5c7f9706dbe86c1251caaf5bc83837a4d2602dbd96dc5faf
+  path_b_certificate_sha256: aa4bdb0c532214920537702800206446a8c44c4a4cbf0ed22762065510f865fa
+  symbolic_manifest_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+  symbolic_table_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  symbolic_certificate_sha256: b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+  helicity_bundle_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  helicity_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+  convention_spec_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  color_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  lsz_spec_sha256: ec95117079c2706a34830c75b90a01a91ca3583bbc117c93971c530d3cd07120
+  lsz_certificate_sha256: 84a6b22c0b640d9c3de0de544deaff8f1339ec32ddbaba4c2eb3d30070b6b245
+
+observable:
+  ring_id: R_12345
+  leading_single_trace_id: S_12345
+  helicity_id: mhv_nonadjacent
+  helicities: [-1, 1, -1, 1, 1]
+  negative_legs_one_based: [1, 3]
+  point_ids:
+    - seed-3101-sheet-positive
+    - seed-3101-sheet-negative
+    - seed-3253-sheet-positive
+    - seed-3253-sheet-negative
+    - seed-3469-sheet-positive
+    - seed-3469-sheet-negative
+    - seed-3671-sheet-positive
+    - seed-3671-sheet-negative
+    - seed-3907-sheet-positive
+    - seed-3907-sheet-negative
+  graph_definition: LSZ_amputated_on_shell_graph_set
+
+tree_audit:
+  backend: T2_explicit_planar_three_and_four_gluon_diagrams
+  primary_reference_offset: 1
+  alternate_reference_offset: 2
+  normalization: "sqrt(2)^3*A5_T2=ParkeTaylor_-+-++"
+  ward_legs: [1, 2, 3, 4, 5]
+  known_one_loop_answer_access: forbidden
+
+dimension_and_normalization:
+  D_loop: d=4-2*epsilon
+  FDH: D_spin=4_and_u=2
+  HV: D_spin=D_loop_and_u=d-2
+  affine_source_rule: weight(d,u)=c0+c1*u
+  loop_normalization: multiply_regular_integral_result_by_sqrt(2)^5
+  scalar_basis: exact_shifted_scalar_5pt_v2
+  scalar_integral_factor: cGamma
+
+universal_prediction:
+  multiplicity: 5
+  b0: 11/3
+  bare_double_pole_rule: -multiplicity_times_tree
+  bare_adjacent_log_rule: +1_times_tree_for_each_adjacent_invariant
+  bare_constant_single_pole_rule: -b0_times_tree
+  FDH_to_HV_finite_shift_rule: -1/3_times_tree
+  formal_finite_remainder_retained_not_target_compared: true
+
+target_boundary:
+  prediction_frozen_before_any_external_target: true
+  finite_BDK_target_present: false
+  finite_BDK_target_imported: false
+  forbidden_target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+
+claim_boundary:
+  nonadjacent_tree_audit_complete: true
+  affine_graph_source_holdouts_complete: true
+  regular_path_A_B_MI_vector_agreement_complete: true
+  universal_pole_scheme_prediction_complete: true
+  prediction_frozen_target_unread: true
+  formula_shaped_ansatz_only: true
+  lsz_amputated_observable_definition_complete: true
+  finite_BDK_target_verified: false
+  finite_remainder_benchmark_complete: false
+  external_field_equivalence_complete: false
+  unregulated_56_graph_integration_equivalence_claimed: false
+  general_ansatz_complete: false
+  gate1_complete: false

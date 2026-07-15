@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "q-standard",
+      "cwd": ".",
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "autobcj_minireplay.cli",
+        "replay-5pt",
+        "specs/5pt_Q_survival.yaml",
+        "--out",
+        "artifacts/performance/q-standard"
+      ]
+    },
+    {
+      "id": "q-full64",
+      "cwd": ".",
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "autobcj_minireplay.cli",
+        "replay-5pt",
+        "specs/5pt_Q_survival_full.yaml",
+        "--out",
+        "artifacts/performance/q-full64"
+      ]
+    }
+  ]
+}

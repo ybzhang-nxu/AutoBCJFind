@@ -1,0 +1,139 @@
+schema_version: 1
+stage_id: 5pt-factorization-kinematics-family-v1
+
+theory:
+  name: pure_yang_mills
+  loops: 1
+  points: 5
+  color_order: [1, 2, 3, 4, 5]
+
+convention_binding:
+  path: specs/conventions_5pt.yaml
+  required_metric_signature: mostly_minus
+  required_momentum_bispinor: "k_{alpha dotalpha}=lambda_alpha tilde_lambda_dotalpha"
+  required_invariant_relation: "<ij>[ji]=s_ij=2*k_i.k_j"
+  required_global_i_policy: common_global_i_stripped_from_tree_and_one_loop_partial_amplitudes
+
+answer_blind_boundary:
+  known_one_loop_answer_access: forbidden
+  benchmark_target_access: forbidden
+  graph_summed_numerator_access: forbidden
+  canonical_MI_vector_access: forbidden
+  permitted_upstream_code:
+    - exact_generic_spinor_point_generator
+    - convention_loader
+    - content_addressed_artifact_primitives
+
+arithmetic_profiles:
+  rational:
+    profile_id: Q_exact_base_r1
+    scalar_encoding: canonical_fraction_numerator_slash_denominator
+    lambdas:
+      - ["2", "5"]
+      - ["3", "3"]
+      - ["7", "-8"]
+      - ["9", "8"]
+      - ["7", "3"]
+    tilde_lambdas:
+      - ["-6", "9"]
+      - ["1", "-1"]
+      - ["-11", "-3"]
+      - ["-685/29", "-480/29"]
+      - ["1237/29", "642/29"]
+  finite_fields:
+    - profile_id: GF1000033_seed8123
+      prime: 1000033
+      prime_requirement: prime_is_prime_and_congruent_to_1_mod_8
+      imaginary_unit: 350504
+      square_root_two: 95913
+      seed: 8123
+      max_attempts: 512
+    - profile_id: GF1000081_seed9341
+      prime: 1000081
+      prime_requirement: prime_is_prime_and_congruent_to_1_mod_8
+      imaginary_unit: 111009
+      square_root_two: 346769
+      seed: 9341
+      max_attempts: 512
+
+parameter_sampling:
+  parameter: tau
+  approach: tau_to_zero
+  exact_rational_values: ["1", "1/2", "1/3", "1/5", "0"]
+  finite_field_lift: numerator_times_inverse_denominator_mod_prime
+  base_parameter: "1"
+  endpoint_parameter: "0"
+  silent_sample_rejection: forbidden
+
+families:
+  soft_holomorphic:
+    family_id_pattern: soft_holomorphic_leg_{leg}
+    cyclic_soft_legs: [1, 2, 3, 4, 5]
+    recoil_legs: [soft_plus_1_mod_5, soft_plus_2_mod_5]
+    deformation: "lambda_s(tau)=tau*lambda_s; tilde_a(tau)=tilde_a+(1-tau)*<s b>/<a b>*tilde_s; tilde_b(tau)=tilde_b+(1-tau)*<a s>/<a b>*tilde_s"
+    analytic_conservation_identity: "lambda_s=(<s b>/<a b>)*lambda_a+(<a s>/<a b>)*lambda_b, so delta k_s+delta k_a+delta k_b=0 identically in tau"
+    branch: holomorphic_soft_positive_helicity
+    exact_normalization: "k_s(tau)=tau*k_s(1) and s_sj(tau)=tau*s_sj(1) for every hard leg j"
+    leading_power_metadata:
+      series_coordinate: tau
+      first_candidate_amplitude_power: -2
+      applies_when_soft_helicity: 1
+      coefficient_may_vanish: false
+      logarithm_coordinate: log_tau
+      verified_by_this_stage: false
+  adjacent_collinear_holomorphic:
+    family_id_pattern: adjacent_collinear_{left}_{right}
+    cyclic_ordered_pairs: [[1, 2], [2, 3], [3, 4], [4, 5], [5, 1]]
+    recoil_legs: [right_plus_1_mod_5, right_plus_2_mod_5]
+    lambda_embedding_ratio_rho: "2"
+    deformation: "v=rho*lambda_i-lambda_j=c_a*lambda_a+c_b*lambda_b with c_a=<v b>/<a b>, c_b=<a v>/<a b>; lambda_j(tau)=lambda_j+(1-tau)*v; tilde_a(tau)=tilde_a-(1-tau)*c_a*tilde_j; tilde_b(tau)=tilde_b-(1-tau)*c_b*tilde_j"
+    analytic_conservation_identity: "delta k_j=(1-tau)*v*tilde_j and delta k_a+delta k_b=-(1-tau)*(c_a*lambda_a+c_b*lambda_b)*tilde_j=-delta k_j"
+    branch: angle_bracket_zero
+    exact_normalization: "<ij>(tau)=tau*<ij>(1) and s_ij(tau)=tau*s_ij(1)"
+    leading_power_metadata:
+      series_coordinate: tau
+      first_candidate_amplitude_power: -1
+      coefficient_may_vanish_by_helicity: true
+      logarithm_coordinate: log_tau
+      verified_by_this_stage: false
+  nonadjacent_collinear_negative_control:
+    family_id_pattern: nonadjacent_collinear_control_{left}_{right}
+    cyclic_ordered_pairs: [[1, 3], [2, 4], [3, 5], [4, 1], [5, 2]]
+    recoil_legs: [right_plus_1_mod_5, right_plus_2_mod_5]
+    lambda_embedding_ratio_rho: "2"
+    deformation: "v=rho*lambda_i-lambda_j=c_a*lambda_a+c_b*lambda_b with c_a=<v b>/<a b>, c_b=<a v>/<a b>; lambda_j(tau)=lambda_j+(1-tau)*v; tilde_a(tau)=tilde_a-(1-tau)*c_a*tilde_j; tilde_b(tau)=tilde_b-(1-tau)*c_b*tilde_j"
+    analytic_conservation_identity: "delta k_j=(1-tau)*v*tilde_j and delta k_a+delta k_b=-(1-tau)*(c_a*lambda_a+c_b*lambda_b)*tilde_j=-delta k_j"
+    branch: angle_bracket_zero_nonadjacent_control
+    exact_normalization: "<ij>(tau)=tau*<ij>(1) and s_ij(tau)=tau*s_ij(1)"
+    leading_power_metadata:
+      series_coordinate: tau
+      first_allowed_color_ordered_amplitude_power: 0
+      forbidden_negative_powers: true
+      logarithm_coordinate: log_tau
+      absence_of_pole_verified_by_this_stage: false
+
+future_factorization_contract:
+  amplitude_normalization: convention_global_i_stripped_color_ordered_partial_amplitude
+  soft_target: "A5^(1) -> S^(0) A4^(1) + S^(1) A4^(0)"
+  collinear_target: "A5^(1) -> sum_h[Split^(0)_(-h) A4^(1) + Split^(1)_(-h) A4^(0)]"
+  epsilon_coefficients: ["epsilon^-2", "epsilon^-1", "epsilon^0"]
+  limit_coefficients: [leading_power, leading_log]
+  scheme_profiles_to_bind_later: [FDH, HV]
+  analytic_branch_to_bind_later: required_before_amplitude_comparison
+  target_status: NOT_BOUND_NOT_EVALUATED
+
+acceptance:
+  status_on_success: EXACT_LIMIT_KINEMATICS_FAMILIES_VERIFIED_ANSWER_BLIND
+  require_arithmetic_profile_count: 3
+  require_family_count: 15
+  require_samples_per_family_and_profile: 5
+  require_exact_mass_shell_for_every_leg_and_sample: true
+  require_exact_momentum_conservation_for_every_sample: true
+  require_soft_normalization_for_every_soft_sample: true
+  require_collinear_normalization_for_every_collinear_sample: true
+  require_isolated_adjacent_endpoint: true
+  require_all_adjacent_channels_nonzero_at_negative_control_endpoint: true
+  one_loop_factorization_verified_on_success: false
+  one_loop_target_consumed_on_success: false
+  benchmark_target_consumed_on_success: false
+  negative_control_pole_absence_verified_on_success: false

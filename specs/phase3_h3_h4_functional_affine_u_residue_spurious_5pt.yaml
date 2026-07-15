@@ -1,0 +1,123 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-functional-affine-u-residue-spurious-v1
+status: PHASE3_H3_H4_FUNCTIONAL_AFFINE_U_RESIDUE_READINESS_VERIFIED
+scope: answer_blind_H3_H4_functional_affine_u_residue_readiness_only
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_functional_affine_u_residue_spurious.py
+  module_sha256: 958e3ca2d8b6476225f13acfc2f2edca2641eaf996c342ff0672b92f8b7e7754
+  script_path: scripts/build_phase3_h3_h4_functional_affine_u_residue_spurious.py
+  script_sha256: 29f2eb7ed8af8fe20ba4b8a023a6ca9cf6cb75d881afbc0a3f944616708f1127
+  test_path: tests/test_phase3_h3_h4_functional_affine_u_residue_spurious.py
+  test_sha256: 09d655ff12ede48e7654ee8f0e98824d1bc628c085bbec1594a47e6129d2c9c4
+  documentation_path: docs/PHASE3_H3_H4_FUNCTIONAL_AFFINE_U_RESIDUE_SPURIOUS.md
+  documentation_sha256: 43d61a2289b9d3d9e8a0d233017e7894a3135435e5a7c5657c424b13bc3d95fa
+  affine_spec_path: specs/phase3_h3_h4_affine_u_hv_source_mi_stream_5pt.yaml
+  affine_spec_raw_sha256: 81bb7ef4da50851b55046f996119a5f19d5f09e5157cbf5b529653335147f603
+  affine_module_path: src/autobcj_minireplay/phase3_h3_h4_affine_u_hv_source_mi_stream.py
+  affine_module_sha256: 576d793f17865bf88cdaade03dd5f203eaf5a514c44c5f9bd8ae5e39c8fb4629
+  reader_module_path: src/autobcj_minireplay/phase3_h3_h4_frozen_profile_adapter_522_reader.py
+  reader_module_sha256: adddc95e803cb32eca98f1b52f9615e84a3efce0ce049b532538b3b296e48613
+  source_core_path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+  source_core_sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  promoted_table_path: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion/Phase4SymbolicDynamicKira522ReductionTable/ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40.json
+  promoted_table_file_sha256: 44cf8f56a905d37911b8b9d79be35c63b537ddcd7619b88243cfd79d48afeade
+  forbidden_target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.mhv_universal_pole_target
+
+read_boundary:
+  external_target_module_value_or_artifact_read: false
+  external_target_imported: false
+  master_integral_evaluated: false
+  full_31_graph_functional_stream_executed: false
+  formal_CAS_written_by_no_store: false
+  promoted_522_table_read_only: true
+  upstream_registered_specs_read_only: true
+
+functional_chart:
+  variable_order: [x, y, z, a, b]
+  coefficient_ring: Frac(Q(d,x,y,z,a,b))[u]_degree_le_1
+  state_count_symbol: u
+  fit_endpoints: [0, 1]
+  FDH_lineage_endpoint: 2
+  fresh_lineage_holdout: 3
+  profiles:
+    - {profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1]}
+    - {profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1]}
+    - {profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1]}
+    - {profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1]}
+  parity_preserves_invariants_and_flips_tr5: true
+
+promoted_522_reader:
+  table_artifact_type: Phase4SymbolicDynamicKira522ReductionTable
+  table_content_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  source_count: 522
+  frozen_472_count: 472
+  promoted_outside_50_count: 50
+  shifted_master_count: 11
+  explicit_promoted_source_coefficient: 0+u*0
+  full_functional_zero_claim: false
+
+registered_endpoint_lineage:
+  affine_stage_id: 5pt-phase3-h3-h4-affine-u-hv-source-mi-stream-v1
+  affine_registered_status: PHASE3_H3_H4_AFFINE_U_HV_SOURCE_MI_STREAM_NO_STORE_REGISTERED
+  u2_predecessor_ordered_profile_source_roots_sha256: 1bee3330fe8f778e1bd92da58398de6b6010a77d7cee266689945db4062b6467
+  u2_predecessor_ordered_profile_MI_roots_sha256: 33c223eb3cc6e58da381e802e4c3e7bb0d2397b7ee60adda322640d6883baef9
+  u3_holdout_root_sha256: d8492d80bb301b4ce5177f13accdfc1ced8d4e9c17844efacb91d163aebbe8ca
+  affine_registered_total_root_sha256: f11f71aa4cb17047252efc711ff1ede2020480d04d653fbd8562377ea98af269
+  lineage_is_pointwise_not_functional_residue_proof: true
+
+residue_taxonomy:
+  nonadjacent_color_ordered_required_zero_gate: [f06, f08, f09, f12, f14]
+  Kira_rational_coefficient_required_zero_gate: [f07, f10, f13, f15, f17]
+  adjacent_physical_blocked: [f05, f11, f16, f18, f19]
+  adjacent_blocker_status: BLOCKED_ON_FOUR_POINT_OR_SPLITTING_TARGET_THEOREM
+  Kira_gate_does_not_claim_master_has_no_Landau_locus: true
+  expected_zero_not_executed: true
+  full_candidate_gate_not_executed: true
+
+selected_probe:
+  default_profiles: [H3_positive, H4_parity_swap]
+  default_graph_id: G5L2-0c3506eaa681d859d8560e8f446ba2b4f3763129ebf51eb3817ab2da68c0e571
+  state_counts: [0, 1, 2, 3]
+  formal_source_count: 522
+  promoted_zero_fill_count: 50
+  probe_is_not_full_stream: true
+
+formal_protocol:
+  artifact_types_root_last:
+    - Phase3H3H4FunctionalResidueContract
+    - Phase3H3H4FunctionalResidueReadiness
+    - Phase3H3H4FunctionalResidueReadinessCleanReplay
+  build_prefix_length: 2
+  clean_replay_appends_terminal_root: true
+  create_once: true
+  zero_write_rebuild_before_clean: true
+  requires_registered_no_store_success_root: true
+
+registration:
+  registration_state: DRAFT_READINESS_UNREGISTERED
+  no_store_registration_authorized: false
+  registered_no_store_success_root_sha256: UNREGISTERED
+  formal_promotion_authorized: false
+  formal_artifact_root: FORBIDDEN_UNREGISTERED
+
+claim_boundary:
+  status: PHASE3_H3_H4_FUNCTIONAL_AFFINE_U_RESIDUE_READINESS_VERIFIED
+  functional_profile_chart_complete: true
+  promoted_522_reader_contract_complete: true
+  registered_u2_u3_lineage_bound: true
+  explicit_promoted_50_zero_slots_materialized: true
+  full_31_graph_functional_522_source_stream_complete: false
+  functional_Kira_coefficient_residue_gate_executed: false
+  functional_nonadjacent_color_residue_gate_executed: false
+  adjacent_factorization_gate_executed: false
+  master_integrals_evaluated: false
+  external_target_read: false
+  formal_CAS_written: false
+  scientific_full_numerator_certificate: false

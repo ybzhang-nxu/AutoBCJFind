@@ -1,0 +1,176 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-frozen-profile-adapter-522-reader-v1
+status: PHASE3_H3_H4_FROZEN_PROFILE_ADAPTER_522_READER_NO_STORE_REGISTERED
+scope: answer_blind_frozen_H3_H4_profile_adapter_and_exact_Qd_522_reader_only
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_frozen_profile_adapter_522_reader.py
+  module_sha256: adddc95e803cb32eca98f1b52f9615e84a3efce0ce049b532538b3b296e48613
+  script_path: scripts/build_phase3_h3_h4_frozen_profile_adapter_522_reader.py
+  script_sha256: 8135c118aea6e76435c5d3f558206a39b9d57a1679ba5c1c75b609e8ed33c456
+  test_path: tests/test_phase3_h3_h4_frozen_profile_adapter_522_reader.py
+  test_sha256: 64ba7274a5822758754e027b463370ca5851ee902b3eb2ec0b27945b52292c9b
+  documentation_path: docs/PHASE3_H3_H4_FROZEN_PROFILE_ADAPTER_522_READER.md
+  documentation_sha256: 783380250891610dcc62573547684df5938e6b6741ac635fd980c5a08d2c447a
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  public_parser_path: src/autobcj_minireplay/symbolic_dynamic_kira_reduction.py
+  public_parser_sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015
+  immutable_H1_H2_streaming_path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+  immutable_H1_H2_streaming_sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+  forbidden_production_imports:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.amplitude_profile_integrand_family
+    - autobcj_minireplay.graph_color_assembly
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.scalar_integrals
+
+read_boundary:
+  external_target_module_value_or_artifact_read: false
+  candidate_numerator_or_Q_lift_read: false
+  graph_source_coefficient_read_or_generated: false
+  MI_evaluated: false
+  Kira_or_IBP_process_started: false
+  QCDLoop_or_scalar_backend_started: false
+  old_472_table_read_or_modified: false
+  H1_H2_engine_modified: false
+  formal_CAS_written: false
+  no_store_only: true
+
+frozen_protocol:
+  selection_root: artifacts/phase3-h1-h4-validation-protocol-selection
+  selection_spec_sha256: 928f1434467f26a7085952588b162cf5aebb0090ca18c9e4700d425f4b82f1f6
+  selection_type: Phase3H1H4ValidationProtocolSelection
+  selection_sha256: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+  selection_bundle_type: Phase3H1H4ValidationProtocolSelectionBundle
+  selection_bundle_sha256: 7cb45fe84c6d4a65fed81f8bafabc46f8ee09dd37212752a932883ef89eef9e8
+  selection_clean_type: Phase3H1H4ValidationProtocolSelectionCleanReplay
+  selection_clean_sha256: ab364043ab2e31fb18df5654aea54b34cb55c8a57e6c2fe8464f5169031405b9
+  complex_base_order:
+    - complex_generic_0
+    - complex_generic_1
+    - complex_generic_2
+    - complex_generic_3
+    - complex_generic_4
+  extra_parity_order:
+    - complex_generic_0_parity_conjugate
+    - complex_generic_1_parity_conjugate
+
+  physical_root: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path
+  physical_spec_sha256: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+  physical_certificate_type: Phase3H1H4Physical2to3PlusI0Path
+  physical_certificate_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_clean_type: Phase3H1H4Physical2to3PlusI0PathCleanReplay
+  physical_clean_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+  physical_point_type: Phase3H1H4Physical2to3PlusI0PathPoint
+  physical_point_sha256s:
+    - 0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd
+    - 62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165
+    - 7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a
+    - c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf
+    - fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a
+  physical_request_order:
+    - physical_2to3_request_0
+    - physical_2to3_request_1
+    - physical_2to3_request_2
+    - physical_2to3_request_3
+    - physical_2to3_request_4
+
+  composition_root: artifacts/phase3-h1-h4-validation-physical-gate-composition
+  composition_spec_sha256: f9e5fcc7dbfdaed2e5196fe09f19fb154f81a97eee72c556b0566e3139f4afdd
+  composition_type: Phase3H1H4ValidationPhysicalGateComposition
+  composition_sha256: 5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8
+  composition_clean_type: Phase3H1H4ValidationPhysicalGateCompositionCleanReplay
+  composition_clean_sha256: 52917bdb32db019babab2e5461d7c463c3479b40a310ce138c6566f3fec0fcf8
+  point_record_count: 12
+
+profile_adapter:
+  point_order: complex_base_then_extra_parity_then_physical_requests
+  adjacent_invariant_order: [s12, s23, s34, s45, s51]
+  pair_lookup: {s12: '12', s23: '23', s34: '34', s45: '45', s51: '15'}
+  reference_rule: cyclic_next_leg
+  profiles:
+    - {helicity_id: H3_adjacent_MHV, compact: '--+++', helicities: [-1, -1, 1, 1, 1]}
+    - {helicity_id: H4_nonadjacent_MHV, compact: '-+-++', helicities: [-1, 1, -1, 1, 1]}
+  profile_count_per_point: 2
+  total_profile_count: 24
+  spinor_payload_recomputed: false
+  polarization_or_graph_source_evaluated: false
+
+promoted_522:
+  root: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion
+  source_spec_sha256: f25939cb04b48f00c5e0dd7b19ac33a44e383bf9ea22775fd58a567dd7dc5c24
+  promotion_spec_sha256: 577a4604ca25593dab3833f1efdc7a93281fdd986b3dbeb5846ece10ee844295
+  raw_type: Phase4SymbolicDynamicKira522RawEvidence
+  raw_sha256: ff51c3a70542953137199d7b833951728e0cf7f8caba19de5c9d277bfed3d45f
+  table_type: Phase4SymbolicDynamicKira522ReductionTable
+  table_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  certificate_type: Phase4SymbolicDynamicKira522Certificate
+  certificate_sha256: 833327e2ea6351f2c82ce843b5950a2ca9f28a2183213bd3316e930cbe6b60b3
+  ready_type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionReady
+  ready_sha256: df6c60a24fd27abbadcca20988a8796467b5cd1b98769fc074d39a37d886f1cd
+  clean_type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionCleanReplay
+  clean_sha256: ae76518c95f1d771dd911807af92efd544c5c2904be0e9df9d0147d8925b2605
+  source_count: 522
+  master_count: 11
+  dense_component_count_per_point: 5742
+  stored_nonzero_shifted_term_count: 341
+  unique_canonical_expression_count: 327
+  output_basis_id: exact_shifted_scalar_5pt_v2
+
+canonical_reader:
+  public_parser: symbolic_dynamic_kira_reduction.CanonicalRational.from_text
+  public_canonicalizer: symbolic_dynamic_kira_reduction.CanonicalRational.from_expr
+  coefficient_field_input: Frac(Q[d,s12,s23,s34,s45,s51])
+  coefficient_field_output: Frac(Q[d])
+  dimension_symbol_preserved: d
+  dimension_substitution_forbidden: true
+  adjacent_invariants_specialized_exactly_over_Q: true
+  dense_zero_components_materialized_with_denominator_one: true
+  denominator_rule: every_specialized_denominator_must_be_a_nonzero_polynomial_in_Q_of_d
+  denominator_zero_action: emit_explicit_no_store_blocker_and_no_reader_proof
+  stored_denominator_check_count_per_point: 341
+  dense_denominator_check_count_per_point: 5742
+  total_dense_denominator_check_count: 68904
+  Kira_or_IBP_execution: false
+
+no_store_contract:
+  proof_status: PHASE3_H3_H4_FROZEN_PROFILE_ADAPTER_522_READER_NO_STORE_VERIFIED
+  blocker_status: PHASE3_H3_H4_522_SPECIALIZATION_DENOMINATOR_BLOCKER
+  adapter_record_count: 24
+  point_specialization_count: 12
+  persistent_artifact_count: 0
+  default_worker_count: 16
+  deterministic_expression_order: canonical_expression_sha256_then_text
+  deterministic_point_order: frozen_protocol_order
+  deterministic_dense_order: point_then_source_ordinal_then_shifted_master_order
+
+registration:
+  registration_state: REGISTERED
+  draft_status: DRAFT_NO_STORE_PROOF_UNREGISTERED
+  registered_status: PHASE3_H3_H4_FROZEN_PROFILE_ADAPTER_522_READER_NO_STORE_REGISTERED
+  no_store_registration_authorized: true
+  adapter_proof_root_sha256: cec43076326c686b3a84afd7f83ea741ed95fd79364c0f219ab52a8252e411f7
+  reader_proof_root_sha256: 84a389d2c7dd6f1b0fc79cd29047bf4705e5ed518f4929f21e5494ec87fbc436
+  no_store_proof_root_sha256: 68291d797fba79112ce1b660139a15cb02a324ccc12ef89b66748f47caa02d30
+  formal_promotion_authorized: false
+  formal_artifact_root: FORBIDDEN_UNREGISTERED
+
+claim_boundary:
+  status: PHASE3_H3_H4_FROZEN_PROFILE_ADAPTER_522_READER_NO_STORE_REGISTERED
+  profile_adapter_implemented: true
+  promoted_522_reader_implemented: true
+  registered_no_store_proof: true
+  complete_31_graph_522_source_stream: false
+  graph_source_coefficients_read_or_generated: false
+  candidate_MI_vector_frozen: false
+  master_integrals_evaluated: false
+  amplitude_assembled: false
+  residue_or_spurious_gate_executed: false
+  external_target_read: false
+  Kira_or_IBP_process_started: false
+  formal_CAS_written: false
+  scientific_full_numerator_certificate: false

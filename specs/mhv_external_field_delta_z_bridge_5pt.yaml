@@ -1,0 +1,204 @@
+schema_version: 1
+stage_id: 5pt-mhv-external-field-delta-z-bridge-audit-v1
+scope: authorize_repository_BDK_MHV_renormalized_LSZ_amputated_observable_without_extra_delta_Z_while_blocking_explicit_residue_decomposition
+
+source_pins:
+  module_path: src/autobcj_minireplay/mhv_external_field_delta_z_bridge.py
+  module_sha256: 2d941a0eb68f4014f8a7cd5db8ee9c41ee2f6566aa40244422c9c8632d610595
+  script_path: scripts/mhv_external_field_delta_z_bridge.py
+  script_sha256: 19248efb3362390880cd4eb454c17f618319daa6cce1daf01c6fcfc7dd784293
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+primary_source_cache_contract:
+  default_cache_root: artifacts/mhv-deltaz-primary-sources
+  cache_role: local_replay_input_only
+  PDF_bytes_enter_content_addressed_artifacts: false
+  automatic_network_fetch_during_build_or_replay: false
+  strict_replay_missing_PDF_policy: FAIL_CLOSED
+  offline_primary_source_cache_bundled: false
+
+primary_source_retrieval:
+  - source_id: giele_zanderighi_2008
+    versioned_url: https://arxiv.org/pdf/0805.2152v2
+    filename: 0805.2152v2.pdf
+    pdf_sha256: 8eb33f33b88e0f0801927131d4535b1aea076c55a47dcbaa6d2ba409ab9e6699
+    pdf_byte_count: 274584
+    pdf_page_count: 24
+    pdftotext_layout_sha256: dd93c31d953a2bb605e3689211b5ef8cf09b5f3488d5c0febd5bf322a3d12284
+    required_text_fragments:
+      - "The unrenormalized one-loop N -gluon results are given in the four dimensional helicity"
+      - "scheme (FDH). The conversion to the ’t Hooft-Veltman (HV) scheme is given by"
+    scoped_finding: unrenormalized_FDH_total_amplitude_and_total_FDH_to_HV_conversion_only_not_a_field_residue_decomposition
+    explicit_Yang_Mills_delta_Z_coefficient_present: false
+
+  - source_id: bern_davies_dennen_huang_nohle_2013
+    versioned_url: https://arxiv.org/pdf/1303.6605v4
+    filename: 1303.6605v4.pdf
+    pdf_sha256: 9d8a8ef81d3331d9a894b0472a638bced0a06f47dcfc8b6be229eba91c5cc864
+    pdf_byte_count: 413087
+    pdf_page_count: 37
+    pdftotext_layout_sha256: 504f4263917bcc88b5b3908635cda0ff0da9cb318abeecfb3835d0675cd705d0
+    required_text_fragments:
+      - "All terms in the bubble-on-external-leg diagrams integrate to zero"
+      - "While it is not necessary to impose these conditions, they greatly simplify the construction."
+    scoped_finding: external_bubble_integration_zero_is_an_auxiliary_representation_condition_not_the_current_residue_bridge
+    explicit_Yang_Mills_delta_Z_coefficient_present: false
+
+  - source_id: nohle_2013
+    versioned_url: https://arxiv.org/pdf/1309.7416v2
+    filename: 1309.7416v2.pdf
+    pdf_sha256: 13e3360e7da10540430acc4b0ad23ad22f9a8bf531130ee655cef57db00fea0b
+    pdf_byte_count: 299760
+    pdf_page_count: 24
+    pdftotext_layout_sha256: cf2eb271c4599cd5e1e272f0fb8614ec29a24a3c3c6ea8302d79246345b95928
+    required_text_fragments:
+      - "vanishes through a cancellation of UV and collinear singularities"
+      - "these integrals need to be included when calculating UV divergences"
+    scoped_finding: net_dimreg_zero_is_a_UV_collinear_cancellation_and_cannot_supply_an_explicit_delta_Z_split
+    explicit_Yang_Mills_delta_Z_coefficient_present: false
+
+  - source_id: runkel_szor_vesga_weinzierl_2020
+    versioned_url: https://arxiv.org/pdf/1906.02218v2
+    filename: 1906.02218v2.pdf
+    pdf_sha256: 737e157baf7081ff9a8c21becf726bfec6fd00de5696dab5faf52b529e949149
+    pdf_byte_count: 374510
+    pdf_page_count: 43
+    pdftotext_layout_sha256: 24d23fef9c969e2cef75e98d0a2c9e23ed0978482c96769fe3274bdbcfdbb910
+    required_text_fragments:
+      - "The relation between the renormalised and the bare amplitude"
+      - "Graph with self-energy corrections on external lines are problematic"
+      - "our relevant set of"
+      - "The l-loop amplitude with n external legs is the sum over all contributing Feynman diagrams"
+      - "field renormalisation and mass renormalisation are performed in the on-shell scheme"
+    scoped_finding: equations_17_35_38_define_the_renormalized_loop_amplitude_on_the_amputated_no_tadpole_graph_set_but_do_not_give_a_Yang_Mills_delta_Z_coefficient
+    explicit_Yang_Mills_delta_Z_coefficient_present: false
+
+  - source_id: bern_dixon_kosower_1993
+    versioned_url: https://arxiv.org/pdf/hep-ph/9302280v1
+    filename: hep-ph-9302280v1.pdf
+    pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+    pdf_byte_count: 93608
+    pdf_page_count: 7
+    pdftotext_layout_sha256: 8cb26d7af52f3c9900a89c0bddf03cf511b91dbe78ba336994f841ffbc5af86f
+    required_text_fragments:
+      - "In terms of these functions, the MS renormalized amplitudes are"
+      - "The parameter δR controls the variant of dimensional regularization scheme"
+    scoped_finding: MSbar_renormalized_MHV_total_amplitudes_with_delta_R_zero_FDH_and_one_HV_but_no_field_residue_decomposition
+    explicit_Yang_Mills_delta_Z_coefficient_present: false
+
+upstream_conventions:
+  spec_path: specs/conventions_5pt.yaml
+  spec_raw_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  spec_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+
+upstream_lsz:
+  stage_spec_path: specs/external_bubble_lsz_projection_5pt.yaml
+  stage_spec_raw_sha256: d52771fb49830af3ad201582bef00cc34765c3a1be2eaaec69038cc294b7e491
+  artifact_spec_sha256: ec95117079c2706a34830c75b90a01a91ca3583bbc117c93971c530d3cd07120
+  primary_source_evidence_path: artifacts/external-bubble-lsz-projection/dag/primary_source_evidence.json
+  primary_source_evidence_sha256: e209f4cdc95acec5a8e5e38ef8cb8b142abe277d502121f6f5459a925758f814
+  authorization_certificate_path: artifacts/external-bubble-lsz-projection/certificates/ScopedExternalBubbleLSZAuthorizationCertificate.json
+  authorization_certificate_sha256: 84a6b22c0b640d9c3de0de544deaff8f1339ec32ddbaba4c2eb3d30070b6b245
+
+upstream_mhv_lineage:
+  pole_stage_spec_path: specs/mhv_ten_point_pole_scheme_gate_5pt.yaml
+  pole_stage_spec_raw_sha256: 4299a24eb0c2db1a9a1e8822a911b0f158bd79ee9bb02fb71c3879aaca6d2e71
+  pole_artifact_spec_sha256: d6b30ebd04b757cfd63865a127029043c20eec123c96f29f7fc69f3d4ab1aaed
+  pole_input_evidence_path: artifacts/mhv-ten-point-pole-scheme-gate/dag/input_evidence.json
+  pole_input_evidence_sha256: 94ecf0eeabb90bea42f05b76843616b6255515c6aa042a0e1c2cda3d6069e630
+  pole_certificate_path: artifacts/mhv-ten-point-pole-scheme-gate/certificates/MHVTenPointPoleSchemeGateCertificate.json
+  pole_certificate_sha256: 45ad3dbb286bf1079194dbea8ea823b6f94d03c2a966ad1dcbe8f5e47f85edd4
+
+  adjacent_finite_stage_spec_path: specs/gate1b_euclidean_finite_smoke_5pt.yaml
+  adjacent_finite_stage_spec_raw_sha256: 4f4663ca43efc3ee010f8f2aa4b1b22879a7443d79c496fb628651ab987dbe1b
+  adjacent_finite_artifact_spec_sha256: 52a1902d471524718d7422e467fef0f9ffa4b81eab5538352997b76dbc5cfa60
+  adjacent_finite_target_path: artifacts/gate1b-euclidean-finite-smoke/dag/post_freeze_bdk_target.json
+  adjacent_finite_target_sha256: 5217f474c0e4805a06603b62fef083739ff34f155e90547161781eff648cac7b
+  adjacent_finite_certificate_path: artifacts/gate1b-euclidean-finite-smoke/certificates/Gate1bEuclideanFiniteSmokeCertificate.json
+  adjacent_finite_certificate_sha256: 80adf612f52b94292ebbbf849d800c53c26a94d7a934203176939d6850097855
+
+  bubble_stage_spec_path: specs/nonadjacent_mhv_bubble_eps1_projection_5pt.yaml
+  bubble_stage_spec_raw_sha256: 457616eb46d1d7f5f7a1cbaed6a0c3de35aaaf89b76fda5115d8924b906cc0e9
+  bubble_artifact_spec_sha256: 07ee4313dc2f1340f394c3623e5acc28f72980b34af5b2daa2e72284e2c97700
+  bubble_certificate_path: artifacts/nonadjacent-mhv-bubble-eps1-projection/certificates/NonadjacentMHVBubbleEpsilonOneProjectionCertificate.json
+  bubble_certificate_sha256: 47b31c50705dfb2adb4b7c7efbdbf8c6dc84e5a239a1df8e87f1d6c9073a5049
+
+  finite_stage_spec_path: specs/nonadjacent_mhv_euclidean_finite_benchmark_5pt.yaml
+  finite_stage_spec_raw_sha256: 06ad4c649cb6ecd28bcfe5c947da847823a13e3259f980f01b1fed303fc82f8b
+  finite_artifact_spec_sha256: 55d9c526ceb3d0af1ab13c2c8a9f89eeee07265ddd6d900652971e3fcd2d8f12
+  finite_certificate_path: artifacts/nonadjacent-mhv-euclidean-finite-benchmark/certificates/NonadjacentMHVEuclideanFiniteBenchmarkCertificate.json
+  finite_certificate_sha256: 8828ee54e59690861b9eaac8e4d7f25ca59f55893ab3e52d51ac4ad37e2bb901
+
+upstream_residual_projection:
+  stage_spec_path: specs/stage_s_lsz_zero_tree_projection_5pt.yaml
+  stage_spec_raw_sha256: 688935c3b87591087a4298813086ed4444af6eebf811225ee316294f8a043585
+  stage_spec_sha256: 22e55f18a6395bb02720f76e283abad7ede82a7db7b1026fefea352057df27ad
+  artifact_root: artifacts/stage-s-lsz-zero-tree-projection
+  certificate_sha256: 344acd52f185bcb16fb1d2c919b01f14a6c90d147ad11b9426a7a0237eb6c51b
+  clean_replay_sha256: c457e361ed6353eb86e6fcba29cad7de308f93dc0afbebc9b36739df24364e89
+
+observable_contract:
+  graph_object: 31_regular_LSZ_amputated_graphs
+  external_self_energy_graphs_omitted: true
+  external_field_term_is_separate: true
+  one_loop_identity: "A_MHV_physical^(1)=P_LSZ(A_graph^(1))+(1/2*sum_i(delta_Z_i))*A_tree^(0)"
+  five_identical_external_gluon_tree_multiplier: "(5/2)*delta_Z_g*A_tree^(0)"
+  Runkel_eq35_eq38_define_renormalized_amplitude_on_amputated_set: true
+  BDK_benchmark_object: MSbar_renormalized_LSZ_amputated_MHV_amplitude
+  additional_numeric_delta_Z_action: FORBIDDEN_WITHIN_THIS_SCOPED_BENCHMARK_CONVENTION
+  delta_Z_g_numeric_value: null
+  delta_Z_g_UV_part: null
+  delta_Z_g_IR_part: null
+
+identifiability_audit:
+  bare_to_MSbar_total_tree_shift: "-11/(2*epsilon)"
+  bare_to_MSbar_role: coupling_renormalization_not_field_residue
+  FDH_to_HV_total_finite_shift: "-1/3"
+  FDH_to_HV_role: total_amplitude_scheme_conversion_not_field_residue
+  massless_external_bubble_net_dimreg_statement: UV_and_collinear_singularities_cancel_but_both_must_be_retained_for_UV_accounting
+  UV_collinear_split_coefficient_frozen: false
+  gauge_fixing_parameter_frozen: false
+  Yang_Mills_two_point_residue_frozen: false
+  field_renormalization_scheme_frozen: false
+  delta_Z_normalization_to_cGamma_CA_frozen: false
+  total_amplitude_shifts_uniquely_determine_delta_Z: false
+  result: BLOCKED_EXPLICIT_YANG_MILLS_DELTA_Z_DECOMPOSITION_NOT_IDENTIFIABLE
+
+minimal_missing_input_contract:
+  required_fields:
+    - gauge_fixing_and_gauge_parameter
+    - field_renormalization_scheme_and_residue_definition
+    - pure_YM_gluon_two_point_transverse_self_energy_coefficient
+    - UV_pole_coefficient
+    - IR_or_collinear_pole_coefficient_and_overlap_prescription
+    - FDH_and_HV_state_content_for_field_residue
+    - cGamma_CA_color_coupling_normalization_and_sign
+    - counterterm_partition_avoiding_double_count_with_bare_to_MSbar_and_FDH_HV_bridges
+  all_required_fields_present: false
+  resolution_rule: supply_all_eight_fields_from_one_compatible_primary_derivation_then_rebuild_without_relabelling_total_amplitude_shifts_as_delta_Z
+
+artifact_plan:
+  evidence_type: MHVExternalFieldDeltaZEvidenceAudit
+  authorization_type: MHVAmputatedObservableAuthorizationCertificate
+  clean_replay_type: MHVAmputatedObservableAuthorizationCleanReplay
+  content_addressed_create_once: true
+  default_output_is_tmp_only: true
+
+release_blocker:
+  status: BLOCKED_OFFLINE_PRIMARY_SOURCE_CACHE_NOT_BUNDLED
+  offline_primary_source_cache_bundled: false
+  offline_self_contained_release: false
+  formal_promotion_authorized: false
+
+claim_boundary:
+  status: MHV_AMPUTATED_OBSERVABLE_AUTHORIZED
+  primary_source_hash_retrieval_complete: true
+  scoped_MHV_amputated_observable_authorized: true
+  additional_numeric_delta_Z_required_or_authorized: false
+  residual_direction_difference_projection_complete: true
+  explicit_MHV_external_field_delta_Z_decomposition_complete: false
+  general_scheme_MHV_physical_amplitude_authorized: false
+  external_self_energy_called_scaleless_zero: false
+  UV_IR_split_guessed: false
+  total_amplitude_scheme_shift_relabelled_as_delta_Z: false

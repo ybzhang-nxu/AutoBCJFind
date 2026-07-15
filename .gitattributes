@@ -1,0 +1,35 @@
+# Normalize source and manifest bytes across platforms.
+* text=auto eol=lf
+
+*.py text eol=lf
+*.md text eol=lf
+*.rst text eol=lf
+*.cff text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.tex text eol=lf export-ignore
+*.bib text eol=lf export-ignore
+*.bst text eol=lf export-ignore
+*.cls text eol=lf export-ignore
+*.sty text eol=lf export-ignore
+*.sha256 text eol=lf
+
+# Paper material is maintained out of band; release builders enforce the same boundary.
+*.pdf binary export-ignore
+/release/paper/** export-ignore
+
+# Locally produced release archives are binary.
+*.tar binary
+*.tar.gz binary
+*.tgz binary
+
+# Exact-vector payloads are data products, not hand-edited source.
+release/affine-family/qds-affine-cas/LayeredQDsAffineSparseRationalVector/*.json linguist-generated=true
+release/affine-family/qds-affine-cas/LayeredQDsAffineLiftManifest/*.json linguist-generated=true
+
+# Defense in depth for callers that use `git archive` instead of the release builder.
+/config/local_performance.json export-ignore
+/artifacts export-ignore
+/runlogs export-ignore

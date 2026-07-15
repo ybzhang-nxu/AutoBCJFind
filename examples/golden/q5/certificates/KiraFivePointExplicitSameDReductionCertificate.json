@@ -1,0 +1,654 @@
+{
+  "artifact_type": "KiraFivePointExplicitSameDReductionCertificate",
+  "content_hash": "c01be240242530e662689a314e471b0ad686aa569c4f7fcbefb73b3fcdb30ae9",
+  "payload": {
+    "backend_independence": {
+      "independent_IBP_reducer_run": false,
+      "status": "BLOCKED_PENDING_SECOND_IBP_BACKEND"
+    },
+    "certificate_id": "KiraFivePointExplicitSameDReductionCertificate-v1",
+    "generic_coefficient_syntax_audit": {
+      "all_coefficients_parsed_and_finite": true,
+      "coefficient_count": 26,
+      "point": {
+        "d": {
+          "denominator": 3,
+          "numerator": 13
+        },
+        "s12": {
+          "denominator": 1,
+          "numerator": -2
+        },
+        "s23": {
+          "denominator": 1,
+          "numerator": -3
+        },
+        "s34": {
+          "denominator": 1,
+          "numerator": -5
+        },
+        "s45": {
+          "denominator": 1,
+          "numerator": -7
+        },
+        "s51": {
+          "denominator": 1,
+          "numerator": -11
+        }
+      }
+    },
+    "identity_entry_count": 11,
+    "independent_residual_audit": {
+      "audit_id": "one_mass_triangle_T3_123_vs_bubble_U2_13",
+      "exact_ratio_residual": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "independent_expected_ratio": {
+        "denominator": 7,
+        "numerator": 30
+      },
+      "independent_input": "closed Feynman-parameter beta integrals for the massless one-mass triangle and bubble; no Kira coefficient is used to construct either scalar integral",
+      "numeric_residual_audit": {
+        "acceptance": "abs(lhs-rhs)/max(1,abs(lhs),abs(rhs)) <= 1e-12",
+        "evaluation": "independent gamma/beta-function scalar integrals in binary64",
+        "observed_bucket": "less_than_1e-14"
+      },
+      "observed_kira_coefficient": {
+        "denominator": 7,
+        "numerator": 30
+      },
+      "point": {
+        "d": {
+          "denominator": 2,
+          "numerator": 9
+        },
+        "s12": {
+          "denominator": 5,
+          "numerator": -7
+        },
+        "s23": {
+          "denominator": 1,
+          "numerator": -3
+        },
+        "s34": {
+          "denominator": 1,
+          "numerator": -5
+        },
+        "s45": {
+          "denominator": 1,
+          "numerator": -7
+        },
+        "s51": {
+          "denominator": 1,
+          "numerator": -11
+        }
+      },
+      "status": "EXACT_AND_NUMERIC_RESIDUAL_ZERO"
+    },
+    "interpretation": "every non-master triangle has a nonempty exported reduction; absence from the master list is never interpreted as vanishing",
+    "nontrivial_entry_count": 10,
+    "observed_master_count": 11,
+    "observed_masters": [
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "positive_propagator_count": 2,
+        "sector": 5
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "positive_propagator_count": 2,
+        "sector": 9
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "positive_propagator_count": 2,
+        "sector": 10
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "positive_propagator_count": 4,
+        "sector": 15
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "positive_propagator_count": 2,
+        "sector": 18
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "positive_propagator_count": 2,
+        "sector": 20
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "positive_propagator_count": 4,
+        "sector": 23
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "positive_propagator_count": 4,
+        "sector": 27
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "positive_propagator_count": 4,
+        "sector": 29
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "positive_propagator_count": 4,
+        "sector": 30
+      },
+      {
+        "family": "pentagon_adjacent_5pt",
+        "indices": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "positive_propagator_count": 5,
+        "sector": 31
+      }
+    ],
+    "reduction_entries": [
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "P5_sameD",
+        "source_indices": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "pentagon",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "P5_sameD"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "B4_hat1",
+        "source_indices": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "B4_hat1"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "B4_hat2",
+        "source_indices": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "B4_hat2"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "B4_hat3",
+        "source_indices": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "B4_hat3"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "B4_hat4",
+        "source_indices": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "B4_hat4"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "B4_hat5",
+        "source_indices": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "B4_hat5"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_123",
+        "source_indices": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s12)",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_124",
+        "source_indices": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(2*d-6)/((d-4)*s45+(-d+4)*s23)",
+            "target_master": "U2_24"
+          },
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s45+(-d+4)*s23)",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_125",
+        "source_indices": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s51)",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_134",
+        "source_indices": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s45+(-d+4)*s12)",
+            "target_master": "U2_14"
+          },
+          {
+            "coefficient": "(2*d-6)/((d-4)*s45+(-d+4)*s12)",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_135",
+        "source_indices": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s34+(-d+4)*s12)",
+            "target_master": "U2_35"
+          },
+          {
+            "coefficient": "(2*d-6)/((d-4)*s34+(-d+4)*s12)",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_145",
+        "source_indices": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s45)",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_234",
+        "source_indices": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s23)",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_235",
+        "source_indices": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(2*d-6)/((d-4)*s51+(-d+4)*s34)",
+            "target_master": "U2_35"
+          },
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s51+(-d+4)*s34)",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_245",
+        "source_indices": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s51+(-d+4)*s23)",
+            "target_master": "U2_25"
+          },
+          {
+            "coefficient": "(2*d-6)/((d-4)*s51+(-d+4)*s23)",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_TRIANGULAR_AND_BACK_SUBSTITUTION_EXPORT",
+        "source_id": "T3_345",
+        "source_indices": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "coefficient": "(-2*d+6)/((d-4)*s34)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "U2_13",
+        "source_indices": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "U2_24",
+        "source_indices": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "U2_35",
+        "source_indices": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "U2_14",
+        "source_indices": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "derivation": "KIRA_OBSERVED_MASTER_IDENTITY",
+        "source_id": "U2_25",
+        "source_indices": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "coefficient": "1",
+            "target_master": "U2_25"
+          }
+        ]
+      }
+    ],
+    "run_evidence": {
+      "back_substituted_equations": 19,
+      "back_substitution_completed": true,
+      "mandatory_integral_count": 21,
+      "mass_reconstruction_enabled": true,
+      "reported_master_count": 11,
+      "reported_total_seconds": "11.0",
+      "triangular_completed": true,
+      "triangular_in_bound_equations": 19,
+      "unreduced_integrals": 0
+    },
+    "schema_version": 1,
+    "scope": {
+      "backend": "Kira 3.1 triangular reduction plus back substitution",
+      "dimension": "D_loop",
+      "family": "pentagon_adjacent_5pt",
+      "source_integrals": "all 21 unit-power scalar pentagon/box/triangle/bubble candidates"
+    },
+    "source_count": 21,
+    "status": "EXPLICIT_SAME_D_REDUCTION_TO_OBSERVED_MASTERS_VERIFIED",
+    "triangle_entry_count": 10,
+    "triangle_zero_claim_count": 0
+  },
+  "schema_version": 1,
+  "spec_hash": "e1f959aba11575d5a15bbdd06a8919c4e71ed3a1908909995eba458f2a6793dd",
+  "upstream_hashes": [
+    "3b607fe06b1147a789cc984e2130b07ed1b71aca47a45cc691ac099fa107d50d"
+  ]
+}

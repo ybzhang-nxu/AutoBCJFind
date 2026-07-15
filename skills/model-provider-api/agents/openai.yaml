@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Provider API"
+  short_description: "Use advisory model providers safely"
+  default_prompt: "Use $model-provider-api to configure an advisory language-model provider without placing it in the exact trust root."

@@ -1,0 +1,67 @@
+schema_version: 1
+stage_id: 5pt-full-basis-quotient-independent-audit-v1
+
+producer_binding:
+  manifest_path: artifacts/full_basis_quotient_bundle.json
+  manifest_sha256: d58589b746e3031133c04391ec583612385c17a89cceec02d1d532089ba38954
+  spec_sha256: 0f0c4878fd57083e260a865fc4df4ee2db1025e921a75d9e04b800ce68cbd895
+  certificate_path: artifacts/full-basis-quotient/certificates/FullBasisQuotientCertificate.json
+  certificate_sha256: 3cc2bdd9ee314675c9eb06f50b98cee83a5a263e7b30ec9ba1964cb9718ef8a0
+  interface_path: artifacts/full-basis-quotient/dag/basis_interface.json
+  interface_sha256: 86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b
+  raw_pool_path: artifacts/full-basis-quotient/dag/raw_pool.json
+  raw_pool_sha256: 2b70a312dd8535cf3cb266f13ebca60a4d4bfc4ac243f205ea971449d903c9d9
+  square_free_path: artifacts/full-basis-quotient/dag/square_free_audit.json
+  square_free_sha256: c4e43fb3093179156b5c8c8b4a800fadea3cf5c347e37d57782144ff210d4059
+  kernel_path: artifacts/full-basis-quotient/dag/cross_layer_kernel.json
+  kernel_sha256: e6da07e4a50477d21195e3821d5f480813c802b2690290d368c63e6b04f55902
+  evaluator_path: artifacts/full-basis-quotient/dag/evaluator_audit.json
+  evaluator_sha256: cd3d499556d78ce7d29bada60b3a01c4b7e57c50f76eb9e3476c985bd427314c
+  producer_source_path: src/autobcj_minireplay/full_basis_quotient.py
+  producer_source_sha256: f3cc5fd96c1c61e5ad54c52e1c6454b1e3520421d934e5fb303327278eac7314
+  evaluator_source_path: src/autobcj_minireplay/full_basis_evaluator.py
+  evaluator_source_sha256: 6fb70039ac22700c2651a13a6eb7188347daeaab7c97eb4b19abe2a7167cf7f7
+
+graph_registry_binding:
+  spec_path: specs/graph_color_registry_5pt.yaml
+  spec_sha256: 1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217
+  required_rule: loop reflection with sign (-1)^core_length
+  pentagon_core_length: 5
+  required_pentagon_character: -1
+
+independence_boundary:
+  implementation: pure_Python_exact_combinatorics_plus_FLINT_minor
+  producer_enumerators_imported: false
+  producer_Singular_invoked: false
+  current_formula_imported: false
+  known_targets_or_coefficients_consumed: false
+
+fresh_holdout:
+  prime: 2000081
+  ambient_dimension: 8
+  D_spin: 10
+  seed: 9173
+
+acceptance:
+  independently_enumerate_raw_N0_N1_N2_and_standard_B0_B1_B2: true
+  verify_epsilon_multilinearity_mass_dimension_and_loop_rank: true
+  build_exact_sparse_contact_transfer_without_producer_code: true
+  discover_rank_kernel_and_pivots_before_count_comparison: true
+  require_all_repeated_Yi_squared_obstructions_and_i_le_j: true
+  check_every_producer_kernel_generator_against_independent_Phi: true
+  bind_graph_registry_reflection_character_minus_one: true
+  distinguish_variable_action_sign_from_numerator_character: true
+  require_active_plus_forced_zero_support_to_cover_full_basis: true
+  reject_forced_nonzero_orbit_sums: true
+  recompute_Burnside_signed_character_projector: true
+  recompute_stored_and_fresh_evaluator_routes_and_tree_descendants: true
+  polarize_every_normal_form_leg_on_fresh_vectors: true
+  require_leg5_ell_dot_epsilon_row_1_0_0_0: true
+  require_AST_poison_boundary_and_no_Singular_invocation: true
+
+claim_boundary:
+  producer_full_basis_quotient_independently_audited: true
+  numerator_solved: false
+  generic_Ds_completeness_proved: false
+  parity_odd_covariants_covered: false
+  gate2_complete: false

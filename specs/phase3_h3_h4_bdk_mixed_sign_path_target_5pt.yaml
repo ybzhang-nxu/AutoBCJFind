@@ -1,0 +1,227 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-bdk-mixed-sign-path-target-v1
+status: PHASE3_H3_H4_BDK_TARGET_FORMAL_REGISTERED
+scope: target_only_mixed_sign_path_aware_BDK_H3_H4_successor
+
+primary_source_pins:
+  identifier: hep-ph/9302280v1
+  pdf_url: https://arxiv.org/pdf/hep-ph/9302280v1
+  pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+  eprint_url: https://export.arxiv.org/e-print/hep-ph/9302280v1
+  eprint_gzip_sha256: 394ded55f156be44872e4ae2871b94532b0ad0b1ea3d047b8d0d9227d9aaabd4
+  decompressed_tex_sha256: 03724a4596cbb57bf08e22c778ee790a62f32f5f3bde0628ac83c6302798276b
+  formula_locations:
+    - definitions_of_L0_L1_L2_Ls1
+    - universal_Vg_including_minus_delta_R_over_3
+    - adjacent_and_nonadjacent_MHV_blocks
+    - Totalamp
+
+upstream_pins:
+  path_inventory_spec_path: specs/phase3_h3_h4_complex_scalar_path_inventory_5pt.yaml
+  path_inventory_spec_sha256: 1e2d5cf4594ec69afe9dbd89d7017178c1a82d90acc3698442cf5c0546c5bfd5
+  path_inventory_module_path: src/autobcj_minireplay/phase3_h3_h4_complex_scalar_path_inventory.py
+  path_inventory_module_sha256: 8862c63ddc3bfa463f9c848b372ff299bb11e3274539a3cd4d58809c637d1c89
+  complex_scalar_module_path: src/autobcj_minireplay/complex_scalar_laurent.py
+  complex_scalar_module_sha256: 52c41da43c35de9b43f888d64f66a97912212029deed9a388230707f4a3f3d79
+  conventions_spec_path: specs/conventions_5pt.yaml
+  conventions_spec_raw_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  conventions_spec_canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  convention_role: delta_R_zero_is_FDH_and_delta_R_one_is_HV
+  selection:
+    path: artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+    artifact_type: Phase3H1H4ValidationProtocolSelection
+    content_hash: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+    file_sha256: 2aeb6326bef8c29db3dc6572127878f529237597e311b5b449321546a4870737
+  physical_points:
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: 0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd
+      file_sha256: 0d5307e58a465a4435786206f726ea671c5c432527849668f5eb02aab6b1cfd5
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: 62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165
+      file_sha256: 091a2ab95f199bb55a387f722e10584fa19fc1acbac091a8abfc06827b2d844a
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: 7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a
+      file_sha256: 44022213bbeff0494c8b8abbfe18cabb72abb81dc8700e3d7c498ae0e29279ca
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf
+      file_sha256: d605346c0688d0c67c3fe4359d93c10536d10e5140618e8ad9168f4da9e1c819
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a
+      file_sha256: 3b557ec3b10c3c5c9a6609b7cf614fc2c995705c0fa5e723a897d9a1073f43ce
+
+target_matrix:
+  helicities: [H3, H4]
+  schemes: [FDH, HV]
+  unique_scalar_paths: 10
+  complex_base_points: 5
+  complex_parity_alias_points: 2
+  physical_points: 5
+  endpoint_points: 12
+  future_target_cells: 48
+  point_order:
+    - complex_generic_0
+    - complex_generic_1
+    - complex_generic_2
+    - complex_generic_3
+    - complex_generic_4
+    - complex_generic_0_parity_conjugate
+    - complex_generic_1_parity_conjugate
+    - physical_2to3_request_0
+    - physical_2to3_request_1
+    - physical_2to3_request_2
+    - physical_2to3_request_3
+    - physical_2to3_request_4
+  production_values_executed_here: 48
+
+branch_contract:
+  path_formula: (1-x)*E+x*P+i*eta*x*(1-x)
+  log_transport: Euclidean_anchor_plus_integral_sprime_over_s
+  dilog_transport: public_complex_scalar_laurent.transport_dilog
+  endpoint_principal_log_or_polylog_fallback: false
+  all_BDK_composite_letters_exact_path_certified: true
+  H3_composite_letters: [s51-s23]
+  H4_composite_letters: [s51-s23, s51-s34, s51-s23-s34, s34-s12, s34-s51, s34-s12-s51]
+  parity_scalar_path_reuse_but_spinor_sheet_recomputed: true
+  unmaterialized_physical_opposite_parity_sheet_claimed: false
+
+scheme_contract:
+  FDH_delta_R: 0
+  HV_delta_R: 1
+  H3_HV_only_extension: universal_Vg_minus_delta_R_over_3
+  H3_HV_no_helicity_specific_extra_term: true
+  convention_mapping_must_be_pinned: true
+
+freeze_input_contract:
+  finite_artifact_root: artifacts/phase3-h3-h4-finite-candidate-assembly
+  finite_stage_id: 5pt-phase3-h3-h4-finite-candidate-assembly-v1
+  finite_scientific_spec_sha256: 9dba272472867fa4d324916831288bbbb9dffcbfeb8f19a79e1b06c1ef1446da
+  pinned_freeze_manifest_sha256: a19428338e4c827f3ca61e7035a8e4390f28564569b38c66c63837e45de9b584
+  manifest_artifact_type: artifact_bundle_manifest
+  prediction_artifact_type: Phase3H3H4FinitePredictionChunk
+  ready_artifact_type: Phase3H3H4FiniteCandidateAssemblyReady
+  prediction_count: 48
+  manifest_envelope_and_member_metadata_read: true
+  member_file_existence_and_root_last_stat_checked: true
+  prediction_member_payload_bytes_read: false
+  ready_member_payload_bytes_read: false
+
+numerical_contract:
+  backend: python-flint-acb
+  backend_version: 0.8.0
+  primary_bits: 192
+  repeat_bits: 224
+  goal_bits: 150
+  primary_minimum_relative_accuracy_bits: 120
+  repeat_minimum_relative_accuracy_bits: 140
+  depth_limit: 40
+  eval_limit: 200000
+  process_start_method: spawn
+  default_workers: 12
+  worker_thread_environment:
+    FLINT_NUM_THREADS: '1'
+    OMP_NUM_THREADS: '1'
+    OPENBLAS_NUM_THREADS: '1'
+    MKL_NUM_THREADS: '1'
+  task_granularity: point_helicity_with_FDH_HV_transport_reuse
+  task_count: 24
+  canonical_cell_order: point_then_helicity_then_scheme
+  primary_repeat_real_and_imaginary_Acb_overlap_required: true
+  midpoint_only_acceptance_forbidden: true
+
+freeze_first_contract:
+  future_candidate_prediction_root_must_exist_before_target_import: true
+  future_target_root_written_last: true
+  future_clean_replay_in_fresh_process: true
+  registered_target_production_entrypoint_exposed_here: true
+  current_focused_validation_is_target_only_and_reads_no_candidate: true
+  build_requires_exact_pinned_existing_freeze_manifest_root: true
+  build_imports_target_only_after_freeze_manifest_validation: true
+  replay_recomputes_all_48_cells_before_clean_append: true
+
+focused_validation_contract:
+  predecessor_cases:
+    - {point: bdk-adjacent-mhv-euclidean-q1, helicity: H3, schemes: [FDH]}
+    - {point: bdk-nonadjacent-mhv-euclidean-q5, helicity: H4, schemes: [FDH, HV]}
+  predecessor_absolute_tolerance: 1e-24
+  synthetic_log_cut_side_negative_control: true
+  synthetic_dilog_winding_cut_side_negative_control: true
+  exact_12_point_24_point_helicity_audit: true
+  no_store_pilot_cell_implemented: true
+  48_cell_production_implemented: true
+  48_cell_production_executed: true
+
+read_boundary:
+  candidate_numerator_read: false
+  finite_manifest_envelope_read: true
+  finite_manifest_member_metadata_read: true
+  finite_prediction_payload_values_read: false
+  finite_ready_payload_read: false
+  coefficient_stream_read: false
+  MI_vector_read: false
+  Kira_or_reduction_read: false
+  current_finite_candidate_values_read: false
+  formal_artifact_write: true
+
+claim_boundary:
+  status: PHASE3_H3_H4_BDK_TARGET_FORMAL_REGISTERED
+  readiness_status: PHASE3_H3_H4_BDK_MIXED_SIGN_PATH_TARGET_READY_FOR_FOCUSED_VALIDATION
+  production_status: PHASE3_H3_H4_BDK_TARGET_FORMAL_REGISTERED
+  registration_blocked_status: NOT_BLOCKED_TARGET_FORMAL_REGISTERED
+  old_Euclidean_targets_reproduced_by_focused_test: true
+  synthetic_branch_paths_required: true
+  registered_48_cell_coverage_changed: true
+  production_target_values_executed: 48
+  formal_target_bundle_written: true
+  formal_clean_replay_written: true
+  H3_H4_amplitude_finite_gate: false
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h3-h4-bdk-mixed-sign-path-target
+  ordered_artifact_types:
+    - Phase3H3H4BDKMixedSignTargetContract
+    - Phase3H3H4BDKMixedSignTargetExactAudit
+    - 48xPhase3H3H4BDKMixedSignTargetChunk
+    - Phase3H3H4BDKMixedSignTargetCertificate
+    - artifact_bundle_manifest
+    - Phase3H3H4BDKMixedSignTargetCleanReplay
+  target_chunk_count: 48
+  build_contract_then_audit_then_chunks_then_certificate_then_manifest_root_last: true
+  clean_replay_separate_fresh_process_root_last: true
+  registered_replay_strict_recursive_zero_write: true
+  content_addressed_create_once: true
+  recursive_inventory_exact_no_symlinks: true
+
+formal_promotion_registry:
+  registration_state: REGISTERED
+  production_build_authorized: false
+  production_replay_authorized: true
+  freeze_manifest_sha256: a19428338e4c827f3ca61e7035a8e4390f28564569b38c66c63837e45de9b584
+  contract_sha256: ea159cc84f43ad0646ef3fc58b28f80f5255c3afce08ae53bbb854c9621e4d8d
+  exact_audit_sha256: 39c755be947123d5ae16486750eea583c0a45455cc76de9c2a84b066c8498472
+  ordered_target_chunks_sha256: fd122a7bc2aadbb8dce633837abfd8b09b5d18d8bfa56e62f65f46f15e2ec7e2
+  certificate_sha256: 4e1423400954624b1bf1122eb108de89bd0664b029f6faffe395b8453308fc08
+  target_manifest_sha256: caa0a890760e13e56b83a6d70aabe2a27fa994d9902ca8321d2698ee0869ab76
+  clean_replay_sha256: ff27421df5a348d62468ad21073f9db70e8af40f978a84a6baeca4ae23251583
+  artifact_writes_executed: 53
+
+source_pins:
+  core:
+    path: src/autobcj_minireplay/bdk_mixed_sign_path_target.py
+    sha256: 768a212f5a427a58e92c5a5debd06499fc853dcce7d84a0bcee39d314d290700
+  adapter:
+    path: src/autobcj_minireplay/phase3_h3_h4_bdk_mixed_sign_path_target.py
+    sha256: 8f5aa65dbd5a8780650b62b61b2653266c0a358a7cebb5a27915685832b05f3c
+  cli:
+    path: scripts/build_phase3_h3_h4_bdk_mixed_sign_path_target.py
+    sha256: d9d67e5f746074e5c25ab6b226c04e376715fdafe6f647a855370597d276b5e1
+  test:
+    path: tests/test_phase3_h3_h4_bdk_mixed_sign_path_target.py
+    sha256: d99457e2bab0782e5ece024c33970091f0db5e35bfc9e64478422b7d40cbb9dd
+  documentation:
+    path: docs/PHASE3_H3_H4_BDK_MIXED_SIGN_PATH_TARGET.md
+    sha256: d53c30a91c0e1981c93ead414531decfc8b3d9dc600385ed046e4aa5e2b81b72

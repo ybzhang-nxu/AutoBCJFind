@@ -1,0 +1,128 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-finite-candidate-assembly-v1
+status: PHASE3_H3_H4_FINITE_CANDIDATE_ASSEMBLY_FORMAL_REGISTERED
+scope: target_unread_frozen_endpoint_exact_coefficient_times_Acb_scalar_finite_assembly
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_finite_candidate_assembly.py
+  module_sha256: 6aeee86eac05fe92f7c4f07a279ebefa9937e2c9c5d68204c008ab315fbc2eb2
+  script_path: scripts/build_phase3_h3_h4_finite_candidate_assembly.py
+  script_sha256: 1db3c47416dfa9ee321cdc19803845ea13c471b1e602b131c1ab1b833d18b5b4
+  test_path: tests/test_phase3_h3_h4_finite_candidate_assembly.py
+  test_sha256: a787eaaf0c3ca89b33cbbbc831a8bb70f1c81eac064c9148552ce96e716e4817
+  documentation_path: docs/PHASE3_H3_H4_FINITE_CANDIDATE_ASSEMBLY.md
+  documentation_sha256: 0c14cacc5d9bca4df1ca0f560a35e761b7a8bb0a0e1fb4b1111894186036727c
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  laurent_module_path: src/autobcj_minireplay/phase3_h3_h4_laurent_pole_log_pretarget.py
+  laurent_module_sha256: 455bc73e99c319d0ed7b96364e22cf8ce7459383111e03e94a1dc5e2512568b3
+  laurent_spec_path: specs/phase3_h3_h4_laurent_pole_log_pretarget_5pt.yaml
+  laurent_spec_sha256: a6c55c32045f308339a56d4af392bb84d4e1d8d7997a33030b30ab8b9c1e09b7
+  scalar_inventory_module_path: src/autobcj_minireplay/phase3_h3_h4_complex_scalar_path_inventory.py
+  scalar_inventory_module_sha256: 8862c63ddc3bfa463f9c848b372ff299bb11e3274539a3cd4d58809c637d1c89
+  scalar_inventory_spec_path: specs/phase3_h3_h4_complex_scalar_path_inventory_5pt.yaml
+  scalar_inventory_spec_sha256: 1e2d5cf4594ec69afe9dbd89d7017178c1a82d90acc3698442cf5c0546c5bfd5
+  scalar_core_module_path: src/autobcj_minireplay/complex_scalar_laurent.py
+  scalar_core_module_sha256: 52c41da43c35de9b43f888d64f66a97912212029deed9a388230707f4a3f3d79
+  P5_module_path: src/autobcj_minireplay/phase3_h3_h4_p5_complex_path_holomorphy_composition.py
+  P5_module_sha256: c8ccdb12ecb079b6203dc7cfaaa7efb6cda3f0593ca347f41ef7f50915c72bc5
+  P5_spec_path: specs/phase3_h3_h4_p5_complex_path_holomorphy_composition_5pt.yaml
+  P5_spec_sha256: b1f94f597c85e60bee7b4e2bea9adf00f45292e65c8275f2c79bff34466bc24a
+  conventions_spec_path: specs/conventions_5pt.yaml
+  conventions_spec_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+
+registered_upstreams:
+  laurent:
+    registered_total_root_sha256: 1d7fbc73508cf05492045524b5c5881cda846dde1b8e24ff3bbc8e29e3d49b96
+    scientific_spec_sha256: 5515997c6f62ff742373793df32b0082d08ae5da10df19695819176d44caeeb5
+    ordered_formal_roots_sha256: 7a4155aa67094f46d0d26a70a0b2f3c7ddb128b2e1824e81dbc22255605ecb12
+    ordered_coefficient_roots_sha256: 1b94ea8f5ab8d7c9b34446ad14cfaed6887a9b3cc458139d0c9f31c4ab7dbc3c
+    profile_count: 24
+    scheme_order: [FDH, HV]
+  scalar_inventory:
+    certificate_sha256: ada4732c4539efab8e64860fdf5d259af3cfe1bcc69b6137cebda39234379c9a
+    inventory_root_sha256: f0d00909518879debc1c14457440d91cce84340e52ddc0c7e7b68f3cda9b211b
+    reuse_ledger_root_sha256: 7d32607e285b48a6678ec93fd4a441a4649024c3d60270e289c86468897d819b
+    unique_path_count: 10
+    scalar_job_count: 100
+    primary_bits: 192
+    repeat_bits: 224
+  P5:
+    registered_total_root_sha256: 68d07d33e6426a49b6bca3cf970905d70626cd3aee6a99c52f4f9a8993428bf4
+    scientific_spec_sha256: 9866ee6fdd73ee65ce379a7480c83e73b88c59c702b7d615663e1dcad1cef120
+    product_authorization_root_sha256: 6bc669a3962752472b69137b23dbbb5b717ae69ae707fd200c5718d8513cf1d4
+    ordered_profile_product_roots_sha256: 64ed56be8d95ea78edcc5bdc91708b0c117aaeeaaa74d54616ee7ca65787b0d8
+    profile_count: 24
+    scheme_product_count: 48
+
+execution_contract:
+  profile_count: 24
+  scheme_order: [FDH, HV]
+  prediction_count: 48
+  laurent_projection_capture_count: 48
+  scalar_unique_path_count: 10
+  scalar_parity_alias_count: 2
+  default_source_workers: 24
+  default_reader_workers: 16
+  default_scalar_workers: 48
+  default_cache_entries: 128
+  live_replays_are_sequential_by_default: true
+
+assembly_contract:
+  master_order: [B4_hat1, B4_hat2, B4_hat3, B4_hat4, B4_hat5, U2_13, U2_24, U2_35, U2_14, U2_25]
+  point_to_scalar_ordinal: [0, 1, 2, 3, 4, 0, 1, 5, 6, 7, 8, 9]
+  box_finite_contraction: C0*I0+C1*I-1+C2*I-2
+  bubble_finite_contraction: C-1*I1+C0*I0+C1*I-1
+  Acb_primary_and_repeat_enclosures_required: true
+  midpoint_only_contraction_forbidden: true
+  assembled_primary_repeat_overlap_required: true
+  P5_zero_through_epsilon0_only: true
+  P5_integral_set_to_zero: false
+  additional_sqrt2_power5_bridge: false
+  additional_numeric_delta_Z: false
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h3-h4-finite-candidate-assembly
+  ordered_artifact_types:
+    - Phase3H3H4FiniteAssemblyContract
+    - Phase3H3H4FiniteAssemblyInputEvidence
+    - Phase3H3H4ExactCoefficientLaurentCapture
+    - Phase3H3H4ComplexScalarInventoryCapture
+    - Phase3H3H4P5EndpointOmissionComposition
+    - 48xPhase3H3H4FinitePredictionChunk
+    - Phase3H3H4FiniteCandidateAssemblyReady
+    - artifact_bundle_manifest
+    - Phase3H3H4FiniteCandidateAssemblyCleanReplay
+  prediction_chunk_count: 48
+  content_addressed_create_once: true
+  build_manifest_root_last: true
+  clean_replay_separate_fresh_live_run_root_last: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  formal_build_authorized: true
+  formal_replay_authorized: true
+  contract_sha256: f28e3b6889d0530c4183a4f70d92f4768364d177854c8c4cb4b6e29058774f43
+  input_evidence_sha256: 20b4f6de9202c968bd5ea6afc7304740f1562ba9b19a3e0cf9f01a89b4c212c6
+  laurent_capture_sha256: 9b34a342ceda755905e813b9f75f4f44da9b97480427d1c885c128bb9609c7d4
+  scalar_capture_sha256: 9dd48fa6389cb8b6b0eda253c7ee78f8f07b1e57c6bdea4e32b69ff8c36413b1
+  P5_composition_sha256: b6e8591438e8ff60ee79630fb9510a2d548f954f4deb42c3627afa9e8a7bd788
+  ordered_prediction_chunks_sha256: bf60bcd154a67b8ef69f2d4c8e2a4ab16c67a2980e8b3ab301081513a88edef3
+  ready_sha256: b1d8a4a9241ad268550f5dd7060badf4ff91b6726c706606c5e958ca7596dbdc
+  manifest_sha256: a19428338e4c827f3ca61e7035a8e4390f28564569b38c66c63837e45de9b584
+  clean_replay_sha256: f4d0f67f862bfbc6d31a0e6debf31956e087040fefbbcf77d7fcd6b225a247c0
+
+claim_boundary:
+  status: PHASE3_H3_H4_FINITE_CANDIDATE_ASSEMBLY_FORMAL_REGISTERED
+  registered_formal_assembly: true
+  finite_candidate_assembled: true
+  candidate_prediction_content_frozen: true
+  P5_endpoint_product_zero_through_epsilon0: true
+  residue_gate_executed: false
+  spurious_pole_cancellation_verified: false
+  post_freeze_target_read_authorized: false
+  external_target_read: false
+  H3_H4_amplitude_finite_gate: false
+  P5_integral_zero: false
+  general_scheme_physical_amplitude: false
+  scientific_full_numerator_certificate: false

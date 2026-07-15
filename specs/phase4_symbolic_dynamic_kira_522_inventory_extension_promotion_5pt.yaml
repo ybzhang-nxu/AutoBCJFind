@@ -1,0 +1,83 @@
+schema_version: 1
+stage_id: 5pt-phase4-symbolic-dynamic-kira-522-inventory-extension-promotion-v1
+scope: root_last_formal_copy_of_scratch_certified_522_reduction_only
+
+source_closure:
+  spec_path: specs/phase4_symbolic_dynamic_kira_522_inventory_extension_5pt.yaml
+  spec_raw_sha256: 2394cd9c2e52f612b0d30cb04a5dee1d63bc8c558a25d878494922845bea0173
+  spec_scientific_sha256: f25939cb04b48f00c5e0dd7b19ac33a44e383bf9ea22775fd58a567dd7dc5c24
+  module_path: src/autobcj_minireplay/phase4_symbolic_dynamic_kira_522_inventory_extension.py
+  module_sha256: b288f5ebd51a418635d59ffb0683d864974e18c1214906eda28ecf88fd8d3d51
+  cli_path: scripts/build_phase4_symbolic_dynamic_kira_522_inventory_extension.py
+  cli_sha256: 7fa9ec9682db04f5924ec095fa10b0a2f1fe25ad805f64a52cd9d809a1d2eaf2
+  test_path: tests/test_phase4_symbolic_dynamic_kira_522_inventory_extension.py
+  test_sha256: ad149e8c342b5edafbc07e2a01f1c6f06da2f6d81a1728310ab1acf118e57db5
+  raw_type: Phase4SymbolicDynamicKira522RawEvidence
+  raw_sha256: ff51c3a70542953137199d7b833951728e0cf7f8caba19de5c9d277bfed3d45f
+  raw_bytes_sha256: f2afc39c222d2b946bbf3bc6be2b5d48aaeb61bc0859d59a4abdb1a0fb3c0031
+  table_type: Phase4SymbolicDynamicKira522ReductionTable
+  table_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  table_bytes_sha256: 44cf8f56a905d37911b8b9d79be35c63b537ddcd7619b88243cfd79d48afeade
+  certificate_type: Phase4SymbolicDynamicKira522Certificate
+  certificate_sha256: 833327e2ea6351f2c82ce843b5950a2ca9f28a2183213bd3316e930cbe6b60b3
+  certificate_bytes_sha256: 3e1ec6434e46bbaf19d340a5638f9e12aa27fcc136eab79bd4d69325f9094380
+  clean_type: Phase4SymbolicDynamicKira522CleanReplay
+  clean_sha256: 0ff180b1beccdada289cf62ee251d565848838951f788d8bc64dc3f14e7842df
+  clean_bytes_sha256: 0421c2143ac601953376570496d0d28c894ef3c8e1f5883babca4868087b5da2
+  source_scratch_object_count: 4
+  unpromoted_formal_root_must_remain_absent: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension
+
+live_proof_contract:
+  public_source_clean_replay_required_before_every_READY: true
+  hash_only_or_clean_only_promotion_forbidden: true
+  source_scratch_bytes_and_mtimes_must_remain_unchanged: true
+  copy_raw_table_certificate_byte_identical: true
+  source_count: 522
+  symbolic_zero_count: 296
+  ordinary_nonzero_count: 226
+  master_count: 11
+  same_D_overlap_components: 5192
+  shifted_overlap_components: 5192
+  composition_components: 5742
+  fresh_GF_same_D_components: 5742
+  fresh_GF_shifted_components: 5742
+
+artifact_plan:
+  formal_root: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion
+  copied_source_types_in_order:
+    - Phase4SymbolicDynamicKira522RawEvidence
+    - Phase4SymbolicDynamicKira522ReductionTable
+    - Phase4SymbolicDynamicKira522Certificate
+  READY_type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionReady
+  clean_type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionCleanReplay
+  formal_object_count: 5
+  root_last_order: [raw, table, certificate, READY, clean]
+  content_addressed_create_once: true
+  downstream_consumes_only_promotion_root: true
+
+claim_boundary:
+  status: PHASE4_SYMBOLIC_DYNAMIC_KIRA_522_INVENTORY_EXTENSION_PROMOTED_READY
+  only_522_inventory_extension_reduction_table_promoted: true
+  old_same_472_table_or_API_modified: false
+  P0: false
+  P1: false
+  P2: false
+  integration_complete: false
+  amplitude_complete: false
+  scientific_full_numerator_certificate: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase4_symbolic_dynamic_kira_522_inventory_extension_promotion.py
+  module_sha256: 57210cd7ffee4b6893af8f925a0f4b471fab180aa72366bb8634e5f4e0fc2f8c
+  cli_path: scripts/build_phase4_symbolic_dynamic_kira_522_inventory_extension_promotion.py
+  cli_sha256: e260a4c2171977f0594c9f4d23088ccbc5676f5f47758e209d2e53ff036ed854
+  test_path: tests/test_phase4_symbolic_dynamic_kira_522_inventory_extension_promotion.py
+  test_sha256: 7e2ffdaa5710e25bc5f041ee6587a64b6738b7c75cdce73f95e8501854eeec72
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution_gate:
+  no_store_live_proof_registered: true
+  registered_READY_sha256: df6c60a24fd27abbadcca20988a8796467b5cd1b98769fc074d39a37d886f1cd
+  registered_clean_sha256: ae76518c95f1d771dd911807af92efd544c5c2904be0e9df9d0147d8925b2605
+  formal_artifact_write_authorized: true

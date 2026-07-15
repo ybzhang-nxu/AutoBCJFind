@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "installed_at": "2026-07-10",
+  "status": "UPSTREAM_TESTS_PASSED",
+  "path_entry": "$HOME/.local/bin",
+  "primary_backend": {
+    "name": "Kira",
+    "version": "3.1",
+    "git_commit": "5760f42f8decd7eb5474c780db75b5e5e7b450a0",
+    "wrapper": "$HOME/.local/bin/kira",
+    "binary": "$HOME/.local/opt/kira-3.1-flint/bin/kira",
+    "binary_sha256": "ff7f5c1150905b813a63d85d47f986bd14a06516b1c32b7ab2c5ad4449c787ba",
+    "build": {
+      "mode": "release",
+      "lto": true,
+      "architecture": "znver4",
+      "weight_bits": 64,
+      "mpi": false,
+      "jemalloc": true,
+      "firefly": true,
+      "flint": true
+    }
+  },
+  "symbolic_backend": {
+    "name": "FORM",
+    "version": "4.3.1",
+    "git_commit": "722a8a62ef4b91e8b5cb46a2ccbf550af03ebf5e",
+    "scalar_wrapper": "$HOME/.local/bin/form",
+    "threaded_wrapper": "$HOME/.local/bin/tform",
+    "scalar_binary": "$HOME/.local/opt/form-4.3.1/bin/form",
+    "threaded_binary": "$HOME/.local/opt/form-4.3.1/bin/tform",
+    "scalar_binary_sha256": "cfebc87e6ba32f5ec38a4b67c51bc67d5a82938d7b61293c511e8bf813e87557",
+    "threaded_binary_sha256": "f101468f394d89ab4bb8ae8bb057e75e5fda29c4876a618c5dccf271ed42b0c3",
+    "build": {
+      "scalar": true,
+      "threaded": true,
+      "parform": false,
+      "native_architecture": true,
+      "max_verified_workers": 96
+    }
+  },
+  "dependencies": {
+    "FireFly": {
+      "version": "2.0.3",
+      "git_commit": "72e9e3cd1b05e2ba56edd7dbe0725251df8cb256",
+      "library_sha256": "584ec7f94f21ca96a8484780d92edcc4f0849cee82b57308cf66b44a151ae5a3"
+    },
+    "FLINT": {
+      "version": "2.8.4",
+      "source_sha256": "61df92ea8c8e9dc692d46c71d7f50aaa09a33d4ba08d02a1784730a445e5e4be",
+      "library_sha256": "7628e799c38af9929533ff352622b22bf13527416a102c26afa9a4d21dff6117"
+    },
+    "Fermat": {
+      "version": "7.9b",
+      "archive_url": "https://home.bway.net/lewis/fermat64/Ferl7.tar.gz",
+      "archive_sha256": "67954cc4cbc6e96b8a2080e142e0ce7cad05d1036edc928e6600de47888a606c",
+      "binary": "$HOME/.local/opt/Ferl7/fer64",
+      "binary_sha256": "cca7f136820e21be0b9f8a23a0efe9289ce62e59d0e88702150809d9815dfc2d"
+    },
+    "GiNaC": "1.8.7",
+    "CLN": "1.3.7",
+    "yaml-cpp": "0.8.0",
+    "GMP": "6.3.0",
+    "MPFR": "4.2.1",
+    "jemalloc": "5.3.0"
+  },
+  "runtime": {
+    "FERMATPATH": "$HOME/.local/opt/Ferl7/fer64",
+    "LD_LIBRARY_PATH_prepend": "$HOME/.local/opt/kira-deps-ubuntu24/usr/lib/x86_64-linux-gnu",
+    "wrapper_sets_runtime_environment": true
+  },
+  "upstream_verification": {
+    "passed": 7,
+    "failed": 0,
+    "tests": [
+      "firefly:bunch",
+      "firefly:normal",
+      "firefly:safe",
+      "firefly:save write",
+      "firefly:save read",
+      "Kira:prop2L__1",
+      "Kira:hqet2L_III_H__1"
+    ],
+    "local_log": "$HOME/.local/src/kira-3.1-build-flint/meson-logs/testlog.txt"
+  },
+  "symbolic_verification": {
+    "form_tests": 227,
+    "form_assertions": 856,
+    "tform_tests": 227,
+    "tform_assertions": 852,
+    "failed": 0,
+    "parallel_smoke_workers": 96,
+    "parallel_smoke_result": "1024*x^10",
+    "local_record": "$HOME/.local/opt/form-INSTALL.md"
+  },
+  "five_point_project_status": "SAME_D_SCALAR_RANK_PROBE_SEED_AND_ORDERING_STABLE",
+  "five_point_rank_probe": {
+    "scope": "same-D scalar five-denominator family and recursive subsectors",
+    "profile_count": 3,
+    "integral_orderings": [1, 2],
+    "same_D_scalar_master_rank": 11,
+    "certificate_content_hash": "525c0f9917175e5b03f960a72a058d26d4ea272796599ce9904e2abab8277a56",
+    "manifest_content_hash": "9c5f425fa8a6d778e7efbe9b2465982b551aa5c25ab62baeb925f0b946bba888",
+    "shifted_D_basis_certified": false,
+    "explicit_reduction_coefficients_published": false,
+    "independent_IBP_reducer_run": false
+  },
+  "scientific_scope_note": "Upstream installation tests prove deployability only. The separate five-point probe certifies a seed/order-stable same-D scalar rank, not the shifted-D canonical basis or a project reduction."
+}

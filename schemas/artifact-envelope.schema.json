@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artifact-envelope.schema.json",
+  "title": "AutobcjFind public ArtifactEnvelope v1",
+  "description": "The compact envelope written by ArtifactStore. content_hash is SHA-256 over canonical JSON of schema_version, kind, payload, and sorted unique parents.",
+  "type": "object",
+  "required": ["schema_version", "kind", "payload", "parents", "content_hash"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "kind": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "payload": {
+      "description": "Any strict JSON value. Scientific exact rationals are serialized by their typed model before storage."
+    },
+    "parents": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/sha256"},
+      "uniqueItems": true,
+      "description": "ArtifactStore additionally requires lexicographic sort order."
+    },
+    "content_hash": {"$ref": "#/$defs/sha256"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

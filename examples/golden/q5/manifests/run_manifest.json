@@ -1,0 +1,47 @@
+{
+  "artifact_type": "run_manifest",
+  "content_hash": "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:17Z"
+  },
+  "payload": {
+    "engine": "vendored_stage04i_full_q_space",
+    "manifest_hash": "8fe8ef130a4f0ad8f70b08106a49207c5486bd38976901c4d49dbb599c6919c9",
+    "prescription": {
+      "equality": "strict_fixed_routing_pointwise",
+      "routing": "fixed_adjacent_loop_routing",
+      "scaleless": "retained",
+      "state_sum": "ordinary_physical",
+      "surface_terms": "not_quotiented"
+    },
+    "profile": {
+      "D": 6,
+      "prime": 1000003
+    },
+    "project": "AutoBCJ-MinReplay",
+    "sample_count": 64,
+    "seeds": {
+      "full_cut": 3600000,
+      "full_external": 3500000,
+      "holdout_cut": 4000000,
+      "holdout_external": 3900000,
+      "master": 3200000,
+      "rank_cut": 3400000,
+      "rank_external": 3300000,
+      "reflection_cut": 3800000,
+      "reflection_external": 3700000
+    },
+    "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+    "stage_id": "5pt-Q-survival-minireplay",
+    "theory": {
+      "loops": 1,
+      "name": "pure_yang_mills",
+      "points": 5
+    }
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "99429cfa6157c462e62ba80977225ac747a1640e3df1444b20ce14adfdab8d2b"
+  ]
+}

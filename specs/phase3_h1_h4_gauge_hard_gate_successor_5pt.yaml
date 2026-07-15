@@ -1,0 +1,263 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h4-gauge-hard-gate-successor-v1
+status: BLOCKED_ON_40_FUNCTIONAL_GAUGE_STREAMS_AND_FINAL_CANDIDATE_LINEAGE
+scope: target_unread_functional_epsilon_to_k_MI_zero_readiness_not_a_gauge_proof
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_h1_h4_gauge_hard_gate_successor.py, raw_sha256: e1b92e9a0cee32a80ac5426627314bd3d06e24db9fd9ef284e647ebf14753cdc}
+  script: {path: scripts/build_phase3_h1_h4_gauge_hard_gate_successor.py, raw_sha256: d7d57d6c5be4ac547898b360c630782603f3cb451ee344bdbcb7f161f7a5bf0b}
+  test: {path: tests/test_phase3_h1_h4_gauge_hard_gate_successor.py, raw_sha256: f645023d02f0f10d1595c765931fe9317a666d4e22c9baac6a83b14a661204da}
+  documentation: {path: docs/PHASE3_H1_H4_GAUGE_HARD_GATE_SUCCESSOR.md, raw_sha256: d4f832f901f020a4f40ad01d15b85421e5a6ff4ab8e962d2346adec4c135f465}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  gate0_module: {path: src/autobcj_minireplay/gate0_audit.py, raw_sha256: 858c29e2eef8a6ebdcff9a863e73b6a6b399c5596b29bb70f962c538ea147a11}
+  gate0_spec: {path: specs/5pt_numerator_gate0.yaml, raw_sha256: 7172c3b088ec09d65e3a1aa53cebb6f6a3c7e4ad3b7ff4b43a27f58d617b1321}
+  helicity_module: {path: src/autobcj_minireplay/helicity_kinematics.py, raw_sha256: b770fa0d641d979adc9c489421791a35b164aa55269b789fbbe1314c987974ee}
+  helicity_spec: {path: specs/helicity_kinematics_5pt.yaml, raw_sha256: 032b6dee3bd183852512cb78a8b8109d9d8c6334089e4438c495941d68743762}
+  single_minus_module: {path: src/autobcj_minireplay/single_minus_current_formula.py, raw_sha256: 62f08b8e1babe8210d57d7551eb0309cde419895c942bf32530a468affd36714}
+  single_minus_spec: {path: specs/single_minus_ten_point_current_formula_5pt.yaml, raw_sha256: 8f066b17e163be9d37ad14e223485483c309ebaa3ce71fd5a78f14d3917e8545}
+  H1_H2_successor_module: {path: src/autobcj_minireplay/phase3_h1_h2_rational_function_formal_successor.py, raw_sha256: 158504363c08db11922cbad416314bab1ef9f5573bdcd36d996a83530cdfd624}
+  H1_H2_successor_spec_science:
+    path: specs/phase3_h1_h2_rational_function_formal_successor_5pt.yaml
+    scientific_sha256: ef7622e2e4fcc9d87c761b19014cd95a7b520265e1e3a14b48994361f6a245e1
+  H3_H4_functional_module: {path: src/autobcj_minireplay/phase3_h3_h4_functional_affine_u_residue_spurious.py, raw_sha256: 958e3ca2d8b6476225f13acfc2f2edca2641eaf996c342ff0672b92f8b7e7754}
+  H3_H4_functional_spec: {path: specs/phase3_h3_h4_functional_affine_u_residue_spurious_5pt.yaml, raw_sha256: 50f73f3f13411068e3a8b944e51038c26068c8de78462bb0acfc646203a3df32}
+  particular_11MI_spec: {path: specs/full_basis_affine_particular_symbolic_kira_reduction_matrix_promotion_5pt.yaml, raw_sha256: 8ea1bd2745611cb32c9a2bc59924043ddbe178522597ef547ff6cc4989eb201b}
+  old_472_spec: {path: specs/symbolic_dynamic_kira_reduction_5pt.yaml, raw_sha256: b1b2374d54f98acc6a68802b710dd1328c1146f1ffe388c73ae66388c661596e}
+  old_472_table:
+    path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionTable.json
+    raw_sha256: 4ee7659b5b4934b8a71e7d3e9a833c5f9bca1ec69661c2c767501dd215a87ec5
+    artifact_type: SymbolicDynamicKiraReductionTable
+    content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  route_scaleless_module: {path: src/autobcj_minireplay/stage_s_all207_fixed_profile_lsz_dimreg_quotient.py, raw_sha256: ef256f826a71471f6941c537162a831f2d4be6207d38e52f689993807bdeee4f}
+  route_scaleless_spec: {path: specs/stage_s_all207_fixed_profile_lsz_dimreg_quotient_5pt.yaml, raw_sha256: f820adafc69f8f50dea68b5b0337f53f2ac3ec91451b151edcf83d60d1e438dc}
+  route_scaleless_witness:
+    path: artifacts/stage-s-all207-fixed-profile-lsz-dimreg-quotient/StageSAll207CanonicalRoute296ScalelessWitness/606c508dc5a5b78d474a152af6d51fd32607f451a7561fb4416d05512d78a4cd.json
+    raw_sha256: f209cdf0735088fbf34858796ab8fad0a6c96a740e5f5bd9a506a9a5cfe46fdb
+    artifact_type: StageSAll207CanonicalRoute296ScalelessWitness
+    content_sha256: 606c508dc5a5b78d474a152af6d51fd32607f451a7561fb4416d05512d78a4cd
+  promoted_522_spec: {path: specs/phase4_symbolic_dynamic_kira_522_inventory_extension_promotion_5pt.yaml, raw_sha256: f32a24cbc4ece19ca14256b1488c083cf8ea6bd5c6cbc118b93cc86f296017dd}
+  promoted_522_table:
+    path: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion/Phase4SymbolicDynamicKira522ReductionTable/ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40.json
+    raw_sha256: 44cf8f56a905d37911b8b9d79be35c63b537ddcd7619b88243cfd79d48afeade
+    artifact_type: Phase4SymbolicDynamicKira522ReductionTable
+    content_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  P_LSZ_module: {path: src/autobcj_minireplay/stage_s_lsz_zero_tree_projection.py, raw_sha256: 7c96d5a38ec17d8d20d7782b3309ae42aa13557176a7ec02a9ad4e7bacb7528e}
+  P_LSZ_spec: {path: specs/stage_s_lsz_zero_tree_projection_5pt.yaml, raw_sha256: 688935c3b87591087a4298813086ed4444af6eebf811225ee316294f8a043585}
+  P_LSZ_graph_audit:
+    path: artifacts/stage-s-lsz-zero-tree-projection/StageSLSZGraphKernelAudit/1efb1cc1908eb32ff0c0bd794eee3f3a56dc0ff444062e5a426c6fff7f679e3d.json
+    raw_sha256: b53766ec4e40625ef07dad8b94abfbaab0c360956ffa21a23862c4b9d9cce23d
+    artifact_type: StageSLSZGraphKernelAudit
+    content_sha256: 1efb1cc1908eb32ff0c0bd794eee3f3a56dc0ff444062e5a426c6fff7f679e3d
+  forbidden_target_modules:
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+
+historical_evidence_boundary:
+  records:
+    - evidence_id: gate0_T1_T2_four_five_point_tree_Ward
+      evidence_level: exact_tree_amplitude_only
+      exact_backend_leg_checks: 36
+      graph_source_or_MI_replacement_stream: false
+      consumed_by_gauge_hard_gate: false
+    - evidence_id: exact_helicity_adjacent_MHV_tree_Ward
+      evidence_level: exact_tree_only_kinematics_prerequisite
+      canonical_MI_coefficients_consumed: false
+      consumed_by_gauge_hard_gate: false
+    - evidence_id: single_minus_ten_point_tree_Ward_inside_current_formula_stage
+      evidence_level: point_level_tree_audit_not_one_loop_Ward
+      exact_tree_Ward_checks: 100
+      function_theorem_claimed: false
+      consumed_by_gauge_hard_gate: false
+    - evidence_id: H1_H2_normal_polarization_functional_successor
+      evidence_level: normal_polarization_472_source_FDH_functional_candidate
+      per_leg_epsilon_to_k_stream_count: 0
+      consumed_by_gauge_hard_gate: false
+    - evidence_id: H3_H4_normal_polarization_functional_readiness
+      evidence_level: normal_polarization_522_dense_interface_full_stream_missing
+      per_leg_epsilon_to_k_stream_count: 0
+      consumed_by_gauge_hard_gate: false
+    - evidence_id: affine_particular_normal_helicity_11MI_matrix
+      evidence_level: finite_normal_helicity_particular_not_final_candidate
+      per_leg_epsilon_to_k_profile_count: 0
+      consumed_by_gauge_hard_gate: false
+  all_records_historical_not_consumed: true
+  point_or_tree_cannot_prove_functional_MI_zero: true
+
+reduction_witness_contract:
+  old_472:
+    source_count: 472
+    route_scaleless_count: 296
+    ordinary_count: 176
+    canonical_shifted_master_count: 11
+    may_substitute_for_522: false
+  promoted_522:
+    source_count: 522
+    route_scaleless_count: 296
+    ordinary_count: 226
+    promoted_ordinary_extension_count: 50
+    canonical_shifted_master_count: 11
+    ordered_exponents_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+    route_scaleless_exponents_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+    ordinary_exponents_sha256: ab0df3792da916847161382b962fd079dd2b551ce0bd203e2c926f8cd5a526b6
+  scaleless_rows_require_independent_route_witness: true
+  ordinary_rows_are_summed_through_Kira_before_zero_test: true
+  ordinary_source_coefficients_individually_zero_required: false
+
+P_LSZ_witness_contract:
+  domain_dimension: 56
+  rank: 31
+  kernel_dimension: 25
+  formal_graph_count: 25
+  regular_graph_count: 31
+  graphs_per_external_leg: 5
+  formal_graph_ids_sha256: 8914e234aac5b8f7878432411112dbcc9693abd22f5479b5ddd5bd72cfe34cdf
+  regular_graph_ids_sha256: bdf5450bdf80f625d4ee9d13c76333b22375c3d1989eb480d8062a7a91cc8bd6
+  acts_before_helicity_scalarization: true
+  formal_graphs_are_not_called_scaleless_IBP_or_integration_zero: true
+  witness_namespace: formal_external_graph_ids
+  strictly_separate_from_296_source_exponent_namespace: true
+
+gauge_job_contract:
+  families: [H1, H2, H3, H4]
+  parity_sheets: [positive, parity_swap]
+  external_legs: [1, 2, 3, 4, 5]
+  job_order:
+    - H1_positive_leg1
+    - H1_positive_leg2
+    - H1_positive_leg3
+    - H1_positive_leg4
+    - H1_positive_leg5
+    - H1_parity_swap_leg1
+    - H1_parity_swap_leg2
+    - H1_parity_swap_leg3
+    - H1_parity_swap_leg4
+    - H1_parity_swap_leg5
+    - H2_positive_leg1
+    - H2_positive_leg2
+    - H2_positive_leg3
+    - H2_positive_leg4
+    - H2_positive_leg5
+    - H2_parity_swap_leg1
+    - H2_parity_swap_leg2
+    - H2_parity_swap_leg3
+    - H2_parity_swap_leg4
+    - H2_parity_swap_leg5
+    - H3_positive_leg1
+    - H3_positive_leg2
+    - H3_positive_leg3
+    - H3_positive_leg4
+    - H3_positive_leg5
+    - H3_parity_swap_leg1
+    - H3_parity_swap_leg2
+    - H3_parity_swap_leg3
+    - H3_parity_swap_leg4
+    - H3_parity_swap_leg5
+    - H4_positive_leg1
+    - H4_positive_leg2
+    - H4_positive_leg3
+    - H4_positive_leg4
+    - H4_positive_leg5
+    - H4_parity_swap_leg1
+    - H4_parity_swap_leg2
+    - H4_parity_swap_leg3
+    - H4_parity_swap_leg4
+    - H4_parity_swap_leg5
+  job_count: 40
+  coefficient_domain: Frac(Q(d,x,y,z,a,b))[u]_degree_le_1
+  ordered_source_count_per_job: 522
+  route_scaleless_count_per_job: 296
+  ordinary_count_per_job: 226
+  canonical_shifted_master_count_per_job: 11
+  affine_u_coefficients_per_master: 2
+  exact_functional_zero_coefficient_count: 880
+  replacement_before_graph_scalarization: true
+  target_unread: true
+
+functional_stream_registry:
+  - {job_id: H1_positive_leg1, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_positive_leg2, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_positive_leg3, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_positive_leg4, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_positive_leg5, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_parity_swap_leg1, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_parity_swap_leg2, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_parity_swap_leg3, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_parity_swap_leg4, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H1_parity_swap_leg5, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_positive_leg1, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_positive_leg2, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_positive_leg3, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_positive_leg4, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_positive_leg5, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_parity_swap_leg1, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_parity_swap_leg2, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_parity_swap_leg3, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_parity_swap_leg4, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H2_parity_swap_leg5, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_positive_leg1, family_id: H3, parity_sheet: positive, profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_positive_leg2, family_id: H3, parity_sheet: positive, profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_positive_leg3, family_id: H3, parity_sheet: positive, profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_positive_leg4, family_id: H3, parity_sheet: positive, profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_positive_leg5, family_id: H3, parity_sheet: positive, profile_id: H3_positive, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_parity_swap_leg1, family_id: H3, parity_sheet: parity_swap, profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_parity_swap_leg2, family_id: H3, parity_sheet: parity_swap, profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_parity_swap_leg3, family_id: H3, parity_sheet: parity_swap, profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_parity_swap_leg4, family_id: H3, parity_sheet: parity_swap, profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H3_parity_swap_leg5, family_id: H3, parity_sheet: parity_swap, profile_id: H3_parity_swap, helicities: [-1, -1, 1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_positive_leg1, family_id: H4, parity_sheet: positive, profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_positive_leg2, family_id: H4, parity_sheet: positive, profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_positive_leg3, family_id: H4, parity_sheet: positive, profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_positive_leg4, family_id: H4, parity_sheet: positive, profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_positive_leg5, family_id: H4, parity_sheet: positive, profile_id: H4_positive, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_parity_swap_leg1, family_id: H4, parity_sheet: parity_swap, profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 1, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_parity_swap_leg2, family_id: H4, parity_sheet: parity_swap, profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 2, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_parity_swap_leg3, family_id: H4, parity_sheet: parity_swap, profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 3, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_parity_swap_leg4, family_id: H4, parity_sheet: parity_swap, profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 4, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+  - {job_id: H4_parity_swap_leg5, family_id: H4, parity_sheet: parity_swap, profile_id: H4_parity_swap, helicities: [-1, 1, -1, 1, 1], replaced_external_leg: 5, registered_functional_stream: false, source_stream_root_sha256: UNREGISTERED, canonical_MI_root_sha256: UNREGISTERED}
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h1-h4-gauge-hard-gate-successor
+  ordered_artifact_types:
+    - Phase3H1H4GaugeHardGateContract
+    - Phase3H1H4GaugeWitnessSeparation
+    - Phase3H1H4GaugeHardGateReadiness
+    - Phase3H1H4GaugeHardGateReadinessCleanReplay
+  build_prefix_length: 3
+  build_root_last: true
+  fresh_replay_appends_clean_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+  content_addressed_create_once: true
+  production_formal_write_forbidden_while_blocked: true
+  synthetic_protocol_tests_tmp_only: true
+
+formal_promotion_registry:
+  registration_state: DRAFT_BLOCKED_UNREGISTERED
+  formal_build_authorized: false
+  fresh_replay_authorized: false
+  public_zero_write_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_DISCOVERY
+  witness_sha256: DRAFT_PENDING_DISCOVERY
+  readiness_sha256: DRAFT_PENDING_DISCOVERY
+  clean_replay_sha256: DRAFT_PENDING_DISCOVERY
+
+claim_boundary:
+  status: BLOCKED_ON_40_FUNCTIONAL_GAUGE_STREAMS_AND_FINAL_CANDIDATE_LINEAGE
+  obligation_ledger_complete: true
+  historical_tree_or_point_Ward_consumed: false
+  P_LSZ_formal_graph_witness_bound_separately: true
+  route_scaleless_296_witness_bound_separately: true
+  ordinary_226_to_11MI_gate_defined: true
+  functional_gauge_replacement_stream_count: 0
+  required_functional_gauge_replacement_stream_count: 40
+  exact_functional_zero_coefficients_verified: 0
+  required_exact_functional_zero_coefficients: 880
+  final_reconstructed_candidate_lineage_bound: false
+  gauge_hard_gate: false
+  external_target_read: false
+  formal_production_artifacts_written: false
+  scientific_full_numerator_certificate: false

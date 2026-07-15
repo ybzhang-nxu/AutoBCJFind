@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replay Verify"
+  short_description: "Replay and verify content-addressed evidence"
+  default_prompt: "Use $replay-verify to validate manifests, hashes, exact residuals, and fresh-process reproducibility."

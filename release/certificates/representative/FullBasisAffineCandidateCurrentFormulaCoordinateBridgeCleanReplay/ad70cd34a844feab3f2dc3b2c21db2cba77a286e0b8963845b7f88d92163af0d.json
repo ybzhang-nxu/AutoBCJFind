@@ -1,0 +1,40 @@
+{
+  "artifact_type": "FullBasisAffineCandidateCurrentFormulaCoordinateBridgeCleanReplay",
+  "content_hash": "ad70cd34a844feab3f2dc3b2c21db2cba77a286e0b8963845b7f88d92163af0d",
+  "payload": {
+    "active_orbit_mismatch_count": 0,
+    "all_five_stored_artifacts_byte_identical_to_live_rebuild": true,
+    "certificate_sha256": "ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46",
+    "current_formula_lazy_opened_only_after_stored_pretarget_reverified": true,
+    "forced_zero_nonzero_count": 0,
+    "formal_execution_fields_excluded_from_stage_spec_scientific_hash": true,
+    "fresh_prime_holdout_participated_in_embedding_or_alpha": false,
+    "full_numerator_amplitude_or_integration_certified": false,
+    "generic_Stage_S_certified": false,
+    "intercept_residual_count": 0,
+    "live_D5_member_check_count": 10724,
+    "live_intercept_coordinate_check_count": 1127,
+    "live_slope_coordinate_check_count": 1127,
+    "negative_stabilizer_orbit_count": 53,
+    "ordered_five_artifact_sha256s": [
+      "b1a7a90a6605450533a7b3e09497f1994405417f24f6fff72235961d1f91478f",
+      "0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3",
+      "29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26",
+      "05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9",
+      "ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46"
+    ],
+    "ordered_five_artifact_sha256s_sha256": "350f12bc5cc4ec0423589c890b2c261867250560394eefc4b08e0f4acf3e86f6",
+    "schema_version": 1,
+    "slope_residual_count": 0,
+    "status": "KNOWN_REPRESENTATIVE_COORDINATE_BRIDGE_CLEAN_REPLAY"
+  },
+  "schema_version": 1,
+  "spec_hash": "92ff0c1cca774e558806f2a2ad60680233b747036ecf469784108dfb7aa90fc6",
+  "upstream_hashes": [
+    "05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9",
+    "0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3",
+    "29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26",
+    "b1a7a90a6605450533a7b3e09497f1994405417f24f6fff72235961d1f91478f",
+    "ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46"
+  ]
+}

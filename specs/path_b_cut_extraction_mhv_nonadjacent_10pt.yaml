@@ -1,0 +1,118 @@
+schema_version: 1
+stage_id: 5pt-d-dimensional-path-b-cut-coefficient-extraction-mhv-nonadjacent-10point-v1
+
+upstream:
+  amplitude_profile_data_sha256: 11f44a067e2b7b296728cb306a51c55ed117db04d79a7767a181e1a72554b926
+  amplitude_profile_certificate_sha256: fe9aac27609e1ac06174e3895285907e948b58e5bf744acb14d874ff4c35cae5
+  amplitude_profile_spec_sha256: 29eb27da759abea6b3c166aa70407dde62942b8b7fdcba7b0e9c16620d2bbe92
+  graph_color_assembly_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  graph_color_assembly_spec_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+  formula_coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+  symbolic_dynamic_kira_manifest_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+  symbolic_dynamic_kira_table_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  symbolic_dynamic_kira_certificate_sha256: b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+  lsz_spec_sha256: ec95117079c2706a34830c75b90a01a91ca3583bbc117c93971c530d3cd07120
+  lsz_certificate_sha256: 84a6b22c0b640d9c3de0de544deaff8f1339ec32ddbaba4c2eb3d30070b6b245
+
+target:
+  ring_basis_id: R_12345
+  leading_single_trace_id: S_12345
+  ring_to_leading_trace_relation: exact_equal_56_graph_coefficient_vector
+  color_image_rank: 12
+  helicity_id: mhv_nonadjacent
+  helicities: [-1, 1, -1, 1, 1]
+  point_ids:
+    - seed-3101-sheet-positive
+    - seed-3101-sheet-negative
+    - seed-3253-sheet-positive
+    - seed-3253-sheet-negative
+    - seed-3469-sheet-positive
+    - seed-3469-sheet-negative
+    - seed-3671-sheet-positive
+    - seed-3671-sheet-negative
+    - seed-3907-sheet-positive
+    - seed-3907-sheet-negative
+  u: 2
+  formal_D_spin: 4
+  D_loop: symbolic
+  canonical_basis_id: exact_shifted_scalar_5pt_v2
+
+observable_boundary:
+  definition: LSZ_amputated_on_shell_graph_set
+  primary_source: runkel_szor_vesga_weinzierl_2020_Equation_17
+  domain_graph_count: 56
+  retained_regular_graph_count: 31
+  omitted_external_line_self_energy_graph_count: 25
+  omission_reason: observable_definition_not_integration_zero
+  external_graph_integral_zero_claimed: false
+  unregulated_56_graph_integration_equivalence_claimed: false
+
+solver_input_policy:
+  allowed_graph_fields:
+    - graph_id
+    - assembly_hash
+    - source_status
+    - denominator_indices_Y1_to_Y5_zero_based
+    - denominator_mask_Y1_to_Y5
+    - tree_and_color_prefactor_mod_prime
+    - prefactor_excludes_unresolved_external_factor
+    - external_leg
+    - numerator_terms
+  allowed_candidate_data: ordered_unweighted_472_exponent_dictionary
+  forbidden_recorded_data:
+    - regular_source_affine_coefficients
+    - regular_source_u2_weights
+    - known_MHV_target
+    - dynamic_Kira_rows
+  require_sanitized_content_addressed_input: true
+  require_solver_AST_boundary: true
+
+cut_layers:
+  order:
+    - {layer_id: pentuple, sector_count: 1, candidate_count: 1}
+    - {layer_id: quadruple, sector_count: 5, candidate_count: 25}
+    - {layer_id: triple, sector_count: 10, candidate_count: 100}
+    - {layer_id: nonadjacent_double, sector_count: 5, candidate_count: 50}
+  higher_sector_action: subtract_before_lower_sector_interpolation
+  total_fitted_source_count: 176
+  coordinate_domain: five_independent_D_dimensional_inverse_propagators_Y1_to_Y5
+
+sampling:
+  training_namespace: path-b-training-mhv-nonadjacent-10point-v1
+  holdout_namespace: path-b-sealed-holdout-mhv-nonadjacent-10point-v1
+  fresh_holdouts_per_nonmaximal_sector: 2
+  maximal_cut_exact_recomputation_count: 1
+  adaptive_trial_limit_per_candidate: 64
+  rank_policy: accept_only_rank_increasing_legal_samples_without_source_weights
+
+kernel_policy:
+  cut_invisible_source_count: 296
+  topology_counts:
+    external_bubble: 100
+    tadpole: 175
+    polynomial_no_loop_denominator: 21
+  solver_action: exclude_from_fit_and_emit_independent_scale_witness
+  verifier_action: require_symbolic_dynamic_Kira_zero_row_and_independent_witness
+
+IBP_comparison:
+  path_A_weights: sealed_amplitude_profile_u2_source_table_postsolve_only
+  path_B_weights: 176_cut_coefficients_plus_296_certified_zero_row_placeholders
+  reduction_table: final_symbolic_dynamic_Kira_472_source_table
+  comparison: every_one_of_11_GFp_of_d_canonical_components_equal
+  parallel_point_workers: 10
+
+claim_boundary:
+  formula_shaped_ansatz_only: true
+  R_12345_equals_S_12345_leading_trace_coefficient: true
+  regular_cut_coefficient_extraction_complete: true
+  regular_path_A_B_IBP_quotient_agreement_complete: true
+  lsz_amputated_observable_definition_complete: true
+  external_graph_bubbles_outside_amputated_observable: true
+  external_graph_bubbles_integrate_to_zero_claimed: false
+  unregulated_56_graph_integration_equivalence_claimed: false
+  cut_invisible_kernel_fitted: false
+  external_graph_bubble_resolved: false
+  full_path_B_complete: false
+  integrated: false
+  partial_amplitude_complete: false
+  gate1_complete: false

@@ -1,0 +1,442 @@
+schema_version: 1
+stage_id: 5pt-answer-blind-layered-full-numerator-solver-v1
+implementation_phase: REAL_FULL_BASIS_BOUND_PRODUCTION_INTERFACE_READY
+
+upstream:
+  gate1_phase2_authorization:
+    path: artifacts/gate1-completion/certificates/Gate1CompletionCertificate.json
+    artifact_type: Gate1CompletionCertificate
+    spec_sha256: ca3391d3b5b2aa84364230b0827ce82011bbdf7f98c1be13713f8f4b46d8406b
+    content_sha256: dd470eb7ebdc02ac7ec42b714a6e808e6ac2e7374e27fc6192d0ec909766ea10
+    bundle_path: artifacts/gate1_completion_bundle.json
+    bundle_sha256: 4741ee056a6cfd65a574e39a06f10f8221f41b885675fb74a5710caf0fa37a1b
+    required_status: GATE1_COMPLETE_PHASE2_AUTHORIZED_WITHIN_DECLARED_BENCHMARK_SCOPE
+    required_phase2_authorized: true
+  full_basis_quotient:
+    binding_state: BOUND_REAL_ARTIFACT
+    expected_artifact_type: FullBasisQuotientCertificate
+    expected_bundle_artifact_type: artifact_bundle_manifest
+    expected_interface_artifact_type: FullBasisInterface
+    expected_evaluator_audit_artifact_type: FullBasisEvaluatorAudit
+    expected_path: artifacts/full-basis-quotient/certificates/FullBasisQuotientCertificate.json
+    expected_bundle_path: artifacts/full_basis_quotient_bundle.json
+    expected_interface_path: artifacts/full-basis-quotient/dag/basis_interface.json
+    expected_evaluator_audit_path: artifacts/full-basis-quotient/dag/evaluator_audit.json
+    spec_sha256: 0f0c4878fd57083e260a865fc4df4ee2db1025e921a75d9e04b800ce68cbd895
+    content_sha256: 3cc2bdd9ee314675c9eb06f50b98cee83a5a263e7b30ec9ba1964cb9718ef8a0
+    bundle_sha256: d58589b746e3031133c04391ec583612385c17a89cceec02d1d532089ba38954
+    interface_sha256: 86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b
+    evaluator_audit_sha256: cd3d499556d78ce7d29bada60b3a01c4b7e57c50f76eb9e3476c985bd427314c
+    column_order_sha256: 5c4dc39a79502535555f851904bffcd866dac84b8d0a54671aba456dd595e482
+    basis_columns_sha256: 0a928c9c26d7bf360a8045a90315a8d0bcf1cb48f6a819866418eb7503234192
+    evaluator_source_sha256: 6fb70039ac22700c2651a13a6eb7188347daeaab7c97eb4b19abe2a7167cf7f7
+    normalized_cut_lhs_descriptor_sha256: 277bb9ab018f935f97f4eb89752a7f551b6abaae6e2f4b7a37b2b605b6e9173a
+    compiled_cut_lhs_plan_sha256: 9d74eb7489c3c20cc7c63a5ff56fe330aa7b73f2538f1216c6fe345c43acdd66
+    production_solve_authorized_while_pending: false
+  conventions:
+    path: specs/conventions_5pt.yaml
+    raw_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  graph_registry:
+    spec_path: specs/graph_color_registry_5pt.yaml
+    spec_sha256: 1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217
+    registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  raw_cut_boundary:
+    target_backend: T2_EXPLICIT_TREE_PHYSICAL_STATE_SUM
+    full_cut_module: src/autobcj_minireplay/stage04i/full_cut.py
+    full_cut_source_sha256: 9e2073ff6d646062dd3522dd7b11cdf00411f2472affd6cd504e487b89e831e2
+    dimension_cut_module: src/autobcj_minireplay/stage04i/dimension_cut.py
+    dimension_cut_source_sha256: 5e0ea5b48db7110a64fb7939a265886169c67af4b1c4ff379dab6d2c7e297751
+    dimensions_module: src/autobcj_minireplay/stage04i/dimensions.py
+    dimensions_source_sha256: 108540a9e3388d0535b4d88cc84ba75b99544c7fea25bf826e13715041feb827
+    explicit_tree_module: src/autobcj_minireplay/stage04i/explicit_tree.py
+    explicit_tree_source_sha256: 7776baa3581e952da8bc5ad23d0b5e19710da6a6e1aad7648eaf0842d481f0fb
+    color_ordered_cut_lhs_module: src/autobcj_minireplay/stage04i/cuts.py
+    color_ordered_cut_lhs_source_sha256: 9b9ad0aa5f4765ba438b8c9119d9917304f73e38b60c962cd09e7cb0c73756a1
+    color_ordered_cut_lhs_symbols: [corner_graph_terms, graph_numerator, cut_lhs]
+    full_basis_cut_lhs_vectorizer_module: src/autobcj_minireplay/full_basis_cut_lhs.py
+    full_basis_cut_lhs_vectorizer_source_sha256: c7da93c5fcd44496338e75a074284d43b0cdcc664e467ad3e8bd229c8d9456d5
+    layered_solver_module: src/autobcj_minireplay/layered_full_numerator_solver.py
+    layered_solver_source_sha256: 4fb27c1bcf6586596ea7047123b843c62a8efc330834109a25b631d2499ca1ae
+    full_basis_cut_lhs_vectorizer_symbols:
+      - compile_full_basis_cut_lhs
+      - CompiledFullBasisCutLHS.evaluate
+      - group_three_T2_spin_samples_compiled
+    compiled_basis_plan_reused_across_all_adaptive_rows: true
+    production_persistence_uses_compact_hash_manifest_not_full_per_row_ledgers: true
+    compatible_graph_selection: cartesian_product_of_planar_cubic_corner_resolutions
+    lhs_term: N_g_divided_by_product_of_exact_uncut_propagators
+    color_ordering_and_normalization: same_color_ordered_boundary_as_T2_target
+    color_dressed_297_graph_weights_or_symmetry_factors_used: false
+    graph_registry_cut_descendants_role: structural_count_and_membership_cross_audit_only
+    target_definition: direct_T2_tree_product_physical_state_sum_without_known_numerator_subtraction
+  exact_linear_algebra:
+    module: src/autobcj_minireplay/linear_algebra.py
+    source_sha256: 7031131720c12ab2b87c3f0fc90704b3ed403950130e2a86fc1082fd62f1e3b5
+    backend: auto_FLINT_else_exact_python
+
+fixed_profile_schedule:
+  reconstruction_primes: [1000033, 1000121, 1100009]
+  validation_primes: [2000081, 3000017]
+  validation_primes_participate_in_solve_or_CRT: false
+  required_prime_congruence_modulo: 8
+  required_prime_congruence_residue: 1
+  fixed_bad_prime_policy:
+    fixed_list_no_replacement: true
+    silent_skip_or_substitution: false
+    on_bad_prime: FIXED_FULL_NUMERATOR_PRIME_BLOCKER
+    on_bad_kinematics_after_attempt_limit: FIXED_FULL_NUMERATOR_PROFILE_BLOCKER
+    maximum_attempts_per_fixed_profile: 128
+  D_loop_schedules:
+    - D_loop: 6
+      D_mom_ext: 4
+      D_pol_ext: 6
+      profile_ids: [Dl6-profile-A, Dl6-profile-B]
+      D_spins: [6, 8, 10]
+      external_seed_offsets: [4601, 4933]
+      cut_seed_offsets: [14601, 14933]
+    - D_loop: 8
+      D_mom_ext: 4
+      D_pol_ext: 8
+      profile_ids: [Dl8-profile-A, Dl8-profile-B]
+      D_spins: [8, 10, 12]
+      external_seed_offsets: [8601, 8933]
+      cut_seed_offsets: [18601, 18933]
+  required_profiles_per_D_loop_per_prime: 2
+  required_D_spin_samples_per_profile: 3
+  required_reconstruction_profile_cells: 36
+  required_validation_profile_cells: 24
+
+production_execution:
+  runtime_execution_profile_is_external_to_mathematical_stage_spec: true
+  profile_cell_count: 60
+  unique_kinematics_group_count: 20
+  D_spin_cells_per_kinematics_group: 3
+  task_order: role_then_prime_then_D_loop_then_profile_group_with_three_D_spin_cells
+  standard_basis_row_evaluations_per_adaptive_sample_per_group: 1
+  D_spin_row_recomputation_factor: 1
+  T2_RHS_evaluations_per_adaptive_sample_group: 3
+  total_row_count_is_bound_by_adaptive_sample_manifest_not_predeclared: true
+  reconstruction_and_sealed_validation_are_two_strict_phases: true
+  reconstruction_group_count: 12
+  sealed_validation_group_count: 8
+  sealed_validation_requires_frozen_candidate_upstream_hash: true
+  sealed_validation_production_authorizer_status: hard_blocked_pending_dependency_closed_strict_candidate_replay
+  self_reported_candidate_booleans_authorize_sealed_validation: false
+  strict_candidate_replay_requires_all_36_reconstruction_cells_Q_lift_and_D_spin_holdout: true
+  combined_20_group_execution_before_candidate_freeze: forbidden
+  row_is_D_spin_independent_and_reused_for_three_RHS: true
+  oversubscription_beyond_physical_worker_cap: false
+  deterministic_order_independent_outputs: true
+  immutable_cut_sample_cache:
+    root: artifacts/layered-full-numerator/cache/T2-cut-objects
+    artifact_type: LayeredFullNumeratorT2CutSampleCacheObject
+    object_filename: scientific_content_sha256_dot_json
+    request_envelope_root: requests
+    request_envelope_artifact_type: LayeredFullNumeratorT2RequestEnvelope
+    request_envelope_filename: request_sha256_dot_json
+    lookup: O1_verified_immutable_request_envelope_to_content_addressed_object
+    request_envelope_create_once_atomic_hardlink: true
+    mutable_index_or_overwrite: forbidden
+    frozen_kinematics_reused_across_three_D_spin_values: true
+  task_failure_policy:
+    bad_point_attempts_hash_bound: true
+    fixed_profile_skip_or_replacement: false
+    first_exhausted_profile_is_explicit_blocker: true
+
+adaptive_sampling:
+  topology_orbits:
+    M:
+      physical_cut_topologies: [[1, 1, 1, 1, 1]]
+      orbit_id: maximal-rooted
+    B:
+      physical_cut_topologies:
+        - [2, 1, 1, 1]
+        - [1, 2, 1, 1]
+        - [1, 1, 2, 1]
+        - [1, 1, 1, 2]
+      orbit_id: rooted-box-compositions
+    T:
+      physical_cut_topologies:
+        - [1, 1, 3]
+        - [1, 3, 1]
+        - [3, 1, 1]
+        - [1, 2, 2]
+        - [2, 1, 2]
+        - [2, 2, 1]
+      orbit_id: rooted-triple-compositions
+    D:
+      physical_cut_topologies: [[2, 3], [3, 2]]
+      orbit_id: massive-double-compositions
+    S:
+      regulated_offshell_topologies: [[1, 4], [4, 1]]
+      orbit_id: regulated-external-double-compositions
+  training_seed_namespace: layered-full-numerator-training-v1
+  sealed_holdout_seed_namespace: layered-full-numerator-sealed-holdout-v1
+  training_and_holdout_namespaces_disjoint: true
+  topology_seed_stride: 1009
+  sample_seed_stride: 1000003
+  bad_point_attempt_stride: 104729
+  rank_selection:
+    accept_row_if_substituted_parameter_rank_increases: true
+    retain_first_dependent_inconsistent_row_as_obstruction: true
+    never_discard_a_rank_augmented_inconsistency: true
+    maximum_trials_per_current_parameter: 32
+    minimum_trials_per_topology_orbit: 3
+    rank_stagnation_window_after_all_orbits_visited: 64
+    affine_result_allowed_after_audited_rank_stagnation: true
+  sealed_holdout:
+    minimum_fresh_samples_per_physical_topology: 2
+    opened_only_after_all_layer_affine_spaces_and_Q_lift_frozen: true
+    row_target_and_kinematics_hashes_required: true
+
+basis_consumer_interface:
+  interface_id: sanitized-full-basis-quotient-v1
+  producer_basis_interface_path: artifacts/full-basis-quotient/dag/basis_interface.json
+  module_order: [B0, B1, B2]
+  standard_basis_is_never_silently_reduced: true
+  expected_provisional_counts:
+    standard_column_count: 10724
+    B0_column_count: 5124
+    B1_column_count: 4700
+    B2_column_count: 900
+    repeated_double_contact_count: 300
+    orbit_coordinate_count_approximate: 2000
+    standard_counts_are_final_acceptance_requirements: true
+    orbit_count_is_not_frozen_until_real_artifact_binding: true
+  standard_column_fields:
+    - basis_index
+    - column_id
+    - layer
+    - contact_degree
+    - contact_tag
+    - residual_factors
+    - canonical_image_monomial
+    - cut_visibility
+    - cyclic
+    - rooted_reflection
+    - classification
+  producer_classification_fields: [cut, Jacobi, gauge, S]
+  producer_pre_solve_classification_value: UNCLASSIFIED_PENDING_SOLVE
+  evaluator_fields:
+    module: src/autobcj_minireplay/full_basis_evaluator.py
+    required_dimension_labels: [D_mom_ext, D_pol_ext, D_loop, D_spin]
+    D_spin_role: state_count_and_coefficient_interpolation_not_ambient_loop_support
+    legacy_single_ambient_or_two_label_dimension_schema_accepted: false
+    required_capabilities:
+      - batch_standard_column_values
+      - tree_bracket_descendant_values
+      - color_ordered_compatible_graph_cut_sum
+      - exact_uncut_propagator_denominators
+      - contact_denominator_cancellation_manifest
+      - cut_lhs_and_descendant_manifest_hashes
+      - graph_registry_descendant_structural_cross_audit
+      - compiled_full_basis_monomial_contact_plan_reuse
+      - compact_shared_orbit_row_artifact
+      - prime_word_orientation_shift_inputs_only
+    single_master_word_direct_evaluation_accepted: false
+    color_dressed_297_graph_assembly_accepted_for_T2_row: false
+    required_cut_row_lineage:
+      - graph_registry_sha256
+      - basis_interface_sha256
+      - evaluator_audit_sha256
+      - evaluator_source_sha256
+      - color_ordered_cut_lhs_source_sha256
+      - compatible_graph_selection_sha256
+      - exact_uncut_denominators_sha256
+      - descendant_evaluation_sha256
+    implementation_symbol_and_source_sha256_bound_by_real_basis_artifact: true
+  symmetry_coordinate_map:
+    coordinate_system: exact_required_character_cyclic_reflection_restriction
+    required_group_actions: [cyclic, reflection]
+    repeated_e_ii_columns_allowed: true
+    each_orbit_member_has_explicit_signed_integer_coefficient: true
+    active_invariant_orbit_coordinates_explicit: true
+    symmetry_forced_zero_orbits_explicit: true
+    active_and_forced_orbits_partition_full_standard_basis: true
+    stabilizer_character_mismatch_requires_action_sign_required_character_and_exact_constraint_witness: true
+    exact_expansion_back_to_every_standard_column_with_forced_zeros_required: true
+    full_expansion_manifest_sha256_required: true
+    symmetry_is_hash_bound_constraint_not_silent_column_deletion: true
+  contact_labels:
+    representation: contact_degree_plus_contact_tag
+    B2_repeated_contact_tags_allowed: true
+    repeated_e_ii_count_expected: 300
+    producer_column_order_is_hash_bound: true
+    active_or_forced_orbits_may_span_symmetry_related_contact_tags: true
+  forbidden_basis_payload_fields:
+    - known_numerator_coefficients
+    - current_formula_coefficients
+    - target_amplitude_values
+    - solved_coefficient_vector
+    - benchmark_values
+
+layered_solve_contract:
+  layer_order: [M, B, T, D, S]
+  layer_meaning:
+    M: maximal_cuts_only_B0_visible
+    B: box_cuts_jointly_constrain_B0_plus_B1_plus_contact_matched_repeated_B2_ii
+    T: triple_cuts_jointly_constrain_remaining_B1_plus_all_visible_B2
+    D: double_cuts_reduce_remaining_B0_B1_B2_ambiguity
+    S: explicit_surface_and_quotient_classification_constraints
+  allowed_module_visibility:
+    M: [B0]
+    B: [B0, B1, B2]
+    T: [B0, B1, B2]
+    D: [B0, B1, B2]
+    S: [B0, B1, B2]
+  required_new_module_visibility:
+    M: [B0]
+    B: [B1, B2]
+    T: [B1, B2]
+    D: [B2]
+    S: []
+  nullspace_policy:
+    initial_space: every_orbit_coordinate_free
+    update: substitute_current_affine_particular_and_kernel_into_next_layer
+    every_nullspace_parameter_propagated: true
+    nullity_zero_assumed_before_solve: false
+    final_nullity_zero_required: false
+  internal_layer_statuses: [UNIQUE, SOLVED_AFFINE, INCONSISTENT]
+  profile_result_statuses:
+    - UNIQUE_PROFILE_SOLUTION
+    - QUOTIENT_PROFILE_SOLUTION
+    - SOLVED_AFFINE_PROFILE
+    - INCONSISTENT_PROFILE_ANSATZ
+  profile_results_never_authorize_scientific_certificate_before_aggregation: true
+  final_machine_statuses:
+    - UNIQUE_NUMERATOR_VERIFIED
+    - VERIFIED_QUOTIENT
+    - SOLVED_AFFINE
+    - INCONSISTENT_ANSATZ
+  inconsistent_output_requires_left_kernel_witness: true
+  solved_affine_output_requires_particular_and_full_kernel_basis: true
+  every_layer_requires_rank_and_kernel_hashes: true
+  exact_standard_basis_back_expansion_required_at_every_final_status: true
+  contact_aware_box_visibility:
+    repeated_B2_ii_visible_on_box_with_matching_single_uncut_Yi: true
+    repeated_contact_numerator_factor: Yu_squared_times_N_uu
+    compatible_box_graph_uncut_denominator: Yu
+    cut_integrand_after_denominator_cancellation: Yu_times_N_uu
+    cancellation_must_be_verified_against_color_ordered_cut_lhs: true
+    distinct_B2_ij_i_less_than_j_visible_on_boxes: false
+    B_layer_joint_unknowns: [B1_single_contacts, B2_repeated_double_contacts]
+    T_layer_receives_all_remaining_B1_and_B2_parameters: true
+
+multi_prime_and_dimension_lift:
+  reconstruction_prime_order: [1000033, 1000121, 1100009]
+  validation_prime_order: [2000081, 3000017]
+  CRT_numerator_bound_A: 1000000
+  CRT_denominator_bound_B: 1000000
+  CRT_modulus_M: 1100178405778335937
+  two_A_B: 2000000000000
+  require_M_strictly_greater_than_2AB: true
+  D_spin_reconstruction:
+    coefficient_domain: Q[D_spin]
+    D_loop_is_vector_support_not_a_coefficient_variable: true
+    one_common_polynomial_required_across_D_loop_6_and_8_and_profiles_A_B: true
+    maximum_polynomial_degree: 2
+    samples_per_fixed_D_loop_and_profile: 3
+    exact_re_substitution_at_all_three_D_spin_values: true
+    three_fit_point_re_substitution_is_interpolation_consistency_not_degree_proof: true
+    both_kinematic_profiles_must_agree_on_reconstructed_Q_of_D_spin: true
+    overlapping_D_spin_8_10_must_agree_across_D_loop: true
+    D_loop_8_D_spin_12_is_required_fourth_point_degree_holdout: true
+    fourth_point_holdout_never_enters_three_point_fit: true
+  affine_nullity_nonzero_policy:
+    coordinatewise_CRT_of_arbitrary_RREF_particular_or_kernel_forbidden: true
+    cross_prime_and_profile_rank_stability_required: true
+    cross_prime_and_profile_pivot_pattern_stability_required: true
+    allowed_rational_outputs:
+      - hash_bound_rational_canonical_affine_gauge
+      - reconstructed_quotient_invariants_only
+    canonical_kernel_basis: row_reduced_normalized_in_frozen_coordinate_order
+    fresh_validation_prime_exact_kernel_check_required: true
+    kernel_basis_back_expansion_to_standard_basis_required: true
+  bad_prime_records:
+    every_attempt_and_failure_hash_bound: true
+    replacement_or_skip_forbidden: true
+  validation:
+    validation_primes_never_enter_solve_CRT_gauge_or_pivot_selection: true
+    exact_Q_D_spin_re_substitution_required: true
+    exact_affine_or_quotient_residuals_required: true
+
+S_column_contract:
+  exhaustive_classifications:
+    - cut-constrained
+    - Jacobi
+    - canonical-gauge
+    - regulated-offshell
+    - integration-quotient
+  S_is_a_classification_phase_not_an_extra_basis_module: true
+  coordinate_annotations_are_auxiliary_not_the_primary_quotient_object: true
+  primary_classification_object: final_canonical_affine_kernel_directions
+  every_final_kernel_direction_has_full_vector_support_and_witness: true
+  mixed_kernel_directions_are_allowed: true
+  coordinate_axis_alignment_assumed: false
+  mixed_kernel_may_not_be_forced_to_zero_gauged_or_dropped: true
+  allowed_constraint_origin:
+    cut-constrained: DIRECT_T2_TREE_CUT
+    Jacobi: JACOBI_IDENTITY
+    canonical-gauge: CANONICAL_GAUGE_CONDITION
+    regulated-offshell: REGULATED_OFFSHELL_CONSTRAINT
+    integration-quotient: NO_STRICT_POINTWISE_CONSTRAINT_RETAIN_AS_AFFINE_KERNEL
+  integration_quotient_columns_may_not_be_set_to_zero_or_dropped: true
+  integration_quotient_columns_require_explicit_kernel_support_witness: true
+  strict_full_numerator_keeps_scaleless_and_integration_quotient_data: true
+  regulated_offshell_policy:
+    physical_massless_DimensionCut_may_not_impersonate_regulated_offshell: true
+    required_topologies: [[1, 4], [4, 1]]
+    unique_status_requires_hash_bound_regulated_offshell_provider: true
+    provider_unavailable_status: SOLVED_AFFINE
+    provider_unavailable_action: retain_affected_directions_as_unresolved_affine_kernel
+    VERIFIED_QUOTIENT_requires_each_residual_direction_exact_surface_scaleless_or_IBP_witness: true
+    silent_zero_or_drop_when_provider_unavailable: false
+
+answer_blind_boundary:
+  allowed_targets:
+    - direct_T2_tree_product_physical_state_sum
+    - zero_from_declared_Jacobi_identity
+    - zero_from_hash_bound_canonical_gauge_condition
+    - direct_hash_bound_regulated_offshell_constraint
+  forbidden_import_modules:
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.all_plus_c5_reconstruction
+    - autobcj_minireplay.amplitude_profile_integrand_family
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+  forbidden_row_or_target_sources:
+    - known_numerator
+    - formula_coefficients
+    - benchmark_target
+    - post_audit_target
+    - pre_solved_weights
+  row_source: color_ordered_cut_lhs_of_FullBasisQuotient_column_evaluators
+  production_AST_and_import_poison_tests_required: true
+
+artifact_plan_after_real_basis_binding:
+  - LayeredFullNumeratorStageSpec
+  - LayeredFullNumeratorInputEvidence
+  - SanitizedFullBasisQuotient
+  - FrozenT2CutRowCommitment
+  - FrozenColorOrderedOrbitCutRow
+  - ThreeDSpinSharedRowEquationReferences
+  - MLayerAffineSolve
+  - BLayerAffineSolve
+  - TLayerAffineSolve
+  - DLayerAffineSolve
+  - SLayerClassificationAndAffineSolve
+  - ThreePrimeQLift
+  - DSpinPolynomialReconstruction
+  - TwoPrimeSealedValidation
+  - LayeredFullNumeratorFinalCertificate
+
+claim_boundary:
+  interface_and_tiny_fixture_tests_complete_before_real_binding: true
+  gate1_entry_certificate_bound: true
+  gate1_complete: true
+  phase2_authorized_within_declared_plan_scope: true
+  production_full_numerator_solve_complete: false
+  full_basis_quotient_real_hash_bound: true
+  no_mock_fixture_may_authorize_a_scientific_certificate: true
+  blocker: PRODUCTION_LAYERED_CUT_SOLVE_NOT_YET_EXECUTED

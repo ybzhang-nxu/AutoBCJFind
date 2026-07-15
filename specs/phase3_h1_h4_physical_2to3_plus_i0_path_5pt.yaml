@@ -1,0 +1,115 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h4-physical-2to3-plus-i0-path-v1
+scope: exact_real_Minkowski_five_request_remediation_and_continuous_nonzero_plus_i0_path_only
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h1_h4_physical_2to3_plus_i0_path.py
+  module_sha256: 1e0b5bda7a78e57601c2bcfdd01194eb3d22b7e67858a6795da56e5d91675fc7
+  script_path: scripts/build_phase3_h1_h4_physical_2to3_plus_i0_path.py
+  script_sha256: a3ab1cc3f45250b4b95e6fa785d2aea06af5d41669e67785954d7a0ed09eac86
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+selection_bindings:
+  remediation_selection_path: specs/phase3_h1_h4_physical_2to3_plus_i0_path_selection_5pt.yaml
+  remediation_selection_raw_sha256: a7aebb3d54c4d2e34fe2d174fd686c41022196b752d0f5234b7aace0d4a79fc9
+  remediation_selection_canonical_sha256: 5dfd8bdb379d75012ca79024591c75bd2f4f77870ef371cd963d7919e6afa872
+  base_selection_path: specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+  base_selection_raw_sha256: b597930fde488a077e55e832ca2359e4a083d908b3b8a573e17335d765a5d259
+  base_selection_canonical_sha256: 0010c3a3946c3a6af26f15cd44c06a5d18006ac83d8fa40a33f497c34ad613dc
+  accepted_selection_artifact_path: artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+  accepted_selection_artifact_sha256: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+  superseded_artifact_reference_inside_frozen_remediation_selection: fc91a6bb95cdb548cf570841c488727e7b5195d5ce08406926ffed3e3fabcfef
+  physical_request_ledger_unchanged_across_convention_fix: true
+  remediation_upstream_pin_only_correction_recorded: true
+  frozen_seed_t_E_eta_and_no_retry_fields_changed: false
+
+read_boundary:
+  forbidden_import_prefixes:
+    - autobcj_minireplay.all_plus_c5_multi_prime
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.single_minus_current_formula
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.kira_explicit_reduction
+    - autobcj_minireplay.kira_rank_probe
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.nonadjacent_mhv_euclidean_finite_benchmark
+  scientific_read_allowlist:
+    - specs/phase3_h1_h4_physical_2to3_plus_i0_path_5pt.yaml
+    - specs/phase3_h1_h4_physical_2to3_plus_i0_path_selection_5pt.yaml
+    - specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+    - artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+    - src/autobcj_minireplay/phase3_h1_h4_physical_2to3_plus_i0_path.py
+    - scripts/build_phase3_h1_h4_physical_2to3_plus_i0_path.py
+    - src/autobcj_minireplay/artifact_dag.py
+  repository_python_required: true
+  candidate_numerator_or_Q_lift_map_read: false
+  MI_vector_read: false
+  Kira_module_table_or_output_read: false
+  external_target_module_value_or_artifact_read: false
+
+point_contract:
+  request_count: 5
+  family: rational_Qi_tight_frame
+  seed_to_t_rule: t_equals_one_half_plus_one_plus_seed_mod_97_over_1000
+  generation_attempts_per_request: 1
+  retry_or_replacement_permitted: false
+  signed_conjugacy_signs: [-1, -1, 1, 1, 1]
+  all_outgoing_energy_signs: [negative, negative, positive, positive, positive]
+  exact_requirements:
+    - five_bispinor_and_Minkowski_mass_shell_residuals_zero
+    - four_component_total_momentum_zero
+    - all_momenta_real_under_signed_spinor_conjugacy
+    - s12_positive
+    - six_incoming_final_channels_negative
+    - three_outgoing_outgoing_channels_positive
+    - ten_spinor_invariants_equal_twice_Minkowski_dot_products
+    - first_four_Gram_and_parity_volume_and_tr5_nonzero
+    - tr5_squared_equals_first_four_Gram
+
+path_contract:
+  adjacent_invariant_order: [s12, s23, s34, s45, s51]
+  Euclidean_origin: [-101, -103, -107, -109, -113]
+  imaginary_lift_eta: [2, 3, 5, 7, 11]
+  formula: z_i(x)=(1-x)*E_i+x*P_i+i*eta_i*x*(1-x)
+  x_domain: closed_real_interval_0_1
+  positive_i0_endpoint_approach_for_each_adjacent_invariant: true
+  kinematic_factor_ids: [f05, f06, f07, f08, f09, f10, f11, f12, f13, f14, f15, f16, f17, f18, f19]
+  dimension_only_factor_ids: [f01, f02, f03, f04]
+  dimension_only_factors_are_not_path_polynomials: true
+  exact_nonzero_method: Re_Im_Q_polynomial_primitive_gcd_degree_zero_and_nonzero_endpoints
+  first_four_Gram_Re_degree: 8
+  first_four_Gram_Im_degree: 7
+  parity_sqrt_transport: unique_two_sheet_covering_path_lift_with_endpoint_unordered_pair_plus_minus_physical_tr5
+  generation_attempts_per_path: 1
+  retry_path_eta_or_origin_permitted: false
+
+artifact_plan:
+  point_type: Phase3H1H4Physical2to3PlusI0PathPoint
+  certificate_type: Phase3H1H4Physical2to3PlusI0Path
+  clean_replay_type: Phase3H1H4Physical2to3PlusI0PathCleanReplay
+  point_artifact_count: 5
+  content_addressed_create_once: true
+  pilot_one_point_no_store_required: true
+  all_five_no_store_required: true
+  formal_CAS_promotion_requires_explicit_post_pilot_authorization: true
+  formal_CAS_promotion_authorized_in_this_prebuild_spec: false
+
+claim_boundary:
+  status: PHASE3_H1_H4_PHYSICAL_2TO3_PLUS_I0_PATH_CERTIFIED
+  physical_requests: 5
+  physical_materialized: 5
+  physical_2to3_kinematics_gate_complete: true
+  plus_i0_path_gate_complete: true
+  parity_sqrt_sheet_pair_transport_complete: true
+  candidate_numerator_read: false
+  MI_vector_read: false
+  Kira_read: false
+  external_target_read: false
+  H3_H4_amplitude_finite_gate_complete: false
+  residue_gate_executed: false

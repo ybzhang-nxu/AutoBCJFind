@@ -1,0 +1,247 @@
+schema_version: 1
+stage_id: 5pt-phase3-branch-aware-factorization-target-family-production-v1
+status: BLOCKED_ON_REGISTERED_FACTORIZATION_LIMIT_CHART_CLOSURE
+scope: freeze_first_primary_source_branch_aware_adjacent_and_soft_target_family
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_branch_aware_factorization_target_family_production.py, raw_sha256: 891d80a633039b4e86b6b12502dc98271ac395e51a71650ed80a51bc04d86b26}
+  target_source: {path: src/autobcj_minireplay/phase3_branch_aware_factorization_target_source.py, raw_sha256: dc0aa3fde6b83bc1e6ece406599333adee9a0dabd57d6ee6b0cef1c1a5ff83e0}
+  script: {path: scripts/build_phase3_branch_aware_factorization_target_family_production.py, raw_sha256: 03cba3ce7e16fdb73d8b1fb6e77d247415f0f9fb7d26e86e9154ad71033c2cc7}
+  test: {path: tests/test_phase3_branch_aware_factorization_target_family_production.py, raw_sha256: 11c0f2af3e09feb60872650d973bf3be1637951ba7820181c094adb0b6674ae4}
+  documentation: {path: docs/PHASE3_BRANCH_AWARE_FACTORIZATION_TARGET_FAMILY_PRODUCTION.md, raw_sha256: 5a7dd853d6f082a28cf5b375f8d14316b4481dcd7ac7b2fc3fb4de8f045d826e}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  adjacent_gate: {path: src/autobcj_minireplay/phase3_adjacent_factorization_hard_gate_production.py, raw_sha256: dc77108abffbde672e56133479496149b0944043646890cd2c18d57d6522bb33}
+  readiness_module: {path: src/autobcj_minireplay/phase3_h3_h4_four_point_splitting_target_readiness.py, raw_sha256: a07ac7df7323b08938ed18425b37e299f052926c4b024ea33da63d0c14662fe6}
+  readiness_spec: {path: specs/phase3_h3_h4_four_point_splitting_target_readiness_5pt.yaml, raw_sha256: d4f09928b2149a2a4846add80f6b23794d664caaa9d40cbc1ac0ac9535608351}
+
+primary_sources:
+  - source_id: bern-dixon-dunbar-kosower-collinear-9403226
+    title: One-Loop n-Point Gauge Theory Amplitudes, Unitarity and Collinear Limits
+    arxiv: hep-ph/9403226
+    version: v2
+    pdf_url: https://arxiv.org/pdf/hep-ph/9403226v2
+    pdf_sha256: 225feb116b6a3f892737bed95e58acbe62ba85caf5c102fb9bbfae0b775d1338
+    equation_refs: [treesplit, loopsplit, gggrenorm, MSbar_split_counterterm]
+    role: tree_and_one_loop_color_ordered_factorization_tree_splits_and_MSbar_conversion
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+  - source_id: all-epsilon-soft-splitting-9810409
+    title: The Infrared Behavior of One-Loop Gluon Amplitudes at Next-to-Next-to-Leading Order
+    arxiv: hep-ph/9810409
+    version: v1
+    pdf_url: https://arxiv.org/pdf/hep-ph/9810409v1
+    pdf_sha256: 5c56c38fbf721f0e320c8ab0d7b5a5e5f1ed3caa5a64a7dea8545c50cffdae03
+    equation_refs: [OneLoopCollinear, TreeSplit, SplitLoop, FNFuncsAllEps, OneLoopSoft, soft, stri, dec, vf, vg, vertica]
+    role: pure_YM_all_epsilon_split_soft_and_MHV_four_point_integral_forms_with_delta_R
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+  - source_id: independent-splitting-9903515
+    title: One-Loop Splitting Amplitudes in Gauge Theory
+    arxiv: hep-ph/9903515
+    version: v2
+    pdf_url: https://arxiv.org/pdf/hep-ph/9903515v2
+    pdf_sha256: 2aa4f4d721b079afec9b9b9d0480731946cbe71932685a1cd92643fa619ab11d
+    equation_refs: [2.6, 4.1, 4.2, 4.3, 4.4, 4.5, 6.1, 6.10]
+    role: independent_all_epsilon_split_and_soft_normalization_crosscheck
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+  - source_id: four-point-one-minus-0810.2964
+    title: One-Loop Gluonic Amplitudes from Single Unitarity Cuts
+    arxiv: 0810.2964
+    version: v1
+    pdf_url: https://arxiv.org/pdf/0810.2964v1
+    pdf_sha256: 2877cd6547aed22228d44e6701a2505802ef6bcf0431e4ad35d782e186fbffc5
+    equation_refs: [eq:resmppp, K4_minus_one_six]
+    role: four_point_one_minus_through_epsilon0_for_future_subleading_collinear_extension
+    local_cache_path: null
+    local_cache_required_for_this_readiness: false
+
+frozen_readiness_contract:
+  readiness_spec_raw_sha256: d4f09928b2149a2a4846add80f6b23794d664caaa9d40cbc1ac0ac9535608351
+  readiness_no_store_sha256: 2b00d35e676d7738d6017a74625333fed3ce7099dcecbfc9fd54b14a3b0f3503
+  primary_source_root_sha256: cb5582bd2f8903b0fbad783a7141cef877d5b3b3c8766fd8a70950dcca067e7e
+  adjacent_obligation_root_sha256: 2933a15d6d0ab4a7d3477c5d4e7bd42042797ad305ac72f9d5b67505ab515734
+  soft_obligation_root_sha256: 93aab4708565509b14b27e69ef0f97cfc86e7e17861b97b14d6b6faf61e73c5a
+  normalization_scheme_root_sha256: ae60a431b0264447793d55ede00b4552979c2dfe13a8a1f4de06c44e481ed093
+  branch_readiness_root_sha256: 67919e7a46474db75eac1151507321dae72ee5688aed781ec41ceef47fc53739
+
+future_input_registry:
+  limit_chart_basis:
+    {ready: false, artifact_path: DRAFT_PENDING_LIMIT_CHART_BASIS, artifact_sha256: DRAFT_PENDING_LIMIT_CHART_BASIS, artifact_type: Phase3FactorizationLimitChartBasisFamily}
+  limit_input_ready:
+    {ready: false, artifact_path: DRAFT_PENDING_LIMIT_INPUT_READY, artifact_sha256: DRAFT_PENDING_LIMIT_INPUT_READY, artifact_type: Phase3FactorizationLimitInputFamilyReady}
+  limit_input_manifest:
+    {ready: false, artifact_path: DRAFT_PENDING_LIMIT_INPUT_MANIFEST, artifact_sha256: DRAFT_PENDING_LIMIT_INPUT_MANIFEST, artifact_type: Phase3FactorizationLimitInputFamilyManifest}
+  limit_input_clean_replay:
+    {ready: false, artifact_path: DRAFT_PENDING_LIMIT_INPUT_CLEAN, artifact_sha256: DRAFT_PENDING_LIMIT_INPUT_CLEAN, artifact_type: Phase3FactorizationLimitInputFamilyCleanReplay}
+
+request_contract:
+  request_count: 40
+  adjacent_request_count: 20
+  adjacent_nonzero_MHV_count: 18
+  adjacent_forced_zero_count: 2
+  soft_request_count: 20
+  ordered_request_ids:
+    - H3_positive::f05
+    - H3_positive::f11
+    - H3_positive::f16
+    - H3_positive::f18
+    - H3_positive::f19
+    - H3_parity_swap::f05
+    - H3_parity_swap::f11
+    - H3_parity_swap::f16
+    - H3_parity_swap::f18
+    - H3_parity_swap::f19
+    - H4_positive::f05
+    - H4_positive::f11
+    - H4_positive::f16
+    - H4_positive::f18
+    - H4_positive::f19
+    - H4_parity_swap::f05
+    - H4_parity_swap::f11
+    - H4_parity_swap::f16
+    - H4_parity_swap::f18
+    - H4_parity_swap::f19
+    - H3_positive::soft_leg_1
+    - H3_positive::soft_leg_2
+    - H3_positive::soft_leg_3
+    - H3_positive::soft_leg_4
+    - H3_positive::soft_leg_5
+    - H3_parity_swap::soft_leg_1
+    - H3_parity_swap::soft_leg_2
+    - H3_parity_swap::soft_leg_3
+    - H3_parity_swap::soft_leg_4
+    - H3_parity_swap::soft_leg_5
+    - H4_positive::soft_leg_1
+    - H4_positive::soft_leg_2
+    - H4_positive::soft_leg_3
+    - H4_positive::soft_leg_4
+    - H4_positive::soft_leg_5
+    - H4_parity_swap::soft_leg_1
+    - H4_parity_swap::soft_leg_2
+    - H4_parity_swap::soft_leg_3
+    - H4_parity_swap::soft_leg_4
+    - H4_parity_swap::soft_leg_5
+  ordered_target_kinds:
+    - HELICITY_FORCED_ZERO_AT_TAU_MINUS_1
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - HELICITY_FORCED_ZERO_AT_TAU_MINUS_1
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_MHV_PARENT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+    - NONZERO_SOFT_TARGET
+  epsilon_orders: [-2, -1, 0]
+  leading_power_by_kind: {adjacent: -1, soft: -2}
+  scheme_profiles: [FDH, HV]
+  canonical_rational_leading_log_coefficients_required: true
+
+branch_scheme_normalization_contract:
+  tau_direction: positive_real
+  feynman_prescription: +i0
+  log_coordinate: principal_Log_tau
+  epsilon_then_limit_operation_order: expand_epsilon_first_then_tau_to_zero_plus
+  invariant_log_rule: "Log((-s_ab(tau)-i0)/mu_R^2)=Log(tau)+Log((-s_ab(1)-i0)/mu_R^2)"
+  normalization_scheme_root_sha256: ae60a431b0264447793d55ede00b4552979c2dfe13a8a1f4de06c44e481ed093
+  amplitude_object: global_i_stripped_leading_color_partial_amplitude
+  loop_prefactor: cGamma
+  renormalization: MSbar
+  scheme_profiles: [FDH, HV]
+  physical_plus_i0_binding_deferred: true
+  branch_sheet_binding_deferred: true
+  finite_field_log_comparison_forbidden: true
+
+postfreeze_adapter_contract:
+  adapter_id: phase3-branch-aware-factorization-primary-transcription-v1
+  module_name: autobcj_minireplay.phase3_branch_aware_factorization_target_source
+  source_path: src/autobcj_minireplay/phase3_branch_aware_factorization_target_source.py
+  source_sha256: dc0aa3fde6b83bc1e6ece406599333adee9a0dabd57d6ee6b0cef1c1a5ff83e0
+  entrypoint: build_coefficient_skeletons
+  target_artifact_spec_sha256: 7cd3897cee3f01d8d438b62de1af771065c2ba78a9248b67d0db059c018c534a
+  static_import_forbidden: true
+  load_only_after_prediction_freeze: true
+  read_only_source: true
+  point_value_api_forbidden: true
+  known_answer_source_forbidden: true
+  superseded_source_forbidden: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-branch-aware-factorization-target-family-production
+  ordered_artifact_types:
+    - Phase3BranchAwareFactorizationTargetContract
+    - Phase3BranchAwareFactorizationPredictionFreeze
+    - Phase3BranchAwareFactorizationTargetSourceAudit
+    - Phase3BranchAwareFactorizationTargetFamily
+    - Phase3BranchAwareFactorizationTargetReady
+    - artifact_bundle_manifest
+    - Phase3BranchAwareFactorizationTargetCleanReplay
+  build_file_count: 6
+  registered_file_count: 7
+  content_addressed_create_once: true
+  manifest_written_last: true
+  fresh_clean_replay_appended_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact_no_symlinks: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_BUILD
+  prediction_freeze_sha256: DRAFT_PENDING_BUILD
+  source_audit_sha256: DRAFT_PENDING_BUILD
+  target_family_sha256: DRAFT_PENDING_BUILD
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_REGISTERED_FACTORIZATION_LIMIT_CHART_CLOSURE
+  versioned_primary_source_count_verified: 4
+  frozen_adjacent_soft_normalization_obligations_verified: true
+  limit_chart_basis_ready: false
+  limit_input_registered_closure_ready: false
+  prediction_frozen: false
+  target_read_count_before_prediction_freeze: 0
+  target_read_count: 0
+  adjacent_target_count: 0
+  soft_target_count: 0
+  target_family_ready: false
+  point_value_target_used: false
+  known_answer_provenance_consumed: false
+  superseded_root_consumed: false
+  registered_formal_target: false
+  scientific_factorization_theorem_claimed: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

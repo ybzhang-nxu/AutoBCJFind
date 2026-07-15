@@ -1,0 +1,528 @@
+schema_version: 1
+stage_id: 5pt-full-basis-affine-particular-physical-helicity-profile-matrix-v1
+scope: exact_affine_particular_two_vector_physical_helicity_profile_matrix_with_offshell_lsz_pending_branch
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_affine_particular_physical_helicity_profile_matrix.py
+  module_sha256: 2335143054ad9a05cad6932c2384f1171c377d8e1445a1a66b3302585212d981
+  script_path: scripts/build_full_basis_affine_particular_physical_helicity_profile_matrix.py
+  script_sha256: cf03ba0ef06d08c2099a008796208d87af4ec00ebe5fd7288d5ddae6c25807b0
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  promotion_path: src/autobcj_minireplay/full_basis_affine_particular_support_promotion.py
+  promotion_sha256: e6616213105b7b020d49a6749c38ee45ac72f69abf637ee3423156028bf9de4b
+  stage_s_path: src/autobcj_minireplay/stage_s_4d_scalarization_inventory.py
+  stage_s_sha256: 5d7170adaff2e53d839ee272f0a28a0566ccce8b8db336b5a9a03785366b4a02
+  stage_a_path: src/autobcj_minireplay/stage_s_all207_direct_scalar_map_batch.py
+  stage_a_sha256: 9ff805373ecf7f7be0cf085726daadfd9557b19d87cbe768595cd733cdd85b4f
+  frozen_profile_matrix_path: src/autobcj_minireplay/stage_s_all207_physical_helicity_profile_matrix.py
+  frozen_profile_matrix_sha256: 6b87e847e3afd1622a4e23569312906e6c206051d1e99092470ff5bdae80e112
+  particular_p_lsz_path: src/autobcj_minireplay/full_basis_affine_particular_p_lsz_projection.py
+  particular_p_lsz_sha256: 42ab398fe99804310e81c7a90ef7cc4cd2051c8e94f611dd2293c34171e0779b
+  forbidden_production_imports:
+    - autobcj_minireplay.stage_s_all207_physical_helicity_profile_matrix
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.integrand_polynomial
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_promotion:
+  stage_spec_path: specs/full_basis_affine_particular_support_promotion_5pt.yaml
+  stage_spec_raw_sha256: 6bcb227318cd9274cb74b82a5dbc9943717ce2262e3f7e1ea6feddb99f06dbc8
+  stage_spec_sha256: e885fd28a539f8e637e4cf22a1b456146a67ddaa84b13af05a6588883a5a5f46
+  artifact_root_hint: artifacts/full-basis-affine-particular-support-promotion
+  certificate_type: FullBasisAffineParticularSupportPromotion
+  certificate_sha256: 17c1014d0a17b959217d4e259a7485b10c8f51c8c2017e9454d9cb2d9fe969fa
+  clean_replay_type: FullBasisAffineParticularSupportPromotionCleanReplay
+  clean_replay_sha256: 3b8321ab3fe4f0983eac879547b8755f15b571672143ee8134d7fdf4e711830f
+  category_support_type: FullBasisAffineParticularCategorySupport
+  aggregate_support_type: FullBasisAffineParticularAggregateSupport
+  vector_support_type: FullBasisAffineParticularVectorSupport
+  category_chunk_type: FullBasisAffineParticularCategorySupportChunk
+  aggregate_chunk_type: FullBasisAffineParticularAggregateSupportChunk
+  support_roots:
+    AFFINE_INTERCEPT:
+      category: 4836ed39877d293d7e13dddd27613a8e400dd5f004524e99d88995d3a5c1e6ec
+      aggregate: 85e9bebc0a68d16a34435e4a7cbcbdde2f1cae2d346a6bc87114aadb1813db67
+      vector: 9866e4f0e62b2e64a3e06ab8170ddedc166df95c82b67c549c7f8dedc37a908e
+    AFFINE_SLOPE:
+      category: cb27719e9d50afff5044487af483e457263ef1212404d09bdebf0f51450df298
+      aggregate: affe2a04b3864c1b43577a4e77cac728212884401613ecc1f207258032fceb64
+      vector: 2ef8d546b2e7dde598001240918fc98927b46d1b0179af79e15a23becc253644
+  ordered_support_chunk_count: 168
+  ordered_support_chunk_sha256s_sha256: 6c1130fd14285d99d4d643d6a0c5ef509789e62dcbfd0310e2bcbb9c1ed7ab73
+  support_union_count: 909517
+  support_union_sha256: 13aa9f2ee0f4f18595068dab9dfedf8c58af380a96fdeac336397d7d3026f9e5
+  canonical_kernel_vector_artifact_open_count: 0
+
+upstream_particular_p_lsz:
+  stage_spec_path: specs/full_basis_affine_particular_p_lsz_projection_5pt.yaml
+  stage_spec_raw_sha256: 24c4c06fa3c0f8fce1bc41c9df583a3292c7a378fb1b1a4e969db7a781849639
+  stage_spec_sha256: d4e4c3e57662e31eab9c5c88c944c34a4e25cb985cb43b2c98c745b7a5771e58
+  artifact_root_hint: artifacts/full-basis-affine-particular-p-lsz-projection
+  vector_projection_type: FullBasisAffineParticularPLSZVectorProjection
+  vector_projection_sha256s:
+    - 3de9fa277c9717ac3f287aabfb94f02a2f481b08dc1e09c62a2a5b7843b1e560
+    - 192f25b3f0db5368b9ab8d899f5437d010fea147fabd55f2df741f1e54c75c5a
+  certificate_type: FullBasisAffineParticularPLSZProjection
+  certificate_sha256: c0195924f3f06dda935cb3421047e038d6ab96eff03df41d888f3acbe9712b84
+  clean_replay_type: FullBasisAffineParticularPLSZProjectionCleanReplay
+  clean_replay_sha256: e7fbbf12d6ded9292094baaf826b84e34feed2bb591de2e711fcb524ef61acd7
+  status: FULL_BASIS_AFFINE_PARTICULAR_P_LSZ_PROJECTED_DIRECT_REDUCTION_PENDING
+  intercept_projected_category1_count: 504940
+  slope_projected_category1_count: 254840
+  category1_records_excluded_from_472_scalar_maps: true
+  direct_reduction_still_pending: true
+
+upstream_dictionaries:
+  base:
+    artifact_root: artifacts/full-basis-residual-support-classification
+    stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+    dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+    dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+    chunk_type: FullBasisPhysicalSourceDescriptorChunk
+    descriptor_count: 1591610
+    ordered_descriptor_hashes_sha256: 72827ef3fa9b4f76089c26b661bedf07de68e4bbe205d01fe72e8e5ba67eb325
+    ordered_chunk_count: 389
+    ordered_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  extension:
+    artifact_root: artifacts/full-basis-all-orbit-physical-descriptor-dictionary-extension
+    stage_spec_sha256: c1d660861a50983c617d8eb0187c5b0e7abc6cc7fb27457835d968934ec77905
+    extension_type: FullBasisAllOrbitPhysicalDescriptorDictionaryExtension
+    extension_sha256: 6d470b3147ac75663529b73bd4b8fb5099bedd2fdfd0296d7ecd0d9eab4c8947
+    clean_replay_type: FullBasisAllOrbitPhysicalDescriptorDictionaryExtensionCleanReplay
+    clean_replay_sha256: 12b35cd9c0b8af287d9bff599a534c1591592e053fd3afc5c0d23b1dfd53b09d
+    chunk_type: FullBasisAllOrbitPhysicalDescriptorExtensionChunk
+    descriptor_count: 1386268
+    ordered_descriptor_hashes_sha256: 1ade5607e3c4a07659aeb2e6e79919ed7c7f3a22706a8ea9d8d8b21da024b46e
+    ordered_descriptor_records_sha256: fcd0d3c91420a0c21ed98f25ace797382545a607e7f978a9e9ed39a8975db5c3
+    ordered_chunk_count: 339
+    ordered_chunk_commitments_sha256: 819dab27186867392899c90b2da7c3b185eabc6601082c517b6afda73b80373f
+  combined_descriptor_count: 2977878
+  particular_base_covered_count: 585880
+  particular_base_covered_sha256: e9444e407e039ff08b704fc73a3038fba87efbf8a561936d27be397b1914eabf
+  particular_extension_covered_count: 323637
+  particular_extension_covered_sha256: 0efd0a9dce6c71d94d6f292051955b0e82949c2a7e6a190a8c265b8bf76cefbc
+  every_one_of_728_chunks_must_be_replayed_and_every_digest_rehashed: true
+  only_particular_union_components_retained_after_full_audit: true
+  dictionary_is_frozen_coefficient_free_and_result_independent: true
+
+frozen_profile_matrix:
+  stage_spec_path: specs/stage_s_all207_physical_helicity_profile_matrix_5pt.yaml
+  stage_spec_raw_sha256: a3b4cff414fa4b148ecd9d955f215e2cf6971c19377b4f751790c5e05748737e
+  stage_spec_sha256: 6322b3db599e2e9a28baf23f8d8af2b8c212eb203885e871e667323b07901d5d
+  selection_path: specs/stage_s_all207_physical_helicity_profile_selection_5pt.yaml
+  selection_raw_sha256: fe58315bcf0c27e2c83336f16e8dbb2a16db73951a62f2d2ca8534f374e34e61
+  selection_canonical_sha256: 77492f1baa8c6893e4a861a41fa1f0834c88ff113780c5aee280b18a61592f01
+  artifact_root: artifacts/stage-s-all207-physical-helicity-profile-matrix
+  matrix_type: StageSAll207PhysicalHelicityProfileMatrix
+  matrix_sha256: 810530f0445df9da586402237bdd402d3238a9b557cfd4e1b3e03cd5dc98ced6
+  clean_replay_type: StageSAll207PhysicalHelicityProfileMatrixCleanReplay
+  clean_replay_sha256: f25f44147667af9756202086a4511cb28dab24da9a76f2399145bd6c85bc883a
+  profile_type: StageSPhysicalHelicityProfile
+  profile_count: 16
+  profile_sha256s:
+    - 1a8029754f33683c1a34b024bdc75926f6d84dd2b3fa894bd2b10feea4e46c92
+    - 63d01c85b69b24742bac3d998c3f96d005c4b4b8b09124454bbe9264fc201a8f
+    - 8ad183c4e088931c132e51c484b791105ab3645f40e9c96388d72349763857f8
+    - 3dd5ee3a0e69a62016184e1b6be1f971713f8f164f38802f7fabcdb5d83cee33
+    - 1027662089bcf9dd009967fe2eada949018c20f81598f9593457a6692c50e0aa
+    - 456c6b582d3f3321060552b74a6e42649d1d479b869ada32ae4c23a16619286b
+    - 6a84ec1dde6aa2fa7a08b29a585523d747400ab9b4c5b61ad801c03f332d87a5
+    - c2318914c1af415fbe32113fa6add4a0e40c3b6f87a7a940db390e9d9f4a086b
+    - 6f043fd8528cc4dcc27c02f3e1486467be4bafa548d42abf1adcee1313d03084
+    - 4462fb3a6523d12eba077f4d51ea4241e046afaac0f4934a1d7c2ae7499be041
+    - db2bbfe887c14d1746a93944111b0a72e2d210469ce97c80fa36d5bc347d5a30
+    - 04bebcdca2248db7b723ea5061c69065145f1079dd3d6f1cd651b5c71b951c0b
+    - 2f8835dfa9c1e6a58c445933486fc299e9352615adebc540f5dd529b829bbf6d
+    - 1f28d18ddb3113802199c9a5c35eff127fd9e661a1239a8053adf3af74dbb4fe
+    - bf49326ab861f934b45425b488f60072ff7d6bbe3f297beb2d7436042dfa6c79
+    - af71e5853366defcb989d3892d0e5c0de3ee3937729c56a8158a79e8f0d4b8d1
+  profile_upstream_hashes:
+    - 426c494327a7598c559aa880cf06d538fea0e760e3fb9d74572bd6e1c645c49f
+    - 838ac60580dae20ca7d6b07acd64f5ba6d5782eccdec00a8b0955a46e698bd68
+    - a54d860e68041e8e4998edf3659d45c51a8a7fd5e52dea88bc7a7854ff05dd95
+  no_profile_generation_retry_replacement_or_new_point_selection: true
+
+pre_registered_472:
+  stage_a_spec_path: specs/stage_s_all207_direct_scalar_map_batch_5pt.yaml
+  stage_a_spec_raw_sha256: e6518b0a251821a5b2b408862c2884672dc6a07cbfbb899d342b9c0ead44cc7b
+  stage_a_spec_sha256: e822cb1df4a77d2f1b92fc6c3f32234724b069cc6de1d292d7e6511f90dfa7b8
+  ordered_exponent_count: 472
+  ordered_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+  route_scaleless_exponent_count: 296
+  route_scaleless_exponents_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+  compared_only_after_actual_maps_are_complete: true
+
+support_contract:
+  vector_order: [AFFINE_INTERCEPT, AFFINE_SLOPE]
+  AFFINE_INTERCEPT:
+    aggregate_record_count: 909517
+    aggregate_records_sha256: c5c35977249f6aa12663c1a84dfb3917a08f86605af9b9ca8244020d64141619
+    category_record_count: 909517
+    category_records_sha256: d570205478e4acb5e641f9dab0acd97b465bc7a476a6ff306c9768e5604f54ca
+    category_counts: [315297, 504940, 35820, 53020, 440]
+    formal_external_graph_count: 504940
+  AFFINE_SLOPE:
+    aggregate_record_count: 449631
+    aggregate_records_sha256: 1b685f7628031a2bf0bf34f239bafc27c7017a09c63ad19a39beb07d07f79ce4
+    category_record_count: 449631
+    category_records_sha256: 9d0c3b0fcda23194fe4858fc67e57d64436974d408a2ff2a4ee9096307148b0a
+    category_counts: [128861, 254840, 26550, 38940, 440]
+    formal_external_graph_count: 254840
+  intercept_and_slope_maps_never_added_without_explicit_Dspin_affine_pair: true
+  category_roots_used_only_for_count_and_zero_tree_provenance_audit: true
+  aggregate_roots_are_the_only_coefficient_source_for_scalar_maps: true
+
+descriptor_contract:
+  schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  component_count: 6
+  denominator_power_index: 0
+  nonzero_tree_inverse_index: 1
+  unresolved_zero_tree_index: 2
+  route_square_index: 3
+  tensor_factor_index: 4
+  physical_s_factor_index: 5
+  unresolved_zero_tree_status: P_LSZ_PARTICULAR_PROOF_PENDING
+  unresolved_zero_tree_must_never_be_called_scaleless: true
+  categories_0_2_3_4_use_exact_tensor_route_prefactor_scalarization: true
+  profile_prime_rational_remap_required: true
+
+pilot_gate:
+  selected_profile_indices: [0, 8]
+  selected_profile_rule: first_frozen_positive_all_plus_lane_at_each_of_the_two_frozen_primes
+  selected_profile_ids:
+    - GF2147483497_seed1505648464_positive_all_plus_cyclic_next
+    - GF2147483489_seed581807029_positive_all_plus_cyclic_next
+  selected_primes: [2147483497, 2147483489]
+  vector_indices: [0, 1]
+  profile_count: 2
+  vector_count: 2
+  pilot_artifact_write_count: 0
+  pilot_result_registered: true
+  registered_pilot_result_sha256: b510ec11d29a3e55a210301b79616b908d8cb38c5add9309b70265d33fe273d2
+  registered_pilot_result_hash_scope: canonical_discovery_payload_without_stage_spec_hash_or_registration_mutation
+  registered_pilot_result:
+    schema_version: 1
+    discovery_payload_sha256: b510ec11d29a3e55a210301b79616b908d8cb38c5add9309b70265d33fe273d2
+    hash_scope: canonical_discovery_payload_without_stage_spec_hash_or_registration_mutation
+    scientific_outcome: PILOT_NON_SCALELESS_OR_OUT_OF_472_WITNESS_FOUND
+    support_union_count: 909517
+    dictionary_rehashed_descriptor_count: 2977878
+    P_LSZ_pending_descriptor_count_by_vector: [504940, 254840]
+    promotion_support_audit:
+      certificate_sha256: 17c1014d0a17b959217d4e259a7485b10c8f51c8c2017e9454d9cb2d9fe969fa
+      clean_replay_sha256: 3b8321ab3fe4f0983eac879547b8755f15b571672143ee8134d7fdf4e711830f
+      family_audits:
+        AFFINE_INTERCEPT:
+          category:
+            record_count: 909517
+            records_sha256: d570205478e4acb5e641f9dab0acd97b465bc7a476a6ff306c9768e5604f54ca
+            chunk_count: 56
+            chunk_sha256s_sha256: 17e441dd117a1c1b060324e0954a5c33391985138879765410a772790d314d85
+            category_counts: [315297, 504940, 35820, 53020, 440]
+            formal_external_graph_count: 504940
+          aggregate:
+            record_count: 909517
+            records_sha256: c5c35977249f6aa12663c1a84dfb3917a08f86605af9b9ca8244020d64141619
+            chunk_count: 56
+            chunk_sha256s_sha256: 4ebcf63279d5e0abdec0bb6ac00203b966f0c90083644a5cf9c6189ab45f733e
+            category_counts: null
+            formal_external_graph_count: null
+          vector_root_sha256: 9866e4f0e62b2e64a3e06ab8170ddedc166df95c82b67c549c7f8dedc37a908e
+        AFFINE_SLOPE:
+          category:
+            record_count: 449631
+            records_sha256: 9d0c3b0fcda23194fe4858fc67e57d64436974d408a2ff2a4ee9096307148b0a
+            chunk_count: 28
+            chunk_sha256s_sha256: 5568c7a831ce6d29172d466aebded2dfd85e4419bf8da62bb3851d4fb751cb35
+            category_counts: [128861, 254840, 26550, 38940, 440]
+            formal_external_graph_count: 254840
+          aggregate:
+            record_count: 449631
+            records_sha256: 1b685f7628031a2bf0bf34f239bafc27c7017a09c63ad19a39beb07d07f79ce4
+            chunk_count: 28
+            chunk_sha256s_sha256: f6061e338838d30abc4daee0d1b5ae8bba91b0a1594199a89f27605b9a80d41e
+            category_counts: null
+            formal_external_graph_count: null
+          vector_root_sha256: 2ef8d546b2e7dde598001240918fc98927b46d1b0179af79e15a23becc253644
+      ordered_support_chunk_count: 168
+      ordered_support_chunk_sha256s_sha256: 6c1130fd14285d99d4d643d6a0c5ef509789e62dcbfd0310e2bcbb9c1ed7ab73
+      support_union_count: 909517
+      support_union_sha256: 13aa9f2ee0f4f18595068dab9dfedf8c58af380a96fdeac336397d7d3026f9e5
+      intercept_and_slope_kept_separate: true
+      category_coefficients_used_for_scalar_maps: false
+      aggregate_coefficients_are_only_scalar_map_source: true
+      canonical_kernel_vector_artifact_open_count: 0
+    dictionary_audit:
+      base_descriptor_count: 1591610
+      base_ordered_descriptor_hashes_sha256: 72827ef3fa9b4f76089c26b661bedf07de68e4bbe205d01fe72e8e5ba67eb325
+      base_chunk_count: 389
+      extension_descriptor_count: 1386268
+      extension_ordered_descriptor_hashes_sha256: 1ade5607e3c4a07659aeb2e6e79919ed7c7f3a22706a8ea9d8d8b21da024b46e
+      extension_chunk_count: 339
+      all_728_dictionary_chunks_replayed: true
+      all_2977878_descriptor_preimages_rehashed: true
+      unselected_descriptor_count_order_and_hash_audited: 2068361
+      particular_component_record_count_retained: 909517
+      particular_base_covered_count: 585880
+      particular_extension_covered_count: 323637
+      base_and_extension_strictly_disjoint: true
+      dictionary_modified_or_selected_by_profile_result: false
+    particular_structure_audit:
+      direct_descriptor_count_by_vector: [404577, 194791]
+      P_LSZ_pending_descriptor_count_by_vector: [504940, 254840]
+      P_LSZ_pending_records_sha256_by_vector:
+        - 91fac1ec35307851fa8a42d2b4b5ed91375c830cc71b5ca1d6ab9f3186068917
+        - ddca1c6676563b34e0192b9f7421b1627615d2ea8a33c4dbdbc39a0eade1d46f
+      category_direct_counts_by_vector:
+        - [315297, 0, 35820, 53020, 440]
+        - [128861, 0, 26550, 38940, 440]
+      category_pending_counts_by_vector:
+        - [0, 504940, 0, 0, 0]
+        - [0, 254840, 0, 0, 0]
+      tensor_signature_count: 24442
+      route_signature_count: 61
+      external_prefactor_signature_count: 641
+      nonzero_exact_structural_group_count: 404577
+      exact_zero_structural_group_count: 0
+      ordered_exact_structural_groups_sha256: 8f15415fb6275a3a34570b3b2bceb88c0786b0324f8b2e3a35f1649cf9f84b82
+      components_2_nonempty_called_scaleless_count: 0
+      P_LSZ_particular_proof_complete: false
+    frozen_profile_audit:
+      matrix_sha256: 810530f0445df9da586402237bdd402d3238a9b557cfd4e1b3e03cd5dc98ced6
+      clean_replay_sha256: f25f44147667af9756202086a4511cb28dab24da9a76f2399145bd6c85bc883a
+      selection_raw_sha256: fe58315bcf0c27e2c83336f16e8dbb2a16db73951a62f2d2ca8534f374e34e61
+      selection_canonical_sha256: 77492f1baa8c6893e4a861a41fa1f0834c88ff113780c5aee280b18a61592f01
+      profile_count: 16
+      profile_sha256s_sha256: fd62de3e5f597d6e648a8d72c968137eea6a8a0f683e449894fb4a54e9ff5795
+      all_16_frozen_profile_artifacts_verified: true
+      spinor_point_generation_call_count: 0
+      retry_replacement_or_adaptive_selection_count: 0
+    pre_registered_472_audit:
+      ordered_exponent_count: 472
+      ordered_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+      route_scaleless_exponent_count: 296
+      route_scaleless_exponents_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+      coverage_compared_only_after_each_actual_map_complete: true
+      used_to_select_filter_or_modify_actual_maps: false
+    profile_results:
+      - profile_index: 0
+        prime_index: 0
+        profile_id: GF2147483497_seed1505648464_positive_all_plus_cyclic_next
+        profile_sha256: 1a8029754f33683c1a34b024bdc75926f6d84dd2b3fa894bd2b10feea4e46c92
+        prime: 2147483497
+        Dspin_affine_record_count: 472
+        Dspin_affine_records_sha256: 9f45fa8d232c53c1b78d061e466b5e80a0a09c267fdd1aeb1e941d36c1263799
+        combined_actual_union_count: 472
+        combined_actual_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+        combined_inside_pre_registered_472_count: 472
+        combined_outside_pre_registered_472_count: 0
+        combined_outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+        combined_route_scaleless_count: 296
+        combined_route_scaleless_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+        combined_non_scaleless_count: 176
+        combined_non_scaleless_sha256: e7a6e6c05441958938f152a16e1002dbeffa49b6694cde6bb5b13c1a1b6cc764
+        first_combined_non_scaleless_witness: &pilot_witness_prime0
+          exponent: [-4, 1, 1, 1, 1]
+          intercept_coefficient_mod_prime: 875546885
+          slope_coefficient_mod_prime: 635968306
+          source_descriptor_sha256: affb2d294e34024b85ab13d5e64cf07f6039de42b7bd3725965298b40c3a3a46
+          route_scaleless_class: null
+          inside_pre_registered_472: true
+        first_combined_out_of_472_witness: null
+        tensor_polynomial_count: 24442
+        route_polynomial_count: 61
+        external_prefactor_value_count: 641
+        tensor_route_combination_polynomial_count: 50442
+        zero_tensor_route_combination_polynomial_count: 0
+        vector_maps:
+          AFFINE_INTERCEPT:
+            scalar_exponent_record_count: 472
+            scalar_exponent_records_sha256: e4d9f6f9f4ddee0e8237145e8efc9f95e8dce252b3fd2577343ce5ed95635a31
+            actual_exponent_union_count: 472
+            actual_exponent_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+            inside_pre_registered_472_count: 472
+            outside_pre_registered_472_count: 0
+            outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+            route_scaleless_actual_count: 296
+            route_scaleless_actual_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+            non_scaleless_actual_count: 176
+            non_scaleless_actual_sha256: e7a6e6c05441958938f152a16e1002dbeffa49b6694cde6bb5b13c1a1b6cc764
+            first_non_scaleless_witness: *pilot_witness_prime0
+            first_out_of_472_witness: null
+            P_LSZ_pending_support_count: 504940
+            P_LSZ_pending_support_mod_prime_sha256: 7ece6c4c8f48a43947a7538faf570210f85ca4963265d5e06544989c0efa810d
+            P_LSZ_pending_status: P_LSZ_PARTICULAR_PROOF_PENDING
+            P_LSZ_pending_called_scaleless_count: 0
+            preaggregation_polynomial_update_count: 4142673
+          AFFINE_SLOPE:
+            scalar_exponent_record_count: 472
+            scalar_exponent_records_sha256: a1040fbeb2cec4a64e960ecf95920aa2d2312dc1359c23d9a69581782ff214ad
+            actual_exponent_union_count: 472
+            actual_exponent_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+            inside_pre_registered_472_count: 472
+            outside_pre_registered_472_count: 0
+            outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+            route_scaleless_actual_count: 296
+            route_scaleless_actual_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+            non_scaleless_actual_count: 176
+            non_scaleless_actual_sha256: e7a6e6c05441958938f152a16e1002dbeffa49b6694cde6bb5b13c1a1b6cc764
+            first_non_scaleless_witness: *pilot_witness_prime0
+            first_out_of_472_witness: null
+            P_LSZ_pending_support_count: 254840
+            P_LSZ_pending_support_mod_prime_sha256: da1b9c2c8106ad267179ddc91a74ead58bd558c28ddf960cdcafc97fda376e01
+            P_LSZ_pending_status: P_LSZ_PARTICULAR_PROOF_PENDING
+            P_LSZ_pending_called_scaleless_count: 0
+            preaggregation_polynomial_update_count: 1959367
+      - profile_index: 8
+        prime_index: 1
+        profile_id: GF2147483489_seed581807029_positive_all_plus_cyclic_next
+        profile_sha256: 6f043fd8528cc4dcc27c02f3e1486467be4bafa548d42abf1adcee1313d03084
+        prime: 2147483489
+        Dspin_affine_record_count: 472
+        Dspin_affine_records_sha256: 0d6ad5573dce28575aae67f82cd8e13337cf1792139b8d0eee4b10c903df48d4
+        combined_actual_union_count: 472
+        combined_actual_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+        combined_inside_pre_registered_472_count: 472
+        combined_outside_pre_registered_472_count: 0
+        combined_outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+        combined_route_scaleless_count: 296
+        combined_route_scaleless_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+        combined_non_scaleless_count: 176
+        combined_non_scaleless_sha256: e7a6e6c05441958938f152a16e1002dbeffa49b6694cde6bb5b13c1a1b6cc764
+        first_combined_non_scaleless_witness: &pilot_witness_prime1
+          exponent: [-4, 1, 1, 1, 1]
+          intercept_coefficient_mod_prime: 1671161321
+          slope_coefficient_mod_prime: 238161084
+          source_descriptor_sha256: affb2d294e34024b85ab13d5e64cf07f6039de42b7bd3725965298b40c3a3a46
+          route_scaleless_class: null
+          inside_pre_registered_472: true
+        first_combined_out_of_472_witness: null
+        tensor_polynomial_count: 24442
+        route_polynomial_count: 61
+        external_prefactor_value_count: 641
+        tensor_route_combination_polynomial_count: 50442
+        zero_tensor_route_combination_polynomial_count: 0
+        vector_maps:
+          AFFINE_INTERCEPT:
+            scalar_exponent_record_count: 472
+            scalar_exponent_records_sha256: 7885b03747fe1f999303c81abf61038f3c4bae626202f5e153746a224a93e3d2
+            actual_exponent_union_count: 472
+            actual_exponent_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+            inside_pre_registered_472_count: 472
+            outside_pre_registered_472_count: 0
+            outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+            route_scaleless_actual_count: 296
+            route_scaleless_actual_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+            non_scaleless_actual_count: 176
+            non_scaleless_actual_sha256: e7a6e6c05441958938f152a16e1002dbeffa49b6694cde6bb5b13c1a1b6cc764
+            first_non_scaleless_witness: *pilot_witness_prime1
+            first_out_of_472_witness: null
+            P_LSZ_pending_support_count: 504940
+            P_LSZ_pending_support_mod_prime_sha256: ffd27fd5670746bbd7fc4b7192a17b396c8febcd5f15d11058dafa1455fdef59
+            P_LSZ_pending_status: P_LSZ_PARTICULAR_PROOF_PENDING
+            P_LSZ_pending_called_scaleless_count: 0
+            preaggregation_polynomial_update_count: 4142673
+          AFFINE_SLOPE:
+            scalar_exponent_record_count: 472
+            scalar_exponent_records_sha256: cabb9580701f8cc266de6e935d1dbe20e07ccf0c19dca218a5510eacc158a136
+            actual_exponent_union_count: 472
+            actual_exponent_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+            inside_pre_registered_472_count: 472
+            outside_pre_registered_472_count: 0
+            outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+            route_scaleless_actual_count: 296
+            route_scaleless_actual_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+            non_scaleless_actual_count: 176
+            non_scaleless_actual_sha256: e7a6e6c05441958938f152a16e1002dbeffa49b6694cde6bb5b13c1a1b6cc764
+            first_non_scaleless_witness: *pilot_witness_prime1
+            first_out_of_472_witness: null
+            P_LSZ_pending_support_count: 254840
+            P_LSZ_pending_support_mod_prime_sha256: 0c2a92bd6687567b526b3b9c3f02be67a2af277da7bc6297e308880f314bb7f5
+            P_LSZ_pending_status: P_LSZ_PARTICULAR_PROOF_PENDING
+            P_LSZ_pending_called_scaleless_count: 0
+            preaggregation_polynomial_update_count: 1959367
+    profile_results_sha256: 5df43588c4f3f5034eda60c87a420c15de7ee28294bc2ce40a1f630854ff1918
+    first_non_scaleless_actual_witness: *pilot_witness_prime0
+    first_out_of_pre_registered_472_witness: null
+    two_profile_two_vector_pilot_complete: true
+    pilot_artifact_write_count: 0
+    canonical_kernel_vector_artifact_open_count: 0
+    Kira_backend_or_artifact_opened: false
+    IBP_or_reduction_table_consumed: false
+    known_formula_target_or_validation_protocol_consumed: false
+    P_LSZ_particular_proof_complete: false
+    unresolved_zero_tree_support_called_scaleless: false
+    scientific_full_numerator_certificate: false
+  full_16_profile_scratch_authorized: true
+  full_16_profile_execution_must_fail_closed_until_pilot_registration: true
+  full_16_execution_plan:
+    profile_evaluation_order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    worker_count: 1
+    shared_909517_structure_build_count: 1
+    maximum_concurrent_profile_polynomial_caches: 1
+    pilot_retain_affine_records: false
+    full16_retain_exact_472_affine_records: true
+    explicit_gc_after_each_profile: true
+    per_profile_elapsed_and_rss_required: true
+    required_process_swap_delta_kib: 0
+    expected_actual_union_count_per_vector: 472
+    expected_actual_union_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+    expected_outside_pre_registered_472_count: 0
+    expected_outside_pre_registered_472_sha256: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+    expected_P_LSZ_pending_count_by_vector: [504940, 254840]
+    pilot_observed_peak_rss_kib: 3245812
+    projected_full16_peak_rss_kib: 4194304
+    hard_max_rss_kib: 5242880
+    projected_peak_below_20GiB: true
+
+reserved_artifact_plan:
+  profile_affine_map_type: FullBasisAffineParticularPhysicalHelicityProfileAffineMap
+  profile_affine_map_count: 16
+  profile_affine_record_count: 472
+  source_basis_id: pentagon_adjacent_5pt
+  record_format:
+    - source_exponent_a1_to_a5
+    - affine_intercept_coefficient_mod_prime
+    - affine_slope_coefficient_mod_prime
+  ordered_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+  matrix_type: FullBasisAffineParticularPhysicalHelicityProfileMatrix
+  clean_replay_type: FullBasisAffineParticularPhysicalHelicityProfileMatrixCleanReplay
+  blocker_type: FullBasisAffineParticularPhysicalHelicityProfileMatrixBlocker
+  profile_map_commitments_strictly_increasing_by_profile_index: true
+  clean_replay_live_rebuilds_all_16_times_472_records_byte_identical: true
+  pilot_writes_no_artifacts: true
+  default_output_is_tmp_only: true
+  formal_CAS_promotion_authorized: false
+
+forbidden_visibility:
+  canonical_kernel_vector_artifacts_opened: false
+  Kira_backend_or_artifact_opened: false
+  IBP_or_reduction_table_consumed: false
+  known_formula_or_target_consumed: false
+  validation_protocol_or_seed_namespace_consumed: false
+  adaptive_profile_selection_performed: false
+  integration_or_scaleless_quotient_applied_to_P_LSZ_pending_branch: false
+
+claim_boundary:
+  status: AFFINE_PARTICULAR_PHYSICAL_HELICITY_PROFILE_MATRIX_PILOT_REGISTERED_FULL16_SCRATCH_AUTHORIZED
+  frozen_promotion_support_consumed: true
+  all_728_dictionary_chunks_rehashed: true
+  frozen_16_profile_selection_reused_without_new_points: true
+  two_profile_two_vector_pilot_complete: true
+  pilot_result_pre_registered: true
+  full_16_profile_scratch_authorized: true
+  full_16_profile_matrix_complete: false
+  P_LSZ_particular_proof_complete: false
+  unresolved_zero_tree_support_called_scaleless: false
+  current_207_dimensional_kernel_eliminated: false
+  integration_reduction_backend_opened: false
+  IBP_or_reduction_table_consumed: false
+  known_formula_target_or_validation_protocol_consumed: false
+  scientific_full_numerator_certificate: false

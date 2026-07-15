@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ambiguity Rows"
+  short_description: "Resolve right-kernel ambiguities exactly"
+  default_prompt: "Use $ambiguity-rows to score candidate measurement rows against the current exact right kernel."

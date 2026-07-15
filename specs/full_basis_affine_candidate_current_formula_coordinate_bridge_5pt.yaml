@@ -1,0 +1,138 @@
+schema_version: 1
+stage_id: 5pt-full-basis-affine-candidate-current-formula-coordinate-bridge-v1
+status: KNOWN_REPRESENTATIVE_IN_FROZEN_AFFINE_FAMILY_VERIFIED
+
+scope:
+  operation: post_audit_representative_equivalence
+  external_amplitude_or_cut_points_used_to_build_embedding: false
+  current_formula_may_select_basis_gauge_pivots_free_coordinates_or_prime: false
+  generic_Stage_S_certified: false
+  full_numerator_certified: false
+  amplitude_or_integration_certified: false
+  old_72_column_ansatz_completeness_claimed: false
+
+strict_target_gate:
+  rule: >-
+    verify and freeze every answer-blind FullBasis, production-solve, Q[D_s]-lift,
+    sealed-validation, particular-support, modular-candidate and canonical-rational-
+    candidate commitment before lazy importing current_formula or reading its solved
+    coefficient artifact
+  pretarget_freeze_sha256: fde2a82f3163ee8a3489229f6a8fa693f334a91112429acd68e01f2f2016bdea
+  isolated_process_test_requires_current_formula_absent_before_and_after_freeze: true
+  current_formula_import_is_local_to_postfreeze_gate: true
+  current_formula_source_or_artifact_read_before_freeze_count: 0
+
+frozen_pretarget:
+  full_basis_bundle_sha256: d58589b746e3031133c04391ec583612385c17a89cceec02d1d532089ba38954
+  full_basis_interface_sha256: 86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b
+  full_basis_certificate_sha256: 3cc2bdd9ee314675c9eb06f50b98cee83a5a263e7b30ec9ba1964cb9718ef8a0
+  production_batch_manifest_sha256: 7dc3490963dbb92a35c8ac67572b3a11783ccb4e79e5aa814cd18da38871a98a
+  production_modular_candidate_count: 12
+  Q_lift_manifest_sha256: cd7734387060b8423ed6092970ab90e0f8289b05ddfe4e71290af70951f12f3e
+  Q_lift_clean_replay_sha256: a5c627449f5a8c9367eff41302b746fed3ba2d7c845354c8885116e2410f38ab
+  Q_lift_rational_vector_count: 209
+  sealed_validation_manifest_sha256: 95a638884c667f88f2ac27e17426b928b328abbcf9ea8239b0d4a4bd38167f7f
+  sealed_validation_clean_replay_sha256: 898c3314f52348071ebac637ed7687ea8731e76d95334a77878a66d42b75e76f
+  particular_support_promotion_sha256: 17c1014d0a17b959217d4e259a7485b10c8f51c8c2017e9454d9cb2d9fe969fa
+  particular_support_clean_replay_sha256: 3b8321ab3fe4f0983eac879547b8755f15b571672143ee8134d7fdf4e711830f
+  canonical_rational_candidate_sha256: 511b71a13d268f504de8d9c5ac923cb47d30071e2ca44178af183fc27730a81a
+  candidate_hash_is_live_recomputed_from_all_209_dense_vectors: true
+  particular_free_coordinates_are_zero: true
+  kernel_free_coordinate_submatrix_is_ordered_identity: true
+
+lazy_target:
+  current_formula_solve_sha256: 4ff8b4f08fb3368160d059e6103f93dbad3be3df0bb7ee7831a2e8fe6ecc659e
+  current_formula_coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+  current_formula_basis_definitions_sha256: 99925eb52762703a8fec0073d29439a743f624a375589ce8df5a7c2ad73f899a
+  current_formula_source_raw_sha256: 7a3fd2c66ba268979f92604deba813673e6fbe327b7ee3bca3e63b9e15326715
+  column_count: 72
+
+symbolic_embedding:
+  coefficient_ring: Q[D_spin]_degree_at_most_1
+  method: >-
+    direct Lorentz-atom expansion into the frozen L/A/B/C/E, Y and s normal
+    form followed by unique canonical_image_monomial dictionary lookup
+  finite_point_interpolation_used: false
+  formula_symbolic_term_count: 6502
+  covered_symbolic_term_count: 6502
+  missing_symbolic_term_count: 0
+  duplicate_full_basis_image_key_count: 0
+  full_basis_coordinate_union_count: 1527
+  stacked_intercept_slope_formula_rank_over_Q: 72
+
+known_representative:
+  full_basis_coordinate_count: 10724
+  full_basis_nonzero_count: 1422
+  full_basis_intercept_nonzero_count: 1422
+  full_basis_slope_nonzero_count: 156
+  full_basis_affine_vector_sha256: 2881d9087f96baa79a22d1a922cc05c0716c15f2a6c8c9e794e2970c9fe057d0
+  checked_D5_member_count: 10724
+  active_D5_orbit_mismatch_count: 0
+  negative_stabilizer_orbit_count: 53
+  forced_zero_nonzero_count: 0
+  orbit_coordinate_count: 1127
+  orbit_affine_nonzero_count: 161
+  orbit_affine_vector_sha256: 4be943b92c8b80cabbe710cf234277eac5e6226824ac604bc80b01159b24fad3
+
+affine_family_identity:
+  equation: x_known = x_particular + K * (alpha_intercept + D_spin * alpha_slope)
+  kernel_dimension: 207
+  alpha_intercept_nonzero_count: 15
+  alpha_slope_nonzero_count: 9
+  alpha_sha256: e3577b69d15a023e9dd145f390cfd9a0bb12082d5cbba0a87582c2292e26e9cf
+  intercept_coordinate_residual_count: 0
+  slope_coordinate_residual_count: 0
+  residual_check_is_live_exact_rational: true
+
+postsolve_holdout:
+  purpose: independent_direct_tensor_formula_crosscheck_only
+  prime: 1000037
+  prime_absent_from_Q_lift_reconstruction: true
+  D_spin_profiles: [6, 11]
+  compared_formula_columns_per_profile: 72
+  participates_in_embedding_or_alpha_solution: false
+
+formal_CAS:
+  status: scratch_only_builder_ready
+  proposed_artifact_order:
+    - FullBasisAffineCandidateCurrentFormulaPreTargetFreeze
+    - FullBasisAffineCandidateCurrentFormulaKnownVector10724
+    - FullBasisAffineCandidateCurrentFormulaProjection1127
+    - FullBasisAffineCandidateCurrentFormulaKernelCoordinates207
+    - FullBasisAffineCandidateCurrentFormulaCoordinateBridgeCertificate
+    - FullBasisAffineCandidateCurrentFormulaCoordinateBridgeCleanReplay
+  live_replay_requirements:
+    - all_10724_D5_member_checks
+    - all_53_negative_stabilizer_forced_zero_checks
+    - all_1127_intercept_residual_checks
+    - all_1127_slope_residual_checks
+  scratch_verification:
+    artifact_root: artifacts/full-basis-affine-candidate-current-formula-coordinate-bridge-scratch
+    stage_spec_scientific_sha256: 92ff0c1cca774e558806f2a2ad60680233b747036ecf469784108dfb7aa90fc6
+    ordered_five_artifact_sha256s:
+      - b1a7a90a6605450533a7b3e09497f1994405417f24f6fff72235961d1f91478f
+      - 0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3
+      - 29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26
+      - 05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9
+      - ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46
+    ordered_five_artifact_sha256s_sha256: 350f12bc5cc4ec0423589c890b2c261867250560394eefc4b08e0f4acf3e86f6
+    clean_replay_sha256: ad70cd34a844feab3f2dc3b2c21db2cba77a286e0b8963845b7f88d92163af0d
+    six_object_total_bytes: 353157
+    build_elapsed_seconds: 4.50
+    build_peak_rss_kib: 168916
+    replay_elapsed_seconds: 4.50
+    replay_peak_rss_kib: 164116
+    all_five_stored_artifacts_byte_identical_to_live_rebuild: true
+  authorized_to_write_formal_CAS: false
+
+implementation:
+  module_path: src/autobcj_minireplay/full_basis_affine_candidate_current_formula_coordinate_bridge.py
+  module_raw_sha256: c402f6632d416004fe80cf1b0f02d6604b997a0f979a189d644710a0af607a31
+  cli_path: scripts/build_full_basis_affine_candidate_current_formula_coordinate_bridge.py
+  cli_raw_sha256: e073d2e6ca8c5a415d4654362534d28a473bab154df2144cc42961cd658eb3ea
+  current_formula_path: src/autobcj_minireplay/current_formula.py
+  current_formula_raw_sha256: 7a3fd2c66ba268979f92604deba813673e6fbe327b7ee3bca3e63b9e15326715
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  test_path: tests/test_full_basis_affine_candidate_current_formula_coordinate_bridge.py
+  test_raw_sha256: c42e134b4304e56fd93f46e45dca7cd823b80eb8c87e01e0ad56b4de63f7f790

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "stagespec.schema.json",
+  "title": "AutobcjFind normalized affine StageSpec v1",
+  "description": "The public affine-system contract. Matrix dimensions, proposal dimensions, unique proposal ids, and reduced rational forms are additionally checked by autobcjfind.models.StageSpec.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "stage_id",
+    "variables",
+    "equations",
+    "matrix",
+    "target",
+    "proposals",
+    "max_steps"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stage_id": {"$ref": "#/$defs/nonEmptyString"},
+    "variables": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/nonEmptyString"},
+      "uniqueItems": true
+    },
+    "equations": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/nonEmptyString"},
+      "uniqueItems": true
+    },
+    "matrix": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {"$ref": "#/$defs/exactRational"}
+      }
+    },
+    "target": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/exactRational"}
+    },
+    "proposals": {
+      "type": "array",
+      "items": {"$ref": "proposal.schema.json"},
+      "default": []
+    },
+    "max_steps": {"type": "integer", "minimum": 1},
+    "metadata": {
+      "type": "object",
+      "description": "JSON-compatible descriptive data; execution paths are not public StageSpec fields."
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": ".*\\S.*"
+    },
+    "canonicalRationalString": {
+      "type": "string",
+      "pattern": "^(?:0|-?[1-9][0-9]*|-?[1-9][0-9]*/[1-9][0-9]*)$",
+      "description": "The Python validator additionally reduces fractions to lowest terms."
+    },
+    "exactRational": {
+      "oneOf": [
+        {"type": "integer"},
+        {"$ref": "#/$defs/canonicalRationalString"}
+      ]
+    }
+  }
+}

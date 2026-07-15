@@ -1,0 +1,35 @@
+schema_version: 1
+stage_id: quotient-closed-affine-demo-v1
+charter_hash: 853c88faeeb86f88a8e64d1449833bc63030e1abd641c43914b110d2f9de0b75
+coefficient_field: Q
+active_basis:
+  - x
+  - gauge
+active_contact_sectors:
+  - base
+compiler_id: autobcjfind.reference-linear-compiler.v1
+routing_table_id: quotient-demo-routing.v1
+cut_schedule:
+  - defining-cut
+test_schedule:
+  - held-out-double-cut
+quotient_implementation: exact-left-action.v1
+ordered_input_hashes:
+  - 005fd27c21defafa87295ce9c013414fb705ec920d56cc1f6a12e4b3ef401f12
+primes:
+  - 2147483647
+seeds:
+  - 17
+ds_samples:
+  - 3
+  - 4
+resource_limits:
+  workers: 1
+  memory_mib: 256
+program_versions:
+  python: "3.12"
+  autobcjfind: "0.1.0"
+completion_checks:
+  - consistent
+  - kernel-classified
+  - independent-tests

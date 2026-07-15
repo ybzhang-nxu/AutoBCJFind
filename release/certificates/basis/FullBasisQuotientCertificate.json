@@ -1,0 +1,114 @@
+{
+  "artifact_type": "FullBasisQuotientCertificate",
+  "content_hash": "3cc2bdd9ee314675c9eb06f50b98cee83a5a263e7b30ec9ba1964cb9718ef8a0",
+  "payload": {
+    "claim_boundary": {
+      "full_basis_quotient_complete": true,
+      "gate2_complete": false,
+      "generic_Ds_covariant_completeness_proved": false,
+      "known_numerator_support_or_coefficients_consumed": false,
+      "numerator_solved": false,
+      "parity_odd_covariants_covered": false,
+      "phase2_basis_ready": true,
+      "repeated_double_sector_required_and_included": true,
+      "square_free_contact_representation_complete": false
+    },
+    "completeness_assumptions": [
+      "parity-even covariant numerator tensor basis",
+      "generic-Ds epsilon-pair ring without four-dimensional epsilon Gram relations",
+      "declared N0/N1/N2 mass dimensions and loop-rank bounds"
+    ],
+    "counts": {
+      "B0": 5124,
+      "B1": 4700,
+      "B2": 900,
+      "N0": 10724,
+      "N1_per_contact": 1240,
+      "N1_total": 6200,
+      "N2_per_contact": 60,
+      "N2_repeated_extension": 300,
+      "N2_square_free_total": 600,
+      "N2_total": 900,
+      "kernel_rank": 7100,
+      "quotient_rank": 10724,
+      "raw_total": 17824
+    },
+    "lineage": {
+      "Singular_doctor_sha256": "6e1ec134f08cca6e83bf6600faad2a19c854fdb0e6b29875b3301678471ccb7b",
+      "Singular_kernel_audit_sha256": "ae9a4e4f4f6f1228a8b4e6dc5f3a1717b9e9e1d3b2c1c70ecfe1af65868a88c7",
+      "basis_interface_sha256": "86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b",
+      "cross_layer_kernel_sha256": "e6da07e4a50477d21195e3821d5f480813c802b2690290d368c63e6b04f55902",
+      "evaluator_audit_sha256": "cd3d499556d78ce7d29bada60b3a01c4b7e57c50f76eb9e3476c985bd427314c",
+      "evaluator_source_sha256": "6fb70039ac22700c2651a13a6eb7188347daeaab7c97eb4b19abe2a7167cf7f7",
+      "gate1_certificate_sha256": "dd470eb7ebdc02ac7ec42b714a6e808e6ac2e7374e27fc6192d0ec909766ea10",
+      "gate1_manifest_sha256": "4741ee056a6cfd65a574e39a06f10f8221f41b885675fb74a5710caf0fa37a1b",
+      "graph_registry_graph_count": 297,
+      "graph_registry_sha256": "53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066",
+      "graph_registry_spec_sha256": "1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217",
+      "pentagon_reflection_character": -1,
+      "producer_source_sha256": "f3cc5fd96c1c61e5ad54c52e1c6454b1e3520421d934e5fb303327278eac7314",
+      "raw_pool_sha256": "2b70a312dd8535cf3cb266f13ebca60a4d4bfc4ac243f205ea971449d903c9d9",
+      "square_free_audit_sha256": "c4e43fb3093179156b5c8c8b4a800fadea3cf5c347e37d57782144ff210d4059",
+      "stage_spec_artifact_sha256": "d250467350ed9c47bd376b24ec7c7d717b0e78eced246316f2414796113fcc96"
+    },
+    "next_stage": "layered_M_B_T_D_S_cut_solve_with_repeated_double_Stage_B_visibility",
+    "quotient": {
+      "Phi_rank": 10724,
+      "Python_exact_fresh_prime_holdout": true,
+      "Singular_primary_full_generator_audit": true,
+      "complete_cross_layer_kernel": true,
+      "contact_degree_first_standard_module_monomials": true,
+      "kernel_rank": 7100,
+      "scope_is_the_declared_finite_graded_component_only": true
+    },
+    "raw_pool": {
+      "all_parity_even_Lorentz_scalar_monomials_in_declared_ring": true,
+      "epsilon_multidegree": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "raw_ell2_and_ell_dot_k_included_before_normal_form": true,
+      "raw_to_canonical_changes_of_basis_invertible": true
+    },
+    "schema_version": 1,
+    "solver_interface": {
+      "classification_pending_layered_solve": true,
+      "column_count": 10724,
+      "column_order_sha256": "5c4dc39a79502535555f851904bffcd866dac84b8d0a54671aba456dd595e482",
+      "interface_id": "full-contact-quotient-basis-v1",
+      "known_support_coefficients_or_targets_absent": true,
+      "repeated_double_columns": 300
+    },
+    "square_free_decision": {
+      "automatically_extended_to_i<=j": true,
+      "nonzero_Yi_squared_obstruction_count": 300,
+      "repeated_double_Stage_B_visibility_enabled": true,
+      "square_free_elimination_proved": false
+    },
+    "stage_id": "5pt-full-basis-contact-quotient-v1",
+    "status": "FULL_BASIS_CONTACT_QUOTIENT_WITH_REPEATED_DOUBLE_SECTOR_VERIFIED",
+    "symmetry": {
+      "full_unrestricted_basis_preserved": true,
+      "graph_registry_reflection_rule_bound": true,
+      "negative_stabilizer_orbits_explicitly_forced_zero_only_in_restricted_subspace": true,
+      "required_master_character": {
+        "cyclic": 1,
+        "rooted_reflection": -1
+      },
+      "signed_actions_total": true
+    },
+    "uncovered_tensor_classes": [
+      "explicit Levi-Civita parity-odd covariants",
+      "relations special to strictly four-dimensional external polarizations",
+      "higher contact degree and higher loop-rank terms outside the declared ansatz"
+    ]
+  },
+  "schema_version": 1,
+  "spec_hash": "0f0c4878fd57083e260a865fc4df4ee2db1025e921a75d9e04b800ce68cbd895",
+  "upstream_hashes": [
+    "cd3d499556d78ce7d29bada60b3a01c4b7e57c50f76eb9e3476c985bd427314c"
+  ]
+}

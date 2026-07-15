@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "diagnostic-state.schema.json",
+  "title": "AutobcjFind DiagnosticState v1",
+  "description": "Canonical output of the public Fraction evaluator. Cross-field matrix dimensions and rank identities are additionally enforced by DiagnosticState.",
+  "type": "object",
+  "required": [
+    "iteration",
+    "equation_count",
+    "variable_count",
+    "rank",
+    "augmented_rank",
+    "consistent",
+    "status",
+    "rref",
+    "pivots",
+    "particular",
+    "right_kernel",
+    "left_obstructions"
+  ],
+  "properties": {
+    "iteration": {"type": "integer", "minimum": 0},
+    "equation_count": {"type": "integer", "minimum": 0},
+    "variable_count": {"type": "integer", "minimum": 0},
+    "rank": {"type": "integer", "minimum": 0},
+    "augmented_rank": {"type": "integer", "minimum": 0},
+    "consistent": {"type": "boolean"},
+    "status": {
+      "enum": ["left-obstructed", "right-underdetermined", "affine-accepted"]
+    },
+    "rref": {"$ref": "#/$defs/rationalMatrix"},
+    "pivots": {
+      "type": "array",
+      "items": {"type": "integer", "minimum": 0},
+      "uniqueItems": true
+    },
+    "particular": {
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "#/$defs/rationalVector"}
+      ]
+    },
+    "right_kernel": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    },
+    "left_obstructions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "left-obstructed"}}, "required": ["status"]},
+      "then": {
+        "properties": {
+          "consistent": {"const": false},
+          "particular": {"type": "null"},
+          "left_obstructions": {"minItems": 1}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"status": {"const": "right-underdetermined"}}, "required": ["status"]},
+      "then": {
+        "properties": {
+          "consistent": {"const": true},
+          "particular": {"$ref": "#/$defs/rationalVector"},
+          "right_kernel": {"minItems": 1},
+          "left_obstructions": {"maxItems": 0}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"status": {"const": "affine-accepted"}}, "required": ["status"]},
+      "then": {
+        "properties": {
+          "consistent": {"const": true},
+          "particular": {"$ref": "#/$defs/rationalVector"},
+          "right_kernel": {"maxItems": 0},
+          "left_obstructions": {"maxItems": 0}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "canonicalRational": {
+      "type": "string",
+      "pattern": "^(?:0|-?[1-9][0-9]*|-?[1-9][0-9]*/[1-9][0-9]*)$",
+      "description": "Fraction.to_mapping output; lowest terms are enforced by the Python model."
+    },
+    "rationalVector": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/canonicalRational"}
+    },
+    "rationalMatrix": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/rationalVector"}
+    }
+  }
+}

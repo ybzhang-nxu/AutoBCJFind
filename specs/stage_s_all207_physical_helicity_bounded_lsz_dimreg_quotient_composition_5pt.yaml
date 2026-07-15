@@ -1,0 +1,153 @@
+schema_version: 1
+stage_id: 5pt-stage-s-all207-physical-helicity-bounded-lsz-dimreg-quotient-composition-v1
+scope: exact_P_LSZ_plus_dimreg_quotient_zero_for_16_pre_registered_physical_helicity_profiles_without_generic_or_unqualified_promotion
+
+source_pins:
+  module_path: src/autobcj_minireplay/stage_s_all207_physical_helicity_bounded_lsz_dimreg_quotient_composition.py
+  module_sha256: 1636fbd152fe099883ff755101e9036c5c1ecb843bd79ca2141eacb5f561bd29
+  script_path: scripts/build_stage_s_all207_physical_helicity_bounded_lsz_dimreg_quotient_composition.py
+  script_sha256: 257e91b06fc75b6215f5c00ccbff5a7482e55815de1d41a90c0dab977308b030
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  matrix_module_path: src/autobcj_minireplay/stage_s_all207_physical_helicity_profile_matrix.py
+  matrix_module_sha256: 6b87e847e3afd1622a4e23569312906e6c206051d1e99092470ff5bdae80e112
+  forbidden_production_imports:
+    - autobcj_minireplay.stage_s_all207_fixed_profile_lsz_dimreg_quotient
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.integrand_polynomial
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_matrix:
+  stage_spec_path: specs/stage_s_all207_physical_helicity_profile_matrix_5pt.yaml
+  stage_spec_raw_sha256: a3b4cff414fa4b148ecd9d955f215e2cf6971c19377b4f751790c5e05748737e
+  stage_spec_sha256: 6322b3db599e2e9a28baf23f8d8af2b8c212eb203885e871e667323b07901d5d
+  artifact_root: artifacts/stage-s-all207-physical-helicity-profile-matrix
+  matrix_type: StageSAll207PhysicalHelicityProfileMatrix
+  matrix_sha256: 810530f0445df9da586402237bdd402d3238a9b557cfd4e1b3e03cd5dc98ced6
+  clean_replay_type: StageSAll207PhysicalHelicityProfileMatrixCleanReplay
+  clean_replay_sha256: f25f44147667af9756202086a4511cb28dab24da9a76f2399145bd6c85bc883a
+  formal_manifest_sha256: 3765901f98372650f71d4af068c82459f2eaff13951633c5392c8c9ef2b35d47
+  formal_object_count: 35
+  formal_payload_bytes: 8509559
+  profile_count: 16
+  direction_count_per_profile: 207
+  profile_direction_map_count: 3312
+  profile_direction_nonzero_scalar_row_occurrence_count: 251224
+  actual_union_count_per_profile: 296
+  actual_union_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+  all_35_objects_and_16x207_maps_must_be_validated_before_StageB_open: true
+
+upstream_stage_B:
+  stage_spec_path: specs/stage_s_all207_fixed_profile_lsz_dimreg_quotient_5pt.yaml
+  stage_spec_raw_sha256: f820adafc69f8f50dea68b5b0337f53f2ac3ec91451b151edcf83d60d1e438dc
+  stage_spec_sha256: cc85365103eb37d2564d8cf41a9da0ce39b27bb4fef19038dc7b3846cda48150
+  artifact_root: artifacts/stage-s-all207-fixed-profile-lsz-dimreg-quotient
+  certificate_type: StageSAll207FixedProfileLSZDimregQuotientCertificate
+  certificate_sha256: b0f46add9b01a8f8ae9d73ccc9697d23e44acb4ed4652d349cb74c1b1940174f
+  clean_replay_type: StageSAll207FixedProfileLSZDimregQuotientCleanReplay
+  clean_replay_sha256: 0e09b69c5067e2ccf97e1240ec2839b938eb2d76a18567c59d1babc53c194baa
+  map_audit_type: StageSAll207FormalMapConsumptionAudit
+  map_audit_sha256: c8277c8a906b85b7e65a0ca6220a6ffecd44a86038c0a9846f36ad3928ed9a47
+  kira_witness_type: StageSAll207DynamicKira296ZeroWitness
+  kira_witness_sha256: 530973557b099a6f1ba7a8ddf0c291a3577127164abfa5dd639c3b86059ea054
+  route_witness_type: StageSAll207CanonicalRoute296ScalelessWitness
+  route_witness_sha256: 606c508dc5a5b78d474a152af6d51fd32607f451a7561fb4416d05512d78a4cd
+  blocker_type: StageSAll207GenericProfileExtensionBlocker
+  blocker_sha256: d59cad14bf6154fb4ce3888b0b7f18b2cf5ff107aabd0b82c9fb080cf9643e8b
+  formal_manifest_sha256: 1200dff46bf6dcbad5ca53a7c70a63c3aeab00aff5c46c1c2cf1c43cd0925a6d
+  formal_object_count: 213
+  formal_payload_bytes: 1087733
+  actual_union_count: 296
+  actual_union_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+  raw_table_and_route_witnesses_required_simultaneously: true
+  formal_witnesses_consumed_without_opening_raw_DynamicKira_path: true
+
+upstream_lsz_projection:
+  stage_spec_path: specs/stage_s_lsz_zero_tree_projection_5pt.yaml
+  stage_spec_raw_sha256: 688935c3b87591087a4298813086ed4444af6eebf811225ee316294f8a043585
+  stage_spec_sha256: 22e55f18a6395bb02720f76e283abad7ede82a7db7b1026fefea352057df27ad
+  artifact_root: artifacts/stage-s-lsz-zero-tree-projection
+  certificate_type: StageSLSZZeroTreeProjectionCertificate
+  certificate_sha256: 344acd52f185bcb16fb1d2c919b01f14a6c90d147ad11b9426a7a0237eb6c51b
+  clean_replay_type: StageSLSZZeroTreeProjectionCleanReplay
+  clean_replay_sha256: c457e361ed6353eb86e6fcba29cad7de308f93dc0afbebc9b36739df24364e89
+  blocked_descriptor_count: 906315
+  residual_direction_projection_helicity_independent: true
+  P_LSZ_applied_before_helicity_scalarization: true
+
+composition_contract:
+  profile_count: 16
+  direction_count_per_profile: 207
+  direction_composition_count: 3312
+  matrix_all_35_objects_validated_before_stage_B_open: true
+  all_profile_unions_rebuilt_before_stage_B_open: true
+  direct_branch: rowwise_StageB_raw_table_route_dimreg_zero
+  blocked_branch: helicity_independent_P_LSZ_graph_space_projection
+  rowwise_zero_precedes_profile_coefficient_arithmetic: true
+  profile_coefficients_are_never_mapped_into_GF1000033: true
+  output_order: profile_then_direction
+  bounded_claim: each_of_16_pre_registered_profiles_has_current_207_dimensional_kernel_eliminated_in_P_LSZ_plus_dimreg_quotient
+
+PIT_contract:
+  tested_function_class: cleared_denominator_rational_scalar_row_coefficients_in_16_free_spinor_generation_variables
+  cleared_numerator_total_degree_upper_bound: 2048
+  independent_base_sample_count_per_helicity_sheet_function: 2
+  StageA_generic_negative_control_row_count: 350
+  direction_count: 207
+  helicity_sheet_function_class_count: 8
+  simultaneous_hypothesis_count: 579600
+  per_function_two_base_point_false_zero_bound_exact: 16384/18014395892236383
+  simultaneous_union_bound_exact: 3165388800/6004798630745461
+  probability_bound_is_conditional_on_nonzero_mod_both_primes_and_uniform_free_spinor_model: true
+  coefficient_bad_prime_divisibility_risk_covered: false
+  deterministic_SHA_derived_suite_has_unconditional_randomness_claim: false
+  deterministic_suite_is_generic_tensor_theorem: false
+  exact_claim_inside_each_evaluated_profile_does_not_require_PIT_promotion: true
+
+artifact_plan:
+  matrix_audit_type: StageSAll207PhysicalHelicityMatrixConsumptionAudit
+  direction_composition_type: StageSAll207PhysicalHelicityDirectionLSZDimregQuotientComposition
+  profile_composition_type: StageSAll207PhysicalHelicityProfileLSZDimregQuotientComposition
+  blocker_type: StageSAll207PhysicalHelicityBoundedExtensionBlocker
+  certificate_type: StageSAll207PhysicalHelicityBoundedLSZDimregQuotientCompositionCertificate
+  clean_replay_type: StageSAll207PhysicalHelicityBoundedLSZDimregQuotientCompositionCleanReplay
+  direction_artifact_count: 3312
+  profile_artifact_count: 16
+  content_addressed_create_once: true
+  default_output_is_tmp_only: true
+  formal_CAS_promotion_authorized: false
+
+execution:
+  repository_python_relative_path: .venv/bin/python
+  python_executable_recorded_in_run_results: true
+  deterministic_profile_then_direction_order: true
+  computation_finishes_before_any_artifact_store: true
+  execution_tuning_excluded_from_scientific_hash: true
+
+claim_boundary:
+  status: S_ALL207_16_PROFILE_LSZ_DIMREG_QUOTIENT_ZERO_GENERIC_UNQUALIFIED_PENDING
+  S_layer_16_pre_registered_profiles_quotient_complete: true
+  all_3312_profile_direction_compositions_zero: true
+  each_profile_current_207_dimensional_kernel_eliminated: true
+  all_296_rows_raw_and_normalized_kira_zero: true
+  all_296_rows_independently_dimreg_scaleless: true
+  all_zero_tree_support_projected_by_helicity_independent_P_LSZ: true
+  PIT_probability_boundary_is_conditional: true
+  coefficient_bad_prime_divisibility_risk_covered: false
+  DynamicKira_raw_path_opened_by_composition: false
+  GF1000033_nonzero_coefficients_consumed: false
+  cross_prime_arithmetic_performed: false
+  formal_external_graphs_called_scaleless_or_IBP_zero: false
+  finite_profiles_promoted_to_unconditional_generic_claim: false
+  generic_profile_or_helicity_inventory_complete: false
+  generic_or_unqualified_207_dimensional_kernel_eliminated: false
+  MHV_physical_amplitude_authorized: false
+  full_integration_complete: false
+  known_numerator_formula_or_benchmark_consumed: false
+  scientific_full_numerator_certificate: false

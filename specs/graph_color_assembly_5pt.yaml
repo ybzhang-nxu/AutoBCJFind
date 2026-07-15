@@ -1,0 +1,64 @@
+schema_version: 1
+spec_id: 5pt-formula-shaped-graph-color-assembly-v1
+
+upstream:
+  convention_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  graph_registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  color_projection_spec_sha256: c7cd205291716f2a4bafe58114bf45eb8a1b7801ba814da96789da5a59306a3b
+  color_projection_certificate_sha256: 507891fcbd09dadeb22e0a0ab560600d4b274489682ee0ef27523cbb1b62b91b
+  formula_bundle_manifest_sha256: 8f871bc55c43f990d1cda6641749fc9c3fe0f441a5a0375d9e348fdf69464b88
+  formula_stage_spec_artifact_sha256: 2fd3ca251ad1f5b59215c37a7493425bb68411cc85c10bd89dbd783703d467c7
+  formula_raw_system_artifact_sha256: 76c5182941d707d2ae8d01d01a2d10b65032b7831c340841a72616895c85f236
+  formula_solve_artifact_sha256: 4ff8b4f08fb3368160d059e6103f93dbad3be3df0bb7ee7831a2e8fe6ecc659e
+  formula_holdout_artifact_sha256: 609ae27ce18b2bde9ff27bd0aeb1071d765cc98085e87a04efc03dc097a3526b
+  coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+
+assembly_contract:
+  graph_count: 297
+  formula_basis_columns: 72
+  master_word_count: 120
+  descendant_lift_shape: [297, 120]
+  expected_descendant_lift_rank: 120
+  ring_channel_count: 12
+  trace_channel_count: 22
+  graph_to_trace_shape: [297, 22]
+  expected_graph_to_trace_rank: 12
+  graph_weight: "color_coefficient*(1/S_g)*N_g(ell_g)/prod_{e in propagators(g)} D_e"
+  coefficient_source: "only solve/current_formula_coefficients.json after strict bundle verification"
+  numerator_scope: "the solved current B1--B6 formula-shaped 72-column ansatz"
+
+routing_contract:
+  shared_loop_symbol: ell_shared
+  rotation: "ell_can=ell_shared+sum of raw corner momenta strictly before canonical corner zero"
+  reflection: "ell_can=-(ell_shared+sum of raw corner momenta through canonical corner zero)"
+  momentum_conservation_quotient: "k1+k2+k3+k4+k5=0"
+  jacobi_witness_count: 265
+  require_machine_readable_affine_map: true
+  raw_jacobi_basis_policy: "all 72 columns vanish termwise on raw witnesses at common ell_shared"
+  canonical_jacobi_policy: "after affine routing, contract the solved coefficient vector because reflection mixes formula-basis columns"
+
+fresh_exact_audit:
+  dimension: 6
+  samples:
+    - {prime: 1000081, seed: 930001}
+    - {prime: 1000081, seed: 930002}
+    - {prime: 1000099, seed: 940001}
+    - {prime: 1000099, seed: 940002}
+  forbidden_upstream_primes: [1000003, 1000033, 1000037]
+  jacobi_triplets_per_sample: 265
+  tree_vertex_antisymmetry_cases_per_sample: 855
+  loop_reflection_cases_per_sample: 297
+  crossing_generators:
+    - [2, 1, 3, 4, 5]
+    - [1, 3, 2, 4, 5]
+    - [1, 2, 4, 3, 5]
+    - [1, 2, 3, 5, 4]
+  crossing_cases_per_sample: 1188
+  backend: exact_finite_field
+
+certificate_status:
+  status: GRAPH_COLOR_ASSEMBLY_FORMULA_SHAPED_VERIFIED
+  general_ansatz_complete: false
+  gate1_complete: false
+  integration_complete: false
+  remaining_blocker: "This assembles only the solved formula-shaped representative. It is not a complete general ansatz proof and has not been reduced to integrals or checked against helicity amplitudes."

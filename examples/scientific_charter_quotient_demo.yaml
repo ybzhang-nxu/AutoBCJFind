@@ -1,0 +1,38 @@
+schema_version: 1
+charter_id: quotient-closed-affine-demo
+physical_objective: Classify every exact solution of a compiled affine constraint system.
+coefficient_field: Q
+representation_envelope:
+  - rational coefficients
+  - ordered two-coordinate basis
+allowed_basis:
+  - x
+  - gauge
+allowed_contact_sectors:
+  - base
+allowed_compiler_ids:
+  - autobcjfind.reference-linear-compiler.v1
+allowed_routing_table_ids:
+  - quotient-demo-routing.v1
+allowed_quotient_implementations:
+  - exact-left-action.v1
+allowed_cut_rows:
+  - defining-cut
+  - redundant-cut
+allowed_test_rows:
+  - held-out-double-cut
+equivalence_relation: Two solutions are equivalent when their difference is annihilated by S.
+validation_requirements:
+  - the particular point satisfies independent held-out equations
+  - every right-kernel direction is invisible to the held-out equations
+required_completion_checks:
+  - consistent
+  - kernel-classified
+  - independent-tests
+allowed_conventions:
+  coefficient_field: Q
+  coordinate_order: [x, gauge]
+admissible_operations:
+  - add a basis column selected by a left obstruction
+  - add a measurement row selected by the right kernel
+  - classify the complete right kernel under S

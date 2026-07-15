@@ -1,0 +1,50 @@
+{
+  "artifact_type": "Gate1CompletionCertificate",
+  "content_hash": "dd470eb7ebdc02ac7ec42b714a6e808e6ac2e7374e27fc6192d0ec909766ea10",
+  "payload": {
+    "acceptance": {
+      "Gate1a_bounded_all_plus_rational_gate_complete": true,
+      "Gate1b_MHV_pole_scheme_and_Euclidean_finite_gate_complete": true,
+      "Phase2_entry_decision_authorized": true,
+      "same_formula_reduction_convention_lineage": true
+    },
+    "authorization_scope": {
+      "authorization_is_not_a_locality_or_full_numerator_theorem": true,
+      "decision_gate_id": "plan_v2_phase2_entry_after_gate1a_and_gate1b",
+      "gate1a_function_class_id": "C5_dimension_four_PT_stripped_no_extra_Mandelstam_denominator_bound_1e6",
+      "gate1b_benchmark_scope": "adjacent_MHV_poles_scheme_and_one_Euclidean_finite_point",
+      "phase2_authorization": "construct_and_solve_the_declared_full_contact_ansatz"
+    },
+    "claim_boundary": {
+      "full_numerator_reconstruction_complete": false,
+      "gate1_complete": true,
+      "gate1a_complete_within_declared_bounded_function_class": true,
+      "gate1b_complete": true,
+      "general_ansatz_complete": false,
+      "general_locality_theorem": false,
+      "global_unconditional_gate1a_complete": false,
+      "no_extra_denominator_assumption_proved_generally": false,
+      "phase2_authorized_within_declared_plan_scope": true,
+      "phase2_result_complete": false,
+      "phase3_complete": false,
+      "unbounded_Q_function_class_complete": false
+    },
+    "lineage": {
+      "convention_spec_sha256": "0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f",
+      "formula_coefficient_sha256": "53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f",
+      "gate1a_completion_certificate_sha256": "9db4f62e7019fd62b6d9efe39d8da7f76bdd00c4b078b3a754e998484cdb11dd",
+      "gate1b_completion_certificate_sha256": "2f30b7e52c80cc238778fc6e730d31ec9fff96b0c6c382ed01f2a5a9d3c00db3",
+      "input_evidence_sha256": "a747785a25abb3e0e9a929478e965d83e9f8e92097b2da2d9073d528ed34d80d",
+      "symbolic_kira_table_sha256": "5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951"
+    },
+    "next_phase": "Phase2_declared_full_contact_ansatz_reconstruction",
+    "schema_version": 1,
+    "stage_id": "5pt-gate1-completion-v1",
+    "status": "GATE1_COMPLETE_PHASE2_AUTHORIZED_WITHIN_DECLARED_BENCHMARK_SCOPE"
+  },
+  "schema_version": 1,
+  "spec_hash": "ca3391d3b5b2aa84364230b0827ce82011bbdf7f98c1be13713f8f4b46d8406b",
+  "upstream_hashes": [
+    "a747785a25abb3e0e9a929478e965d83e9f8e92097b2da2d9073d528ed34d80d"
+  ]
+}

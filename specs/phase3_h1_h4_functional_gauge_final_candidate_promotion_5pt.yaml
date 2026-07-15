@@ -1,0 +1,101 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h4-functional-gauge-final-candidate-promotion-v1
+status: BLOCKED_ON_REGISTERED_H1_H2_R2_AND_H3_H4_FULL_FUNCTIONAL_STREAM
+scope: answer_blind_typed_H1_H4_functional_gauge_family_candidate_promotion
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_h1_h4_functional_gauge_final_candidate_promotion.py, raw_sha256: e8e820e638b11fe1238bf1abbaa216ae947416c6820a38ff429475f58dade1d1}
+  script: {path: scripts/build_phase3_h1_h4_functional_gauge_final_candidate_promotion.py, raw_sha256: 65bf5835f087a3132ba5a4983d8aa53a9b9183bfc383f90881112b8254aac08a}
+  test: {path: tests/test_phase3_h1_h4_functional_gauge_final_candidate_promotion.py, raw_sha256: 71e8e43fe69b460643e7b393220fb9a023b39d66bf383a050cc8f8ab055209ee}
+  documentation: {path: docs/PHASE3_H1_H4_FUNCTIONAL_GAUGE_FINAL_CANDIDATE_PROMOTION.md, raw_sha256: 0848098622636ab4a8810ae402340ffe37a8f85c74b7f617e5f81bc4e1caa5c7}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  H1_H2_formal: {path: src/autobcj_minireplay/phase3_h1_h2_rational_function_formal.py, raw_sha256: d4ba7f0af10e60b853c207decea893ab618b76208c116d522894ab6e36ee6727}
+  H1_H2_R2: {path: src/autobcj_minireplay/phase3_h1_h2_cached_rational_function_formal_successor_r2.py, raw_sha256: bb431f1e7e86da35622361917d1e7a546ca6158ee220b85ee0f37225ead6efc4}
+  H3_H4_full_functional: {path: src/autobcj_minireplay/phase3_h3_h4_full_functional_522_source_mi_stream.py, raw_sha256: 8e94dfb42ba4c341512ddbde3d4978acf7711262d76fc1e2ad7df62454cc2585}
+  H1_H2_gauge_stream: {path: src/autobcj_minireplay/phase3_h1_h2_functional_gauge_replacement_stream.py, raw_sha256: 30bd11ffd9a285d64744c63d828232398309a6afcbecc286df5d24c9a025e781}
+  H3_H4_gauge_stream: {path: src/autobcj_minireplay/phase3_h3_h4_functional_gauge_replacement_stream.py, raw_sha256: a2f469b14861bdc40d6ef6afe1a836d93d3a5c94f7c6c7ff2a661653ff767a94}
+  integrated_consumer: {path: src/autobcj_minireplay/phase3_h1_h4_functional_gauge_hard_gate_integrated_production.py, raw_sha256: f91c3cb54ebe75b2b6cb4f9dc650f3e6e3cbfc383c2b21a9503a0235bb4d58c4}
+
+answer_blind_boundary:
+  external_target_read: false
+  known_answer_read: false
+  superseded_lineage_consumed: false
+  tree_or_point_Ward_used_as_functional_proof: false
+  master_integrals_evaluated: false
+
+upstream_inputs:
+  - input_id: H1_H2
+    ready: false
+    producer_stage_id: 5pt-phase3-h1-h2-cached-rational-function-formal-successor-r2-v1
+    producer_status: CACHED_FORMAL_SUCCESSOR_R2_PUBLIC_ZERO_WRITE_READY
+    producer_spec_path: specs/phase3_h1_h2_cached_rational_function_formal_successor_r2_5pt.yaml
+    artifact_root: artifacts/phase3-h1-h2-current-formula-rational-function-theorem
+    attestation_root: artifacts/phase3-h1-h2-cached-rational-function-formal-successor-r2-attestations
+    primary_sha256: PENDING_REGISTERED_ROOT
+    clean_sha256: PENDING_REGISTERED_ROOT
+    build_execution_identity_sha256: PENDING_REGISTERED_ROOT
+    replay_execution_attestation_sha256: PENDING_REGISTERED_ROOT
+    shared_complete_strong_tree_sha256: PENDING_REGISTERED_ROOT
+    attestation_complete_strong_tree_sha256: PENDING_REGISTERED_ROOT
+    attestation_closure_sha256: PENDING_REGISTERED_ROOT
+    missing_root_id: H1_H2_R2_PUBLIC_TYPED_ATTESTATION_CLOSURE_PENDING
+  - input_id: H3_H4
+    ready: false
+    producer_stage_id: 5pt-phase3-h3-h4-full-functional-522-source-mi-stream-v1
+    producer_status: PHASE3_H3_H4_FULL_FUNCTIONAL_522_STREAM_REGISTERED
+    producer_spec_path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml
+    artifact_root: artifacts/phase3-h3-h4-full-functional-522-source-mi-stream
+    primary_sha256: PENDING_REGISTERED_ROOT
+    clean_sha256: PENDING_REGISTERED_ROOT
+    missing_root_id: H3_H4_FULL_FUNCTIONAL_MANIFEST_AND_CLEAN_PENDING
+
+family_contract:
+  family_order: [H1, H2, H3, H4]
+  profile_order:
+    H1: [H1_positive, H1_parity_swap]
+    H2: [H2_positive, H2_parity_swap]
+    H3: [H3_positive, H3_parity_swap]
+    H4: [H4_positive, H4_parity_swap]
+  H1_H2_source_artifact_type: Phase3H1H2CurrentFormulaRationalCandidateMaps
+  H3_H4_source_manifest_type: Phase3H3H4FullFunctional522Manifest
+  H3_H4_lineage_artifact_type: Phase3FinalCandidateFunctionalGraphLineage
+  family_payload_artifact_type: Phase3H1H4FunctionalGaugeFamilyExactCandidatePayload
+  integrated_candidate_artifact_type: Phase3H1H4FunctionalGaugeFinalExactCandidateRoot
+  graph_assembly_content_sha256: 63c460900b7faceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  four_roots_pairwise_distinct: true
+
+formal_protocol:
+  artifact_root: artifacts/phase3-h1-h4-functional-gauge-final-candidate-promotion
+  member_count: 11
+  prefix_object_count: 12
+  registered_object_count: 13
+  create_once: true
+  manifest_root_last: true
+  different_process_fresh_replay: true
+  clean_terminal_root_last: true
+  public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_registry:
+  state: INPUTS_PENDING
+  build_authorized: false
+  fresh_replay_authorized: false
+  public_replay_authorized: false
+  candidate_roots:
+    H1: PENDING_REGISTERED_ROOT
+    H2: PENDING_REGISTERED_ROOT
+    H3: PENDING_REGISTERED_ROOT
+    H4: PENDING_REGISTERED_ROOT
+  H3_H4_lineage_sha256: PENDING_REGISTERED_ROOT
+  manifest_sha256: PENDING_REGISTERED_ROOT
+  clean_sha256: PENDING_FRESH_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_REGISTERED_H1_H2_R2_AND_H3_H4_FULL_FUNCTIONAL_STREAM
+  H1_H4_family_candidate_roots_registered: false
+  H3_H4_functional_graph_lineage_registered: false
+  integrated_functional_gauge_hard_gate_executed: false
+  external_target_read: false
+  known_answer_read: false
+  master_integrals_evaluated: false
+  scientific_full_numerator_certificate: false

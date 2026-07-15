@@ -1,0 +1,90 @@
+schema_version: 1
+stage_id: 5pt-phase3-factorization-physical-plus-i0-lineage-production-v1
+status: BLOCKED_ON_REGISTERED_LIMIT_INPUT_AND_TARGET_CLOSURES
+scope: join_registered_chart_witness_and_target_closures_into_physical_plus_i0_lineage
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_factorization_physical_plus_i0_lineage_production.py, raw_sha256: a5895636d005549177ee82c4dc4de9382b9daa638d89c9f4679eacccbec7d01a}
+  script: {path: scripts/build_phase3_factorization_physical_plus_i0_lineage_production.py, raw_sha256: 32ba0898d8f5c42f9c57ffc05086706ab8474a28122e5b9d375249be25d7304f}
+  test: {path: tests/test_phase3_factorization_physical_plus_i0_lineage_production.py, raw_sha256: 01d5a23f08e424d9f081e7fb881285386e6705d78968c2bc152960311883a2aa}
+  documentation: {path: docs/PHASE3_FACTORIZATION_PHYSICAL_PLUS_I0_LINEAGE_PRODUCTION.md, raw_sha256: 4187defaefc0d726f40cd840618278e8abc028b864f2997b0c36021a59cd8e68}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  limit_input_module: {path: src/autobcj_minireplay/phase3_factorization_limit_input_family_production.py, raw_sha256: 8d3dba9709ca6d5f2f97ecf92f9eece029f2afcb20ac547df97ef8e19fe89192}
+  limit_input_spec: {path: specs/phase3_factorization_limit_input_family_production_5pt.yaml, raw_sha256: 1681c01587b25b13dcf00e3e33a92bd2b0e3629ef59cabe2265f06918fab8959}
+  target_module: {path: src/autobcj_minireplay/phase3_branch_aware_factorization_target_family_production.py, raw_sha256: 891d80a633039b4e86b6b12502dc98271ac395e51a71650ed80a51bc04d86b26}
+  target_spec: {path: specs/phase3_branch_aware_factorization_target_family_production_5pt.yaml, raw_sha256: 65bef59427c3ab4f77ef7626441a15b148c6fbec0be160091a5f128f9966fb7d}
+  adjacent_consumer_module: {path: src/autobcj_minireplay/phase3_adjacent_factorization_hard_gate_production.py, raw_sha256: dc77108abffbde672e56133479496149b0944043646890cd2c18d57d6522bb33}
+
+frozen_readiness_contract:
+  readiness_no_store_sha256: 2b00d35e676d7738d6017a74625333fed3ce7099dcecbfc9fd54b14a3b0f3503
+  adjacent_obligation_root_sha256: 2933a15d6d0ab4a7d3477c5d4e7bd42042797ad305ac72f9d5b67505ab515734
+  soft_obligation_root_sha256: 93aab4708565509b14b27e69ef0f97cfc86e7e17861b97b14d6b6faf61e73c5a
+  normalization_scheme_root_sha256: ae60a431b0264447793d55ede00b4552979c2dfe13a8a1f4de06c44e481ed093
+
+future_input_registry:
+  limit_chart_basis: {ready: false, artifact_path: DRAFT_PENDING_A_CHART, artifact_sha256: DRAFT_PENDING_A_CHART, artifact_type: Phase3FactorizationLimitChartBasisFamily}
+  physical_branch_witness_family: {ready: false, artifact_path: DRAFT_PENDING_A_WITNESS, artifact_sha256: DRAFT_PENDING_A_WITNESS, artifact_type: Phase3FactorizationPhysicalBranchWitnessFamily}
+  limit_input_ready: {ready: false, artifact_path: DRAFT_PENDING_A_READY, artifact_sha256: DRAFT_PENDING_A_READY, artifact_type: Phase3FactorizationLimitInputFamilyReady}
+  limit_input_manifest: {ready: false, artifact_path: DRAFT_PENDING_A_MANIFEST, artifact_sha256: DRAFT_PENDING_A_MANIFEST, artifact_type: Phase3FactorizationLimitInputFamilyManifest}
+  limit_input_clean_replay: {ready: false, artifact_path: DRAFT_PENDING_A_CLEAN, artifact_sha256: DRAFT_PENDING_A_CLEAN, artifact_type: Phase3FactorizationLimitInputFamilyCleanReplay}
+  prediction_freeze: {ready: false, artifact_path: DRAFT_PENDING_B_FREEZE, artifact_sha256: DRAFT_PENDING_B_FREEZE, artifact_type: Phase3BranchAwareFactorizationPredictionFreeze}
+  target_family: {ready: false, artifact_path: DRAFT_PENDING_B_TARGET, artifact_sha256: DRAFT_PENDING_B_TARGET, artifact_type: Phase3BranchAwareFactorizationTargetFamily}
+  target_ready: {ready: false, artifact_path: DRAFT_PENDING_B_READY, artifact_sha256: DRAFT_PENDING_B_READY, artifact_type: Phase3BranchAwareFactorizationTargetReady}
+  target_manifest: {ready: false, artifact_path: DRAFT_PENDING_B_MANIFEST, artifact_sha256: DRAFT_PENDING_B_MANIFEST, artifact_type: artifact_bundle_manifest}
+  target_clean_replay: {ready: false, artifact_path: DRAFT_PENDING_B_CLEAN, artifact_sha256: DRAFT_PENDING_B_CLEAN, artifact_type: Phase3BranchAwareFactorizationTargetCleanReplay}
+  physical_path_certificate:
+    {ready: true, artifact_path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0Path/f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465.json, artifact_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465, artifact_type: Phase3H1H4Physical2to3PlusI0Path}
+  physical_path_clean_replay:
+    {ready: true, artifact_path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathCleanReplay/3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c.json, artifact_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c, artifact_type: Phase3H1H4Physical2to3PlusI0PathCleanReplay}
+  physical_gate_composition:
+    {ready: true, artifact_path: artifacts/phase3-h1-h4-validation-physical-gate-composition/Phase3H1H4ValidationPhysicalGateComposition/5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8.json, artifact_sha256: 5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8, artifact_type: Phase3H1H4ValidationPhysicalGateComposition}
+
+lineage_contract:
+  request_count: 40
+  tau_direction: positive_real
+  feynman_prescription: +i0
+  log_coordinate: principal_Log_tau
+  epsilon_then_limit_operation_order: expand_epsilon_first_then_tau_to_zero_plus
+  branch_crossing_count: 0
+  structured_artifacts_only: true
+  bare_sha_inputs_forbidden: true
+  target_must_be_registered_before_lineage: true
+  manifest_and_clean_closure_required: true
+  finite_field_log_comparison_forbidden: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-factorization-physical-plus-i0-lineage-production
+  ordered_artifact_types:
+    - Phase3FactorizationPhysicalPlusI0Lineage
+    - Phase3FactorizationPhysicalPlusI0LineageReady
+    - Phase3FactorizationPhysicalPlusI0LineageManifest
+    - Phase3FactorizationPhysicalPlusI0LineageCleanReplay
+  build_file_count: 3
+  registered_file_count: 4
+  content_addressed_create_once: true
+  manifest_written_last: true
+  fresh_clean_replay_appended_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact_no_symlinks: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  physical_plus_i0_lineage_sha256: DRAFT_PENDING_BUILD
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_REGISTERED_LIMIT_INPUT_AND_TARGET_CLOSURES
+  limit_input_registered_closure_ready: false
+  target_registered_closure_ready: false
+  physical_path_registered_closure_ready: true
+  ordered_branch_record_count: 0
+  target_registered_before_lineage: false
+  structured_upstream_closure_verified: false
+  finite_field_log_comparison_used: false
+  registered_formal_lineage: false
+  factorization_theorem_claimed: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

@@ -1,0 +1,131 @@
+{
+  "artifact_type": "FullBasisQuotientIndependentAuditCertificate",
+  "content_hash": "b7a0b14fe642734a463f3ca1d484de8a92d4e1785b2ece3b6a008d657ccf0732",
+  "payload": {
+    "claim_boundary": {
+      "gate2_complete": false,
+      "generic_Ds_completeness_proved": false,
+      "numerator_solved": false,
+      "parity_odd_covariants_covered": false,
+      "producer_full_basis_quotient_independently_audited": true
+    },
+    "evaluator": {
+      "D_spin_separate_from_vector_support": true,
+      "fresh_prime": 2000081,
+      "fresh_routes_and_tree_descendants_passed": true,
+      "leg5_ell_dot_epsilon_row": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "normal_form_polarized_per_leg_on_fresh_vectors": true,
+      "stored_producer_profile_count": 2
+    },
+    "exact_transfer": {
+      "FLINT_pivot_minor_rank": 64,
+      "all_producer_kernel_generators_independently_annihilated": true,
+      "one_hot_column_map": true,
+      "orientation": "standard_image_rows_by_raw_presentation_columns",
+      "pure_Python_sparse_rank_kernel_complete": true,
+      "shape": [
+        10724,
+        17824
+      ]
+    },
+    "independence_boundary": {
+      "current_formula_imported": false,
+      "implementation": "pure_Python_exact_combinatorics_plus_FLINT_minor",
+      "known_targets_or_coefficients_consumed": false,
+      "producer_Singular_invoked": false,
+      "producer_enumerators_imported": false
+    },
+    "independently_discovered_counts": {
+      "Phi_rank": 10724,
+      "kernel_dimension": 7100,
+      "raw_source_layers": {
+        "N0": 10724,
+        "N1": 6200,
+        "N2": 900
+      },
+      "raw_total": 17824,
+      "repeated_contact_obstructions": 300,
+      "standard_layers": {
+        "B0": 5124,
+        "B1": 4700,
+        "B2": 900
+      },
+      "standard_total": 10724
+    },
+    "lineage": {
+      "all_content_and_live_source_pins_verified": true,
+      "evaluator_source_sha256": "6fb70039ac22700c2651a13a6eb7188347daeaab7c97eb4b19abe2a7167cf7f7",
+      "independent_contact_transfer_sha256": "232d35efeb083882196c13e68eb76a68b4992ce3e2b2b9d9d5fa16340658dcb8",
+      "independent_evaluator_audit_sha256": "1ce5c660201d82d5495b0e6499aba7ffa7247b2e2056b5d68d6c920d2cd40b8d",
+      "independent_ring_enumeration_sha256": "2bafb9ce6745de37d79988850a27c1e169c4db2f8b15ecd57eedb562c92be707",
+      "independent_symmetry_audit_sha256": "56b828c01a77ce6175acb4d44d16d5cd60240e93f6e945eff9a19359150ab408",
+      "producer_certificate_sha256": "3cc2bdd9ee314675c9eb06f50b98cee83a5a263e7b30ec9ba1964cb9718ef8a0",
+      "producer_evaluator_sha256": "cd3d499556d78ce7d29bada60b3a01c4b7e57c50f76eb9e3476c985bd427314c",
+      "producer_interface_sha256": "86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b",
+      "producer_kernel_sha256": "e6da07e4a50477d21195e3821d5f480813c802b2690290d368c63e6b04f55902",
+      "producer_manifest_sha256": "d58589b746e3031133c04391ec583612385c17a89cceec02d1d532089ba38954",
+      "producer_raw_pool_sha256": "2b70a312dd8535cf3cb266f13ebca60a4d4bfc4ac243f205ea971449d903c9d9",
+      "producer_source_sha256": "f3cc5fd96c1c61e5ad54c52e1c6454b1e3520421d934e5fb303327278eac7314",
+      "producer_spec_sha256": "0f0c4878fd57083e260a865fc4df4ee2db1025e921a75d9e04b800ce68cbd895",
+      "producer_square_free_sha256": "c4e43fb3093179156b5c8c8b4a800fadea3cf5c347e37d57782144ff210d4059",
+      "stage_spec_artifact_sha256": "3d99e0bdc2a06a9f33fd969559f11060991472e82e04aa64caab15008439133c"
+    },
+    "monomial_contract": {
+      "canonical_double_contact_tags": "i<=j",
+      "epsilon_multidegree": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "loop_rank_at_most_five": true,
+      "mass_dimension": 5,
+      "square_free_contact_restriction_complete": false
+    },
+    "schema_version": 1,
+    "signed_symmetry": {
+      "Burnside_character_projector": {
+        "cyclic_signed_traces_C_power_0_to_4": [
+          10724,
+          4,
+          4,
+          4,
+          4
+        ],
+        "group_order": 10,
+        "projector_numerator": 11270,
+        "reflected_signed_traces_R_C_power_0_to_4": [
+          -106,
+          -106,
+          -106,
+          -106,
+          -106
+        ],
+        "required_character": {
+          "C_power": 1,
+          "R_C_power": -1
+        },
+        "required_character_subspace_dimension": 1127
+      },
+      "active_and_forced_zero_supports_jointly_cover_full_basis": true,
+      "active_orbit_count": 1127,
+      "forced_nonzero_orbit_sum_rejected": true,
+      "forced_zero_orbit_count": 53,
+      "pentagon_reflection_character": -1,
+      "variable_action_sign_kept_distinct": true
+    },
+    "stage_id": "5pt-full-basis-quotient-independent-audit-v1",
+    "status": "FULL_BASIS_QUOTIENT_INDEPENDENTLY_VERIFIED"
+  },
+  "schema_version": 1,
+  "spec_hash": "c7042dd7f27f3730db68ee3e966afd13ad7e518036dead23c256d23ca0fa30a6",
+  "upstream_hashes": [
+    "1ce5c660201d82d5495b0e6499aba7ffa7247b2e2056b5d68d6c920d2cd40b8d"
+  ]
+}

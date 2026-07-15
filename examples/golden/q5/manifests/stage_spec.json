@@ -1,0 +1,130 @@
+{
+  "artifact_type": "stage_spec",
+  "content_hash": "99429cfa6157c462e62ba80977225ac747a1640e3df1444b20ce14adfdab8d2b",
+  "payload": {
+    "acceptance": {
+      "final_physical_nullity": 0,
+      "floating_proofs": "forbidden",
+      "holdout_required": true,
+      "minimal_odd_coefficients": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "presentation_dimension": 125,
+      "presentation_kernel_dimension": 61,
+      "quotient_dimension": 64,
+      "required_rank_barcode": [
+        [
+          "maximal",
+          0
+        ],
+        [
+          "adjacent_boxes",
+          36
+        ],
+        [
+          "balanced_triples",
+          36
+        ],
+        [
+          "three_leg_corner_triples",
+          64
+        ],
+        [
+          "doubles",
+          64
+        ]
+      ],
+      "symmetry_dimensions": {
+        "T_even": 36,
+        "T_odd": 28,
+        "reflection_orbits_odd": 16
+      }
+    },
+    "analysis": {
+      "cut_visibility_barcode": true,
+      "finite_field_rank": true,
+      "left_obstruction": true,
+      "reconstruction": true,
+      "right_ambiguity": true
+    },
+    "constraints": {
+      "filtration": [
+        "maximal",
+        "adjacent_boxes",
+        "balanced_triples",
+        "three_leg_corner_triples",
+        "doubles"
+      ]
+    },
+    "kinematics": {
+      "cut_dimension_profiles": [
+        {
+          "D": 6,
+          "prime": 1000003,
+          "seed": 0
+        }
+      ],
+      "external_embedding": "four_dimensional_massless",
+      "reject_degenerate_samples": true,
+      "state_dimension_symbol": "Ds"
+    },
+    "prescription": {
+      "equality": "strict_fixed_routing_pointwise",
+      "routing": "fixed_adjacent_loop_routing",
+      "scaleless": "retained",
+      "state_sum": "ordinary_physical",
+      "surface_terms": "not_quotiented"
+    },
+    "project": "AutoBCJ-MinReplay",
+    "quotients": {
+      "kinematic": [
+        "on_shell",
+        "momentum_conservation",
+        "transversality"
+      ],
+      "prescription_trivial": []
+    },
+    "replay": {
+      "mode": "standard",
+      "sample_count": 64
+    },
+    "schema_version": 1,
+    "stage_id": "5pt-Q-survival-minireplay",
+    "symmetries": [
+      "canonical_box_involution",
+      "rooted_reflection"
+    ],
+    "theory": {
+      "loops": 1,
+      "name": "pure_yang_mills",
+      "points": 5
+    },
+    "unknowns": {
+      "known_answer_policy": "post_audit_only",
+      "master_policy": "fixed_leg_master_words",
+      "presentation": {
+        "generator": "A_a_B_b_C_c",
+        "routes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "sector": "routed_Q"
+    }
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": []
+}

@@ -1,0 +1,184 @@
+schema_version: 1
+stage_id: 5pt-phase3-h5-twelve-ring-function-routing-interface-v1
+status: BLOCKED_ON_REGISTERED_H1_H4_EXACT_FUNCTION_STREAMS_AND_H5_HARD_GATE_ROOT
+scope: registered_exact_function_streams_to_twelve_ring_H6_interface
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h5_twelve_ring_function_routing_interface.py
+  module_sha256: fc3cc0fb199b9f4a95b45ce50dab7b75241c12424703514d115563c09077059d
+  script_path: scripts/build_phase3_h5_twelve_ring_function_routing_interface.py
+  script_sha256: 54bfc0d46fec758883b540514a92e2f9bbe7fd23197ce86ee50526aaa89058b3
+  test_path: tests/test_phase3_h5_twelve_ring_function_routing_interface.py
+  test_sha256: c79a47fbe9654534d40d537cde8ad7790223256b266c1811dde95e738df69a74
+  documentation_path: docs/PHASE3_H5_TWELVE_RING_FUNCTION_ROUTING_INTERFACE.md
+  documentation_sha256: ed9451511f36258d2609733d8885d74c5450f3545f181b075b04e61b0b460d10
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  H5_gate_module_path: src/autobcj_minireplay/phase3_h5_integrated_symmetry_routing_hard_gate_successor.py
+  H5_gate_module_sha256: 0c1513851e7a22ceeb2db86b4045c6bcf83dd433d244abebde71ccbab8649cff
+  H5_gate_spec_path: specs/phase3_h5_integrated_symmetry_routing_hard_gate_successor_5pt.yaml
+  H5_gate_spec_sha256: 4f7897f8dccd0b45ebbe2aa25ea20443ea32d47f20d5b0a3548aab4531f163db
+  H5_route_module_path: src/autobcj_minireplay/phase3_h5_symmetry_routing_hard_gate_successor.py
+  H5_route_module_sha256: 23d269bb7c807703d50a8aa07000b63daf6975e572a4167d76dccf9c1daed514
+  H5_route_spec_path: specs/phase3_h5_symmetry_routing_hard_gate_successor_5pt.yaml
+  H5_route_spec_sha256: 633a3d951f45f5a1e1db319232d127cc0f491e336654fde9f74227ab577567f3
+
+function_inputs:
+  - function_ordinal: 0
+    family_id: H1
+    ready: false
+    stream_kind: rational_function
+    stream_producer_spec_path: specs/phase3_h1_h2_rational_function_formal_successor_5pt.yaml
+    stream_producer_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    stream_required_producer_status: PHASE3_H1_H2_FORMAL_SUCCESSOR_R1_REGISTERED
+    stream_producer_root_key: consumer_contract.H5_family_stream_roots.H1
+    stream_artifact_path: PENDING_H1_REGISTERED_RATIONAL_FUNCTION_STREAM_ARTIFACT
+    stream_artifact_sha256: PENDING_H1_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT
+    stream_artifact_type: Phase3H5ExactFunctionFamilyStream
+    exact_function_artifact_path: PENDING_H1_EXACT_HELICITY_FUNCTION_ARTIFACT
+    exact_function_artifact_sha256: PENDING_H1_EXACT_HELICITY_FUNCTION_ROOT
+    exact_function_artifact_type: Phase3ExactHelicityFunction
+    missing_root_id: H1_EXACT_FUNCTION_AND_REGISTERED_STREAM_ROOTS_PENDING
+  - function_ordinal: 1
+    family_id: H2
+    ready: false
+    stream_kind: rational_function
+    stream_producer_spec_path: specs/phase3_h1_h2_rational_function_formal_successor_5pt.yaml
+    stream_producer_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    stream_required_producer_status: PHASE3_H1_H2_FORMAL_SUCCESSOR_R1_REGISTERED
+    stream_producer_root_key: consumer_contract.H5_family_stream_roots.H2
+    stream_artifact_path: PENDING_H2_REGISTERED_RATIONAL_FUNCTION_STREAM_ARTIFACT
+    stream_artifact_sha256: PENDING_H2_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT
+    stream_artifact_type: Phase3H5ExactFunctionFamilyStream
+    exact_function_artifact_path: PENDING_H2_EXACT_HELICITY_FUNCTION_ARTIFACT
+    exact_function_artifact_sha256: PENDING_H2_EXACT_HELICITY_FUNCTION_ROOT
+    exact_function_artifact_type: Phase3ExactHelicityFunction
+    missing_root_id: H2_EXACT_FUNCTION_AND_REGISTERED_STREAM_ROOTS_PENDING
+  - function_ordinal: 2
+    family_id: H3
+    ready: false
+    stream_kind: full_functional_MI
+    stream_producer_spec_path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml
+    stream_producer_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    stream_required_producer_status: PHASE3_H3_H4_FULL_FUNCTIONAL_522_STREAM_REGISTERED
+    stream_producer_root_key: consumer_contract.H5_family_stream_roots.H3
+    stream_artifact_path: PENDING_H3_REGISTERED_FULL_FUNCTIONAL_STREAM_ARTIFACT
+    stream_artifact_sha256: PENDING_H3_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT
+    stream_artifact_type: Phase3H5ExactFunctionFamilyStream
+    exact_function_artifact_path: PENDING_H3_EXACT_HELICITY_FUNCTION_ARTIFACT
+    exact_function_artifact_sha256: PENDING_H3_EXACT_HELICITY_FUNCTION_ROOT
+    exact_function_artifact_type: Phase3ExactHelicityFunction
+    missing_root_id: H3_EXACT_FUNCTION_AND_REGISTERED_STREAM_ROOTS_PENDING
+  - function_ordinal: 3
+    family_id: H4
+    ready: false
+    stream_kind: full_functional_MI
+    stream_producer_spec_path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml
+    stream_producer_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    stream_required_producer_status: PHASE3_H3_H4_FULL_FUNCTIONAL_522_STREAM_REGISTERED
+    stream_producer_root_key: consumer_contract.H5_family_stream_roots.H4
+    stream_artifact_path: PENDING_H4_REGISTERED_FULL_FUNCTIONAL_STREAM_ARTIFACT
+    stream_artifact_sha256: PENDING_H4_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT
+    stream_artifact_type: Phase3H5ExactFunctionFamilyStream
+    exact_function_artifact_path: PENDING_H4_EXACT_HELICITY_FUNCTION_ARTIFACT
+    exact_function_artifact_sha256: PENDING_H4_EXACT_HELICITY_FUNCTION_ROOT
+    exact_function_artifact_type: Phase3ExactHelicityFunction
+    missing_root_id: H4_EXACT_FUNCTION_AND_REGISTERED_STREAM_ROOTS_PENDING
+
+H5_integrated_hard_gate:
+  ready: false
+  producer_stage_spec_path: specs/phase3_h5_integrated_symmetry_routing_hard_gate_successor_5pt.yaml
+  producer_stage_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+  required_producer_status: PHASE3_H5_INTEGRATED_SYMMETRY_ROUTING_HARD_GATE_REGISTERED
+  producer_root_key: formal_promotion_registry.ready_sha256
+  artifact_path: PENDING_H5_INTEGRATED_SYMMETRY_ROUTING_READY_ARTIFACT
+  artifact_sha256: PENDING_H5_INTEGRATED_SYMMETRY_ROUTING_READY_ROOT
+  artifact_type: Phase3H5IntegratedSymmetryRoutingReady
+  missing_root_id: H5_INTEGRATED_SYMMETRY_ROUTING_FORMAL_ROOT_PENDING
+
+all_ring_maps:
+  - {ring_ordinal: 0, ring_id: R_12345, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/30c023cfa775bb82f956358b48922d7ed7fe98074cef37339db2eb17b689121a.json, artifact_sha256: 30c023cfa775bb82f956358b48922d7ed7fe98074cef37339db2eb17b689121a, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 7042aaf73d5a2af9a1df039008ed474d5414bb5330b3d42a0050f7824035a406}
+  - {ring_ordinal: 1, ring_id: R_12354, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/c6e5af83cee3f91fafc30b4fe1155d819b091f8ea677dd8d28fc3c7b3203acbe.json, artifact_sha256: c6e5af83cee3f91fafc30b4fe1155d819b091f8ea677dd8d28fc3c7b3203acbe, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 799a0822c5b559b7e0c78b9e4ec548e5150741173cb6a819758a97a63990578a}
+  - {ring_ordinal: 2, ring_id: R_12435, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/c0a7a2cdf8ba946e9627126dfb504b3302ad9dde320d3f4c5e09332bbfce8009.json, artifact_sha256: c0a7a2cdf8ba946e9627126dfb504b3302ad9dde320d3f4c5e09332bbfce8009, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 53297fa718bcacd17144620f8fb95907e3ab4fdef40e7ca5aa56ca0725c1fcbd}
+  - {ring_ordinal: 3, ring_id: R_12453, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/88d07be9997f29d1ee0ff2c98223e9fcb75f3f158ac9fabf0f494907429cec54.json, artifact_sha256: 88d07be9997f29d1ee0ff2c98223e9fcb75f3f158ac9fabf0f494907429cec54, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 202db14e12f8bd18490afde56d5365502dc6cd938fcb446d928f286f34938e39}
+  - {ring_ordinal: 4, ring_id: R_12534, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/c39363ffd7b722f15bfadb7449790bbbd7fefcf26be2f9a3d9633d57252a2288.json, artifact_sha256: c39363ffd7b722f15bfadb7449790bbbd7fefcf26be2f9a3d9633d57252a2288, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: be60e71fb5b31208458f51de32bf57fb6644f97f8fda93edb6624ed0eca05bd2}
+  - {ring_ordinal: 5, ring_id: R_12543, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/471fca0ef6f2c34ff82bc2e7857c0b7ea4613c2e5f2a6808eb36717cbce5df3f.json, artifact_sha256: 471fca0ef6f2c34ff82bc2e7857c0b7ea4613c2e5f2a6808eb36717cbce5df3f, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 28d2120f0ec90f4f0ee3ef9a5e22ed64875dfcd771a65490f027c6b83a7b5a3a}
+  - {ring_ordinal: 6, ring_id: R_13245, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/6d193041223520057b07ffceec28af27bd365e6c0c82db337ef91cb4e51e07c8.json, artifact_sha256: 6d193041223520057b07ffceec28af27bd365e6c0c82db337ef91cb4e51e07c8, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 4e59d92796cd9bffd905494191acf6757261a1acaa9303c189ae392a376f73d4}
+  - {ring_ordinal: 7, ring_id: R_13254, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/23c86aa26cfe6d013cd9c8d60ae55a99118cd9bf31041b550dc7c9125d7ea84d.json, artifact_sha256: 23c86aa26cfe6d013cd9c8d60ae55a99118cd9bf31041b550dc7c9125d7ea84d, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 483e386ae5aa865eee5ba0daedffcbf12882dd5a7167ff7fd8e9ffdd7f68befb}
+  - {ring_ordinal: 8, ring_id: R_13425, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/763b383d17e295d8c6cc25ce802b7a47d08277cbada7618ae0e9c0bf18f27d9a.json, artifact_sha256: 763b383d17e295d8c6cc25ce802b7a47d08277cbada7618ae0e9c0bf18f27d9a, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 24bbce2ea7f488469dea7bd51920a65d778bd650a8e95e107a692bf60918bdf1}
+  - {ring_ordinal: 9, ring_id: R_13524, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/8dbce77e8ee180551a72d4730743fc3be78c327f94925c574ab42a1d04a12953.json, artifact_sha256: 8dbce77e8ee180551a72d4730743fc3be78c327f94925c574ab42a1d04a12953, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: a860e569794beade7452527447a6c4dbfd89aa42c7a15902f292937067012505}
+  - {ring_ordinal: 10, ring_id: R_14235, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/2e352fc20794b62f974c0057d6491181637044d9dd3c38733111a2f10fb32b4f.json, artifact_sha256: 2e352fc20794b62f974c0057d6491181637044d9dd3c38733111a2f10fb32b4f, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 79c49eda133d6af4309efd9cd981dc3c3ce10101783c16486cd034f90b2e9f3e}
+  - {ring_ordinal: 11, ring_id: R_14325, artifact_path: artifacts/full-basis-all-ring-regular-integrand-map/FullBasisAllRingRouteSourceMap/d273ad302c9fbd3b8ddb9bb67fe331d28f593240107ec4513f217c11e4381d28.json, artifact_sha256: d273ad302c9fbd3b8ddb9bb67fe331d28f593240107ec4513f217c11e4381d28, artifact_type: FullBasisAllRingRouteSourceMap, natural_denominator_basis_sha256: 675f7b0501696a156ae5feb503651d8c93839b3f179079d58ff0a1e5c202a59f}
+
+interface_contract:
+  family_order: [H1, H2, H3, H4]
+  ring_basis_order: [R_12345, R_12354, R_12435, R_12453, R_12534, R_12543, R_13245, R_13254, R_13425, R_13524, R_14235, R_14325]
+  ring_count: 12
+  route_comparison_count: 160
+  function_composition_check_count: 3200
+  coefficient_domain: Q
+  basis_atom_derivation: namespace_and_vector_component_domain_separated_registered_exact_atom_payload
+  ring_selection_derivation: all_ring_base_to_channel_permutation_matched_to_audited_D5xP_function_record
+  exact_stream_terms_required: true
+  H5_formal_hard_gate_required: true
+  all_ring_map_and_natural_denominator_required: true
+  interface_artifact_type: Phase3H5TwelveRingFunctionRoutingInterface
+  target_known_answer_superseded_forbidden: true
+
+execution_gate:
+  start_method: serial_read_only_bridge
+  worker_count: 1
+  child_thread_count: 1
+  minimum_MemAvailable_bytes: 103079215104
+  maximum_SwapUsed_bytes: 1048576
+  conflicting_process_tokens:
+    - build_phase3_h1_h2_current_formula_rational_function_theorem.py
+    - build_phase3_h1_h2_rational_function_formal_successor.py
+    - build_phase3_h3_h4_full_functional_522_source_mi_stream.py
+    - build_phase3_h5_integrated_symmetry_routing_hard_gate_successor.py
+    - build_stage_s
+    - build_phase3_h6_twelve_ring_integrated_function_family_production.py
+  read_only_inputs: true
+  execution_tuning_has_no_effect_on_scientific_payload: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h5-twelve-ring-function-routing-interface
+  ordered_artifact_types:
+    - Phase3H5TwelveRingFunctionRoutingContract
+    - Phase3H5TwelveRingFunctionRoutingInterface
+    - Phase3H5TwelveRingFunctionRoutingInterfaceManifestSeal
+    - artifact_bundle_manifest
+    - Phase3H5TwelveRingFunctionRoutingInterfaceCleanReplay
+  build_object_count: 4
+  persistent_object_count_after_clean: 5
+  content_addressed_create_once: true
+  build_manifest_root_last: true
+  fresh_replay_separate_process_clean_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  registration_state: INPUTS_PENDING
+  formal_build_authorized: false
+  fresh_replay_authorized: false
+  public_zero_write_replay_authorized: false
+  contract_sha256: PENDING_REGISTERED_INPUTS
+  interface_sha256: PENDING_REGISTERED_INPUTS
+  manifest_sha256: PENDING_REGISTERED_INPUTS
+  clean_replay_sha256: PENDING_FRESH_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_REGISTERED_H1_H4_EXACT_FUNCTION_STREAMS_AND_H5_HARD_GATE_ROOT
+  registered_exact_function_and_stream_count: 0
+  H5_hard_gate_root_ready: false
+  ordered_ring_function_record_count: 0
+  all_160_exact_route_residuals_zero: false
+  all_3200_function_compositions_exact: false
+  exact_stream_terms_used: false
+  structural_hash_substitution_used: false
+  external_target_read: false
+  known_answer_consumed: false
+  superseded_root_consumed: false
+  interface_registered: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

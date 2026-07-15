@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research-artifact-envelope.schema.json",
+  "title": "AutobcjFind ResearchArtifactEnvelope v1",
+  "description": "Paper-level content-addressed provenance envelope. content_hash covers every other top-level field in canonical JSON.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "stage_spec_hash",
+    "skill_id",
+    "upstream_hashes",
+    "diagnostic_payload",
+    "content_hash"
+  ],
+  "properties": {
+    "artifact_type": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "schema_version": {"const": 1},
+    "stage_spec_hash": {"$ref": "#/$defs/sha256"},
+    "skill_id": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+    "upstream_hashes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/sha256"}
+    },
+    "diagnostic_payload": {},
+    "content_hash": {"$ref": "#/$defs/sha256"}
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"artifact_type": {"const": "research-diagnostic"}},
+        "required": ["artifact_type"]
+      },
+      "then": {
+        "properties": {
+          "upstream_hashes": {"minItems": 1},
+          "diagnostic_payload": {"$ref": "research-diagnostic-state.schema.json"}
+        }
+      }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

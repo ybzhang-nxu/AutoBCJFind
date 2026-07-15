@@ -1,0 +1,170 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-postfreeze-external-target-comparison-v2
+status: PHASE3_H3_H4_POSTFREEZE_MIXED_SIGN_COMPARISON_V2_VERIFIED
+scope: freeze_first_48_cell_candidate_vs_mixed_sign_target_Acb_ball_comparison
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_h3_h4_postfreeze_external_target_comparison_v2.py, raw_sha256: c4a31e17dd3aae9d68e8e4891dc1756d977ec62fe7c4d1fbba150f767ec69c37}
+  script: {path: scripts/build_phase3_h3_h4_postfreeze_external_target_comparison_v2.py, raw_sha256: ee3fc704c394479ed0077b17d1dcbd6e9bceaa384ae0b66daddbf5369029afed}
+  test: {path: tests/test_phase3_h3_h4_postfreeze_external_target_comparison_v2.py, raw_sha256: a29d66e24c6e690cf7df5a3604e8ffb8ce606cf0fb9e18fcc92377f17bb76f40}
+  documentation: {path: docs/PHASE3_H3_H4_POSTFREEZE_EXTERNAL_TARGET_COMPARISON_V2.md, raw_sha256: 80b5fa764c0dbc3662e53b5b3376e3623ca1f391c47ae6637e16eaa4b4be12d3}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  finite_module: {path: src/autobcj_minireplay/phase3_h3_h4_finite_candidate_assembly.py, raw_sha256: 6aeee86eac05fe92f7c4f07a279ebefa9937e2c9c5d68204c008ab315fbc2eb2}
+  finite_spec_science:
+    path: specs/phase3_h3_h4_finite_candidate_assembly_5pt.yaml
+    raw_sha256: f7ecdc96532cff6eab99a980c05c9528e85256ecdc3617befbe2e72ecb61a901
+    scientific_sha256: 9dba272472867fa4d324916831288bbbb9dffcbfeb8f19a79e1b06c1ef1446da
+  mixed_sign_target_module: {path: src/autobcj_minireplay/phase3_h3_h4_bdk_mixed_sign_path_target.py, raw_sha256: 8f5aa65dbd5a8780650b62b61b2653266c0a358a7cebb5a27915685832b05f3c}
+  mixed_sign_target_spec_science:
+    path: specs/phase3_h3_h4_bdk_mixed_sign_path_target_5pt.yaml
+    raw_sha256: 7eb1c70b4ef726554b5ff44b37a3217e28dd634578bb19dd6ade7e9173405f76
+    scientific_sha256: 419c7d4ed8221c403eb224754c11984cc5241c90170f9e701dc214fc5f3179f6
+  forbidden_old_target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.all_plus_benchmark
+
+candidate_input:
+  registration_state: REGISTERED
+  artifact_root: artifacts/phase3-h3-h4-finite-candidate-assembly
+  stage_id: 5pt-phase3-h3-h4-finite-candidate-assembly-v1
+  scientific_spec_sha256: 9dba272472867fa4d324916831288bbbb9dffcbfeb8f19a79e1b06c1ef1446da
+  manifest_sha256: a19428338e4c827f3ca61e7035a8e4390f28564569b38c66c63837e45de9b584
+  ready_sha256: b1d8a4a9241ad268550f5dd7060badf4ff91b6726c706606c5e958ca7596dbdc
+  ordered_chunks_sha256: bf60bcd154a67b8ef69f2d4c8e2a4ab16c67a2980e8b3ab301081513a88edef3
+  clean_replay_sha256: f4d0f67f862bfbc6d31a0e6debf31956e087040fefbbcf77d7fcd6b225a247c0
+  chunk_artifact_type: Phase3H3H4FinitePredictionChunk
+  terminal_artifact_type: Phase3H3H4FiniteCandidateAssemblyReady
+  clean_artifact_type: Phase3H3H4FiniteCandidateAssemblyCleanReplay
+  chunk_count: 48
+
+target_input:
+  registration_state: REGISTERED
+  artifact_root: artifacts/phase3-h3-h4-bdk-mixed-sign-path-target
+  stage_id: 5pt-phase3-h3-h4-bdk-mixed-sign-path-target-v1
+  scientific_spec_sha256: 419c7d4ed8221c403eb224754c11984cc5241c90170f9e701dc214fc5f3179f6
+  contract_sha256: ea159cc84f43ad0646ef3fc58b28f80f5255c3afce08ae53bbb854c9621e4d8d
+  exact_audit_sha256: 39c755be947123d5ae16486750eea583c0a45455cc76de9c2a84b066c8498472
+  manifest_sha256: caa0a890760e13e56b83a6d70aabe2a27fa994d9902ca8321d2698ee0869ab76
+  certificate_sha256: 4e1423400954624b1bf1122eb108de89bd0664b029f6faffe395b8453308fc08
+  ordered_chunks_sha256: fd122a7bc2aadbb8dce633837abfd8b09b5d18d8bfa56e62f65f46f15e2ec7e2
+  clean_replay_sha256: ff27421df5a348d62468ad21073f9db70e8af40f978a84a6baeca4ae23251583
+  chunk_artifact_type: Phase3H3H4BDKMixedSignTargetChunk
+  terminal_artifact_type: Phase3H3H4BDKMixedSignTargetCertificate
+  clean_artifact_type: Phase3H3H4BDKMixedSignTargetCleanReplay
+  chunk_count: 48
+
+freeze_first_contract:
+  verify_both_complete_CAS_trees_before_value_field_access: true
+  verify_manifest_member_dependency_closure: true
+  verify_exact_recursive_inventory_no_symlinks: true
+  verify_manifest_root_last_and_clean_terminal_root_last: true
+  verify_candidate_READY_order_before_prediction_ball_access: true
+  verify_target_certificate_order_before_target_chunk_access: true
+  freeze_phase_prediction_or_target_value_field_access_count: 0
+  reread_ordered_chunks_only_after_both_freezes_pass: true
+
+endpoint_registry:
+  - {point_ordinal: 0, point_id: complex_generic_0, point_class: complex_base, spinor_sheet: positive_complex_sheet, path_id: complex_generic_0}
+  - {point_ordinal: 1, point_id: complex_generic_1, point_class: complex_base, spinor_sheet: positive_complex_sheet, path_id: complex_generic_1}
+  - {point_ordinal: 2, point_id: complex_generic_2, point_class: complex_base, spinor_sheet: positive_complex_sheet, path_id: complex_generic_2}
+  - {point_ordinal: 3, point_id: complex_generic_3, point_class: complex_base, spinor_sheet: positive_complex_sheet, path_id: complex_generic_3}
+  - {point_ordinal: 4, point_id: complex_generic_4, point_class: complex_base, spinor_sheet: positive_complex_sheet, path_id: complex_generic_4}
+  - {point_ordinal: 5, point_id: complex_generic_0_parity_conjugate, point_class: complex_parity, spinor_sheet: parity_conjugate_complex_sheet, path_id: complex_generic_0}
+  - {point_ordinal: 6, point_id: complex_generic_1_parity_conjugate, point_class: complex_parity, spinor_sheet: parity_conjugate_complex_sheet, path_id: complex_generic_1}
+  - {point_ordinal: 7, point_id: physical_2to3_request_0, point_class: physical_2to3, spinor_sheet: frozen_physical_spinor_sheet, path_id: physical_2to3_request_0}
+  - {point_ordinal: 8, point_id: physical_2to3_request_1, point_class: physical_2to3, spinor_sheet: frozen_physical_spinor_sheet, path_id: physical_2to3_request_1}
+  - {point_ordinal: 9, point_id: physical_2to3_request_2, point_class: physical_2to3, spinor_sheet: frozen_physical_spinor_sheet, path_id: physical_2to3_request_2}
+  - {point_ordinal: 10, point_id: physical_2to3_request_3, point_class: physical_2to3, spinor_sheet: frozen_physical_spinor_sheet, path_id: physical_2to3_request_3}
+  - {point_ordinal: 11, point_id: physical_2to3_request_4, point_class: physical_2to3, spinor_sheet: frozen_physical_spinor_sheet, path_id: physical_2to3_request_4}
+
+identity_contract:
+  cell_order: point_then_helicity_then_scheme
+  point_order:
+    - complex_generic_0
+    - complex_generic_1
+    - complex_generic_2
+    - complex_generic_3
+    - complex_generic_4
+    - complex_generic_0_parity_conjugate
+    - complex_generic_1_parity_conjugate
+    - physical_2to3_request_0
+    - physical_2to3_request_1
+    - physical_2to3_request_2
+    - physical_2to3_request_3
+    - physical_2to3_request_4
+  target_helicity_order: [H3, H4]
+  candidate_helicity_by_target: {H3: H3_adjacent_MHV, H4: H4_nonadjacent_MHV}
+  scheme_order: [FDH, HV]
+  prescription: '+i0'
+  analytic_continuation:
+    prescription: '+i0'
+    continuous_path_transport: true
+    endpoint_principal_log_or_polylog_fallback: false
+    log_method: Euclidean_anchor_plus_integral_dlog
+    dilog_method: public_complex_scalar_transport_dilog
+  normalization:
+    global_i_stripped: true
+    c_Gamma_stripped: true
+    leading_color: pure_gluon_A^[1]_{5;1}
+    renormalization: MSbar
+    mu_squared: 1
+  point_helicity_scheme_branch_i0_normalization_exact_match_required: true
+
+comparison_contract:
+  backend: python-flint-acb
+  precision_bits: [192, 224]
+  direct_acceptance:
+    - candidate_contains_target
+    - target_contains_candidate
+    - closed_rectangle_overlap
+  certified_fallback: absolute_plus_relative_ball_upper_bound
+  absolute_tolerance_by_bits: {'192': '1e-24', '224': '1e-32'}
+  relative_tolerance_by_bits: {'192': '1e-24', '224': '1e-32'}
+  minimum_relative_accuracy_bits_by_bits: {'192': 120, '224': 140}
+  relative_scale_rule: max_one_candidate_upper_target_upper
+  both_precisions_required: true
+  midpoint_only_acceptance_forbidden: true
+  outcome_count: 48
+
+formal_contract:
+  artifact_root: artifacts/phase3-h3-h4-postfreeze-external-target-comparison-v2
+  ordered_artifact_types:
+    - Phase3H3H4PostfreezeComparisonV2Contract
+    - Phase3H3H4PostfreezeComparisonV2FreezeEvidence
+    - 48xPhase3H3H4PostfreezeComparisonV2OutcomeChunk
+    - Phase3H3H4PostfreezeComparisonV2Ready
+    - artifact_bundle_manifest
+    - Phase3H3H4PostfreezeComparisonV2CleanReplay
+  build_contract_freeze_48_outcomes_ready_manifest_root_last: true
+  fresh_recompute_before_clean_append: true
+  registered_public_replay_zero_write: true
+  content_addressed_create_once: true
+  recursive_inventory_exact_no_symlinks: true
+
+formal_registry:
+  registration_state: FULLY_REGISTERED
+  build_authorized: false
+  fresh_replay_authorized: true
+  public_zero_write_replay_authorized: true
+  contract_sha256: 4ccee98474e3e0d95e98ce1647a2efcb393a024332eb9f0a12e3f9fe0309f08f
+  freeze_evidence_sha256: 9ccbceb61d15eb2b56cbeec17f3dc020294bc3414bcbb148088b30f6c02ddd3d
+  ordered_outcomes_sha256: 4a4043cc56a73a9a9e35abd458e06fc0aad288cc5444f7bec28e72737a40e516
+  ready_sha256: 9482dbcddc315cdadee1ab6bde7c534d36b3fb2295586fcbfbae67b351f9651b
+  manifest_sha256: f8f7e968a4dfd2927b890c66a388689cb15ae6f48ba7c970aca5ce66959ffe4e
+  clean_replay_sha256: 7e13aee4fc21c277267b40b3bb55fac3863f382dcafce8bb094cae7372449bc0
+
+claim_boundary:
+  status: PHASE3_H3_H4_POSTFREEZE_MIXED_SIGN_COMPARISON_V2_VERIFIED
+  both_complete_CAS_trees_and_clean_roots_verified: true
+  ordered_candidate_target_cell_count: 48
+  required_cell_count: 48
+  all_192_224_ball_comparisons_passed: true
+  midpoint_only_comparison_used: false
+  target_comparison_gate: true
+  residue_gate_executed: false
+  spurious_pole_cancellation_verified: false
+  H3_H4_amplitude_finite_gate: false
+  old_Euclidean_target_read: false
+  formal_artifacts_written: true
+  scientific_full_numerator_certificate: false

@@ -1,0 +1,128 @@
+schema_version: 1
+stage_id: 5pt-stage-s-generic-representative-equivalence-composition-v1
+status: GENERIC_REPRESENTATIVE_EQUIVALENCE_CERTIFIED
+scope: exact_composition_of_generic_stage_s_kernel_zero_with_frozen_affine_coordinate_bridge
+
+source_pins:
+  module_path: src/autobcj_minireplay/stage_s_generic_representative_equivalence_composition.py
+  module_sha256: 569ed697ab49b3edd83608602f331023badf4b94091ba97e95405e078838c70a
+  script_path: scripts/build_stage_s_generic_representative_equivalence_composition.py
+  script_sha256: 4712a5435c0d80270c2b2e8379d77ee3ba88118ef6fe03590045c94f24c90984
+  test_path: tests/test_stage_s_generic_representative_equivalence_composition.py
+  test_sha256: 0d567f44d8d24a564e38cef390da465f8db2585487e3c4c947c1d00a80374850
+  documentation_path: docs/STAGE_S_GENERIC_REPRESENTATIVE_EQUIVALENCE_COMPOSITION.md
+  documentation_sha256: 46e8ae379a9f30ed3e4f3a79c858e73dddb9ba97397dcdc01e0f043bb508956c
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  forbidden_source_tokens:
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.all_plus_benchmark
+
+future_generic_stage_s:
+  stage_spec_path: specs/stage_s_generic_residual_theorem_5pt.yaml
+  stage_spec_scientific_sha256: 1f5523fac0e91dff37df6bb5e5538ac91dc55bb16b9e37b1b2322d9f84431f8c
+  artifact_root: artifacts/stage-s-generic-residual-theorem
+  direction_ledger_type: StageSGenericResidualDirectionProofLedger
+  direction_ledger_count: 207
+  certificate_type: StageSGenericResidualTheoremCertificate
+  clean_replay_type: StageSGenericResidualTheoremCleanReplay
+  promotion_authorized: true
+  all207_global_proof_root_sha256: 5138a5761823ef9a037b3f98e4b70476d60d736e2dfdaff809a0925c8c0bfc93
+  direction_ledger_artifact_root_sha256: 0132a71da1b73c4e1d8d1f194a0c22f6fad6fab95e1f0473ca33c4982d22d7cc
+  certificate_sha256: 0ea141621265d2eb58551a7d0d2bed64d3234fdb4f0decf5c5b8468b58235ae8
+  clean_replay_sha256: be0a318e223342b5dac675900e5764310c8593d5abd8652df222ca5d5dfbfdec
+  required_direction_ledger_payload_fields:
+    - direction_index
+    - direction_map_sha256
+    - upstream_direction_sha256
+    - ordered_direction_row_proofs
+    - ordered_direction_row_proof_sha256s
+    - direction_ledger_sha256
+
+coordinate_bridge:
+  artifact_root: artifacts/full-basis-affine-candidate-current-formula-coordinate-bridge
+  stage_spec_scientific_sha256: 92ff0c1cca774e558806f2a2ad60680233b747036ecf469784108dfb7aa90fc6
+  pretarget_type: FullBasisAffineCandidateCurrentFormulaPreTargetFreeze
+  pretarget_sha256: b1a7a90a6605450533a7b3e09497f1994405417f24f6fff72235961d1f91478f
+  known_vector_type: FullBasisAffineCandidateCurrentFormulaKnownVector10724
+  known_vector_sha256: 0794e1764a21af6b7ef559b7c301db51c30f5c18acb00dc7c989857449b3a8d3
+  projection_type: FullBasisAffineCandidateCurrentFormulaProjection1127
+  projection_sha256: 29f79c2195ad63d7990352a23ad589de11bb7d3ac3da2423a033ddf8fdd83e26
+  kernel_coordinates_type: FullBasisAffineCandidateCurrentFormulaKernelCoordinates207
+  kernel_coordinates_sha256: 05282e78d445b5a2ab6d71183a0a36b51961c787e8e91bf5ce9620dd2e8401c9
+  certificate_type: FullBasisAffineCandidateCurrentFormulaCoordinateBridgeCertificate
+  certificate_sha256: ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46
+  clean_replay_type: FullBasisAffineCandidateCurrentFormulaCoordinateBridgeCleanReplay
+  clean_replay_sha256: ad70cd34a844feab3f2dc3b2c21db2cba77a286e0b8963845b7f88d92163af0d
+  ordered_five_artifact_sha256s_sha256: 350f12bc5cc4ec0423589c890b2c261867250560394eefc4b08e0f4acf3e86f6
+  kernel_dimension: 207
+  q_candidate_particular_vector_count: 2
+  alpha_sha256: e3577b69d15a023e9dd145f390cfd9a0bb12082d5cbba0a87582c2292e26e9cf
+  alpha_sparse_record_count: 15
+  alpha_records_sha256: f0b9b279b7f60e9935a4c05f02a06345426f2001c14da03428ba53a56084c21e
+  alpha_intercept_nonzero_count: 15
+  alpha_slope_nonzero_count: 9
+  alpha_direction_records_sha256: 77da094d2ae6bb68ac034761d1566e8a983f02ff131879e532c47e2c231211a3
+  alpha_active_direction_indices: [14, 23, 28, 43, 72, 76, 81, 88, 94, 106, 140, 150, 164, 176, 177]
+
+direction_kernel_order_isomorphism:
+  stage_a_artifact_root: artifacts/stage-s-all207-direct-scalar-map-batch
+  stage_a_spec_sha256: e822cb1df4a77d2f1b92fc6c3f32234724b069cc6de1d292d7e6511f90dfa7b8
+  stage_a_batch_type: StageSAll207DirectScalarMapBatch
+  stage_a_batch_sha256: 426c494327a7598c559aa880cf06d538fea0e760e3fb9d74572bd6e1c645c49f
+  stage_a_direction_map_type: StageSAll207DirectScalarMap
+  residual_artifact_root: artifacts/full-basis-residual-support-classification
+  residual_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  residual_direction_type: FullBasisResidualDirectionClassification
+  rule: stage_s_direction_d_equals_q_candidate_rational_vector_index_d_plus_2
+  direction_count: 207
+  mapping_mismatch_count: 0
+  mapping_records_sha256: 08daeb9f5cd0c9f583da7e535c2e47d64463eabc0b835e63a660fae3902c7da2
+  free_coordinate_records_sha256: 45da49a710059b73855de8a76ae5a76c46f8452e4766cf814816bc8186a28778
+  ordered_upstream_direction_sha256s_sha256: 6ff65f4796c94f919390c4c68777dce67f8aba7f2ed9d3246180718e53a537d5
+  ordered_direction_map_sha256s_sha256: 1f9dd99196f16abd451f9f145feeeea4521c6929b743d367ef60046a051d1cd7
+
+composition_theorem:
+  affine_identity: x_known_equals_x_particular_plus_K_times_alpha_intercept_plus_D_spin_times_alpha_slope
+  generic_family_identity: x_prime_minus_x_equals_K_times_beta_for_arbitrary_beta_in_Q_of_D_spin_power_207
+  required_kernel_zero_statement: every_one_of_207_ordered_kernel_directions_has_generic_Stage_S_zero_ledger
+  linearity_step: any_Q_of_D_spin_linear_combination_of_zero_direction_classes_is_zero
+  known_alpha_active_direction_count: 15
+  generic_affine_family_direction_count: 207
+  finite_field_or_PIT_used: false
+  coordinate_bridge_recomputed: false
+  current_formula_source_opened: false
+
+artifact_plan:
+  mapping_audit_type: StageSGenericRepresentativeDirectionKernelMappingAudit
+  alpha_composition_type: StageSGenericRepresentativeAlphaCompositionWitness
+  certificate_type: StageSGenericRepresentativeEquivalenceCertificate
+  clean_replay_type: StageSGenericRepresentativeEquivalenceCleanReplay
+  formal_build_order: mapping_audit_then_alpha_witness_then_certificate_root_last
+  formal_replay_order: strict_rebuild_then_clean_replay_root_last
+  content_addressed_create_once: true
+
+execution:
+  default_store: false
+  CLI_inspection_action: --inspect-readiness
+  CLI_formal_build_action: --build-formal
+  CLI_formal_replay_action: --replay-formal
+  programmatic_formal_write_authorization_default: false
+
+formal_promotion_registry:
+  promotion_authorized: true
+  mapping_audit_sha256: 3f697423f902bcaa47cfb92145f8af7979f1a15bea5354627502d7e1aeae32b0
+  alpha_composition_sha256: 371f527e72666fbef5b320f88268e540a57cef09e46813d007b8145acaae2806
+  certificate_sha256: 08d9de2aa6959f67de892c8ec32359ae468d95794c76d5cc2cbf46cba0bdbefd
+  clean_replay_sha256: bf2f4565273c62b21290df70851f179732e7572a146341a655316cb7fed51f0f
+
+claim_boundary:
+  readiness_inspection_only: true
+  generic_representative_equivalence_certified: false
+  prescription_equivalence_certified: false
+  full_numerator_certified: false
+  amplitude_or_integration_certified: false
+  formal_CAS_written: false

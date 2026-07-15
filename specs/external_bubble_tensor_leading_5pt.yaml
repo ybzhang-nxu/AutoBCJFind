@@ -1,0 +1,64 @@
+schema_version: 1
+stage_id: 5pt-external-bubble-tensor-leading-v1
+
+upstream:
+  bridge_path: artifacts/integrand-reduction-bridge/integrand_reduction_bridge_certificate.json
+  bridge_artifact_type: five_point_graph_summed_unreduced_integral_target
+  bridge_spec_sha256: 36acf1d6dadef5477d4f2cf3061956466d6271871b1ed93098bdd067febbc00c
+  bridge_content_sha256: 456ab7d0fa983ebdcc230dda5ef34db5f946d48a5d18377a4e334c7afdcf576c
+
+scope:
+  ring_id: R_12345
+  point_id: seed-3101-sheet-positive
+  field_prime: 1000033
+  canonical_denominators: "Y_j=(ell+K_j)^2, K_j=sum_{m<j} k_m"
+  residue_coefficient_parameter:
+    symbol: u
+    input_mode: fixed_integer
+    fixed_value: 6
+    future_api_mode: affine_u_coefficients_supported
+  tensor_dimension:
+    symbol: d
+    coefficient_domain: GF(1000033)(d)
+
+leading_reduction:
+  bubble_route: "p=ell+K_a, denominators p^2 and (p+k_a)^2"
+  feynman_shift: "p=-x*k_a+Gaussian"
+  q_definition: "q=k_a^2"
+  q0_denominator_coordinate_substitution: >-
+    Y_j -> (K_j-K_a-x*k_a)^2 at q=0
+         = r_j^2-2*x*k_a.r_j
+  beta_parameter: "A=d/2-1"
+  normalized_moment: "L[x^n]=(A)_n/(2*A)_n"
+  gaussian_pair_power_counting: >-
+    every Gaussian metric pair carries at least one factor of
+    Delta=x*(1-x)*q, hence at least q^1 relative to the scalar bubble
+  logical_scope: >-
+    L[N] is zero if and only if the external 1/q factor has no
+    q^-1 times leading scalar-bubble coefficient in this tensor reduction
+
+exact_audit:
+  external_legs: [1, 2, 3, 4, 5]
+  nonzero_witness_dimensions: [6, 4, 8, 10, 12, 14, 16]
+  require_rank_0_1_2_tensor_identities: true
+  require_propagator_exchange_invariance: true
+  require_loop_orientation_invariance: true
+  require_reduced_GFp_d_fractions: true
+
+artifact_chain:
+  - ExternalBubbleTensorLeadingStageSpec
+  - IntegrandReductionBridgeEvidenceSnapshot
+  - ExternalBubbleTensorLeadingCertificate
+
+claim_boundary:
+  status_if_any_leading_coefficient_nonzero: INTEGRATED_LEADING_EXTERNAL_BUBBLE_PRESCRIPTION_BLOCKER
+  status_if_all_leading_coefficients_zero: NO_Q_MINUS_1_LEADING_SINGULARITY_CERTIFIED
+  formula_shaped_ansatz_only: true
+  external_bubble_prescription_complete: false
+  full_offshell_LSZ_complete: false
+  subleading_q_complete: false
+  general_ansatz_complete: false
+  ibp_complete: false
+  integration_complete: false
+  gate1_complete: false
+  scheme_interpolation_complete: false

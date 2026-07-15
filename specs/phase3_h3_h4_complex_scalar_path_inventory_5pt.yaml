@@ -1,0 +1,174 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-complex-scalar-path-inventory-v1
+scope: ten_unique_paths_times_ten_nonP5_scalar_masters_only
+
+upstream_pins:
+  scalar_spec_path: specs/complex_scalar_laurent_5pt.yaml
+  scalar_spec_sha256: e587837a556cfb627bf47b0140b939c7e93d9c8f3aed96b0272e4a36b60387ea
+  scalar_spec_scientific_sha256: 6d5f80cbb3418b1f36e7e1a2954487a7acab15011377516c947ad7c6f218c4e2
+  scalar_module_path: src/autobcj_minireplay/complex_scalar_laurent.py
+  scalar_module_sha256: 52c41da43c35de9b43f888d64f66a97912212029deed9a388230707f4a3f3d79
+  scalar_wolfram_path: scripts/check_complex_scalar_laurent.wls
+  scalar_wolfram_sha256: c44eff10f3b76f49766f9ced6869cc8be2c0ba825c41835498ef627106a79c5b
+  integral_basis_spec_path: specs/integral_basis_5pt.yaml
+  integral_basis_spec_sha256: b11aab431591ffb136e0fef20215fae1e0f9c0c012aa3ec60d77c45d034fe777
+  stable_pole_gate_source_path: src/autobcj_minireplay/mhv_pole_scheme_gate.py
+  stable_pole_gate_source_sha256: 9a64ffe79c1c6c0aa5d675713a6eb0898dd8b608293724a702cef8a6988af818
+  selection:
+    path: artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+    artifact_type: Phase3H1H4ValidationProtocolSelection
+    content_hash: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+    spec_hash: 928f1434467f26a7085952588b162cf5aebb0090ca18c9e4700d425f4b82f1f6
+  selection_clean:
+    path: artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelectionCleanReplay/ab364043ab2e31fb18df5654aea54b34cb55c8a57e6c2fe8464f5169031405b9.json
+    artifact_type: Phase3H1H4ValidationProtocolSelectionCleanReplay
+    content_hash: ab364043ab2e31fb18df5654aea54b34cb55c8a57e6c2fe8464f5169031405b9
+    spec_hash: 928f1434467f26a7085952588b162cf5aebb0090ca18c9e4700d425f4b82f1f6
+  physical:
+    path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0Path/f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465.json
+    artifact_type: Phase3H1H4Physical2to3PlusI0Path
+    content_hash: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+    spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+  physical_clean:
+    path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathCleanReplay/3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c.json
+    artifact_type: Phase3H1H4Physical2to3PlusI0PathCleanReplay
+    content_hash: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+    spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+  physical_points:
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: 0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd
+      spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: 62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165
+      spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: 7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a
+      spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf
+      spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+    - path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathPoint/fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a.json
+      artifact_type: Phase3H1H4Physical2to3PlusI0PathPoint
+      content_hash: fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a
+      spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+
+master_kinematics_contract:
+  master_order: [B4_hat1, B4_hat2, B4_hat3, B4_hat4, B4_hat5, U2_13, U2_24, U2_35, U2_14, U2_25]
+  box_kinematics:
+    B4_hat1: [s23, s34, s51]
+    B4_hat2: [s34, s45, s12]
+    B4_hat3: [s45, s51, s23]
+    B4_hat4: [s51, s12, s34]
+    B4_hat5: [s12, s23, s45]
+  bubble_kinematics:
+    U2_13: s12
+    U2_24: s23
+    U2_35: s34
+    U2_14: s45
+    U2_25: s51
+  shifted_pentagon_included: false
+
+path_contract:
+  invariant_order: [s12, s23, s34, s45, s51]
+  unique_point_order:
+    - complex_generic_0
+    - complex_generic_1
+    - complex_generic_2
+    - complex_generic_3
+    - complex_generic_4
+    - physical_2to3_request_0
+    - physical_2to3_request_1
+    - physical_2to3_request_2
+    - physical_2to3_request_3
+    - physical_2to3_request_4
+  ledger_point_order:
+    - complex_generic_0
+    - complex_generic_1
+    - complex_generic_2
+    - complex_generic_3
+    - complex_generic_4
+    - complex_generic_0_parity_conjugate
+    - complex_generic_1_parity_conjugate
+    - physical_2to3_request_0
+    - physical_2to3_request_1
+    - physical_2to3_request_2
+    - physical_2to3_request_3
+    - physical_2to3_request_4
+  complex_euclidean_origin: ['-101', '-103', '-107', '-109', '-113']
+  complex_imaginary_lift_eta: ['2', '3', '5', '7', '11']
+  formula: (1-x)*E+x*P+i*eta*x*(1-x)
+  parity_aliases:
+    - point_id: complex_generic_0_parity_conjugate
+      scalar_vector_reuse_of: complex_generic_0
+    - point_id: complex_generic_1_parity_conjugate
+      scalar_vector_reuse_of: complex_generic_1
+
+numerical_contract:
+  backend: python-flint-acb
+  backend_version: 0.8.0
+  primary_bits: 192
+  repeat_bits: 224
+  goal_bits: 150
+  minimum_relative_accuracy_bits: 140
+  depth_limit: 40
+  eval_limit: 200000
+  process_start_method: spawn
+  maximum_workers: 48
+  canonical_output_order: point_ordinal_then_master_ordinal
+
+crosscheck_contract:
+  qcdloop_backend: QCDLoop
+  qcdloop_version: 2.1.0
+  qcdloop_precision: quadruple
+  qcdloop_relative_tolerance: 1e-28
+  wolfram_minimum_version: '14.2'
+  wolfram_working_precision: 90
+  wolfram_accuracy_goal: 55
+  wolfram_absolute_tolerance: 1e-40
+  wolfram_process_limit: 2
+  wolfram_parallel_subkernels: 0
+  all_available_laurent_slots_required: true
+
+execution_contract:
+  pilot_unique_points: 1
+  pilot_scalar_jobs: 10
+  full_unique_points: 10
+  full_scalar_jobs: 100
+  exact_path_gates_required_in_pilot: 100
+  exact_path_gates_required_in_full: 100
+  no_store: true
+
+read_boundary:
+  candidate_numerator_read: false
+  H3_H4_laurent_coefficients_read: false
+  MI_coefficient_vector_read: false
+  Kira_read: false
+  external_target_read: false
+  amplitude_assembled: false
+  shifted_pentagon_evaluated: false
+  P5_omission_claimed: false
+  formal_artifact_write: false
+
+claim_boundary:
+  full_authorized_status: PHASE3_H3_H4_COMPLEX_SCALAR_PATH_INVENTORY_VERIFIED
+  diagnostic_status: PHASE3_H3_H4_COMPLEX_SCALAR_PATH_INVENTORY_DIAGNOSTIC
+  readiness_status: PHASE3_H3_H4_COMPLEX_SCALAR_PATH_INVENTORY_READY_NOT_EXECUTED
+  all_backends_and_all_100_jobs_required_for_verified: true
+  partial_coverage_is_diagnostic: true
+  scalar_path_inventory_only: true
+  amplitude_claimed: false
+  P5_claimed: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_complex_scalar_path_inventory.py
+  module_sha256: 8862c63ddc3bfa463f9c848b372ff299bb11e3274539a3cd4d58809c637d1c89
+  cli_path: scripts/build_phase3_h3_h4_complex_scalar_path_inventory.py
+  cli_sha256: f9de0ca1ebe0149aa8fbeb9a44f29131b685ce9c88b7c2815ce6cd69abfc12cd
+  test_path: tests/test_phase3_h3_h4_complex_scalar_path_inventory.py
+  test_sha256: f4743d288014c69a6ddab43282210f4ee5b4fd1d857e8414f84c1eceaf782f84
+  documentation_path: docs/PHASE3_H3_H4_COMPLEX_SCALAR_PATH_INVENTORY.md
+  documentation_sha256: b1158fc4b18fc1282b34ec1489f5431fde65d61e75847b0b8d4793905479d8f7

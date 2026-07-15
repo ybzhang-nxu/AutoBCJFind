@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "toolchain_id": "qcdloop-2.1.0-autobcj-adapter-v1",
+  "deployment_status": "DEPLOYED_UPSTREAM_EXAMPLES_AND_NORMALIZATION_SMOKE_PASSED",
+  "library": {
+    "name": "QCDLoop",
+    "version": "2.1.0",
+    "official_homepage": "https://qcdloop.web.cern.ch/",
+    "official_repository": "https://github.com/scarrazza/qcdloop",
+    "release_url": "https://github.com/scarrazza/qcdloop/releases/tag/2.1.0",
+    "git_tag": "2.1.0",
+    "git_commit": "52d94ce9e628c1b1f9784f66a6ef9de285359ae3",
+    "source_archive": "$HOME/.local/src/qcdloop-2.1.0.tar.gz",
+    "source_archive_sha256": "75ac2d00231714210859d39c4beebce14f183707afe47f4550f33ef9f348b3c1",
+    "install_prefix": "$HOME/.local/opt/qcdloop-2.1.0",
+    "shared_library": "$HOME/.local/opt/qcdloop-2.1.0/lib/libqcdloop.so",
+    "shared_library_sha256": "f123f265953a3d5a25e2d6d6cde3f1e1eb1754414c70e69e9b0116e685916797",
+    "config_program": "$HOME/.local/opt/qcdloop-2.1.0/bin/qcdloop-config",
+    "config_program_sha256": "edc8b4697c63142799d0cb5e1ba1285311808e6a8514e43e1d440a8d67dae14d",
+    "license": "GPL-3.0-or-later"
+  },
+  "build": {
+    "generator": "Ninja",
+    "build_type": "Release",
+    "compiler": "g++ 13.3.0",
+    "cmake_options": [
+      "-DENABLE_EXAMPLES=ON",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_INSTALL_PREFIX=$HOME/.local/opt/qcdloop-2.1.0"
+    ],
+    "quadmath_library": "/usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0",
+    "quadmath_sha256": "353d31394be238ed265989ac09741a2892c14ddabfac0b30f3f26a237a8bd5d2"
+  },
+  "adapter": {
+    "source": "scripts/qcdloop_eval.cc",
+    "source_sha256": "3c810a66f01a5e87a5a24cfbfdb1b58cf2f1315f2396d0f076350ea2422d5045",
+    "executable": "$HOME/.local/opt/qcdloop-2.1.0/bin/autobcj-qcdloop-eval",
+    "executable_sha256": "7b547c4b4d19cc2927fdfcfdc9a51a5b033635c3c633753c4c84730bf458f916",
+    "input_domain": "real squared masses and real invariants; sufficient for the massless pure-Yang--Mills master set",
+    "output_encoding": "JSON with decimal strings; one coefficient each for epsilon^0, epsilon^-1, epsilon^-2"
+  },
+  "capabilities": {
+    "topologies": [
+      "tadpole",
+      "bubble",
+      "triangle",
+      "box"
+    ],
+    "precisions": {
+      "double": "IEEE-754 binary64",
+      "quadruple": "GCC __float128 / IEEE-754 binary128"
+    },
+    "complex_internal_masses_in_library": true,
+    "complex_internal_masses_in_adapter": false,
+    "laurent_powers_returned": [
+      -2,
+      -1,
+      0
+    ],
+    "exact_in_epsilon": false,
+    "direct_pentagon": false,
+    "direct_shifted_Dplus2_pentagon": false
+  },
+  "normalization": {
+    "normalization_id": "qcdloop_native_rGamma_divided",
+    "dimension": "D=4-2*epsilon",
+    "native_integral": "I_n^QCDLoop=mu_R^(2*epsilon)/(i*pi^(D/2)*rGamma) integral d^D ell product_j 1/(q_j^2-m_j^2+i0)",
+    "r_gamma": "rGamma=Gamma(1+epsilon)*Gamma(1-epsilon)^2/Gamma(1-2*epsilon)",
+    "result_slots": {
+      "0": "coefficient of epsilon^0",
+      "1": "coefficient of epsilon^-1",
+      "2": "coefficient of epsilon^-2"
+    },
+    "integral_basis_bridge": "I_n^normalized_i_pi_D_over_2=rGamma*I_n^QCDLoop",
+    "convention_measure_bridge": "mu_R^(2*epsilon) integral d^D ell/(2*pi)^D product_j 1/(q_j^2-m_j^2+i0)=i*cGamma*I_n^QCDLoop",
+    "global_i_policy": "The adapter does not strip i. The amplitude-level common global i is stripped only by the downstream amplitude assembler.",
+    "analytic_continuation": "QCDLoop's propagators use +i0; for a massless bubble at timelike s>0 its finite coefficient is 2-log((-s-i0)/mu_R^2)."
+  },
+  "spec_bindings": {
+    "selected_fields_sha256": "725ec4c4a494408df46594ea4866e8b0492cccd915cc87319abb48d14441165a",
+    "conventions": {
+      "path": "specs/conventions_5pt.yaml",
+      "spec_id": "5pt-conventions-and-sources-v1",
+      "field_paths": [
+        "dimensional_regularization.loop_measure",
+        "dimensional_regularization.propagator_denominator",
+        "dimensional_regularization.c_gamma",
+        "stripping.global_i",
+        "analytic_continuation.invariant_prescription"
+      ]
+    },
+    "integral_basis": {
+      "path": "specs/integral_basis_5pt.yaml",
+      "spec_id": "5pt-canonical-integral-basis-v1",
+      "field_paths": [
+        "dimension_shift.normalization_id",
+        "dimension_shift.loop_measure",
+        "dimension_shift.extra_dimensional_sign",
+        "epsilon_precision.exact_in_epsilon.shifted_pentagon_policy"
+      ]
+    }
+  },
+  "upstream_verification": {
+    "ctest_discovered_tests": 0,
+    "note": "The 2.1.0 source tree registers no CTest tests. All three shipped C++ example programs were built and run instead.",
+    "examples": [
+      {
+        "name": "trigger_test",
+        "exit_code": 0,
+        "coverage": "direct and auto-trigger tadpole/bubble/triangle/box in double and quadruple precision"
+      },
+      {
+        "name": "cmass_test",
+        "exit_code": 0,
+        "coverage": "real and complex masses in double and quadruple precision"
+      },
+      {
+        "name": "cache_test",
+        "exit_code": 0,
+        "coverage": "LRU cache sizes and repeated/distinct inputs"
+      }
+    ]
+  },
+  "local_normalization_smoke": {
+    "massless_euclidean_bubble": {
+      "mu_R_squared": "1",
+      "s": "-1",
+      "expected_native_coefficients": {
+        "-2": [
+          "0",
+          "0"
+        ],
+        "-1": [
+          "1",
+          "0"
+        ],
+        "0": [
+          "2",
+          "0"
+        ]
+      },
+      "verified_precisions": [
+        "double",
+        "quadruple"
+      ]
+    },
+    "massless_timelike_bubble": {
+      "mu_R_squared": "1",
+      "s": "1",
+      "expected_finite_coefficient": "2+i*pi",
+      "purpose": "checks the +i0 branch, not only a Euclidean real value",
+      "verified_precision": "quadruple"
+    },
+    "status": "PASSED"
+  },
+  "scientific_scope": {
+    "status": "SCALAR_BUBBLE_TRIANGLE_BOX_EVALUATOR_DEPLOYED",
+    "validated_claim": "Pinned local evaluation and normalization binding for QCDLoop tadpole/bubble/triangle/box Laurent coefficients through epsilon^0.",
+    "not_validated": [
+      "the five-point canonical master vector",
+      "the overcomplete-to-canonical IBP map",
+      "the exact-in-epsilon shifted D+2 pentagon P5_Dplus2",
+      "any five-gluon helicity amplitude benchmark"
+    ],
+    "blocker": "QCDLoop has no direct pentagon or shifted-dimension pentagon evaluator and returns only epsilon^-2 through epsilon^0. P5_Dplus2 therefore remains BLOCKED_PENDING_AN_INDEPENDENT_SHIFTED_PENTAGON_EVALUATOR_OR_PROOF."
+  },
+  "sources": [
+    {
+      "role": "library capabilities and normalization",
+      "url": "https://arxiv.org/abs/1605.03181",
+      "version": "v2"
+    },
+    {
+      "role": "analytic scalar-integral basis",
+      "url": "https://arxiv.org/abs/0712.1851",
+      "version": "v4"
+    }
+  ]
+}

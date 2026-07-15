@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research-stagespec.schema.json",
+  "title": "AutobcjFind ResearchStageSpec v1",
+  "description": "Paper-level normalized stage contract. It is distinct from the already-compiled affine demo StageSpec.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "stage_id",
+    "charter_hash",
+    "coefficient_field",
+    "active_basis",
+    "active_contact_sectors",
+    "compiler_id",
+    "routing_table_id",
+    "cut_schedule",
+    "test_schedule",
+    "quotient_implementation",
+    "ordered_input_hashes",
+    "primes",
+    "seeds",
+    "ds_samples",
+    "resource_limits",
+    "program_versions",
+    "completion_checks"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stage_id": {"$ref": "#/$defs/nonEmptyString"},
+    "charter_hash": {"$ref": "#/$defs/sha256"},
+    "coefficient_field": {"const": "Q"},
+    "active_basis": {
+      "$ref": "#/$defs/nonEmptyUniqueStrings",
+      "description": "Ordered active coordinate names; the reference compiler requires an exact match with CompiledProblem.variables."
+    },
+    "active_contact_sectors": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "compiler_id": {"$ref": "#/$defs/nonEmptyString"},
+    "routing_table_id": {"$ref": "#/$defs/nonEmptyString"},
+    "cut_schedule": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "test_schedule": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "quotient_implementation": {"$ref": "#/$defs/nonEmptyString"},
+    "ordered_input_hashes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/sha256"}
+    },
+    "primes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 2,
+        "maximum": 18446744073709551615
+      },
+      "description": "The Python model additionally verifies primality."
+    },
+    "seeds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "integer", "minimum": 0}
+    },
+    "ds_samples": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/exactRational"}
+    },
+    "resource_limits": {"type": "object", "minProperties": 1},
+    "program_versions": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {"$ref": "#/$defs/nonEmptyString"}
+    },
+    "completion_checks": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"},
+      "allOf": [
+        {"contains": {"const": "consistent"}},
+        {"contains": {"const": "kernel-classified"}},
+        {"contains": {"const": "independent-tests"}}
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+    "nonEmptyUniqueStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    },
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "exactRational": {
+      "oneOf": [
+        {"type": "integer"},
+        {"type": "string", "pattern": "^(?:0|-?[1-9][0-9]*|-?[1-9][0-9]*/[1-9][0-9]*)$"}
+      ]
+    }
+  }
+}

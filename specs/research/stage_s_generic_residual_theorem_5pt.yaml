@@ -1,0 +1,289 @@
+schema_version: 1
+stage_id: 5pt-stage-s-generic-residual-theorem-v1
+scope: exact_profile_independent_all207_residual_scalar_coefficient_theorem_before_integration_backend
+
+source_pins:
+  module_path: src/autobcj_minireplay/stage_s_generic_residual_theorem.py
+  module_sha256: e6aaffb6712a0ae7106e9950d7344b4a66fd95a6215db046431b476cb6101ce9
+  script_path: scripts/build_stage_s_generic_residual_theorem.py
+  script_sha256: 8f949a9fa89dcf09bae26cf4c04671d41d8958088d63071bbbba88ce8364bb78
+  test_path: tests/test_stage_s_generic_residual_theorem.py
+  test_sha256: 577209cef13c66beb52679b1516f62d014b04a6b93aebebd491d8d696c168216
+  documentation_path: docs/STAGE_S_GENERIC_RESIDUAL_THEOREM.md
+  documentation_sha256: c0988aef157b8f98231d01095aedaecbdee50018d36cf7bd950c9b0aa786e63c
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  required_python_flint_major_minor: "0.8"
+  forbidden_source_tokens:
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_stage_a:
+  stage_spec_path: specs/stage_s_all207_direct_scalar_map_batch_5pt.yaml
+  stage_spec_raw_sha256: e6518b0a251821a5b2b408862c2884672dc6a07cbfbb899d342b9c0ead44cc7b
+  stage_spec_sha256: e822cb1df4a77d2f1b92fc6c3f32234724b069cc6de1d292d7e6511f90dfa7b8
+  artifact_root: artifacts/stage-s-all207-direct-scalar-map-batch
+  descriptor_inventory_type: StageSAll207DescriptorKernelInventory
+  descriptor_inventory_sha256: 838ac60580dae20ca7d6b07acd64f5ba6d5782eccdec00a8b0955a46e698bd68
+  direction_map_type: StageSAll207DirectScalarMap
+  batch_type: StageSAll207DirectScalarMapBatch
+  batch_sha256: 426c494327a7598c559aa880cf06d538fea0e760e3fb9d74572bd6e1c645c49f
+  clean_replay_sha256: a54d860e68041e8e4998edf3659d45c51a8a7fd5e52dea88bc7a7854ff05dd95
+  direction_count: 207
+  complete_direct_descriptor_count: 685295
+  conservative_union_count: 646
+  route_scaleless_union_count: 296
+  route_scaleless_proof_records_sha256: 739e2d198de0d9e078cbc0596005c78e72e72f37f0d5b62918fefd8f562df920
+  route_scaleless_class_counts:
+    ADJACENT_MASSLESS_EXTERNAL_BUBBLE_AFTER_LOOP_SHIFT_SCALELESS: 100
+    MASSLESS_TADPOLE_AFTER_LOOP_SHIFT_SCALELESS: 175
+    POLYNOMIAL_NO_LOOP_DENOMINATOR_SCALELESS: 21
+  non_scaleless_possible_union_count: 350
+  non_scaleless_possible_records_sha256: e888bb7252c816b6f69491db21ec3d276c6c6b614c72e1ad4a70f6f9efc4bca2
+  non_scaleless_direction_row_incidence_count: 35620
+
+upstream_residual_support:
+  stage_spec_path: specs/full_basis_residual_support_classification_5pt.yaml
+  stage_spec_raw_sha256: 4152226b937482f6059fdb18e3f8bbd5f6852abc4d3c8cfb51f3a7914804c404
+  stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  artifact_root: artifacts/full-basis-residual-support-classification
+  certificate_type: FullBasisResidualSupportClassification
+  certificate_sha256: 2db8f03778463d471e8d2661ad734c214f2b4d3d48c7a7086802b893215369c5
+  clean_replay_sha256: 62c0df3e21061be88cae90d640bf0d0cf5ed2830c6100fb4045d5cce1394c43c
+  descriptor_dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+  descriptor_dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+  descriptor_chunk_type: FullBasisPhysicalSourceDescriptorChunk
+  descriptor_chunk_count: 389
+  descriptor_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  direction_type: FullBasisResidualDirectionClassification
+  support_chunk_type: FullBasisResidualDirectionSupportChunk
+  direction_count: 207
+  support_chunk_count: 12008
+  direct_support_record_total: 21166505
+  blocked_support_record_total: 27551440
+
+upstream_P_LSZ:
+  stage_spec_path: specs/stage_s_lsz_zero_tree_projection_5pt.yaml
+  artifact_root: artifacts/stage-s-lsz-zero-tree-projection
+  certificate_type: StageSLSZZeroTreeProjectionCertificate
+  certificate_sha256: 344acd52f185bcb16fb1d2c919b01f14a6c90d147ad11b9426a7a0237eb6c51b
+  clean_replay_type: StageSLSZZeroTreeProjectionCleanReplay
+  clean_replay_sha256: c457e361ed6353eb86e6fcba29cad7de308f93dc0afbebc9b36739df24364e89
+  graph_audit_sha256: 1efb71b0802c3a62c77c104107660784b76937a16886cb0abf130add8f2d9da3
+  blocked_descriptor_count: 906315
+  coefficientwise_graph_kernel_projection: true
+  profile_or_helicity_independent: true
+
+covariant_4D_ring:
+  coefficient_domain: ZZ
+  invariant_variable_order: [s12, s23, s34, s45, s51]
+  two_particle_pair_order: [s12, s13, s14, s15, s23, s24, s25, s34, s35, s45]
+  pair_linear_forms:
+    s12: s12
+    s13: s45-s12-s23
+    s14: s23-s45-s51
+    s15: s51
+    s23: s23
+    s24: s51-s23-s34
+    s25: s34-s51-s12
+    s34: s34
+    s35: s12-s34-s45
+    s45: s45
+  H_definition: H_ab_equals_2_k_a_dot_k_b_for_basis_k1_to_k4
+  H_diagonal_zero: true
+  H_off_diagonal_equals_pair_linear_form: true
+  gram_adjugate_degree: 3
+  gram_determinant_degree: 4
+  E_identity: E_ij_equals_2_u_i_transpose_adjugate_H_u_j_over_determinant_H
+  L_identity: route_dot_e_has_adjugate_H_numerator_over_determinant_H
+  momentum_conservation: k5_equals_minus_k1_minus_k2_minus_k3_minus_k4
+  transversality_constraints: [k1.e1=0, k2.e2=0, k3.e3=0, k4.e4=0, k5.e5=0]
+  transverse_coordinate_count_per_leg: 3
+  polarization_monomial_count: 243
+  dense_open_domain: determinant_H_nonzero
+  dense_open_coverage: rational_identity_on_determinant_H_nonzero_extends_after_clearing_to_polynomial_identity_everywhere
+
+direct_descriptor_structural_envelope:
+  every_tensor_leg_multiset: [1, 2, 3, 4, 5]
+  tensor_factor_kind_multisets:
+    - [E, E, KDOT_E]
+    - [E, E, L]
+    - [E, KDOT_E, KDOT_E, KDOT_E]
+    - [E, KDOT_E, KDOT_E, L]
+    - [E, KDOT_E, L, L]
+    - [E, L, L, L]
+  determinant_power_E_plus_L_minimum: 1
+  determinant_power_E_plus_L_maximum: 4
+  route_factor_count_maximum: 2
+  affine_factor_count_L_plus_route_maximum: 4
+  tree_inverse_factor_count_maximum: 3
+  every_tree_factor_is_two_leg: true
+  physical_s_factor_count_maximum: 1
+  physical_s_exponent: 1
+
+common_denominator_and_degree_contract:
+  pair_clear_rule: componentwise_maximum_of_negative_prefactor_exponents_over_the_row_candidates
+  determinant_clear_rule: maximum_E_plus_L_over_the_row_candidates
+  no_division_after_clearing: true
+  term_degree_formula: 3_detpower_plus_affine_minus_alpha_degree_plus_4_times_detclear_minus_detpower_plus_sum_prefactor_plus_pairclear
+  all_terms_in_one_row_must_live_recompute_to_one_exact_degree: true
+  registered_homogeneous_degree_minimum: 6
+  registered_homogeneous_degree_maximum: 17
+  observed_all207_main_degree_minimum: 12
+  observed_all207_main_degree_maximum: 17
+  any_degree_mismatch_is_fatal: true
+
+deterministic_identity_reconstruction:
+  primary: exact_five_variable_ZZ_polynomial_with_external_207_component_coefficient_vectors
+  direction_lane_is_not_a_polynomial_variable: true
+  polynomial_variable_count: 5
+  coefficient_vector_width: 207
+  polarization_coefficients_separated: true
+  zero_test: every_one_of_243_times_207_FLINT_integer_polynomial_components_is_structurally_zero
+  homogeneous_dehomogenization_variable: s51
+  dense_chart: s51_nonzero
+  homogeneous_identity: P_D_of_s_equals_s51_power_D_times_P_D_of_s_over_s51_with_s51_one
+  s51_zero_coverage: polynomial_identity_extension_from_dense_s51_nonzero_chart
+  newton_dimension_after_dehomogenization: 4
+  registered_node_counts_are_independent_unisolvent_bounds_not_primary_evaluations: true
+  primary_sparse_chain_newton_nodes_actually_evaluated: 0
+  node_order: increasing_total_degree_then_recursive_lexicographic_nonnegative_compositions
+  registered_degrees_and_node_counts:
+    "6": 210
+    "7": 330
+    "8": 495
+    "9": 715
+    "10": 1001
+    "11": 1365
+    "12": 1820
+    "13": 2380
+    "14": 3060
+    "15": 3876
+    "16": 4845
+    "17": 5985
+  no_retry_skip_shift_or_randomization: true
+  no_finite_field_or_Schwartz_Zippel_claim: true
+
+cross_checks:
+  direction0_sha256: 33f48882a781cb41e85cb25969d06bed59e6238d4b152be70cac0594e57d3309
+  direction0_map_sha256: b208f219928e3ecf068de4f16421ba34294b5e9f40f2c7534120e4ee83bdf992
+  direction0_non_scaleless_row_count: 60
+  direction0_five_variable_degree_counts: {"7": 15, "8": 35, "9": 10}
+  direction0_five_variable_node_counts: {"7": 792, "8": 1287, "9": 2002}
+  direction0_all_rows_require_characteristic_zero_integer_replay: true
+  direction0_five_variable_newton_row_proofs_sha256: 571eaf3b4d6beceb807da6589d19e233e16714cbdd7aafc1b193c28effe8d40e
+  direction0_actual_integer_newton_node_total: 76945
+  direction0_actual_integer_polarization_evaluation_total: 18697635
+  direction0_all_integer_evaluations_zero: true
+  explicit_sparse_representative_degrees: [6, 7, 8, 9, 10, 12, 17]
+  pre_registered_sparse_direction_row_crosschecks:
+    - {direction_index: 12, row_position: 7, scalar_exponent: [-2, 1, 1, 1, 1], homogeneous_degree: 6, input_descriptor_count: 12}
+    - {direction_index: 17, row_position: 1, scalar_exponent: [-3, 0, 1, 1, 1], homogeneous_degree: 10, input_descriptor_count: 124}
+  sparse_row_selection_used_zero_results: false
+  registered_sparse_direction_row_proof_sha256s:
+    direction_12_row_7: 05fbaf369c3254539ac4231f806b22f43c9bb39808a426a296b9fac2b15b03a4
+    direction_17_row_1: 932f4e84c97da656835afce7e630181cb764b852ff7ab64c39811368a0543c88
+  representative_Newton_evaluation_is_an_independent_secondary_chain: true
+
+execution:
+  default_store: false
+  process_start_method: fork
+  scalar_row_supervisor_count: 2
+  polarization_worker_count_per_active_row: 48
+  input_load_worker_count: 24
+  worker_count_is_performance_only: true
+  child_thread_count: 1
+  deterministic_ordered_results: true
+  deterministic_schedule: two_lane_longest_processing_time_first
+  second_row_start_minimum_MemAvailable_GiB: 70
+  hard_throttle_below_MemAvailable_GiB: 20
+  system_swap_delta_tolerance_kib: 1024
+  hard_throttle_above_system_swap_delta_tolerance: true
+  hard_throttle_on_positive_process_tree_swap: true
+  any_first_nonzero_coefficient_is_fatal_without_retry: true
+  formal_CAS_write_forbidden_until_all207_no_store_passes: true
+  formal_build_reuses_one_validated_live_proof_capability_without_polynomial_recomputation: true
+  formal_clean_replay_requires_an_independent_fresh_live_proof: true
+  CLI_discovery_action: --discover-no-store
+  CLI_formal_build_action: --build-formal
+  CLI_formal_replay_action: --replay-formal
+  programmatic_formal_write_authorization_default: false
+
+answer_blind_pre_promotion_qualification:
+  formal_input: false
+  reason_not_promoted: transcript_was_not_serialized_and_source_was_subsequently_cleaned
+  completed_global_row_count: 350
+  nonzero_global_row_count: 0
+  fatal_event_count: 0
+  resource_gate_event_count: 0
+  all207_global_proof_root_sha256: d5edd0dfd93c7200284d86122185db5ffce988522e4dae7f41f44335ec6ab5aa
+  schedule_sha256: b36b6bcd4194648cdfcbd88c174e32351730503c8cd7bf7091a74e8dfaa289aa
+  performance_rows_sha256: 935d28121b8db09233a4beae16d49c3d95f5f548552df2ab41ce18aa9f3aabe2
+  profile_wall_seconds: 673.181149
+  total_wall_seconds: 8927.685656
+  elapsed_hh_mm_ss: "2:28:48"
+  aggregate_CPU_percent: 6557
+  MemAvailable_initial_kib: 124056916
+  MemAvailable_minimum_kib: 33346280
+  system_swap_initial_kib: 292
+  system_swap_final_kib: 292
+  process_swaps: 0
+  filesystem_outputs: 0
+  direction0_secondary_replay:
+    completed_row_count: 60
+    wall_seconds: 15.46
+    aggregate_CPU_percent: 1605
+    maximum_resident_set_size_kib: 775300
+    preflight_MemAvailable_kib: 123542652
+    system_swap_used_kib: 292
+    process_swaps: 0
+    filesystem_outputs: 0
+    exit_status: 0
+
+downstream_coordinate_composition_interface:
+  coordinate_bridge_certificate_sha256: ca2111403204cd8d2eae924c9a85ff4488514ad3e9b0cafa55648d5c86a61c46
+  coordinate_bridge_clean_replay_sha256: ad70cd34a844feab3f2dc3b2c21db2cba77a286e0b8963845b7f88d92163af0d
+  coordinate_bridge_is_not_consumed_by_this_theorem: true
+  required_generic_direction_ledger_fields:
+    - direction_index
+    - direction_map_sha256
+    - upstream_direction_sha256
+    - ordered_direction_row_proofs
+    - ordered_direction_row_proof_sha256s
+    - direction_ledger_sha256
+
+artifact_plan:
+  direction_ledger_type: StageSGenericResidualDirectionProofLedger
+  certificate_type: StageSGenericResidualTheoremCertificate
+  clean_replay_type: StageSGenericResidualTheoremCleanReplay
+  direction_ledger_count: 207
+  formal_build_order: direction_ledgers_then_certificate_root_last
+  formal_replay_order: strict_compare_207_ledgers_and_certificate_then_clean_root_last
+  content_addressed_create_once: true
+
+formal_promotion_registry:
+  promotion_authorized: true
+  final_live_proof_capability_sha256: ee9f996fa9fb1adee1b2fbcf074df01bea718badd80704cd300784dcb72aac2c
+  final_all207_global_proof_root_sha256: 5138a5761823ef9a037b3f98e4b70476d60d736e2dfdaff809a0925c8c0bfc93
+  direction_ledger_artifact_root_sha256: 0132a71da1b73c4e1d8d1f194a0c22f6fad6fab95e1f0473ca33c4982d22d7cc
+  certificate_sha256: 0ea141621265d2eb58551a7d0d2bed64d3234fdb4f0decf5c5b8468b58235ae8
+  clean_replay_sha256: be0a318e223342b5dac675900e5764310c8593d5abd8652df222ca5d5dfbfdec
+
+claim_boundary:
+  status: S_GENERIC_RESIDUAL_THEOREM_CERTIFIED
+  all_207_non_scaleless_direct_coefficients_exactly_zero: true
+  remaining_direct_rows_are_only_registered_route_scaleless_classes: true
+  blocked_zero_tree_support_resolved_only_by_upstream_P_LSZ: true
+  integration_reduction_backend_opened: false
+  IBP_or_reduction_table_consumed: false
+  known_numerator_formula_or_benchmark_consumed: false
+  fixed_profile_or_helicity_point_consumed: false
+  generic_claim_uses_finite_PIT: false
+  formal_CAS_written_by_default: false
+  coordinate_bridge_consumed_for_proof: false

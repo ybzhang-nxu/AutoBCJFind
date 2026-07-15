@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "compiled-problem.schema.json",
+  "title": "AutobcjFind CompiledProblem (A,b;S;T) v1",
+  "description": "Exact linear reference form produced from a ResearchStageSpec. Python validation checks every matrix dimension and cross-binds compiler, routing, sector, basis, cut, quotient, and test identifiers.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "stage_spec_hash",
+    "coefficient_field",
+    "compiler_id",
+    "routing_table_id",
+    "active_contact_sectors",
+    "quotient_implementation",
+    "variables",
+    "equations",
+    "matrix",
+    "target",
+    "quotient_rows",
+    "quotient_matrix",
+    "test_rows",
+    "test_matrix",
+    "test_target"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stage_spec_hash": {"$ref": "#/$defs/sha256"},
+    "coefficient_field": {"const": "Q"},
+    "compiler_id": {"$ref": "#/$defs/nonEmptyString"},
+    "routing_table_id": {"$ref": "#/$defs/nonEmptyString"},
+    "active_contact_sectors": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "quotient_implementation": {"$ref": "#/$defs/nonEmptyString"},
+    "variables": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "equations": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "matrix": {"$ref": "#/$defs/rationalMatrix"},
+    "target": {"$ref": "#/$defs/rationalVector"},
+    "quotient_rows": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "quotient_matrix": {"$ref": "#/$defs/rationalMatrix"},
+    "test_rows": {"$ref": "#/$defs/nonEmptyUniqueStrings"},
+    "test_matrix": {"$ref": "#/$defs/rationalMatrix"},
+    "test_target": {"$ref": "#/$defs/rationalVector"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nonEmptyString": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+    "uniqueStrings": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    },
+    "nonEmptyUniqueStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    },
+    "exactRational": {
+      "oneOf": [
+        {"type": "integer"},
+        {"type": "string", "pattern": "^(?:0|-?[1-9][0-9]*|-?[1-9][0-9]*/[1-9][0-9]*)$"}
+      ]
+    },
+    "rationalVector": {"type": "array", "items": {"$ref": "#/$defs/exactRational"}},
+    "rationalMatrix": {"type": "array", "items": {"$ref": "#/$defs/rationalVector"}}
+  }
+}

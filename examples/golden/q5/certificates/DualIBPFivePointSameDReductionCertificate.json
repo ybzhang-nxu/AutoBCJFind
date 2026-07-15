@@ -1,0 +1,633 @@
+{
+  "artifact_type": "DualIBPFivePointSameDReductionCertificate",
+  "content_hash": "2c36f05b466cd1c3f29d10f2228560cd84b41278aa79ec9c6dfcd8f6838cfc3c",
+  "payload": {
+    "certificate_id": "DUAL_IBP_FIVE_POINT_SAME_D_REDUCTION_V1",
+    "coefficient_term_comparison_count": 26,
+    "comparisons": [
+      {
+        "source_id": "B4_hat1",
+        "source_indices": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "B4_hat1"
+          }
+        ]
+      },
+      {
+        "source_id": "B4_hat2",
+        "source_indices": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "B4_hat2"
+          }
+        ]
+      },
+      {
+        "source_id": "B4_hat3",
+        "source_indices": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "B4_hat3"
+          }
+        ]
+      },
+      {
+        "source_id": "B4_hat4",
+        "source_indices": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "B4_hat4"
+          }
+        ]
+      },
+      {
+        "source_id": "B4_hat5",
+        "source_indices": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "box",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "B4_hat5"
+          }
+        ]
+      },
+      {
+        "source_id": "P5_sameD",
+        "source_indices": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "pentagon",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "P5_sameD"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_123",
+        "source_indices": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s12-4*s12)",
+            "kira_coefficient": "(6-2*d)/(d*s12-4*s12)",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_124",
+        "source_indices": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)",
+            "kira_coefficient": "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)",
+            "target_master": "U2_14"
+          },
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s23-d*s45-4*s23+4*s45)",
+            "kira_coefficient": "(6-2*d)/(d*s23-d*s45-4*s23+4*s45)",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_125",
+        "source_indices": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s51-4*s51)",
+            "kira_coefficient": "(6-2*d)/(d*s51-4*s51)",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_134",
+        "source_indices": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s12-d*s45-4*s12+4*s45)",
+            "kira_coefficient": "(6-2*d)/(d*s12-d*s45-4*s12+4*s45)",
+            "target_master": "U2_13"
+          },
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)",
+            "kira_coefficient": "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_135",
+        "source_indices": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s12-d*s34-4*s12+4*s34)",
+            "kira_coefficient": "(6-2*d)/(d*s12-d*s34-4*s12+4*s34)",
+            "target_master": "U2_13"
+          },
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)",
+            "kira_coefficient": "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_145",
+        "source_indices": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s45-4*s45)",
+            "kira_coefficient": "(6-2*d)/(d*s45-4*s45)",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_234",
+        "source_indices": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s23-4*s23)",
+            "kira_coefficient": "(6-2*d)/(d*s23-4*s23)",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_235",
+        "source_indices": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)",
+            "kira_coefficient": "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)",
+            "target_master": "U2_25"
+          },
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s34-d*s51-4*s34+4*s51)",
+            "kira_coefficient": "(6-2*d)/(d*s34-d*s51-4*s34+4*s51)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_245",
+        "source_indices": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s23-d*s51-4*s23+4*s51)",
+            "kira_coefficient": "(6-2*d)/(d*s23-d*s51-4*s23+4*s51)",
+            "target_master": "U2_24"
+          },
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)",
+            "kira_coefficient": "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "source_id": "T3_345",
+        "source_indices": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "source_topology": "triangle",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "(6-2*d)/(d*s34-4*s34)",
+            "kira_coefficient": "(6-2*d)/(d*s34-4*s34)",
+            "target_master": "U2_35"
+          }
+        ]
+      },
+      {
+        "source_id": "U2_13",
+        "source_indices": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "U2_13"
+          }
+        ]
+      },
+      {
+        "source_id": "U2_14",
+        "source_indices": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "U2_14"
+          }
+        ]
+      },
+      {
+        "source_id": "U2_24",
+        "source_indices": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "U2_24"
+          }
+        ]
+      },
+      {
+        "source_id": "U2_25",
+        "source_indices": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "U2_25"
+          }
+        ]
+      },
+      {
+        "source_id": "U2_35",
+        "source_indices": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "source_topology": "bubble",
+        "terms": [
+          {
+            "exact_residual": "0",
+            "fire_coefficient": "1",
+            "kira_coefficient": "1",
+            "target_master": "U2_35"
+          }
+        ]
+      }
+    ],
+    "denominator_sign_bridge": {
+      "coefficient_map": "c_Y=(-1)^(N_source+N_target)*c_FIRE",
+      "derived_per_term": true,
+      "fire": "D_i=-Y_i",
+      "project_and_kira": "Y_i"
+    },
+    "fire_certificate_status": "FIRE_SAME_D_EXPLICIT_REDUCTION_COMPLETE",
+    "independence_boundary": {
+      "fire_generation_read_kira": false,
+      "fire_reduction_read_kira": false,
+      "kira_read_only_after_fire_certificate_derivation": true,
+      "post_audit_exact_comparison": true,
+      "shifted_D_pentagon_compared": false
+    },
+    "independent_feynman_parameter_residual": {
+      "audit_id": "fire_sign_bridged_T3_123_vs_beta_integral_U2_13",
+      "denominator_sign_bridge": {
+        "bridged_coefficient": "(6-2*d)/(d*s12-4*s12)",
+        "fire_denominators": "D_i=-Y_i",
+        "identity": "I_FIRE(a)=(-1)^sum(a_i) I_Y(a)",
+        "multiplicative_sign": -1,
+        "project_denominators": "Y_i",
+        "sign_exponent": 5,
+        "source_positive_power": 3,
+        "target_positive_power": 2
+      },
+      "exact_ratio_residual": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "independent_expected_ratio": {
+        "denominator": 7,
+        "numerator": 30
+      },
+      "independent_input": "closed Feynman-parameter beta integrals including the (-1)^n propagator prefactor; neither FIRE nor Kira coefficients construct the scalar integrals",
+      "numeric_residual_bucket": "less_than_1e-14",
+      "observed_bridged_fire_coefficient": {
+        "denominator": 7,
+        "numerator": 30
+      },
+      "point": {
+        "d": {
+          "denominator": 2,
+          "numerator": 9
+        },
+        "s12": {
+          "denominator": 5,
+          "numerator": -7
+        },
+        "s23": {
+          "denominator": 1,
+          "numerator": -3
+        },
+        "s34": {
+          "denominator": 1,
+          "numerator": -5
+        },
+        "s45": {
+          "denominator": 1,
+          "numerator": -7
+        },
+        "s51": {
+          "denominator": 1,
+          "numerator": -11
+        }
+      },
+      "status": "DENOMINATOR_SIGN_AND_FEYNMAN_PARAMETER_RESIDUAL_VERIFIED"
+    },
+    "kira_certificate_status": "EXPLICIT_SAME_D_REDUCTION_TO_OBSERVED_MASTERS_VERIFIED",
+    "same_D_master_list": [
+      {
+        "indices": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "master_id": "B4_hat1"
+      },
+      {
+        "indices": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "master_id": "B4_hat2"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "master_id": "B4_hat3"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "master_id": "B4_hat4"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "master_id": "B4_hat5"
+      },
+      {
+        "indices": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "master_id": "P5_sameD"
+      },
+      {
+        "indices": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "master_id": "U2_13"
+      },
+      {
+        "indices": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "master_id": "U2_14"
+      },
+      {
+        "indices": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "master_id": "U2_24"
+      },
+      {
+        "indices": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "master_id": "U2_25"
+      },
+      {
+        "indices": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "master_id": "U2_35"
+      }
+    ],
+    "same_D_master_rank": 11,
+    "schema_version": 1,
+    "scientific_boundary": "Dual agreement certifies the same-D scalar rank and all explicit unit-power triangle rules. The shifted-dimensional pentagon recurrence remains a separate claim.",
+    "scope": "same-D scalar adjacent five-point family",
+    "source_comparison_count": 21,
+    "status": "DUAL_INDEPENDENT_IBP_BACKENDS_AGREE_SAME_D_RANK_AND_ALL_10_TRIANGLE_RULES",
+    "triangle_source_comparison_count": 10
+  },
+  "schema_version": 1,
+  "spec_hash": "e1f959aba11575d5a15bbdd06a8919c4e71ed3a1908909995eba458f2a6793dd",
+  "upstream_hashes": [
+    "d9f532985ea56616c326736c1689b0e637722945ea3cdd980becb310a4e0eed8",
+    "dd77f13ef944e7f988c4e7e5be68eefc74235a3f41b4950b86c498a8175a3cec"
+  ]
+}

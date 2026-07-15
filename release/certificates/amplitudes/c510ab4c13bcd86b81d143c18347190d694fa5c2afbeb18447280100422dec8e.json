@@ -1,0 +1,92 @@
+{
+  "artifact_type": "Phase4P2ExactQDirectDeltaNonzeroWitness",
+  "content_hash": "c510ab4c13bcd86b81d143c18347190d694fa5c2afbeb18447280100422dec8e",
+  "payload": {
+    "B6_coefficient": {
+      "canonical_expression": "(-60208543258242347*d**2/754841180800 + 26599499274026607*d/94355147600 - 1363435945484881/6739653400)/(d**2 - 4*d + 3)",
+      "denominator_coefficients_low_to_high": [
+        "3",
+        "-4",
+        "1"
+      ],
+      "field": "Q(d)",
+      "is_zero": false,
+      "numerator_coefficients_low_to_high": [
+        "-1363435945484881/6739653400",
+        "26599499274026607/94355147600",
+        "-60208543258242347/754841180800"
+      ]
+    },
+    "MI_evaluated": false,
+    "P0": false,
+    "P1": false,
+    "P2": true,
+    "canonical_direct_delta_numerator_nonzero": true,
+    "chart_coordinates": [
+      2,
+      5,
+      7,
+      11,
+      13
+    ],
+    "direct_delta_coefficient": {
+      "canonical_expression": "(1591723521*d**2/22400 - 667592581*d/2800 + 33527363/200)/(d**2 - 4*d + 3)",
+      "denominator_coefficients_low_to_high": [
+        "3",
+        "-4",
+        "1"
+      ],
+      "field": "Q(d)",
+      "is_zero": false,
+      "numerator_coefficients_low_to_high": [
+        "33527363/200",
+        "-667592581/2800",
+        "1591723521/22400"
+      ]
+    },
+    "exact_invariants": {
+      "s12": -172,
+      "s23": -79,
+      "s34": 7,
+      "s45": -231,
+      "s51": 320
+    },
+    "same_version_next_witness_or_point_forbidden": true,
+    "schema_version": 1,
+    "selected_key": {
+      "D_spin": 3,
+      "D_spin_ordinal": 1,
+      "endpoint_id": "E1",
+      "helicity_profile_id": "all_plus",
+      "master_id": "B4_hat1",
+      "master_scan_ordinal": 0,
+      "ring_id": "R_12345",
+      "ring_index": 0,
+      "u": 1
+    },
+    "stage_id": "5pt-phase4-p2-exact-q-selected-contribution-v1",
+    "status": "PHASE4_P2_EXACT_Q_DIRECT_DELTA_NONZERO_P2_VERIFIED",
+    "strict_coefficient": {
+      "canonical_expression": "(-11732534031079*d**2/1347930680 + 14652807972391*d/336982670 - 5840547882624/168491335)/(d**2 - 4*d + 3)",
+      "denominator_coefficients_low_to_high": [
+        "3",
+        "-4",
+        "1"
+      ],
+      "field": "Q(d)",
+      "is_zero": false,
+      "numerator_coefficients_low_to_high": [
+        "-5840547882624/168491335",
+        "14652807972391/336982670",
+        "-11732534031079/1347930680"
+      ]
+    },
+    "strict_minus_B6_equals_direct_delta": true
+  },
+  "schema_version": 1,
+  "spec_hash": "340e5f57275bd2ad031a6a696e52a5cde09fead133607e258ed56067b1adb748",
+  "upstream_hashes": [
+    "733094e78bca25bd9e94c7fbd3674aabe2eddbe284a43f25b94051585ce005ba",
+    "e4672be7548cb5d5da61219857c3f6b81c598a3a9ce3b90fca3d960629651fd4"
+  ]
+}

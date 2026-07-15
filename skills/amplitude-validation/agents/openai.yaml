@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amplitude Validation"
+  short_description: "Validate reductions and helicity benchmarks"
+  default_prompt: "Use $amplitude-validation to organize exact Path A/B reductions and branch-aware amplitude benchmarks."

@@ -1,0 +1,87 @@
+schema_version: 1
+spec_id: 5pt-color-projection-v1
+
+upstream:
+  graph_registry_spec_id: 5pt-one-loop-graph-color-registry-v1
+  graph_registry_spec_sha256: 1996003f1946605b991db136c6d7e4f1f9ad6cacb4fcdee75b6ef6c41ed8d217
+  graph_registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+  convention_spec_id: 5pt-conventions-and-sources-v1
+  convention_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+
+ring_projection:
+  basis_name: one_loop_DDM_ring_5pt
+  basis_rule: "cyclic words in S5/Z5 modulo C(w)=-C(reverse(w)); choose the lexicographically smaller orientation"
+  dimension: 12
+  graph_matrix_shape: [297, 12]
+  coefficient_domain: Z
+  expected_rank: 12
+  expected_zero_rows: 105
+  jacobi_triplets_to_verify: 265
+  bracket_expansion: "[A,B]=A B-B A inside each ring corner"
+
+trace_projection:
+  derivation: "C(w)=Tr_End(prod_i(L(T_ai)-R(T_ai)))"
+  generator_normalization: "Tr(T^a T^b)=delta^{ab}"
+  completeness: "sum_a (T^a)_i^j (T^a)_k^l=delta_i^l delta_k^j-(1/N_c)delta_i^j delta_k^l"
+  raw_single_trace_count: 24
+  raw_double_trace_count: 20
+  raw_matrix_shape: [12, 44]
+  reduced_single_trace_count: 12
+  reduced_double_trace_count: 10
+  reduced_matrix_shape: [12, 22]
+  single_trace_structure: "N_c*(Tr(w)-Tr(reverse(w)))"
+  double_trace_structure: "Tr(a b)*(Tr(c d e)-Tr(e d c)) with canonical cyclic orientations"
+  coefficient_domain: "Z[N_c] for raw traces; Z for reduced charge-conjugation structures"
+  expected_reduced_rank: 12
+
+explicit_index_audit:
+  gauge_groups: [2, 3]
+  sample_counts:
+    "2": 12
+    "3": 16
+  external_assignment_policy: "lexicographically scan five-tuples in a rational traceless generator basis, retain a maximal rank-increasing prefix, then fill with nonzero assignments"
+  external_assignments:
+    "2":
+      - [0, 0, 1, 1, 2]
+      - [0, 0, 1, 2, 1]
+      - [0, 1, 0, 1, 2]
+      - [0, 1, 0, 2, 1]
+      - [0, 1, 1, 0, 2]
+      - [0, 1, 2, 0, 1]
+      - [0, 0, 2, 1, 1]
+      - [0, 1, 1, 2, 0]
+      - [0, 1, 2, 1, 0]
+      - [0, 1, 2, 2, 2]
+      - [0, 2, 0, 1, 1]
+      - [0, 2, 1, 0, 1]
+    "3":
+      - [0, 0, 2, 2, 6]
+      - [0, 0, 2, 3, 4]
+      - [0, 0, 2, 6, 2]
+      - [0, 1, 2, 2, 5]
+      - [0, 1, 2, 4, 6]
+      - [0, 1, 2, 5, 2]
+      - [0, 2, 0, 2, 6]
+      - [0, 2, 0, 3, 4]
+      - [0, 2, 0, 6, 2]
+      - [0, 2, 1, 2, 5]
+      - [0, 2, 2, 0, 6]
+      - [0, 2, 3, 0, 4]
+      - [0, 0, 2, 2, 7]
+      - [0, 0, 2, 4, 3]
+      - [0, 0, 2, 7, 2]
+      - [0, 0, 3, 2, 4]
+  rational_basis: "E_ij for i!=j and H_r=E_rr-E_(r+1,r+1), with exact Gram inverse"
+  completeness_must_be_exact: true
+  graph_checks_per_sample: 297
+  ring_trace_checks_per_sample: 12
+  vertex_tensor_checks_per_sample: 12
+  wrong_global_sign_negative_control: true
+  wrong_factor_two_negative_control: true
+
+certificate_status:
+  projection_status: COLOR_PROJECTION_VERIFIED
+  graph_registry_v1_status_mutated: false
+  numerator_coefficient_artifact_connected: false
+  gate1_complete: false
+  remaining_blocker: "Color projection is coefficient-free. A solved numerator must later consume this certificate, and graph-summed integration/helicity checks remain required for Gate 1."

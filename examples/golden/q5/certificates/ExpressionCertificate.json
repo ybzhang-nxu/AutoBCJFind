@@ -1,0 +1,48 @@
+{
+  "artifact_type": "certificate:ExpressionCertificate",
+  "content_hash": "34264806ee7027179f45e6a87b2351a328f74bf676611f6013a292bf0d08829c",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:22Z"
+  },
+  "payload": {
+    "certificate_type": "ExpressionCertificate",
+    "claims": {
+      "coefficient_hash": "1731a265a6578cf419f000363d1a355d46ebcce7528b717de8a3c1552272c8a3",
+      "loop_degree": {
+        "all_T_odd_tensors_have_degree_at_most": 2,
+        "no_lower_rank_reason": "the physical64 triple-cut system has a unique solution and its quadratic projection is nonzero",
+        "rank_at_most_one_solution_exists": false,
+        "reason": "every odd parity tensor contains dA, dB, or dC, which is purely external",
+        "strict_degree_is_exactly": 2,
+        "strict_highest_part": "2*(dA*B*C - dB*A*C + dC*A*B)",
+        "strict_quadratic_coefficients": {
+          "dA_times_BC": 2,
+          "dB_times_AC": -2,
+          "dC_times_AB": 2
+        }
+      },
+      "semantic_checks": {
+        "degree_exactly_two": true,
+        "strict_has_10_odd_terms": true,
+        "strict_has_22_routed_monomials": true,
+        "strict_has_6_reflection_orbits": true
+      },
+      "solve_artifact_hash": "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80",
+      "support_counts": {
+        "odd28_primitive_terms": 10,
+        "physical_routed_monomials": 22,
+        "reflection16_primitive_orbits": 6
+      }
+    },
+    "notes": "Compact-support and loop-degree replay for Q_strict.",
+    "producer": "autobcj-minireplay",
+    "schema_version": 1,
+    "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+    "stage_id": "5pt-Q-survival-minireplay"
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+  ]
+}

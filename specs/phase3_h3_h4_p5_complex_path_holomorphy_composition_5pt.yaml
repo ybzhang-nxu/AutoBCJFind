@@ -1,0 +1,176 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-p5-complex-path-holomorphy-composition-v1
+status: PHASE3_H3_H4_P5_COMPLEX_PATH_HOLOMORPHY_COMPOSITION_NO_STORE_REGISTERED
+scope: target_unread_P5_complex_physical_path_holomorphy_and_epsilon0_product_composition
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_p5_complex_path_holomorphy_composition.py
+  module_sha256: c8ccdb12ecb079b6203dc7cfaaa7efb6cda3f0593ca347f41ef7f50915c72bc5
+  script_path: scripts/build_phase3_h3_h4_p5_complex_path_holomorphy_composition.py
+  script_sha256: 7a1f187095b373c594cc5d277092eb2cb9185b96101a92959ba8a384bf640f87
+  test_path: tests/test_phase3_h3_h4_p5_complex_path_holomorphy_composition.py
+  test_sha256: 2d9178cadaa92ebf27f261eeb88afc90d219631eb5bf0f1843b4b13c442a5070
+  documentation_path: docs/PHASE3_H3_H4_P5_COMPLEX_PATH_HOLOMORPHY_COMPOSITION.md
+  documentation_sha256: c8311279e4e7fe51dc2e7f21bbf35eb0f9b343445a80d690f2ebdca9e5b5a7cb
+  affine_spec_path: specs/phase3_h3_h4_affine_u_hv_source_mi_stream_5pt.yaml
+  affine_spec_sha256: 81bb7ef4da50851b55046f996119a5f19d5f09e5157cbf5b529653335147f603
+  affine_module_path: src/autobcj_minireplay/phase3_h3_h4_affine_u_hv_source_mi_stream.py
+  affine_module_sha256: 576d793f17865bf88cdaade03dd5f203eaf5a514c44c5f9bd8ae5e39c8fb4629
+  reader_spec_path: specs/phase3_h3_h4_frozen_profile_adapter_522_reader_5pt.yaml
+  reader_spec_sha256: 4b1834e921372bb780c2d5970531d6960249cf81e5dd81d54c143bbbf4e2629a
+  reader_module_path: src/autobcj_minireplay/phase3_h3_h4_frozen_profile_adapter_522_reader.py
+  reader_module_sha256: adddc95e803cb32eca98f1b52f9615e84a3efce0ce049b532538b3b296e48613
+  conventions_spec_path: specs/conventions_5pt.yaml
+  conventions_spec_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  scalar_certificate_path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+  scalar_certificate_sha256: 228fb9276358698480ae32ac7e61d0eac4ea6ddd0b08868b88794ce8b9f8c189
+  p5_conditional_theorem_path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonNLOOmissionConditionalTheoremCertificate.json
+  p5_conditional_theorem_sha256: 31818b4731a6deca32ee2bcdf9996e34c25f877f55358ba6a1b8fd44b931c246
+  p5_holomorphy_path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonSixDimensionalFinitenessCertificate.json
+  p5_holomorphy_sha256: a46833d72f28e7480f051b7f1b15cfb16d111dfb1afe6096f04689b2a1fa4a67
+  forbidden_target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+
+artifact_inputs:
+  selection_path: artifacts/phase3-h1-h4-validation-protocol-selection/Phase3H1H4ValidationProtocolSelection/846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa.json
+  selection_content_hash: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+  selection_spec_hash: 928f1434467f26a7085952588b162cf5aebb0090ca18c9e4700d425f4b82f1f6
+  physical_root: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path
+  physical_spec_hash: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+  physical_certificate_hash: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_clean_hash: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+  physical_point_hashes:
+    - 0050ce9eb42d265b7ea614585ca3c945da5c3d4adae9e5214034625a0aa87efd
+    - 62169b8315129d1e87ef75313f243dfaff8166ba8f3a332319a5bf025d222165
+    - 7a6967f6d560e6bd05088ee3976b4fab309d8b236f7c6ee9381e7a525a327a0a
+    - c2aed1ca403a32cc4ead0784b41147d24f3fdff8c6c348e4349da4ecdafd4fdf
+    - fd0823c4baf4f07b1c5a64728c7603485af0fe2dea300b3729f0b4c084d9b65a
+
+registered_affine_predecessor:
+  stage_id: 5pt-phase3-h3-h4-affine-u-hv-source-mi-stream-v1
+  status: PHASE3_H3_H4_AFFINE_U_HV_SOURCE_MI_STREAM_NO_STORE_REGISTERED
+  scientific_spec_sha256: 1fef3841680979af87a1534da71e794ef29165a95dbd13b1b09118daeadf0631
+  P5_valuation_audit_root_sha256: 3d7315dbcc8b63c55e6c51646c6cebdd55bf5b8e410e26b08a8e7a1115740088
+  input_snapshots_sha256: 95718f446a5519ffe8878682e47762e481eba3cb20a55fcbe5d753466e8f23a1
+  total_root_sha256: f11f71aa4cb17047252efc711ff1ede2020480d04d653fbd8562377ea98af269
+  live_registered_replay_required: true
+
+execution:
+  complex_unique_path_count: 5
+  physical_unique_path_count: 5
+  parity_reuse_count: 2
+  profile_count: 24
+  scheme_count_per_profile: 2
+  default_source_workers: 24
+  default_reader_workers: 16
+  master_polynomial_cache_entries: 128
+
+landau_completeness_contract:
+  specialized_support_vertex_count: 10
+  specialized_nonempty_face_count: 153
+  specialized_face_f_vector: [10, 35, 55, 40, 12, 1]
+  specialized_unit_face_count: 137
+  specialized_factor_carrier_count: 16
+  structural_zero_face_saturated_unit_ideal_count: 91
+  generic_zero_mass_n_gon_conjecture_used: false
+  singleton_scaleless_stratum_count: 5
+  cayley_active_subset_count: 26
+  cayley_structural_zero_minor_count: 15
+  fixed_massless_boundary_stratum_count: 5
+  structural_identities_without_full_active_support_count: 10
+  second_type_chord_subdiagram_Gram_count: 26
+  second_type_structural_zero_Gram_count: 5
+  required_factor_ids: [s12, s23, s34, s45, s51, s13, s24, s35, s14, s25, triangle_q013_s23_minus_s45, triangle_q023_s12_minus_s45, triangle_q024_s12_minus_s34, triangle_q124_s34_minus_s51, triangle_q134_s23_minus_s51, Delta5]
+  first_type_covered_by_all_Cayley_principal_subsets: true
+  second_type_covered_by_all_active_chord_subdiagram_Grams: true
+  Cayley_and_bordered_Cayley_are_candidate_crosschecks_only: true
+  specialized_153_face_proof_required_for_authorization: true
+  external_leg_principal_minors_are_not_a_valid_substitute: true
+  structural_massless_boundaries_require_sector_margin: true
+  factor_completeness_required_for_authorization: true
+
+path_contract:
+  formula: z_i(x)=(1-x)*E_i+x*T_i+i*eta_i*x*(1-x)
+  complex_Euclidean_origin: [-101, -103, -107, -109, -113]
+  complex_imaginary_lift: [2, 3, 5, 7, 11]
+  factor_count_per_path: 16
+  exact_Re_Im_polynomial_gcd_degree: 0
+  endpoint_nonzero_required: true
+  physical_paths_reconstructed_from_registered_artifacts: true
+  parity_paths_reused_only_after_invariant_and_Delta_sheet_audit: true
+
+relative_cycle_theorem_contract:
+  theorem_id: one_loop_principal_A_relative_cycle_joint_meromorphy_v1
+  graph_polynomial: Lee_Pomeransky_G=U+F
+  hypothesis: exact_specialized_support_principal_A_divisor_and_Euclidean_sector_germ_supplied_separately
+  face_discriminant_identification: exact_n5_10_monomial_face_lattice_and_saturated_torus_critical_elimination_not_a_generic_zero_mass_formula
+  period_conclusion: dimensionally_regulated_relative_cycle_period_is_jointly_meromorphic_in_epsilon_and_multivalued_holomorphic_in_kinematics_off_the_principal_A_divisor
+  coefficient_conclusion: Laurent_coefficients_are_multivalued_holomorphic_and_a_zero_Euclidean_germ_continues_identically_zero_along_every_nonsingular_relative_cycle_path
+  continuation_primary_source: Klausen_arXiv_2302.13184v1_Theorems_3.3.2_and_5.4.7
+  continuation_primary_pdf_sha256: e54353c9846053fedf404e6c10483b6234c834128b430a2cfe562081207be760
+  principal_A_face_factorization_source: GKZ_Discriminants_Resultants_and_Multidimensional_Determinants_Chapter_10
+  zero_mass_generic_formula_risk_source: Fevola_Mizera_Telen_arXiv_2311.16219v2_Conjecture_4.15
+  zero_mass_generic_formula_risk_pdf_sha256: 6b30d306e1313ae166c72acef2957a73469f7bb8473c6c2f895da45d8d3283c6
+  generic_zero_mass_conjecture_used: false
+  theorem_statement_sha256: 6ee821b463b767c22658d24865f928c00f46628884fc8cbebb0970eb188b35ff
+  external_leg_principal_minor_substitution_forbidden: true
+  upstream_non_euclidean_claim_may_not_be_promoted_without_this_theorem: true
+
+composition_contract:
+  specialized_principal_A_153_face_proof_required: true
+  generic_zero_mass_n_gon_conjecture_used: false
+  P5_integral_Euclidean_germ_holomorphic_at_epsilon0: true
+  analytic_continuation_off_complete_Landau_discriminant: true
+  sector_epsilon0_margin: 1/3
+  P5_coefficient_minimum_epsilon_valuation: 1
+  rGamma_and_cGamma_regular_nonzero_at_epsilon0: true
+  external_inverse_epsilon_multiplication: false
+  authorized_conclusion: P5_coefficient_times_integral_has_zero_coefficients_through_epsilon0_at_frozen_profile_endpoints_reached_along_certified_paths
+  P5_integral_set_to_zero: false
+  exact_in_epsilon_claim: false
+
+no_store_contract:
+  proof_status: PHASE3_H3_H4_P5_COMPLEX_PATH_EPSILON0_PRODUCT_ZERO_VERIFIED
+  completeness_blocker_status: P5_LANDAU_FACTOR_COMPLETENESS_BLOCKER
+  path_blocker_status: P5_COMPLEX_PATH_FACTOR_ZERO_BLOCKER
+  persistent_artifact_count: 0
+  external_target_or_target_value_read: false
+  numerical_P5_evaluation: false
+  P5_integral_set_to_zero: false
+  exact_in_epsilon_claim: false
+  generic_zero_mass_n_gon_conjecture_used: false
+  amplitude_assembled: false
+  formal_CAS_written: false
+
+registration:
+  registration_state: REGISTERED_NO_STORE
+  no_store_registration_authorized: true
+  scientific_spec_sha256: 9866ee6fdd73ee65ce379a7480c83e73b88c59c702b7d615663e1dcad1cef120
+  input_snapshots_sha256: 94f12842459b39ca8aa61afbc522b14ac6161d8660494a73a836149d0047441e
+  landau_factor_inventory_root_sha256: 0402daf8d245fc1e70e0f9d12bca2ac8301fdcf6586f53bb307793efc6a9fa7c
+  specialized_principal_A_face_certificate_root_sha256: 694932a42f497d616c5b1d45d041efcba8afaec6a199639f5eb5f262a4419578
+  unique_path_gate_root_sha256: 2b1310a7f0ab021f415dc0f889e9e347c11514600959a2e9a68ff9b3ab0cb7bf
+  parity_reuse_root_sha256: 0f75e5ed99885f4d3df7ea30276fc608d91074e9d82cb1dee3705567b6ddb626
+  P5_valuation_composition_root_sha256: 8bbd34a852b5883211eb2f5a5cbb76c4e00e5072c2f6aa84a4e69b7cdf24af2b
+  normalization_root_sha256: dd2718c9513cf9edd57c2e53638bf68f407c42924daea43ecf92b02442ffc0d7
+  analytic_continuation_root_sha256: 8bafd42bafe1218ad8bea160093b16eb8663fa59713bc985a665e7be05ccb243
+  P5_product_authorization_root_sha256: 6bc669a3962752472b69137b23dbbb5b717ae69ae707fd200c5718d8513cf1d4
+  ordered_profile_P5_product_roots_sha256: 64ed56be8d95ea78edcc5bdc91708b0c117aaeeaaa74d54616ee7ca65787b0d8
+  registered_total_root_sha256: 68d07d33e6426a49b6bca3cf970905d70626cd3aee6a99c52f4f9a8993428bf4
+  formal_promotion_authorized: false
+  formal_artifact_root: FORBIDDEN_REGISTERED_NO_STORE
+
+claim_boundary:
+  status: PHASE3_H3_H4_P5_COMPLEX_PATH_HOLOMORPHY_COMPOSITION_NO_STORE_REGISTERED
+  registered_no_store_proof: true
+  frozen_profile_endpoint_P5_product_zero_through_epsilon0: true
+  coefficient_function_along_path_claimed: false
+  generic_zero_mass_n_gon_conjecture_used: false
+  P5_integral_zero: false
+  exact_in_epsilon: false
+  external_target_read: false
+  amplitude_complete: false
+  formal_CAS_written: false

@@ -1,0 +1,135 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-functional-residue-spurious-hard-gate-v1
+status: PHASE3_H3_H4_FUNCTIONAL_RESIDUE_SPURIOUS_CODE_READY_BLOCKED_ON_FOUR_FUNCTION_ROOTS
+scope: exact_four_function_residue_and_19_factor_spurious_gate
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_h3_h4_functional_residue_spurious_hard_gate.py, raw_sha256: 9b38b3695fc93b958515249da3806571433a01d7a3ed304f403d92f98d1e6849}
+  script: {path: scripts/build_phase3_h3_h4_functional_residue_spurious_hard_gate.py, raw_sha256: 5f507abe2ad2510efa5f6b47a476bd93afc5784f7edd669cba4332238ea47e9c}
+  test: {path: tests/test_phase3_h3_h4_functional_residue_spurious_hard_gate.py, raw_sha256: cbac989ae813631ce38027e5ecc633eea417d6ed4a9d60f1844460fb1eef7ddf}
+  documentation: {path: docs/PHASE3_H3_H4_FUNCTIONAL_RESIDUE_SPURIOUS_HARD_GATE.md, raw_sha256: 6578b20f521954cd8938568bbd1bee61dbb67dccfa98dde5512ec5230aeb1e89}
+  artifact_dag: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  functional_readiness_module: {path: src/autobcj_minireplay/phase3_h3_h4_functional_affine_u_residue_spurious.py, raw_sha256: 958e3ca2d8b6476225f13acfc2f2edca2641eaf996c342ff0672b92f8b7e7754}
+  functional_readiness_spec: {path: specs/phase3_h3_h4_functional_affine_u_residue_spurious_5pt.yaml, raw_sha256: 50f73f3f13411068e3a8b944e51038c26068c8de78462bb0acfc646203a3df32}
+  full_functional_spec: {path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml, raw_sha256: cb6eea70e1e5b5e47d8c615ed28152e7f13ef09ee4f250428ac424848fb28626}
+  postfreeze_comparison_spec: {path: specs/phase3_h3_h4_postfreeze_external_target_comparison_v2_5pt.yaml, raw_sha256: b20b9fbe18b1925d54c0024c72704051c716af85443995126b1bec29ed987208}
+  factor_taxonomy_spec: {path: specs/phase3_h1_h4_validation_protocol_selection_stage_5pt.yaml, raw_sha256: c4f272408d922896a08801bba3bd7277aafdf92a7504472d5c7e463b65980df8}
+  physical_path_spec: {path: specs/phase3_h1_h4_physical_2to3_plus_i0_path_5pt.yaml, raw_sha256: 2cc61b94218a0deaef2bc235ee885a8920d05e753892caaa9bdf6d5f7e70ac0a}
+  physical_path_certificate:
+    path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0Path/f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465.json
+    raw_sha256: 4c2e183b6f8040360213b2bbc63eaab90e16fb34b48e92182ea335d8f4cbd39a
+    artifact_type: Phase3H1H4Physical2to3PlusI0Path
+    content_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_path_clean:
+    path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathCleanReplay/3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c.json
+    raw_sha256: 7553a3de38011fb29aee6d3e995623663f0f5dcdb1b0fe7622024eda48302481
+    artifact_type: Phase3H1H4Physical2to3PlusI0PathCleanReplay
+    content_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+
+upstream_contract:
+  full_functional_stream:
+    stage_id: 5pt-phase3-h3-h4-full-functional-522-source-mi-stream-v1
+    scientific_spec_sha256: 177d625447a1ad95fa3f0107ca8a3837899275d90a8d73017f703489aaf547a7
+    registration_state: DRAFT_PENDING_BUILD
+    registered_manifest_sha256: DRAFT_PENDING_BUILD
+    registered_clean_sha256: DRAFT_PENDING_REPLAY
+    registered_total_root_sha256: DRAFT_PENDING_REPLAY
+    artifact_root: artifacts/phase3-h3-h4-full-functional-522-source-mi-stream
+    profile_count: 4
+    profile_MI_artifact_type: Phase3H3H4FullFunctionalProfileMI
+  postfreeze_comparison_v2:
+    stage_id: 5pt-phase3-h3-h4-postfreeze-external-target-comparison-v2
+    registration_state: FULLY_REGISTERED
+    scientific_spec_sha256: 5446931345d48144852aa8e7bfbc90f0b761879a297e1198dc2b919f6d2a193e
+    ready_sha256: 9482dbcddc315cdadee1ab6bde7c534d36b3fb2295586fcbfbae67b351f9651b
+    manifest_sha256: f8f7e968a4dfd2927b890c66a388689cb15ae6f48ba7c970aca5ce66959ffe4e
+    clean_replay_sha256: 7e13aee4fc21c277267b40b3bb55fac3863f382dcafce8bb094cae7372449bc0
+    artifact_root: artifacts/phase3-h3-h4-postfreeze-external-target-comparison-v2
+    target_comparison_gate: true
+  physical_path:
+    certificate_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+    clean_replay_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+    kinematic_factor_order: [f05, f06, f07, f08, f09, f10, f11, f12, f13, f14, f15, f16, f17, f18, f19]
+    dimension_factor_order: [f01, f02, f03, f04]
+    plus_i0_path_gate: true
+
+factor_contract:
+  frozen_alphabet_sha256: e22da45ee5df357beaa0111d88bac82e5bfdce4c655dc513b3fecc2e7ffc43fb
+  factor_order: [f01, f02, f03, f04, f05, f06, f07, f08, f09, f10, f11, f12, f13, f14, f15, f16, f17, f18, f19]
+  dimension: [f01, f02, f03, f04]
+  adjacent_physical: [f05, f11, f16, f18, f19]
+  nonadjacent_physical: [f06, f08, f09, f12, f14]
+  kinematic_reduction_candidate: [f07, f10, f13, f15, f17]
+  maximum_pole_order: {f01: 0, f02: 0, f03: 0, f04: 2, f05: 1, f06: 0, f07: 0, f08: 0, f09: 0, f10: 0, f11: 1, f12: 0, f13: 0, f14: 0, f15: 0, f16: 1, f17: 0, f18: 1, f19: 1}
+  chart_localization: invert_Jacobian_carriers_before_factor_carrier_checks
+  nonadjacent_and_kinematic_residues_must_be_exact_zero: true
+  adjacent_residue_extraction_is_not_factorization_target_match: true
+
+function_contract:
+  ordered_profiles: [H3_positive, H3_parity_swap, H4_positive, H4_parity_swap]
+  profile_count: 4
+  canonical_MI_component_count: 11
+  formal_u_degree_cap: 1
+  exact_limit_basis_transform_required_per_factor: true
+  pointwise_comparison_may_prove_function_identity: false
+  branch_namespace_by_profile:
+    H3_positive: positive_spinor_sheet_plus_i0
+    H3_parity_swap: parity_swap_spinor_sheet_plus_i0
+    H4_positive: positive_spinor_sheet_plus_i0
+    H4_parity_swap: parity_swap_spinor_sheet_plus_i0
+
+comparison_contract:
+  registered_48_cell_gate_is_independent: true
+  target_comparison_gate: true
+  comparison_point_count: 12
+  comparison_cell_count: 48
+  comparison_used_as_functional_residue_proof: false
+  external_target_module_imported_by_this_stage: false
+
+resource_gate:
+  minimum_MemAvailable_bytes: 103079215104
+  maximum_SwapUsed_bytes: 1048576
+  maximum_workers: 4
+  exclusive_against_H1_StageS_and_full_functional_builds: true
+
+formal_protocol:
+  artifact_root: artifacts/phase3-h3-h4-functional-residue-spurious-hard-gate
+  ordered_artifact_types:
+    - Phase3H3H4FunctionalResidueSpuriousContract
+    - Phase3H3H4FunctionalResidueSpuriousInputFreeze
+    - 4xPhase3H3H4FunctionalResidueSpuriousProfile
+    - 76xPhase3H3H4FunctionalResidueSpuriousFactor
+    - Phase3H3H4FunctionalResidueSpuriousReady
+    - artifact_bundle_manifest
+    - Phase3H3H4FunctionalResidueSpuriousCleanReplay
+  content_addressed_create_once: true
+  manifest_root_last: true
+  fresh_recompute_zero_prefix_write_before_clean: true
+  clean_replay_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact_no_symlinks: true
+
+formal_registry:
+  registration_state: BLOCKED_ON_FULL_FUNCTIONAL_ROOTS
+  build_authorized: false
+  fresh_replay_authorized: false
+  public_zero_write_replay_authorized: false
+  registered_manifest_sha256: PENDING_FUNCTIONAL_GATE_BUILD
+  registered_clean_sha256: PENDING_FUNCTIONAL_GATE_REPLAY
+  registered_total_root_sha256: PENDING_FUNCTIONAL_GATE_REPLAY
+
+claim_boundary:
+  status: PHASE3_H3_H4_FUNCTIONAL_RESIDUE_SPURIOUS_CODE_READY_BLOCKED_ON_FOUR_FUNCTION_ROOTS
+  code_ready: true
+  postfreeze_target_comparison_gate: true
+  four_function_roots_registered: false
+  functional_residue_gate_verified: false
+  spurious_pole_cancellation_verified: false
+  adjacent_factorization_target_verified: false
+  H3_H4_amplitude_finite_gate: false
+  formal_artifacts_written: false
+  fresh_replay_complete: false
+  public_zero_write_replay_verified: false
+  external_target_module_read: false
+  superseded_root_read: false
+  scientific_full_numerator_certificate: false

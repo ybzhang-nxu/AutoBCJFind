@@ -1,0 +1,135 @@
+schema_version: 1
+stage_id: 5pt-phase4-symbolic-dynamic-kira-522-inventory-extension-v1
+scope: symbolic_sameD_shifted_reduction_of_formal_472_plus_50_inventory_only
+
+formal_inventory_promotion:
+  formal_root: artifacts/phase4-delta-graph-source-inventory-blocker-promotion
+  target_type: Phase4DeltaGraphSourceInventoryExtensionTarget
+  target_sha256: 63be3e29068fd579dd76d5a70db63f67fa432aa367aa372435334859ea5f8046
+  ready_type: Phase4DeltaGraphSourceInventoryBlockerPromotionReady
+  ready_sha256: 0251a9e9310fe62b987bc25a6230350f8c3671092d729ec06a7662fba6313bbf
+  clean_replay_type: Phase4DeltaGraphSourceInventoryBlockerPromotionCleanReplay
+  clean_replay_sha256: 54216afca5f7791bedaf5f573934397c04816f8a4f549de3fead8d33be479cae
+  spec_scientific_sha256: c7eabaf425bd0623538660b59e68e9f3332a48e29d88d8039fc727a8861775e0
+  all_three_must_be_verified_before_any_Kira_import: true
+
+old_same_472_oracle:
+  table_path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionTable.json
+  table_raw_sha256: 4ee7659b5b4934b8a71e7d3e9a833c5f9bca1ec69661c2c767501dd215a87ec5
+  table_content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  certificate_path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionCertificate.json
+  certificate_raw_sha256: ed69ddb07ec120da54c98837638f47d4d8b20d045985ec6365ec71f7ed6d3660
+  certificate_content_sha256: b0e1da15e52cf19e58ca0c2415ad2b10745b0cc6947bb8b8b7ac1e02637a4c1c
+  spec_path: specs/symbolic_dynamic_kira_reduction_5pt.yaml
+  spec_raw_sha256: b1b2374d54f98acc6a68802b710dd1328c1146f1ffe388c73ae66388c661596e
+  module_path: src/autobcj_minireplay/symbolic_dynamic_kira_reduction.py
+  module_sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015
+  old_same_472_API_and_artifacts_are_immutable: true
+  old_same_472_API_cannot_substitute_for_522_table: true
+
+inventory_contract:
+  frozen_count: 472
+  frozen_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+  extension_count: 50
+  extension_exponents_sha256: 363e4adf2210fb55822b9fd8c3e4d249e50bb0a52db3a049004f41ecd27671c1
+  combined_count: 522
+  combined_exponents_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+  combined_scaleless_count: 296
+  combined_ordinary_count: 226
+  derived_bounds: {r: 5, s: 4, d: 0}
+
+kira_profiles:
+  backend: Kira
+  version: '3.1'
+  workers_per_profile: 32
+  profiles_run_in_parallel: true
+  family_id: pentagon_adjacent_5pt
+  integral_ordering: 1
+  symbolic_set_values: {}
+  fresh_GF:
+    prime: 1000249
+    seed: 61001
+    max_attempts: 1
+    expected_attempt: 1
+    point_id: seed-61001-sheet-positive
+    square_root_two: 33575
+    imaginary_unit: 3606
+    point_payload_sha256: 41a4840be6bbcf65769d3e6fe769cf3fc27ec40ef8dc154a54b4ac45bb757dfb
+    kinematic_audit_sha256: 57cb0c0fe09c7aa6373b3490d2db1d9aa842a379337767e19eba1573adef0269
+    adjacent_invariants:
+      s12: 301559
+      s23: 798152
+      s34: 349350
+      s45: 716257
+      s51: 370439
+    new_50_bubble_channel_map:
+      1,3: s12
+      1,4: s45
+      2,4: s23
+      2,5: s51
+      3,5: s34
+    bad_point_policy:
+      attempt_one_only: true
+      on_any_new_50_denominator_zero: BLOCK_STAGE_BEFORE_RAW_OUTPUT
+      same_version_retry_or_replacement_forbidden: true
+      superseding_selection_requires_new_StageSpec_and_version: true
+      retain_bad_point_evidence: true
+  expected_actual:
+    master_count: 11
+    rule_count: 511
+    explicit_zero_rule_count: 296
+    coverage_count: 522
+    unreduced_integrals: 0
+
+exact_audits:
+  overlap_472_same_D_components: 5192
+  overlap_472_shifted_components: 5192
+  new_50_rows_independently_reduced: true
+  all_522_same_D_to_shifted_components: 5742
+  fresh_GF_same_D_components: 5742
+  fresh_GF_shifted_components: 5742
+  all_residuals_zero: true
+  pre_raw_new_50_denominator_checks: 50
+  pre_raw_unique_new_50_channel_checks: 5
+  bad_point_stops_before_raw_output: true
+  same_version_point_replacement_forbidden: true
+  superseding_point_requires_new_StageSpec_and_version: true
+  bad_point_evidence_retained: true
+  old_table_source_bytes_and_mtimes_unchanged: true
+
+claim_boundary:
+  status: PHASE4_SYMBOLIC_DYNAMIC_KIRA_522_EXTENSION_TABLE_VERIFIED
+  only_522_inventory_extension_reduction_table: true
+  old_same_472_table_or_API_modified: false
+  P0: false
+  P1: false
+  P2: false
+  integration_complete: false
+  amplitude_complete: false
+  scientific_full_numerator_certificate: false
+
+implementation:
+  module_path: src/autobcj_minireplay/phase4_symbolic_dynamic_kira_522_inventory_extension.py
+  module_sha256: b288f5ebd51a418635d59ffb0683d864974e18c1214906eda28ecf88fd8d3d51
+  cli_path: scripts/build_phase4_symbolic_dynamic_kira_522_inventory_extension.py
+  cli_sha256: 7fa9ec9682db04f5924ec095fa10b0a2f1fe25ad805f64a52cd9d809a1d2eaf2
+  test_path: tests/test_phase4_symbolic_dynamic_kira_522_inventory_extension.py
+  test_sha256: ad149e8c342b5edafbc07e2a01f1c6f06da2f6d81a1728310ab1acf118e57db5
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution:
+  scratch_only_under_tmp: true
+  no_store_discovery_required: true
+  fresh_process_replay_required: true
+  raw_profile_parallel_workers_total: 64
+
+formal_CAS:
+  authorized_to_write: false
+  formal_artifact_root: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension
+
+registered_results:
+  raw_sha256: ff51c3a70542953137199d7b833951728e0cf7f8caba19de5c9d277bfed3d45f
+  table_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  certificate_sha256: 833327e2ea6351f2c82ce843b5950a2ca9f28a2183213bd3316e930cbe6b60b3
+  clean_replay_sha256: 0ff180b1beccdada289cf62ee251d565848838951f788d8bc64dc3f14e7842df

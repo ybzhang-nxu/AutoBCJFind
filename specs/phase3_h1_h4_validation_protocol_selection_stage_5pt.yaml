@@ -1,0 +1,242 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h4-validation-protocol-selection-v1
+scope: answer_blind_exact_complex_selection_and_unique_fail_closed_physical_2to3_blocker
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h1_h4_validation_protocol_selection.py
+  module_sha256: acc643ce9eb9b311449a8ebf1b2f6a08bc7f50e1d0f3b7601e9eadfdfd01a16e
+  script_path: scripts/build_phase3_h1_h4_validation_protocol_selection.py
+  script_sha256: 4ba629ac4943e02c4d839cb3e1255947dc821cf0e81770b8670cd77036b9b797
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+selection_binding:
+  path: specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+  raw_sha256: b597930fde488a077e55e832ca2359e4a083d908b3b8a573e17335d765a5d259
+  canonical_sha256: 0010c3a3946c3a6af26f15cd44c06a5d18006ac83d8fa40a33f497c34ad613dc
+  selection_written_before_point_construction: true
+  result_dependent_reselection_permitted: false
+
+conventions_binding:
+  path: specs/conventions_5pt.yaml
+  raw_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  reuse_scope: read_only_metric_spinor_parity_dimreg_scheme_and_analytic_continuation_conventions
+
+read_boundary:
+  developer_shell_benchmark_verifier_source_read: true
+  external_target_module_read: false
+  external_target_value_read: false
+  external_target_artifact_read: false
+  Q_lift_candidate_map_read: false
+  Kira_module_or_output_read: false
+  amplitude_numerator_or_MI_vector_evaluated: false
+  forbidden_import_prefixes:
+    - autobcj_minireplay.all_plus_c5_multi_prime
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.single_minus_current_formula
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.kira_explicit_reduction
+    - autobcj_minireplay.kira_rank_probe
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.nonadjacent_mhv_euclidean_finite_benchmark
+  production_module_AST_import_gate_required: true
+  production_source_float_or_complex_literal_negative_scan_required: true
+  fresh_repository_python_subprocess_required_for_scratch_and_formal_builds: true
+  scientific_read_allowlist:
+    - specs/phase3_h1_h4_validation_protocol_selection_stage_5pt.yaml
+    - specs/phase3_h1_h4_validation_protocol_selection_5pt.yaml
+    - specs/conventions_5pt.yaml
+    - src/autobcj_minireplay/phase3_h1_h4_validation_protocol_selection.py
+    - scripts/build_phase3_h1_h4_validation_protocol_selection.py
+    - src/autobcj_minireplay/artifact_dag.py
+
+complex_point_generation:
+  coefficient_domain: Q_subset_C_complexified_Minkowski
+  variable_order:
+    - lambda_1_0
+    - lambda_1_1
+    - lambda_2_0
+    - lambda_2_1
+    - lambda_3_0
+    - lambda_3_1
+    - lambda_4_0
+    - lambda_4_1
+    - lambda_5_0
+    - lambda_5_1
+    - tilde_lambda_1_0
+    - tilde_lambda_1_1
+    - tilde_lambda_2_0
+    - tilde_lambda_2_1
+    - tilde_lambda_3_0
+    - tilde_lambda_3_1
+  variable_count: 16
+  coordinate_stream: SHA256(label_pipe_seed_equals_seed_pipe_coordinate_equals_index)
+  coordinate_map: sign_from_digest_byte4_low_bit_times_one_plus_first4bytes_mod97
+  solve_rule: solve_tilde_lambda_4_and_5_from_four_exact_momentum_conservation_equations_using_angle_45
+  generation_attempts_per_request: 1
+  bad_point_action: abort_entire_request_class_and_emit_pre_registered_blocker
+  retry_replacement_prime_increment_or_seed_increment: false
+  complex_base_requests: 5
+  complex_base_materialized: 5
+  parity_pair_requests: 2
+  parity_pair_materialized: 2
+  total_complex_evaluation_records: 7
+  exact_checks:
+    - five_mass_shell_bispinor_determinants_zero
+    - four_momentum_sum_bispinor_components_zero
+    - ten_angle_square_and_sij_letters_nonzero
+    - first_four_Gram_determinant_nonzero
+    - tr5_nonzero
+    - future_paired_prime_images_have_no_required_zero_letter
+    - parity_preserves_ten_sij_and_Gram_and_flips_tr5
+  real_Euclidean_claim: false
+  physical_2to3_claim: false
+
+function_class_prelayer:
+  status: FROZEN_NOT_EVALUATED
+  helicities:
+    H1: '+++++'
+    H2: '-++++'
+  rational_variables: 16_free_spinor_generation_coordinates_in_declared_order
+  primitive_normalization: coprime_numerator_denominator_with_lexicographically_first_nonzero_denominator_coefficient_positive
+  denominator_alphabet:
+    - last_two_tilde_solve_determinant_angle_45
+    - ten_angle_brackets_angle_ij_i_lt_j
+    - ten_square_brackets_square_ij_i_lt_j
+    - ten_pair_Mandelstams_sij_i_lt_j
+  bounds:
+    H1: {numerator_total_degree_max: 96, denominator_total_degree_max: 96, cross_multiplied_difference_degree_max: 192}
+    H2: {numerator_total_degree_max: 192, denominator_total_degree_max: 192, cross_multiplied_difference_degree_max: 384}
+  candidate_outside_frozen_degree_or_alphabet: FUNCTION_CLASS_BLOCKER_NO_POST_TARGET_EXPANSION
+  exact_equality_rule: canonical_Q_coefficient_map_equality_after_registered_denominator_clearing_on_both_parity_sheets
+  finite_field_rule:
+    reconstruction_prime_indices: [0, 1, 2]
+    sealed_validation_prime_indices: [3, 4]
+    rational_coefficient_numerator_height_bound: 10000000000000
+    rational_coefficient_denominator_height_bound: 10000000000000
+    reconstruction_modulus: 9663595198850795362228668913
+    uniqueness_inequality_2AB_less_than_M: true
+    five_complex_base_points_are_frozen_PIT_points: true
+    parity_PIT_uses_two_pre_registered_conjugate_pairs: true
+    H1_two_point_parity_sheet_false_zero_bound_exact: 3/369213836679688
+    H2_two_point_parity_sheet_false_zero_bound_exact: 3/92303459169922
+    four_function_sheet_conservative_union_bound_exact: 15/184606918339844
+    deterministic_SHA_suite_unconditional_randomness_claim: false
+    probability_bound_conditioned_on_nonzero_reduction_mod_selected_primes_and_uniform_model: true
+  amplitude_or_function_reconstructed_here: false
+
+analytic_comparison_prelayer:
+  status: FROZEN_NOT_EVALUATED_PHYSICAL_GATE_BLOCKED
+  helicities:
+    H3: '--+++'
+    H4: '-+-++'
+  canonical_Laurent_orders: [-2, -1, 0]
+  pole_rule: epsilon_minus2_and_minus1_coefficients_exact_in_the_frozen_Q_invariant_tr5_field
+  logarithm_letters:
+    - Log((-s12-i0)/mu_R^2)
+    - Log((-s23-i0)/mu_R^2)
+    - Log((-s34-i0)/mu_R^2)
+    - Log((-s45-i0)/mu_R^2)
+    - Log((-s51-i0)/mu_R^2)
+  dilogarithm_rule: principal_classical_polylogarithms_continued_along_the_same_Feynman_plus_i0_path
+  scheme_order: [bare_FDH, MSbar_FDH, MSbar_HV]
+  scheme_bridge_source: conventions_5pt_yaml
+  normalization:
+    global_i: stripped
+    cGamma: compare_after_common_cGamma_factor_is_explicit
+    renormalization_scale: mu_R
+  branch_contract:
+    origin: all_independent_Mandelstam_invariants_negative
+    invariant_prescription: s_ij_to_s_ij_plus_i0
+    point_level_continuous_path_certificate_required: true
+    point_level_continuous_path_certificate_available_here: false
+  high_precision_tolerance:
+    decimal_digits: 100
+    pass_formula: abs_delta_le_abs_tol_plus_rel_tol_times_max_abs
+    abs_tol: '1e-30'
+    rel_tol: '1e-28'
+  independent_double_precision_tolerance:
+    abs_tol: '1e-12'
+    rel_tol: '1e-10'
+  finite_target_first_read_order:
+    - freeze_all_candidate_complex_and_physical_point_predictions
+    - freeze_candidate_hash_and_exact_pole_log_scheme_records
+    - freeze_branch_certificates_for_every_physical_point
+    - only_then_import_external_finite_target
+  external_finite_target_first_read_authorized_here: false
+  H3_H4_physical_region_finite_gate: false
+
+denominator_factor_registry:
+  source_provenance: parent_supplied_exact_read_only_extraction_from_frozen_symbolic_reduction_table_stage_does_not_reopen_Kira
+  frozen_alphabet_sha256: e22da45ee5df357beaa0111d88bac82e5bfdce4c655dc513b3fecc2e7ffc43fb
+  factors:
+    - {factor_id: f01, polynomial: d-1, factor_class: dimension}
+    - {factor_id: f02, polynomial: d-2, factor_class: dimension}
+    - {factor_id: f03, polynomial: d-3, factor_class: dimension}
+    - {factor_id: f04, polynomial: d-4, factor_class: dimension}
+    - {factor_id: f05, polynomial: s12, factor_class: adjacent_physical}
+    - {factor_id: f06, polynomial: s12+s23-s45, equivalent_channel: -s13, factor_class: nonadjacent_physical}
+    - {factor_id: f07, polynomial: s12-s34, factor_class: kinematic_reduction_candidate}
+    - {factor_id: f08, polynomial: s12-s34+s51, equivalent_channel: -s25, factor_class: nonadjacent_physical}
+    - {factor_id: f09, polynomial: s12-s34-s45, equivalent_channel: s35, factor_class: nonadjacent_physical}
+    - {factor_id: f10, polynomial: s12-s45, factor_class: kinematic_reduction_candidate}
+    - {factor_id: f11, polynomial: s23, factor_class: adjacent_physical}
+    - {factor_id: f12, polynomial: s23+s34-s51, equivalent_channel: -s24, factor_class: nonadjacent_physical}
+    - {factor_id: f13, polynomial: s23-s45, factor_class: kinematic_reduction_candidate}
+    - {factor_id: f14, polynomial: s23-s45-s51, equivalent_channel: s14, factor_class: nonadjacent_physical}
+    - {factor_id: f15, polynomial: s23-s51, factor_class: kinematic_reduction_candidate}
+    - {factor_id: f16, polynomial: s34, factor_class: adjacent_physical}
+    - {factor_id: f17, polynomial: s34-s51, factor_class: kinematic_reduction_candidate}
+    - {factor_id: f18, polynomial: s45, factor_class: adjacent_physical}
+    - {factor_id: f19, polynomial: s51, factor_class: adjacent_physical}
+  residue_gate:
+    dimension: classify_regulator_poles_separately_from_kinematic_residues
+    adjacent_physical: compare_residue_to_registered_adjacent_factorization_target
+    nonadjacent_physical: retain_as_physical_H4_channels_and_compare_registered_residue
+    kinematic_reduction_candidate: require_exact_zero_residue_after_candidate_MI_vector_assembly
+  candidate_MI_vector_frozen: false
+  residue_gate_executed: false
+  kinematic_reduction_cancellation_verified: false
+
+physical_blocker:
+  blocker_id: NO_SOURCE_PINNED_REAL_2TO3_AND_CONTINUOUS_PLUS_I0_PATH_BUILDER
+  physical_requests: 5
+  physical_materialized: 0
+  unique_blocker_required: true
+  H3_H4_physical_region_finite_gate: false
+  reasons:
+    - no_source_pinned_exact_real_Minkowski_massless_2to3_spinor_constructor_with_energy_and_reality_certificate
+    - no_point_level_physical_region_channel_sign_certificate_for_five_pre_registered_requests
+    - no_continuous_Euclidean_to_physical_Feynman_plus_i0_path_certificate_bound_to_each_request
+  required_remediation:
+    - implement_a_separate_source_pinned_exact_real_2to3_kinematics_stage
+    - certify_masslessness_momentum_energy_reality_and_channel_signs_exactly
+    - certify_a_continuous_non_singular_plus_i0_path_and_parity_sqrt_transport_per_point
+    - replay_the_same_five_pre_registered_seeds_without_retry_or_replacement
+  complex_points_may_not_satisfy_or_reduce_physical_quota: true
+
+artifact_plan:
+  selection_type: Phase3H1H4ValidationProtocolSelection
+  physical_blocker_type: Phase3H1H4ValidationProtocolPhysicalBlocker
+  bundle_type: Phase3H1H4ValidationProtocolSelectionBundle
+  clean_replay_type: Phase3H1H4ValidationProtocolSelectionCleanReplay
+  content_addressed_create_once: true
+  default_output_is_scratch_until_formal_authorization: true
+
+claim_boundary:
+  status: PHASE3_H1_H4_SELECTION_FROZEN_PHYSICAL_2TO3_BLOCKED
+  amplitude_evaluated: false
+  numerator_or_Q_lift_candidate_read: false
+  external_target_read: false
+  MI_vector_frozen: false
+  spurious_pole_cancellation_verified: false
+  H3_H4_physical_region_finite_gate: false
+  complex_generic_quota_complete: true
+  parity_pair_quota_complete: true
+  physical_2to3_quota_complete: false

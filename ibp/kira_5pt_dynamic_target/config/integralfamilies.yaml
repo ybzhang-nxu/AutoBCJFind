@@ -1,0 +1,17 @@
+integralfamilies:
+- name: pentagon_adjacent_5pt
+  loop_momenta:
+  - ell_1
+  top_level_sectors:
+  - 31
+  propagators:
+  - - ell_1
+    - 0
+  - - ell_1+k1
+    - 0
+  - - ell_1+k1+k2
+    - 0
+  - - ell_1+k1+k2+k3
+    - 0
+  - - ell_1+k1+k2+k3+k4
+    - 0

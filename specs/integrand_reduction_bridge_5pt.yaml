@@ -1,0 +1,48 @@
+schema_version: 1
+stage_id: 5pt-coefficient-linked-integrand-reduction-bridge-v1
+
+upstream:
+  graph_color_assembly_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  graph_color_assembly_spec_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+  formula_coefficient_sha256: 53c7db35554a99cfac0ecd40961800156a0bc220b0bb3e6a75bcc0ad9e60792f
+  helicity_bundle_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  helicity_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+
+target:
+  emitted_ring_id: R_12345
+  canonical_word: [1, 2, 3, 4, 5]
+  supported_ring_architecture: all_12_ring_channels_from_assembly
+  helicity_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  point_id: seed-3101-sheet-positive
+  reference_offset: 1
+  integral_notation: "I(a1,...,a5)=int d^Dloop ell/prod_i Y_i^ai"
+  scheme_scope: fixed_integer_Dloop6_Dspin8_state_count6_not_FDH_or_HV
+
+dimension_profile:
+  D_mom_ext: 4
+  D_pol_ext: 4
+  D_loop: 6
+  D_spin: 8
+
+exact_audit:
+  loop_seeds: [5101, 5279]
+  require_direct_graph_numerator_match: true
+  require_regular_graph_sum_match: true
+  require_multi_representative_match: true
+  retain_negative_integral_exponents: true
+
+external_bubble_policy:
+  zero_tree_factor: "1/k_i^2 at k_i^2=0"
+  action: retain_formally_never_invert_or_silently_drop
+  residue_grouping: ring_channel_and_external_leg
+  status_if_any_residue_nonzero: REGULAR_SCALAR_TARGET_VERIFIED_EXTERNAL_BUBBLE_SAFETY_AUDIT_REQUIRED
+  required_future_certificate: exact_safety_ideal_and_tensor_reduction_or_offshell_continuation_with_LSZ_cancellation
+
+claim_boundary:
+  general_ansatz_complete: false
+  external_bubble_prescription_complete: false
+  ibp_complete: false
+  integration_complete: false
+  gate1_complete: false
+  scheme_interpolation_complete: false

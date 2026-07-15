@@ -1,0 +1,74 @@
+schema_version: 1
+stage_id: 5pt-symbolic-dynamic-kira-reduction-v1
+
+upstream:
+  integrand_reduction_bridge_certificate_sha256: 456ab7d0fa983ebdcc230dda5ef34db5f946d48a5d18377a4e334c7afdcf576c
+  canonical_integral_basis_v2_spec_sha256: e3fc568f35cec0d0dc31117823ff272e9e852d7820099832275bc09d266908cc
+  canonical_integral_basis_v2_certificate_sha256: b13d90b289298c30ae01b14c4da9988bfffed3988de10b8705775977692d9edc
+  canonical_integral_basis_v2_manifest_sha256: 2b660656b33b0ccd995e1833405ac0c3ce6e715259c081c645851c0c760257bc
+  numeric_dynamic_reduction_table_sha256: d4fd8b05e8d03aa6984309bc37638beec57d767364f025ac43b1e41d60a9aeba
+  numeric_dynamic_manifest_sha256: 9ad5e543f7ad3c65e12f131b2424fb9b19f9526ac376fcbe1dfd43bd4267da21
+  helicity_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+
+source_inventory:
+  source: bridge.payload.regular_unreduced_scalar_target.terms
+  expected_unique_exponent_count: 472
+  require_exact_same_inventory_for_API_reweighting: true
+  scaleless_source_count: 296
+  ordinary_nonzero_source_count: 176
+  external_leg_graph_families_remain_outside: true
+
+symbolic_kira_profile:
+  family_id: pentagon_adjacent_5pt
+  workers: 32
+  integral_ordering: 1
+  derived_bounds: {r: 5, s: 4, d: 0}
+  set_value_arguments: []
+  preserved_symbols: [d, s12, s23, s34, s45, s51]
+  forbidden_set_value_symbols: [d, D_loop, epsilon]
+  required_jobs: [run_initiate, run_triangular, run_back_substitution, kira2math]
+
+canonical_rational_representation:
+  coefficient_field: Frac(Q[d,s12,s23,s34,s45,s51])
+  symbol_order: [d, s12, s23, s34, s45, s51]
+  normalization: CANCEL_THEN_MONIC_DENOMINATOR_OVER_Q
+  serialization: EXPANDED_NUMERATOR_AND_DENOMINATOR_CANONICAL_EXPRESSION
+  denominator_alphabet: FACTOR_ALL_SAME_D_AND_SHIFTED_COEFFICIENT_DENOMINATORS_OVER_Q
+
+specialization_audits:
+  numeric_anchor:
+    point_id: seed-3101-sheet-positive
+    expected_reduction_table_sha256: d4fd8b05e8d03aa6984309bc37638beec57d767364f025ac43b1e41d60a9aeba
+    compare_every_source_and_all_11_components: true
+  fresh_direct_kira:
+    point_id: seed-3253-sheet-positive
+    point_source: certified_helicity_point_manifest
+    compare_every_source_and_all_11_components: true
+    set_only_adjacent_invariants: true
+    preserve_d: true
+
+exact_audits:
+  require_296_symbolic_zero_rows: true
+  require_21_unit_power_rows_match_dual_v2_map: true
+  require_exact_same_D_to_shifted_composition_residual_zero: true
+  require_no_dimension_set_value_in_commands_or_logs: true
+  retain_raw_logs_and_tables: true
+  delete_regenerable_database_and_scratch: true
+
+API:
+  operation: specialize_symbolic_table_and_reweight_same_inventory
+  inputs: [prime, adjacent_invariants, exact_472_source_weights]
+  output: canonical_shifted_11_vector_over_GF_p_of_d
+  inventory_union_claimed: false
+  amplitude_interpretation_claimed: false
+
+claim_boundary:
+  status: SYMBOLIC_SINGLE_KIRA_REDUCTION_TABLE_VERIFIED
+  symbolic_same_D_and_shifted_tables_complete_for_472_sources: true
+  all_non_unit_power_rows_multi_backend: false
+  external_leg_prescription_complete: false
+  integration_complete: false
+  partial_amplitude_complete: false
+  path_B_complete: false
+  gate1_complete: false
+  scheme_interpolation_complete: false

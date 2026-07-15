@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cut Visibility"
+  short_description: "Measure topology-dependent cut visibility"
+  default_prompt: "Use $cut-visibility to compute a cut rank filtration and identify the first topology that sees each sector."

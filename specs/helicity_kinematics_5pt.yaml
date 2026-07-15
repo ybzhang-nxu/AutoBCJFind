@@ -1,0 +1,115 @@
+schema_version: 1
+stage_id: 5pt-exact-helicity-kinematics-family-v1
+theory:
+  name: pure_yang_mills
+  loops: 1
+  points: 5
+
+convention_binding:
+  path: specs/conventions_5pt.yaml
+  required_metric_signature: mostly_minus
+  required_momentum_bispinor: "k_{alpha dotalpha}=lambda_alpha tilde_lambda_dotalpha"
+  required_invariant_relation: "<ij>[ji]=s_ij=2*k_i.k_j"
+  required_parity_relation: "tr5 -> -tr5"
+  required_global_i_policy: common_global_i_stripped_from_tree_and_one_loop_partial_amplitudes
+
+finite_field:
+  prime: 1000033
+  prime_requirement: "prime is prime and prime mod 8 equals 1"
+  extension_policy: "GF(p) contains canonical square roots of -1 and 2; no implicit algebraic extension"
+  canonical_root_policy: smallest_positive_modular_root
+  imaginary_unit: 350504
+  square_root_two: 95913
+  coordinate_map: "stored(k)=lambda tensor tilde_lambda/sqrt(2) in the split null basis"
+  split_metric: "u.v=u00*v11+u11*v00-u01*v10-u10*v01"
+  physical_metric: "the coordinate map gives 2*k_i.k_j=<ij>[ji]"
+  angle_bracket: "<ij>=lambda_i0*lambda_j1-lambda_i1*lambda_j0"
+  square_bracket: "[ij]=tilde_lambda_i1*tilde_lambda_j0-tilde_lambda_i0*tilde_lambda_j1"
+  tr5_spinor: "<12>[23]<34>[41]-[12]<23>[34]<41>"
+  bad_prime_policy:
+    action: reject_and_record_no_silent_skip
+    max_attempts_per_seed: 512
+    reject_if:
+      - composite_or_not_1_mod_8
+      - canonical_i_or_sqrt2_root_mismatch
+      - singular_last_two_lambda_solve
+      - any_pair_angle_or_square_bracket_zero
+      - any_pair_mandelstam_zero
+      - tr5_zero_or_gram_relation_failure
+      - explicit_tree_internal_propagator_zero
+
+family:
+  base_seeds: [3101, 3253, 3469, 3671, 3907]
+  parity_sheets: [positive, negative]
+  base_point_count: 5
+  certified_point_count: 10
+  primary_reference_offset: 1
+  alternate_reference_offset: 2
+  little_group_scales: [2, 3, 5, 7, 11]
+  helicity_values: {positive: 1, negative: -1}
+
+polarization_conventions:
+  positive: "epsilon_+(k_i;q)=lambda_q tensor tilde_lambda_i/<q i>"
+  negative: "epsilon_-(k_i;q)=lambda_i tensor tilde_lambda_q/[i q]"
+  bispinor_normalization: "epsilon_bispinor=sqrt(2)*stored(epsilon)"
+  same_reference_inner_product: "epsilon_+(k;q).epsilon_-(k;q)=-1"
+  little_group_weight: "epsilon_h(i)->t_i^(-2h)*epsilon_h(i)"
+  reference_shift: "epsilon_h(k;r)-epsilon_h(k;q)=alpha_h(k;q,r)*k"
+
+amplitude_dimension_profiles:
+  integer_profiles:
+    - profile_id: amplitude_probe_Dl6_Ds8
+      D_mom_ext: 4
+      D_pol_ext: 4
+      D_loop: 6
+      D_spin: 8
+    - profile_id: amplitude_probe_Dl8_Ds10
+      D_mom_ext: 4
+      D_pol_ext: 4
+      D_loop: 8
+      D_spin: 10
+  symbolic_schemes: [FDH, HV]
+
+tree_audit:
+  backend: T2_explicit_planar_three_and_four_gluon_diagrams
+  helicities: [-1, -1, 1, 1, 1]
+  parke_taylor: "<12>^4/(<12><23><34><45><51>)"
+  backend_normalization: "sqrt(2)^3*A5_T2=ParkeTaylor_--+++"
+  reference_sets: [primary, alternate]
+  ward_legs: [1, 2, 3, 4, 5]
+  known_one_loop_answer_access: forbidden
+
+benchmark_interfaces:
+  - channel_id: all_plus
+    helicities: [1, 1, 1, 1, 1]
+    status: KINEMATICS_ONLY_NOT_RUN
+  - channel_id: single_minus
+    helicities: [-1, 1, 1, 1, 1]
+    status: KINEMATICS_ONLY_NOT_RUN
+  - channel_id: mhv_adjacent
+    helicities: [-1, -1, 1, 1, 1]
+    status: TREE_ONLY_ONE_LOOP_NOT_RUN
+  - channel_id: mhv_nonadjacent
+    helicities: [-1, 1, -1, 1, 1]
+    status: KINEMATICS_ONLY_NOT_RUN
+
+acceptance:
+  exact_arithmetic_only: true
+  minimum_generic_base_points: 5
+  required_parity_sheet_count: 2
+  require_masslessness: true
+  require_momentum_conservation: true
+  require_all_pair_invariant_relations: true
+  require_tr5_quadratic_relation: true
+  require_transversality: true
+  require_cross_helicity_normalization: true
+  require_little_group_scaling: true
+  require_reference_shift_gauge_relation: true
+  require_mhv_reference_independence: true
+  require_mhv_parke_taylor_normalization: true
+  require_every_leg_tree_ward_identity: true
+  status_on_success: KINEMATICS_FAMILY_VERIFIED_TREE_ONLY
+  gate1a_complete_on_success: false
+  gate1b_complete_on_success: false
+  one_loop_benchmark_complete_on_success: false
+  blocker_on_success: graph_summed_one_loop_integrand_and_canonical_MI_coefficients_not_consumed

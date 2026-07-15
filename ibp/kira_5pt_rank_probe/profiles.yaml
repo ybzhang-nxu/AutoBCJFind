@@ -1,0 +1,29 @@
+schema_version: 1
+probe_id: kira-3.1-massless-5pt-same-D-rank-v1
+family: pentagon_adjacent_5pt
+acceptance:
+  expected_master_rank: null
+  expected_master_list: null
+  require_equal_rank_across_profiles: true
+  require_equal_master_list_across_profiles: true
+  require_multiple_seed_depths: true
+  require_multiple_integral_orderings: true
+profiles:
+  - profile_id: primary_r7_s2_d2
+    r: 7
+    s: 2
+    d: 2
+    integral_ordering: 1
+    parallel_workers: 96
+  - profile_id: depth_holdout_r8_s3_d2
+    r: 8
+    s: 3
+    d: 2
+    integral_ordering: 1
+    parallel_workers: 96
+  - profile_id: ordering_holdout_r7_s2_d2
+    r: 7
+    s: 2
+    d: 2
+    integral_ordering: 2
+    parallel_workers: 96

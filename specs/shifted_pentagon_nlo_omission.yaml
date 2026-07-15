@@ -1,0 +1,100 @@
+schema_version: 1
+stage_id: 5pt-shifted-pentagon-nlo-omission-v1
+claim: CONDITIONAL_THEOREM_VERIFIED
+
+scope:
+  integral_id: P5_Dplus2
+  integral: massless_scalar_one_loop_pentagon
+  source_loop_dimension: "D_loop=4-2*epsilon"
+  shifted_dimension: "6-2*epsilon"
+  normalization: "d^D ell/(i*pi^(D/2))"
+  kinematic_region: generic_euclidean_adjacent_invariants
+  euclidean_conditions:
+    - "s12<0"
+    - "s23<0"
+    - "s34<0"
+    - "s45<0"
+    - "s51<0"
+  gate1_claimed: false
+  p1_claimed: false
+
+upstream:
+  canonical_basis_v2:
+    spec_path: specs/canonical_integral_basis_5pt_v2.yaml
+    spec_sha256: e3fc568f35cec0d0dc31117823ff272e9e852d7820099832275bc09d266908cc
+    manifest_path: artifacts/canonical_integral_basis_v2_bundle.json
+    manifest_sha256: 2b660656b33b0ccd995e1833405ac0c3ce6e715259c081c645851c0c760257bc
+    certificate_path: artifacts/integral-basis-v2/certificates/CanonicalIntegralBasisV2Certificate.json
+    certificate_sha256: b13d90b289298c30ae01b14c4da9988bfffed3988de10b8705775977692d9edc
+    exact_master_count: 11
+    exact_shifted_pentagon_retained: true
+  bdk_dimension_recurrence:
+    certificate_path: artifacts/certificates/FivePointPentagonDimensionShiftCertificate.json
+    certificate_sha256: 9f6e4058b456484602fde2db48d5718769d3bee403e705c0f12097b98d5a8f80
+    source_arxiv: hep-ph/9212308v1
+    source_pdf_sha256: 065d5ddb0bca8c3b1bf18bb925dc6e753e022b0a6e7e334c166761c52283fa05
+    recurrence: "P5_sameD=sum_i[-c_i/2*B4_hati]+(4-D_loop)*c0/2*P5_Dplus2"
+
+feynman_parameter_proof:
+  parameter_order: [x1, x2, x3, x4, x5]
+  positive_euclidean_polynomial: >-
+    F=(-s12)*x1*x3+(-s23)*x2*x4+(-s34)*x3*x5
+      +(-s45)*x4*x1+(-s51)*x5*x2
+  edge_terms:
+    - {coefficient: -s12, vertices: [0, 2]}
+    - {coefficient: -s23, vertices: [1, 3]}
+    - {coefficient: -s34, vertices: [2, 4]}
+    - {coefficient: -s45, vertices: [3, 0]}
+    - {coefficient: -s51, vertices: [4, 1]}
+  primary_chart_cover: largest_parameter_five_chart_cover
+  chart_count: 5
+  exact_power_count_method: positive_lower_bound_plus_elementary_two_variable_integration
+  required_chart_pattern:
+    singleton_count: 2
+    disjoint_pair_count: 1
+    lower_bound: "F_chart>=a_min*(u+v+p*q)"
+  convergence_strip: "-2<Re(epsilon)<1"
+  uv_radial_power: "r^(-5-2*epsilon)"
+  numerical_smoke_is_proof: false
+
+authorization_contract:
+  output_authorized_status: NLO_THROUGH_EPS0_OMISSION_AUTHORIZED
+  default_status_without_actual_coefficient: CONDITIONAL_THEOREM_VERIFIED
+  required_actual_input_fields:
+    - coefficient_source_hash
+    - coefficient_source_kind
+    - p5_same_D_coefficient
+    - direct_P5_Dplus2_coefficients
+    - external_mixing_factors
+    - inventory_complete
+    - mixing_inventory_complete
+    - kinematics
+  source_admissibility:
+    required_kind: DYNAMIC_CANONICAL_COEFFICIENT_CERTIFICATE_D4_MINUS_2EPS
+    rejected_inputs:
+      - fixed_finite_field_sample_only
+      - D_loop_6_only_target
+      - unreduced_five_index_target_vector
+  exact_checks_in_order:
+    - BDK shifted coefficient regenerates as epsilon*c0
+    - actual P5_sameD coefficient has no pole at epsilon=0
+    - the external four-momentum Gram determinant, det(S), and c0 are finite and nonzero on the declared generic domain or exact rational point
+    - every direct shifted contribution is included in the declared inventory
+    - every post-reduction mixing factor is included in the declared inventory
+    - total effective P5_Dplus2 coefficient has epsilon valuation at least one
+  failure_policy: return_first_pole_or_domain_witness
+  exact_basis_policy: P5_Dplus2_REMAINS_REQUIRED_OUTSIDE_AN_AUTHORIZED_SCOPED_ASSESSMENT
+  actual_integrand_coefficient_available_in_this_stage: false
+
+artifact_chain:
+  - ShiftedPentagonNLOStageSpec
+  - CanonicalIntegralBasisV2EvidenceSnapshot
+  - BDKDimensionRecurrenceEvidenceSnapshot
+  - ShiftedPentagonSixDimensionalFinitenessCertificate
+  - ShiftedPentagonNLOOmissionConditionalTheoremCertificate
+
+promotion_boundary:
+  emitted_status: CONDITIONAL_THEOREM_VERIFIED
+  blocker: ACTUAL_P5_COEFFICIENT_INVENTORY_NOT_YET_SUPPLIED
+  gate1_complete: false
+  p1_complete: false

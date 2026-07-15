@@ -1,0 +1,67 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h2-functional-clear-cache-prototype-v1
+status: UNAUTHORIZED_EXACT_EQUIVALENCE_PROTOTYPE_ONLY
+scope: per_profile_functional_denominator_clear_cache_exact_equivalence
+
+source_pins:
+  artifact_dag:
+    path: src/autobcj_minireplay/artifact_dag.py
+    sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  source_theorem:
+    path: src/autobcj_minireplay/phase3_h1_h2_current_formula_rational_function_theorem.py
+    sha256: c326b7c01b28c663726d7dfddf1e92cb1a0dedf5cdba7193e6f21f5448f397ca
+  source_streaming:
+    path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+    sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+  source_functional:
+    path: src/autobcj_minireplay/phase3_h1_h2_functional_laurent.py
+    sha256: 3980d169a4775dc3580534896242220c772e6249c57a3c4da6d27f1eb1a5cb27
+  frozen_formal_successor_module:
+    path: src/autobcj_minireplay/phase3_h1_h2_rational_function_formal_successor.py
+    sha256: 158504363c08db11922cbad416314bab1ef9f5573bdcd36d996a83530cdfd624
+  prototype_module:
+    path: src/autobcj_minireplay/phase3_h1_h2_functional_clear_cache_prototype.py
+    sha256: 59685967875b3a6595003ced4f7ffca73fafff66be2e33f94a6522b82aa1b217
+  prototype_cli:
+    path: scripts/probe_phase3_h1_h2_functional_clear_cache.py
+    sha256: 036c0f6d63e37eaca34bc5ffa16875fe2a6c6db3cb3b5fe3cd7069513c6a6717
+  prototype_test:
+    path: tests/test_phase3_h1_h2_functional_clear_cache_prototype.py
+    sha256: 2a0616729e0b26b8b0e2ef48ad753f51fb5bc000e2ae2f2bc87b8f4d303f93b8
+  prototype_documentation:
+    path: docs/PHASE3_H1_H2_FUNCTIONAL_CLEAR_CACHE_PROTOTYPE.md
+    sha256: 0b61e99e81ee30c78c348d96e72332617e31181c9cb7c81eee7374417e41f590
+
+frozen_successor_boundary:
+  stage_id: 5pt-phase3-h1-h2-rational-function-formal-successor-v1
+  stage_spec_scientific_sha256: ef7622e2e4fcc9d87c761b19014cd95a7b520265e1e3a14b48994361f6a245e1
+  registration_state_excluded_from_scientific_root: true
+  prototype_not_imported_by_successor: true
+
+cache_contract:
+  scope: one_profile_one_fresh_process
+  denominator_factorization_cache: true
+  observed_signature_LCM_cache: true
+  signature_denominator_multiplier_cache: true
+  batch_labels: poles_logs_finite
+  cache_lifetime: discard_after_profile
+
+validation_contract:
+  synthetic_exact_equivalence: true
+  real_lightweight_profile: H1_positive
+  real_31_graph_run: false
+  canonical_numerator_denominator_bytes_root_equal: true
+  tamper_and_denominator_negative_controls: true
+  resource_diagnostics_not_promotion_evidence: true
+
+authorization:
+  full_profile_execution_authorized: false
+  formal_artifact_write_authorized: false
+  replace_active_successor_authorized: false
+
+claim_boundary:
+  algorithmically_promoted: false
+  full_profile_equivalence_verified: false
+  H1_H2_theorem_changed: false
+  target_module_imported: false
+  formal_CAS_written: false

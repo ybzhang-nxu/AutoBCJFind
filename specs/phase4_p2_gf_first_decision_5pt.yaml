@@ -1,0 +1,229 @@
+schema_version: 1
+stage_id: 5pt-phase4-p2-gf-first-decision-v1
+scope: answer_blind_GF_source_and_11MI_first_nonzero_decision_only
+
+formal_upstreams:
+  pair_promotion:
+    spec_path: specs/phase4_b6_reference_pair_promotion_5pt.yaml
+    spec_raw_sha256: 159fdaefc12c9f8459a44690410deb540744253f2ff8a5959a65c337638cfb2e
+    spec_scientific_sha256: dbcf04a3c5358d5c3a9b530b1f7b75f7a45d7097ffece5a4cf0877cf4e9fadb3
+    module_path: src/autobcj_minireplay/phase4_b6_reference_pair_promotion.py
+    module_sha256: c4108a749c18a08868af014de2d619e51b5c16e9cd64ae01472599c6049b2b5d
+    cli_path: scripts/build_phase4_b6_reference_pair_promotion.py
+    cli_sha256: 5fb9e81866c1a8fce2896956003021bc5bf1d5f112684d2e14dd85e29f9d7b90
+    formal_root: artifacts/phase4-b6-reference-pair-promotion
+    objects_in_order:
+      - {type: Phase4B6ReferencePreTargetFreeze, sha256: 34758615c9845810ae5774720defc763edf993be0410d57c499f315e1b63b414, bytes_sha256: 824738a966894f341d449cd4aae5dd582bf949d1d4a7103833c9f02f96690a34}
+      - {type: Phase4B6ReferenceTarget, sha256: 4d9680ad4ee718fb3196e1a7af36384eabd6c94490824af6cfa8bec31cbe4cdc, bytes_sha256: e0a7fdbb7db10176db591aef9804644103397d49ea3c0be78ed5c1119892713f}
+      - {type: Phase4B6ReferencePairVectors10724, sha256: b8a770d3aecc40b3a286206effcb67514cd5d6ad74cecf186023cdec60da490f, bytes_sha256: a9dd423913a13556d795725e8ab65aa0864c9666f417998e0f88b26405a5ff4d}
+      - {type: Phase4B6ReferencePairCertificate, sha256: 0c8e2f08a60d16a52fcbf164c9647898563a7e51975170d674453b170b8d56ff, bytes_sha256: 3dbc8177cc4ff71effe1d262e5e28cd042a795c152fe28cad00ea26f3a442692}
+      - {type: Phase4B6ReferencePairPromotionReady, sha256: e4a0ee4ce558cff963c196bf5dec16757166f99ed9d6b2975262ad75b9d7eb88, bytes_sha256: d02be16ab64c832cd8d5e71ef42642a8e4158ef1365107046a381ec4d579948e}
+      - {type: Phase4B6ReferencePairPromotionCleanReplay, sha256: a9d55ae446ee4f4111d8123d37bd9fb658deb2c73f381280b85dbdabab26e926, bytes_sha256: 72e84f6e5c5607922084ae11601514e0a4e8396e1dac25af3907301fcb982255}
+    object_spec_hashes_in_order:
+      - f68b6dfe59df7b910f6aa06d8f08c2403ce38fe74305d14454e5918796448c0f
+      - f68b6dfe59df7b910f6aa06d8f08c2403ce38fe74305d14454e5918796448c0f
+      - f68b6dfe59df7b910f6aa06d8f08c2403ce38fe74305d14454e5918796448c0f
+      - f68b6dfe59df7b910f6aa06d8f08c2403ce38fe74305d14454e5918796448c0f
+      - dbcf04a3c5358d5c3a9b530b1f7b75f7a45d7097ffece5a4cf0877cf4e9fadb3
+      - dbcf04a3c5358d5c3a9b530b1f7b75f7a45d7097ffece5a4cf0877cf4e9fadb3
+    public_live_replay_required: true
+  global_lsz_promotion:
+    spec_path: specs/phase4_global_difference_lsz_promotion_5pt.yaml
+    spec_raw_sha256: fc71e6bfbaacccb63cbd7079d354cd849e38347323bdd2bd74611b0013635917
+    spec_scientific_sha256: 09ed95874f49e10273bc01663b10feb7ec1253f49bfaab9f632f464a989c9079
+    module_path: src/autobcj_minireplay/phase4_global_difference_lsz_promotion.py
+    module_sha256: b464418777b050e9b5e4265be24746dfaa0d3dc9b8f096f612f329a5d154f117
+    cli_path: scripts/build_phase4_global_difference_lsz_promotion.py
+    cli_sha256: 8685708a9eb17b0bd863b6861206af4bd3469c10cb83b31728cc9cb523856c88
+    formal_root: artifacts/phase4-global-difference-lsz-promotion
+    objects_in_order:
+      - {type: Phase4GlobalDifferenceLSZGraphOriginProjector, sha256: 711d77efbe12a5f573e1c5b5c3c6fc25ca42bed119a784ea58b8519ff439f4c3, bytes_sha256: 0b7147f8bd9c7dab68c09a032ebc9a1d22fafea15112b21798736a425844725d}
+      - {type: Phase4GlobalDifferenceLSZPilotCertificate, sha256: 6326f500968889b9d7ad5094a3bbac44815357879b3cc9b152e113e0ed1fea84, bytes_sha256: a99feb231aefa2bbf103e648fb5f38ea754e388c1efb4d4e21ec0d2e8d9a6c05}
+      - {type: Phase4GlobalDifferenceLSZPromotionReady, sha256: 8c040d088c6e2ffa852bc583bf763bfc174eb36e2ec59164dbc767736453ac06, bytes_sha256: 713c15d71ed34b3478947c77b65ad5a2ac019a9a3db3cb2a9dd269e4e3b51bd5}
+      - {type: Phase4GlobalDifferenceLSZPromotionCleanReplay, sha256: 5247b6ed1db1cec87f4e222598eb403c75d0f61f41a3a0fe39b13370b6cd9498, bytes_sha256: ec10f01301bd3aabfc53f71046679531c899b777f6ef48879de7033054189571}
+    object_spec_hashes_in_order:
+      - ad8545283529cb88b3649bb4bd831153fb9e36ab2d578c16a27cc30d1aaaf634
+      - ad8545283529cb88b3649bb4bd831153fb9e36ab2d578c16a27cc30d1aaaf634
+      - 09ed95874f49e10273bc01663b10feb7ec1253f49bfaab9f632f464a989c9079
+      - 09ed95874f49e10273bc01663b10feb7ec1253f49bfaab9f632f464a989c9079
+    public_live_replay_required: true
+  inventory_promotion:
+    spec_path: specs/phase4_delta_graph_source_inventory_blocker_promotion_5pt.yaml
+    spec_raw_sha256: f4e252f8b2c6c98777145452d54972315e08242b4c9a2a9ef0c718da496d539f
+    spec_scientific_sha256: c7eabaf425bd0623538660b59e68e9f3332a48e29d88d8039fc727a8861775e0
+    module_path: src/autobcj_minireplay/phase4_delta_graph_source_inventory_blocker_promotion.py
+    module_sha256: 41b8ae5db84389bf9927186ac7f2647e19d22dd6c65ef5655bae94a3b5b7cd17
+    cli_path: scripts/build_phase4_delta_graph_source_inventory_blocker_promotion.py
+    cli_sha256: d6c55634b38b3e7bb3717cdac4cf32d69ce27081ff4a6d78aaffcc5972d93df0
+    formal_root: artifacts/phase4-delta-graph-source-inventory-blocker-promotion
+    objects_in_order:
+      - {type: Phase4DeltaGraphSourceInventoryExtensionTarget, sha256: 63be3e29068fd579dd76d5a70db63f67fa432aa367aa372435334859ea5f8046, bytes_sha256: 94aac67f42785694da2967ea7fa2d3047a3284838e44213718a5ff50a485044f}
+      - {type: Phase4DeltaGraphSourceInventoryBlockerPromotionReady, sha256: 0251a9e9310fe62b987bc25a6230350f8c3671092d729ec06a7662fba6313bbf, bytes_sha256: f4786ab295780567e2043f67749db2abd666715c6ef95d0d94bf125bf2c32c31}
+      - {type: Phase4DeltaGraphSourceInventoryBlockerPromotionCleanReplay, sha256: 54216afca5f7791bedaf5f573934397c04816f8a4f549de3fead8d33be479cae, bytes_sha256: d03734e903b50803ac16e169682efdf79f8f4a8f4e454a8ae8a92e49ecb583a5}
+    object_spec_hashes_in_order:
+      - c7eabaf425bd0623538660b59e68e9f3332a48e29d88d8039fc727a8861775e0
+      - c7eabaf425bd0623538660b59e68e9f3332a48e29d88d8039fc727a8861775e0
+      - c7eabaf425bd0623538660b59e68e9f3332a48e29d88d8039fc727a8861775e0
+    public_live_replay_required: true
+  kira_522_promotion:
+    spec_path: specs/phase4_symbolic_dynamic_kira_522_inventory_extension_promotion_5pt.yaml
+    spec_raw_sha256: f32a24cbc4ece19ca14256b1488c083cf8ea6bd5c6cbc118b93cc86f296017dd
+    spec_scientific_sha256: 577a4604ca25593dab3833f1efdc7a93281fdd986b3dbeb5846ece10ee844295
+    module_path: src/autobcj_minireplay/phase4_symbolic_dynamic_kira_522_inventory_extension_promotion.py
+    module_sha256: 57210cd7ffee4b6893af8f925a0f4b471fab180aa72366bb8634e5f4e0fc2f8c
+    cli_path: scripts/build_phase4_symbolic_dynamic_kira_522_inventory_extension_promotion.py
+    cli_sha256: e260a4c2171977f0594c9f4d23088ccbc5676f5f47758e209d2e53ff036ed854
+    formal_root: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion
+    objects_in_order:
+      - {type: Phase4SymbolicDynamicKira522RawEvidence, sha256: ff51c3a70542953137199d7b833951728e0cf7f8caba19de5c9d277bfed3d45f, bytes_sha256: f2afc39c222d2b946bbf3bc6be2b5d48aaeb61bc0859d59a4abdb1a0fb3c0031}
+      - {type: Phase4SymbolicDynamicKira522ReductionTable, sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40, bytes_sha256: 44cf8f56a905d37911b8b9d79be35c63b537ddcd7619b88243cfd79d48afeade}
+      - {type: Phase4SymbolicDynamicKira522Certificate, sha256: 833327e2ea6351f2c82ce843b5950a2ca9f28a2183213bd3316e930cbe6b60b3, bytes_sha256: 3e1ec6434e46bbaf19d340a5638f9e12aa27fcc136eab79bd4d69325f9094380}
+      - {type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionReady, sha256: df6c60a24fd27abbadcca20988a8796467b5cd1b98769fc074d39a37d886f1cd, bytes_sha256: 05ba5cc80d7800da6294a13f541c0c500e6719645e1a03eb5add9d5bafae7587}
+      - {type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionCleanReplay, sha256: ae76518c95f1d771dd911807af92efd544c5c2904be0e9df9d0147d8925b2605, bytes_sha256: 83f6ff9c5d385e0558185e255812e70763c0e8f9544312858fe809b543fb984a}
+    object_spec_hashes_in_order:
+      - f25939cb04b48f00c5e0dd7b19ac33a44e383bf9ea22775fd58a567dd7dc5c24
+      - f25939cb04b48f00c5e0dd7b19ac33a44e383bf9ea22775fd58a567dd7dc5c24
+      - f25939cb04b48f00c5e0dd7b19ac33a44e383bf9ea22775fd58a567dd7dc5c24
+      - 577a4604ca25593dab3833f1efdc7a93281fdd986b3dbeb5846ece10ee844295
+      - 577a4604ca25593dab3833f1efdc7a93281fdd986b3dbeb5846ece10ee844295
+    public_live_replay_required: true
+
+pilot_core:
+  module_path: src/autobcj_minireplay/phase4_delta_graph_source_matrix.py
+  module_sha256: 51d86c44fcfc94b3395b0943bbdc90183379b49823905e8c141dee4f1a373e46
+  reuse_only: [_live_graph_assembly, _point_payload, _run_profiles, _ring_endpoint, _direct_delta_master_polynomial]
+  old_472_payload_and_classification_forbidden: true
+  delta_oracle_term_count: 14
+  delta_oracle_coefficients_sha256: 8b54ea27dd1ce8b3aaa13ad68bf4c276477d64945dfee26778e21b0bd9927920
+  live_lift_and_routing:
+    graph_assembly_spec_path: specs/graph_color_assembly_5pt.yaml
+    graph_assembly_spec_raw_sha256: 7abfdcc10144b95fda1503663fd4af955b9954a21ce8885279239e176a216006
+    graph_assembly_spec_scientific_sha256: 48e53856b2c6049df98a0ee58d175bb94346c716c16dcb7238ce4cc6469d2bb4
+    graph_assembly_module_path: src/autobcj_minireplay/graph_color_assembly.py
+    graph_assembly_module_sha256: ebad7569e3693055e5086e68239709bb379f3705065ebaafc83240b586fefb69
+    graph_assembly_certificate_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+    integrand_polynomial_module_path: src/autobcj_minireplay/integrand_polynomial.py
+    integrand_polynomial_module_sha256: e15f7493ae8f2687c4025c80de4638d4953bdc196211d23d0cd6226cb5115bb2
+    routing_module_path: src/autobcj_minireplay/integrand_reduction_bridge.py
+    routing_module_sha256: 48b17cf8810e006f79cb6c6fb7547174ea4b460c452c5295081d5531f27e15b6
+    helicity_module_path: src/autobcj_minireplay/helicity_kinematics.py
+    helicity_module_sha256: b770fa0d641d979adc9c489421791a35b164aa55269b789fbbe1314c987974ee
+    descendant_lift_shape: [297, 120]
+    descendant_lift_rank: 120
+    descendant_lift_nonzero_entries: 2772
+    ring_channel_count: 12
+    natural_ring_routing_required: true
+    graph_origin_P_LSZ_precedes_scalarization: true
+  additional_direct_pins:
+    current_formula_path: src/autobcj_minireplay/current_formula.py
+    current_formula_sha256: 7a3fd2c66ba268979f92604deba813673e6fbe327b7ee3bca3e63b9e15326715
+    graph_registry_path: src/autobcj_minireplay/graph_color_registry.py
+    graph_registry_sha256: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25
+    finite_field_path: src/autobcj_minireplay/stage04i/finite_field.py
+    finite_field_sha256: 10fcd5131c513c338c9d490f39b2dd463d8f9e9f9b6e6755c7e3d1c2e55b0de5
+    symbolic_kira_path: src/autobcj_minireplay/symbolic_dynamic_kira_reduction.py
+    symbolic_kira_sha256: d58eb246618a69c36dc91dec95910dfa2db1bd94f694005d408d4ab20efd7015
+    dynamic_kira_path: src/autobcj_minireplay/dynamic_kira_reduction.py
+    dynamic_kira_sha256: b624c8d880d68edff56094653dafd69aaa7380b7d7b0c9b2a223765dac30b54f
+
+construction_profile:
+  profile_id: all_plus
+  helicities: [1, 1, 1, 1, 1]
+  manifest_path: artifacts/helicity-kinematics/artifacts/kinematics_point_manifest.json
+  manifest_raw_sha256: 96d9a842752ba9631c7f7836af4a571f5aa2182244ddf70f65996cc8089ea00e
+  manifest_content_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+  point_id: seed-3101-sheet-positive
+  prime: 1000033
+  attempt: 1
+  adjacent_invariants: {s12: 79969, s23: 915322, s34: 32710, s45: 465741, s51: 621609}
+  u_definition: u=D_spin-2
+  endpoints:
+    - {D_spin_ordinal: 0, endpoint_id: E0, u: 0, D_spin: 2}
+    - {D_spin_ordinal: 1, endpoint_id: E1, u: 1, D_spin: 3}
+  same_version_point_or_prime_retry_forbidden: true
+
+matrix_contract:
+  ring_order: [R_12345, R_12354, R_12435, R_12453, R_12534, R_12543, R_13245, R_13254, R_13425, R_13524, R_14235, R_14325]
+  shape: [12, 2, 522, 3]
+  route_order: [strict, B6, direct_delta]
+  ordered_inventory_count: 522
+  ordered_inventory_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+  symbolic_zero_count: 296
+  ordinary_nonzero_count: 226
+  coverage_precedes_classification: true
+  coverage_scope: per_ring_union_of_E0_and_E1_pre_cancellation_support
+  required_coverage_checks: 12
+  retain_522_zero_filled_rows_at_each_endpoint: true
+  per_source_difference_identity: C_strict-C_B6=C_direct_delta
+  required_source_identity_checks: 12528
+
+reduction_contract:
+  table_basis: exact_shifted_scalar_5pt_v2
+  master_order: [P5_Dplus2, B4_hat1, B4_hat2, B4_hat3, B4_hat4, B4_hat5, U2_13, U2_24, U2_35, U2_14, U2_25]
+  shape: [12, 2, 11, 3]
+  coefficient_field: GF(1000033)(d)
+  specialize_s12_s23_s34_s45_s51_retain_d: true
+  scalar_denominator_checks: 158
+  specialized_table_denominator_checks: 677
+  unique_canonical_expression_specializations: 327
+  independent_route_reductions: 3
+  canonical_normalization: gcd_cancel_then_monic_denominator
+  reduced_difference_identity: C_strict-C_B6=C_direct_delta
+  required_reduced_identity_checks: 264
+
+witness_contract:
+  answer_blind: true
+  ring_order: [R_12345, R_12354, R_12435, R_12453, R_12534, R_12543, R_13245, R_13254, R_13425, R_13524, R_14235, R_14325]
+  helicity_profile_order: [all_plus]
+  D_spin_endpoint_order: [E0, E1]
+  master_scan_order: [B4_hat1, B4_hat2, B4_hat3, B4_hat4, B4_hat5, P5_Dplus2, U2_13, U2_14, U2_24, U2_25, U2_35]
+  nonzero_definition: canonical_numerator_polynomial_in_d_is_nonzero
+  scan_only_after_full_source_and_reduced_identities: true
+  nonzero_implication: exact_good_reduction_nonzero_implies_characteristic_zero_rational_nonidentity
+  all_zero_action: emit_profile_expansion_blocker_no_P0_claim
+  no_next_witness_or_profile_in_same_version: true
+
+artifact_plan:
+  formal_root: artifacts/phase4-p2-gf-first-decision
+  object_order: [input_freeze, source_matrix, reduced_matrix, decision, READY, clean]
+  formal_object_count: 6
+  decision_type_answer_dependent: [Phase4P2GFDirectDeltaNonzeroWitness, Phase4P2GFAllZeroProfileExpansionBlocker]
+  content_addressed_create_once: true
+  root_last: true
+
+claim_boundary:
+  status: PHASE4_P2_GF_FIRST_DECISION_READY
+  GF_first_decision_complete: true
+  exact_Q_started: false
+  MI_evaluated: false
+  P0: false
+  P1: false
+  P2: false
+  integration_complete: false
+  strict_and_B6_prescription_equivalence: false
+  scientific_full_numerator_certificate: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase4_p2_gf_first_decision.py
+  module_sha256: e3fe31165ee9128eccffb1899b183ab34416833e8c2a4a424958022e773917f3
+  cli_path: scripts/build_phase4_p2_gf_first_decision.py
+  cli_sha256: 3d9c15c61f7791b517d02a96bdd7ebf6b72738550e720437ace12a47a57a30a6
+  test_path: tests/test_phase4_p2_gf_first_decision.py
+  test_sha256: 2ac00988bb6aa5cf3891cf732629e27d30fdb233de0fd6435b0449258db0b6ff
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution_gate:
+  no_store_live_proof_registered: true
+  registered_input_sha256: a8a90aa366084b41333edbacdc867c79bfa0143f0cf086d291d6552ab2c67d56
+  registered_source_matrix_sha256: 799e44ff3fc23d8d16264062060af04468b8665e23a43ee77bd014a74d2c5735
+  registered_reduced_matrix_sha256: 6651a679b76cc9015b3672c635c5c982c1ff9f3acb7146c81ab94e5a7dbc1905
+  registered_decision_type: Phase4P2GFDirectDeltaNonzeroWitness
+  registered_decision_sha256: e4672be7548cb5d5da61219857c3f6b81c598a3a9ce3b90fca3d960629651fd4
+  registered_READY_sha256: 10130b1b0588eb8867493cba0513c136ca5ef7b003f4b89093a3325adc05bce9
+  registered_clean_sha256: 3aa43268cfaa2251faef51e6150ba32520abac9e47e5e7426c71a7760213acdf
+  formal_artifact_write_authorized: true
+  profile_parallel_workers: 12
+  table_specialization_workers: 12
+  reduction_parallel_workers: 12
+  upstream_replays_parallel: true

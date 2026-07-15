@@ -1,0 +1,102 @@
+schema_version: 1
+stage_id: 5pt-phase4-global-difference-lsz-promotion-v1
+scope: formal_pair_bridged_copy_of_frozen_global_difference_LSZ_projector_only
+
+source_closure:
+  spec_path: specs/phase4_global_difference_lsz_5pt.yaml
+  spec_raw_sha256: cf30abe61b0ac860142dcfbc65fadb3c094f63d0c721959d90a31d17c38d1d28
+  spec_scientific_sha256: ad8545283529cb88b3649bb4bd831153fb9e36ab2d578c16a27cc30d1aaaf634
+  module_path: src/autobcj_minireplay/phase4_global_difference_lsz.py
+  module_sha256: c4512dd0069de9eaebbaea80fa79bc1f01dae8ebe00fe643ed3de76d90c1c273
+  cli_path: scripts/build_phase4_global_difference_lsz.py
+  cli_sha256: 1df71ffd739d132979f6dcec45f6b5a4487f081d2942d6179a97e18f8209d82e
+  test_path: tests/test_phase4_global_difference_lsz.py
+  test_sha256: 61d079b4fd23976f44e5e88ccca8f184b412aa729ac744a731f8915cb47d3d4e
+  projector_bytes_sha256: 0b7147f8bd9c7dab68c09a032ebc9a1d22fafea15112b21798736a425844725d
+  projector_sha256: 711d77efbe12a5f573e1c5b5c3c6fc25ca42bed119a784ea58b8519ff439f4c3
+  certificate_bytes_sha256: a99feb231aefa2bbf103e648fb5f38ea754e388c1efb4d4e21ec0d2e8d9a6c05
+  certificate_sha256: 6326f500968889b9d7ad5094a3bbac44815357879b3cc9b152e113e0ed1fea84
+  clean_bytes_sha256: 4ff12eedac6cdb22ffe5bd8b919392e82cf45954e309152571c5997fa922d01f
+  clean_sha256: 4d0b6d2968c7a0863e8873e768b75ab1f08c5e0c0c63938fd9279fdee4b6c8ba
+  source_scratch_object_count: 3
+  old_formal_root_must_remain_absent: artifacts/phase4-global-difference-lsz
+
+pair_promotion_closure:
+  spec_path: specs/phase4_b6_reference_pair_promotion_5pt.yaml
+  spec_raw_sha256: 159fdaefc12c9f8459a44690410deb540744253f2ff8a5959a65c337638cfb2e
+  spec_scientific_sha256: dbcf04a3c5358d5c3a9b530b1f7b75f7a45d7097ffece5a4cf0877cf4e9fadb3
+  module_path: src/autobcj_minireplay/phase4_b6_reference_pair_promotion.py
+  module_sha256: c4108a749c18a08868af014de2d619e51b5c16e9cd64ae01472599c6049b2b5d
+  cli_path: scripts/build_phase4_b6_reference_pair_promotion.py
+  cli_sha256: 5fb9e81866c1a8fce2896956003021bc5bf1d5f112684d2e14dd85e29f9d7b90
+  test_path: tests/test_phase4_b6_reference_pair_promotion.py
+  test_sha256: ef972563623f2700bac035d656e8723333f96534d23003effc709640bdea1b5c
+  formal_root: artifacts/phase4-b6-reference-pair-promotion
+  formal_object_count: 6
+  READY_sha256: e4a0ee4ce558cff963c196bf5dec16757166f99ed9d6b2975262ad75b9d7eb88
+  READY_bytes_sha256: d02be16ab64c832cd8d5e71ef42642a8e4158ef1365107046a381ec4d579948e
+  clean_sha256: a9d55ae446ee4f4111d8123d37bd9fb658deb2c73f381280b85dbdabab26e926
+  clean_bytes_sha256: 72e84f6e5c5607922084ae11601514e0a4e8396e1dac25af3907301fcb982255
+
+live_proof_contract:
+  public_source_clean_replay_required_before_every_READY: true
+  public_pair_promotion_replay_required_before_every_READY: true
+  hash_only_or_clean_only_promotion_forbidden: true
+  source_scratch_bytes_and_mtimes_unchanged: true
+  pair_formal_bytes_and_mtimes_unchanged: true
+  copy_projector_and_certificate_byte_identical: true
+  historical_source_blocked_flags_preserved: true
+  graph_origin_domain_dimension: 192
+  global_rank: 117
+  global_kernel_dimension: 75
+  ring_channel_count: 12
+  per_ring_rank: 31
+  per_ring_kernel_dimension: 25
+  helicity_independent: true
+  idempotent: true
+
+artifact_plan:
+  formal_root: artifacts/phase4-global-difference-lsz-promotion
+  copied_source_types_in_order:
+    - Phase4GlobalDifferenceLSZGraphOriginProjector
+    - Phase4GlobalDifferenceLSZPilotCertificate
+  READY_type: Phase4GlobalDifferenceLSZPromotionReady
+  clean_type: Phase4GlobalDifferenceLSZPromotionCleanReplay
+  formal_object_count: 4
+  root_last_order: [projector, source_certificate, READY, clean]
+  content_addressed_create_once: true
+  source_clean_is_live_evidence_not_copied: true
+  downstream_consumes_only_promotion_root: true
+
+claim_boundary:
+  status: PHASE4_GLOBAL_DIFFERENCE_LSZ_PROMOTED_READY
+  only_frozen_global_difference_LSZ_projector_promoted: true
+  formal_pair_prerequisite_supplied_by_distinct_promotion: true
+  historical_source_blocked_flags_preserved: true
+  formal_projector_promotion_complete: true
+  P_LSZ_global_difference_observable_well_defined: true
+  raw_unregulated_graph_sum_equivalence: false
+  strict_and_B6_prescription_equivalence: false
+  source_comparison_started: false
+  Kira_or_IBP_opened: false
+  integration_complete: false
+  P0: false
+  P1: false
+  P2: false
+  scientific_full_numerator_certificate: false
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase4_global_difference_lsz_promotion.py
+  module_sha256: b464418777b050e9b5e4265be24746dfaa0d3dc9b8f096f612f329a5d154f117
+  cli_path: scripts/build_phase4_global_difference_lsz_promotion.py
+  cli_sha256: 8685708a9eb17b0bd863b6861206af4bd3469c10cb83b31728cc9cb523856c88
+  test_path: tests/test_phase4_global_difference_lsz_promotion.py
+  test_sha256: 2ec1fd349811e59f199140d961cda1eddbeac656a0afd878f9b9322c54279497
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+execution_gate:
+  no_store_live_proof_registered: true
+  registered_READY_sha256: 8c040d088c6e2ffa852bc583bf763bfc174eb36e2ec59164dbc767736453ac06
+  registered_clean_sha256: 5247b6ed1db1cec87f4e222598eb403c75d0f61f41a3a0fe39b13370b6cd9498
+  formal_artifact_write_authorized: true

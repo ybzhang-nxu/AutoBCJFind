@@ -1,0 +1,119 @@
+schema_version: 1
+stage_id: 5pt-layered-full-numerator-sealed-validation-v1
+
+source_pins:
+  base_solver:
+    path: src/autobcj_minireplay/layered_full_numerator_solver.py
+    raw_sha256: 4fb27c1bcf6586596ea7047123b843c62a8efc330834109a25b631d2499ca1ae
+  production_runner:
+    path: src/autobcj_minireplay/layered_full_numerator_production.py
+    raw_sha256: b588ea9d90bf349f25c014dec29c6cd9688a473b8350b17c30616663dfae4616
+  Q_lift:
+    path: src/autobcj_minireplay/layered_qds_affine_lift.py
+    raw_sha256: decdaf870f60400c2d0b2541965a38369ab8770831be2d6596d61130771b9369
+  sealed_validation:
+    path: src/autobcj_minireplay/layered_sealed_validation.py
+    raw_sha256: 05e47ac0ae829614129a38cfec22ee42f30f5ae9105f2f716e5f9b1dc9e4f306
+  artifact_dag:
+    path: src/autobcj_minireplay/artifact_dag.py
+    raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  rational_reconstruction:
+    path: src/autobcj_minireplay/rational_reconstruction.py
+    raw_sha256: 6cc42eb62bf62421d17c32e687590f83973805f75846b57d9a6d1cfc1b0b8d63
+  runner_script:
+    path: scripts/run_layered_sealed_validation.py
+    raw_sha256: 244f202e48b253b3b0cf7c566154bbda9f2482f08c6ada27a3f7fcb4b2409d85
+
+frozen_upstream:
+  base_stage_spec_path: specs/layered_full_numerator_solver_5pt.yaml
+  base_stage_spec_raw_sha256: 8afb58e12fc095a542eab03218f4933b324980b08c3136a22de99921d99865df
+  base_stage_spec_sha256: a545d3e0a9624c060dfae645fb25eee0bf2c4640b59034680931649ab4ac620e
+  production_batch_manifest_sha256: 7dc3490963dbb92a35c8ac67572b3a11783ccb4e79e5aa814cd18da38871a98a
+  Q_lift_stage_spec_path: specs/layered_qds_affine_lift_5pt.yaml
+  Q_lift_stage_spec_raw_sha256: 7ee57e7608661f46d183c48796fc818ba21307def6884a56549e531070b232af
+  Q_lift_stage_spec_sha256: 3645380f23d5469661575a4e3af9b7c87fbcaa039329b45ab1536c46d9f394c0
+  Q_lift_manifest_sha256: cd7734387060b8423ed6092970ab90e0f8289b05ddfe4e71290af70951f12f3e
+  Q_lift_clean_replay_sha256: a5c627449f5a8c9367eff41302b746fed3ba2d7c845354c8885116e2410f38ab
+  Q_lift_rational_vector_sha256s_sha256: 13d1ef9f70ec9b5e6a165f39fe29309b86efbe4af9ed2f39f35caa10e089f403
+  Q_lift_dense_rational_vector_sha256s_sha256: e03628c08385c63a3d7269e79ae90f4907864a7ebe5104a19af52645b1590795
+  candidate_upstream_sha256s:
+    - d6d7887d4010181c186c61b6f476e94604e8c8186f3b816cb69daea31fd18a90
+    - a4fa776faef5afe324c75dba7841954c7f1ae3117bf3d3889a227c426c6b174d
+    - 14a77f40ed8a337bd4b14c7685c2b2af4260ce9ab53235f61c1be23509e079d8
+    - 44f9c42a63f7977a6c899accf310d0863e7844cbf150c74cd95360f9d403f26f
+    - 408b60483bbb364323794b830124a904e6520fbd55793992eb2a55d13b6b71f1
+    - dfe923262471cb7eeb69cf57ca18f02f6c2ba825c452be90c814c25275552c46
+    - d5c33a1505bd79756c10b399756bdd13807e3542e291568a7aeb120e0342cd7e
+    - 27cfbc2c0d190e8bafc64881f33f9629475d5c8b5b1550ebf73d83cd0dc830ea
+    - 52a7f6e6260eedb3de3bf7c5145620863ed8d1d03641640034b86e72ecfd30b7
+    - 6bb104dc6c3899ec3d91c2b1cce68c108008bf550eeb77d7483c814dc24d18fb
+    - ac7e40dce2e11d31ef984efcb95a47949c932a63490ea878074201f7178f9c40
+    - 6e72a7292a5695576db563a67bc1bc042dbab5db2c6863af4f499c5fd50b9cd3
+  candidate_upstream_sha256s_sha256: 7ebfcd1e4e089eaa535d52706d8ee416b488f3410bf8a53970e470b24b6503b3
+  canonical_rational_candidate_sha256: 511b71a13d268f504de8d9c5ac923cb47d30071e2ca44178af183fc27730a81a
+
+sealed_schedule:
+  validation_prime_order: [2000081, 3000017]
+  base_plan_validation_task_count: 8
+  base_plan_validation_profile_cell_count: 24
+  base_plan_sealed_validation_tasks_sha256: 1852b372cc307c2d13335141804ddf84047d60ef5a8acd097c883a929e061225
+  layers: [M, B, T, D]
+  physical_topology_count_per_job: 13
+  fresh_samples_per_physical_topology: 2
+  fresh_sample_group_count_per_job: 26
+  fresh_sample_group_count_total: 208
+  RHS_per_shared_row: 3
+  logical_RHS_evaluation_count_total: 624
+  sealed_seed_namespace: layered-full-numerator-sealed-holdout-v1
+  maximum_bad_point_attempts_per_fixed_sample: 128
+  fixed_prime_skip_or_replacement: false
+  D_spin_12_is_fresh_holdout: true
+
+residual_contract:
+  particular_equation: A*x(D_spin)=b_for_all_three_RHS
+  kernel_equation: A*K_i=0_for_all_207_canonical_directions
+  particular_check_count_total: 624
+  kernel_check_count_total: 43056
+  Q_lift_rationals_mapped_to_validation_prime_without_reconstruction: true
+  same_shared_row_used_for_three_RHS: true
+
+content_addressed_storage:
+  CAS_subdirectory: sealed-validation-cas
+  base_cache_subdirectory: sealed-validation-base-cache/T2-cut-objects
+  shared_row_subdirectory: sealed-validation-base-cache/shared-orbit-rows
+  bad_point_artifact_type: LayeredSealedValidationBadPoint
+  authorization_artifact_type: LayeredSealedValidationAuthorization
+  T2_binding_artifact_type: LayeredSealedValidationT2Binding
+  row_binding_artifact_type: LayeredSealedValidationRowBinding
+  group_result_artifact_type: LayeredSealedValidationGroupResult
+  job_result_artifact_type: LayeredSealedValidationJobResult
+  batch_manifest_artifact_type: LayeredSealedValidationBatchManifest
+  clean_replay_artifact_type: LayeredSealedValidationCleanReplay
+  blocker_artifact_type: LayeredSealedValidationBlocker
+  batch_blocker_artifact_type: LayeredSealedValidationBatchBlocker
+  create_once_atomic_hardlink: true
+  persist_dense_row_per_D_spin: false
+
+execution:
+  outer_process_workers: 8
+  child_thread_count: 1
+  FLINT_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  runtime_profile_excluded_from_scientific_hash: true
+  default_verifier_always_live_replays_Q_lift_and_all_208_groups: true
+
+hard_blocks:
+  validation_may_open_before_default_live_Q_lift_replay: false
+  validation_rows_participate_in_solve_CRT_gauge_pivot_or_bounds: false
+  validation_sample_generation_consumed_training_seed_namespace: false
+  upstream_Q_lift_gate_replayed_reconstruction_training_namespace: true
+  S_layer_opened: false
+  known_numerator_formula_or_benchmark_accessible: false
+
+claim_boundary:
+  allowed_status: SEALED_VALIDATION_MBTD_PASSED_S_PENDING
+  Q_lift_remains_affine_with_kernel_dimension: 207
+  S_layer_opened: false
+  known_numerator_formula_or_benchmark_consumed: false
+  scientific_full_numerator_certificate: false

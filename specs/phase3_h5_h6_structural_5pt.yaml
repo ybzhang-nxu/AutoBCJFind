@@ -1,0 +1,128 @@
+schema_version: 1
+stage_id: 5pt-phase3-h5-h6-algebraic-structural-prerequisite-v1
+scope: answer_blind_nonintegrated_D5_parity_and_full_color_affine_assembly_contract
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h5_h6_structural.py
+  module_sha256: fa0f57b1c5a9058a586608c5be6ee59b23a8da99c09f9d45f8eacb2c1516bdad
+  script_path: scripts/build_phase3_h5_h6_structural.py
+  script_sha256: bb3337a0117f8c5e389fd551f1193e267df7ef03fab841a29d29f307c1def246
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  full_basis_evaluator_path: src/autobcj_minireplay/full_basis_evaluator.py
+  full_basis_evaluator_sha256: 6fb70039ac22700c2651a13a6eb7188347daeaab7c97eb4b19abe2a7167cf7f7
+  frozen_solver_path: src/autobcj_minireplay/layered_full_numerator_solver.py
+  frozen_solver_sha256: 4fb27c1bcf6586596ea7047123b843c62a8efc330834109a25b631d2499ca1ae
+  color_projection_path: src/autobcj_minireplay/color_projection.py
+  color_projection_sha256: 459d4dff01b5aa7fb57d5e58dcac7afbf5e22baf17b04594b704036fca5f5bfb
+  graph_color_registry_path: src/autobcj_minireplay/graph_color_registry.py
+  graph_color_registry_sha256: 575f85132633fd7c75c3a40424cee027d85728576598c353034bc37824ae7c25
+
+upstream:
+  frozen_solver_stage_spec_path: specs/layered_full_numerator_solver_5pt.yaml
+  frozen_solver_stage_spec_raw_sha256: 8afb58e12fc095a542eab03218f4933b324980b08c3136a22de99921d99865df
+  frozen_solver_stage_spec_sha256: a545d3e0a9624c060dfae645fb25eee0bf2c4640b59034680931649ab4ac620e
+  full_basis_bundle_path: artifacts/full_basis_quotient_bundle.json
+  full_basis_bundle_sha256: d58589b746e3031133c04391ec583612385c17a89cceec02d1d532089ba38954
+  full_basis_certificate_path: artifacts/full-basis-quotient/certificates/FullBasisQuotientCertificate.json
+  full_basis_certificate_sha256: 3cc2bdd9ee314675c9eb06f50b98cee83a5a263e7b30ec9ba1964cb9718ef8a0
+  full_basis_spec_sha256: 0f0c4878fd57083e260a865fc4df4ee2db1025e921a75d9e04b800ce68cbd895
+  basis_interface_path: artifacts/full-basis-quotient/dag/basis_interface.json
+  basis_interface_sha256: 86b3adc508284aa4cba5d47868d6663f0fbdb18666824bc0a88d7a9f5e18372b
+  basis_columns_sha256: 0a928c9c26d7bf360a8045a90315a8d0bcf1cb48f6a819866418eb7503234192
+  evaluator_audit_path: artifacts/full-basis-quotient/dag/evaluator_audit.json
+  evaluator_audit_sha256: cd3d499556d78ce7d29bada60b3a01c4b7e57c50f76eb9e3476c985bd427314c
+  evaluator_profiles_sha256: 05c35c4c7c70361e79bdb872ab521223feef0337902d468f5adbd160aa0d5cbe
+  orbit_coordinates_sha256: 789f05b67ddb8fb33bb215e9c28f9c9c34833af0d1c65c30fb122b948f8e48c3
+
+  Q_lift_root: artifacts/layered-full-numerator/reconstruction-production-v1/qds-affine-cas
+  Q_lift_manifest_path: artifacts/layered-full-numerator/reconstruction-production-v1/qds-affine-cas/LayeredQDsAffineLiftManifest/cd7734387060b8423ed6092970ab90e0f8289b05ddfe4e71290af70951f12f3e.json
+  Q_lift_manifest_sha256: cd7734387060b8423ed6092970ab90e0f8289b05ddfe4e71290af70951f12f3e
+  Q_lift_clean_replay_path: artifacts/layered-full-numerator/reconstruction-production-v1/qds-affine-cas/LayeredQDsAffineLiftCleanReplay/a5c627449f5a8c9367eff41302b746fed3ba2d7c845354c8885116e2410f38ab.json
+  Q_lift_clean_replay_sha256: a5c627449f5a8c9367eff41302b746fed3ba2d7c845354c8885116e2410f38ab
+  Q_lift_spec_sha256: 3645380f23d5469661575a4e3af9b7c87fbcaa039329b45ab1536c46d9f394c0
+
+  regular_map_certificate_path: artifacts/full-basis-regular-integrand-map/FullBasisRegularIntegrandMap/c274fd7515eacb0799a40da049cbd62ead497aaf4ffdb23a3a647f14a78de43e.json
+  regular_map_certificate_sha256: c274fd7515eacb0799a40da049cbd62ead497aaf4ffdb23a3a647f14a78de43e
+  regular_map_clean_replay_path: artifacts/full-basis-regular-integrand-map/FullBasisRegularIntegrandMapCleanReplay/e430d60dd55d4c9121e111fef5152d4334e4c0f47f97f3c0660696bbe5da5f91.json
+  regular_map_clean_replay_sha256: e430d60dd55d4c9121e111fef5152d4334e4c0f47f97f3c0660696bbe5da5f91
+  regular_map_spec_sha256: 902b0c285e3354ce055bb226285442f48b7d04a22516e081cc7d3879f212f384
+  graph_inventory_path: artifacts/full-basis-regular-integrand-map/FullBasisRegularGraphRouteInventory/7a70b4e14db9b85ee50750fec38851b9ce5815e20c8d1718b774af3fd35cd8cd.json
+  graph_inventory_sha256: 7a70b4e14db9b85ee50750fec38851b9ce5815e20c8d1718b774af3fd35cd8cd
+  orbit_inventory_path: artifacts/full-basis-regular-integrand-map/FullBasisOrbitDescriptorInventory/10923ffeb10520f27be31dd28a811966b1d6c8db7b426004d36ac52abaefd11d.json
+  orbit_inventory_sha256: 10923ffeb10520f27be31dd28a811966b1d6c8db7b426004d36ac52abaefd11d
+  support_inventory_path: artifacts/full-basis-regular-integrand-map/FullBasisContactSupportInventory/006c62987746243feefd281dfcbff71deb59f3b18b853544edb063906e4043f1.json
+  support_inventory_sha256: 006c62987746243feefd281dfcbff71deb59f3b18b853544edb063906e4043f1
+
+  color_projection_certificate_path: artifacts/color-projection/color_projection_certificate.json
+  color_projection_certificate_sha256: 507891fcbd09dadeb22e0a0ab560600d4b274489682ee0ef27523cbb1b62b91b
+  color_projection_spec_sha256: c7cd205291716f2a4bafe58114bf45eb8a1b7801ba814da96789da5a59306a3b
+  graph_registry_sha256: 53952a1c42be539dfb90fee221d059dfb198fea543f8a03ca7b3ac3166883066
+
+H5_contract:
+  standard_column_count: 10724
+  active_required_character_orbit_count: 1127
+  active_standard_member_count: 10463
+  forced_zero_orbit_count: 53
+  forced_zero_standard_member_count: 261
+  required_character: {cyclic: 1, rooted_reflection: -1}
+  group_relations: [C5_equals_identity, R2_equals_identity, R_C_R_equals_C_inverse]
+  routes:
+    canonical: {master_word: [0, 1, 2, 3, 4], loop_orientation: 1, loop_shift_coefficients: [0, 0, 0, 0, 0]}
+    C: {master_word: [1, 2, 3, 4, 0], loop_orientation: 1, loop_shift_coefficients: [1, 0, 0, 0, 0]}
+    C2: {master_word: [2, 3, 4, 0, 1], loop_orientation: 1, loop_shift_coefficients: [1, 1, 0, 0, 0]}
+    R: {master_word: [0, 4, 3, 2, 1], loop_orientation: -1, loop_shift_coefficients: [-1, 0, 0, 0, 0]}
+  live_profile_ids:
+    - GF1000033_Dmom4_Dpol6_Dl6_Ds8
+    - GF1000121_Dmom4_Dpol8_Dl8_Ds10
+  parity_isometry:
+    formula: P(x0,x1,x2,x3,x4,...)=x3,-x1,-x2,x0,x4,...
+    involution: true
+    determinant: -1
+    preserves_split_signature_metric: true
+    acts_on: [momenta, polarizations, loop_momentum]
+  affine_coordinate_count: 1127
+  affine_vector_count: 209
+  affine_intercept_count: 1
+  affine_slope_count: 1
+  canonical_kernel_direction_count: 207
+  dense_expansion_matrix_serialized: false
+
+H6_contract:
+  graph_count: 297
+  graph_to_ring_shape: [297, 12]
+  graph_to_ring_rank: 12
+  graph_to_ring_zero_rows: 105
+  jacobi_triplet_count: 265
+  ring_to_reduced_trace_shape: [12, 22]
+  single_trace_count: 12
+  double_trace_count: 10
+  single_trace_block: ordered_identity_12
+  reduced_trace_rank: 12
+  arbitrary_ring_double_trace_relation_count: 10
+  arbitrary_ring_relation_exact_check_count: 120
+  precomputed_relation_crosscheck_sha256: 06506c82e213c3e7e9e1d694f5549407d767c606362459baf220141a3dfaf5a5
+  explicit_SU2_sample_count: 12
+  explicit_SU2_ring_rank: 6
+  explicit_SU3_sample_count: 16
+  explicit_SU3_ring_rank: 12
+  full_color_dense_matrix_serialized: false
+
+artifact_plan:
+  H5_certificate_type: Phase3H5D5ParityAffineInterfaceCertificate
+  H6_certificate_type: Phase3H6FullColorAffineAssemblyContract
+  bundle_type: Phase3H5H6StructuralBundle
+  clean_replay_type: Phase3H5H6StructuralCleanReplay
+  content_addressed_create_once: true
+
+claim_boundary:
+  status: H5_H6_ALGEBRAIC_INTEGRAND_COLOR_STRUCTURAL_PREREQUISITE_ONLY
+  H5_final_hard_gate_complete: false
+  H6_final_hard_gate_complete: false
+  IBP_reduction_complete: false
+  integration_complete: false
+  helicity_amplitudes_computed: false
+  full_numerator_scientific_certificate: false
+  S_layer_complete: false
+  factorization_limits_verified: false
+  known_amplitude_targets_consumed: false

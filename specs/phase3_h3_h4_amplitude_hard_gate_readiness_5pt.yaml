@@ -1,0 +1,256 @@
+schema_version: 1
+stage_id: 5pt-phase3-h3-h4-amplitude-hard-gate-readiness-v1
+status: BLOCKED_ON_H3_H4_SOURCE_TO_522_11MI_AND_COMPLEX_MASTER_EVALUATION
+scope: answer_blind_readiness_audit_for_frozen_adjacent_and_nonadjacent_MHV_hard_gate
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h3_h4_amplitude_hard_gate_readiness.py
+  module_sha256: 19b58b8aa3160518ac1a4cd5f7872ccb083fe21497a6b2137ee6fc6f74e2ae73
+  script_path: scripts/build_phase3_h3_h4_amplitude_hard_gate_readiness.py
+  script_sha256: dc17e6dc3a01117d5cec2ce1408912aeabcfaffa717ecdeacd0b520088ff22bd
+  test_path: tests/test_phase3_h3_h4_amplitude_hard_gate_readiness.py
+  test_sha256: 8ee3dac2c9629661b6584f2b842ae9f3d6b9f7faaa1b9a171d029cbe7c03731c
+  documentation_path: docs/PHASE3_H3_H4_AMPLITUDE_HARD_GATE_READINESS.md
+  documentation_sha256: 7a008f7050eaa535398cb7af0b5d63eebe23295242a3476df26962d36de5cb23
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  current_streaming_path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py
+  current_streaming_sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4
+  current_theorem_spec_path: specs/phase3_h1_h2_current_formula_rational_function_theorem_5pt.yaml
+  current_theorem_spec_raw_sha256: 3e32e77152e17d009454873152e6e670cafe06bba9223892b10b8e78de73d2ad
+  scalar_adapter_path: src/autobcj_minireplay/scalar_integrals.py
+  scalar_adapter_sha256: 032b172ea8e5ebef0980174a1b0d49bf03fc716d6c3933979179afd900072eac
+  qcdloop_adapter_source_path: scripts/qcdloop_eval.cc
+  qcdloop_adapter_source_sha256: 3c810a66f01a5e87a5a24cfbfdb1b58cf2f1315f2396d0f076350ea2422d5045
+  forbidden_production_imports:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+
+read_boundary:
+  readiness_inspection_only: true
+  external_target_module_read: false
+  external_target_value_read: false
+  external_target_payload_read: false
+  post_freeze_target_artifact_read: false
+  q5_pre_target_manifest_read: true
+  prior_closed_benchmark_certificate_metadata_read: true
+  candidate_numerator_or_Q_lift_map_read: false
+  amplitude_or_MI_vector_recomputed: false
+  Kira_or_IBP_recomputed: false
+  scalar_backend_executed: false
+  formal_CAS_written: false
+  target_first_read_order_preserved: true
+
+frozen_validation_protocol:
+  selection_artifact_root: artifacts/phase3-h1-h4-validation-protocol-selection
+  selection_spec_sha256: 928f1434467f26a7085952588b162cf5aebb0090ca18c9e4700d425f4b82f1f6
+  selection_type: Phase3H1H4ValidationProtocolSelection
+  selection_sha256: 846271db7ba711ebb7d4c78c3d426cd1853834a8a69c5a006149a88d4e54d9fa
+  selection_bundle_type: Phase3H1H4ValidationProtocolSelectionBundle
+  selection_bundle_sha256: 7cb45fe84c6d4a65fed81f8bafabc46f8ee09dd37212752a932883ef89eef9e8
+  selection_clean_type: Phase3H1H4ValidationProtocolSelectionCleanReplay
+  selection_clean_sha256: ab364043ab2e31fb18df5654aea54b34cb55c8a57e6c2fe8464f5169031405b9
+  complex_base_count: 5
+  extra_parity_record_count: 2
+  physical_request_count: 5
+  no_retry_or_reselection: true
+
+  physical_artifact_root: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path
+  physical_spec_sha256: 4618d1963742377d0c628ee4ba4ce7951896a03a586fc720403e56996dd6cceb
+  physical_type: Phase3H1H4Physical2to3PlusI0Path
+  physical_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_clean_type: Phase3H1H4Physical2to3PlusI0PathCleanReplay
+  physical_clean_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+  physical_materialized_count: 5
+  kinematic_factor_path_count: 75
+  Gram_path_count: 5
+
+  composition_artifact_root: artifacts/phase3-h1-h4-validation-physical-gate-composition
+  composition_spec_sha256: f9e5fcc7dbfdaed2e5196fe09f19fb154f81a97eee72c556b0566e3139f4afdd
+  composition_type: Phase3H1H4ValidationPhysicalGateComposition
+  composition_sha256: 5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8
+  composition_clean_type: Phase3H1H4ValidationPhysicalGateCompositionCleanReplay
+  composition_clean_sha256: 52917bdb32db019babab2e5461d7c463c3479b40a310ce138c6566f3fec0fcf8
+  physical_point_branch_gate: true
+  candidate_MI_frozen: false
+  residue_gate_executed: false
+  spurious_pole_cancellation_verified: false
+  H3_H4_amplitude_finite_gate: false
+
+prior_mhv_benchmarks:
+  adjacent_gate1b:
+    certificate_path: artifacts/gate1b-completion/certificates/Gate1bCompletionCertificate.json
+    certificate_type: Gate1bCompletionCertificate
+    certificate_spec_sha256: 79c0869f4e41336310060a52fe8d8f4a3fd022bfbb9d20e9fbc89f6a050dc3fa
+    certificate_sha256: 2f30b7e52c80cc238778fc6e730d31ec9fff96b0c6c382ed01f2a5a9d3c00db3
+    gate1b_complete: true
+    function_level_MHV_finite_reconstruction_complete: false
+    non_Euclidean_branch_complete: false
+  nonadjacent_q5:
+    pre_target_manifest_path: artifacts/nonadjacent_mhv_euclidean_finite_benchmark_pre_target_bundle.json
+    pre_target_manifest_type: artifact_bundle_manifest
+    pre_target_manifest_spec_sha256: 55d9c526ceb3d0af1ab13c2c8a9f89eeee07265ddd6d900652971e3fcd2d8f12
+    pre_target_manifest_sha256: 67605b4deb8c009055a7ba11fb0572b19eb3e6097c1bc63daa2ca65345ea1730
+    certificate_path: artifacts/nonadjacent-mhv-euclidean-finite-benchmark/certificates/NonadjacentMHVEuclideanFiniteBenchmarkCertificate.json
+    certificate_type: NonadjacentMHVEuclideanFiniteBenchmarkCertificate
+    certificate_spec_sha256: 55d9c526ceb3d0af1ab13c2c8a9f89eeee07265ddd6d900652971e3fcd2d8f12
+    certificate_sha256: 8828ee54e59690861b9eaac8e4d7f25ca59f55893ab3e52d51ac4ad37e2bb901
+    point_level_Euclidean_FDH_HV_complete: true
+    function_level_reconstruction_complete: false
+    non_Euclidean_branch_verified: false
+    shifted_pentagon_coefficient_reconstructed_over_Q: false
+  reuse_boundary:
+    prior_points_may_not_replace_any_frozen_new_point: true
+    point_level_precedents_only: true
+    five_physical_point_hard_gate_discharged: false
+    H3_H4_function_level_gate_discharged: false
+
+affine_472_profile_evidence:
+  artifact_root: artifacts/full-basis-affine-particular-symbolic-kira-reduction-matrix-promotion
+  spec_sha256: 59b6910f826ab5e3da15f450ab24e5682e059f3a04aea1ad0b0f27e33fd8fd12
+  ready_type: FullBasisAffineParticularSymbolicKiraReductionMatrixPromotionReady
+  ready_sha256: e16f78464be0046060daa722d4a67d8b6a691df0f1cc60c84176484304ff93ee
+  clean_type: FullBasisAffineParticularSymbolicKiraReductionMatrixPromotionCleanReplay
+  clean_sha256: a76fee870b8dc1d325dbc913cedf06480c555ba800e151edf96dbb32298b1ec7
+  finite_profile_count: 16
+  includes_H3_and_H4_at_two_primes_and_two_parity_sheets: true
+  source_count_per_vector: 472
+  canonical_shifted_master_count: 11
+  affine_intercept_and_slope_reduced_to_11_MI_pairs: true
+  master_integrals_evaluated: false
+  partial_amplitude_assembled: false
+  direct_reuse_for_frozen_5_complex_5_physical_2_parity_suite: false
+
+promoted_522_reduction:
+  artifact_root: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion
+  source_spec_sha256: f25939cb04b48f00c5e0dd7b19ac33a44e383bf9ea22775fd58a567dd7dc5c24
+  promotion_spec_sha256: 577a4604ca25593dab3833f1efdc7a93281fdd986b3dbeb5846ece10ee844295
+  table_type: Phase4SymbolicDynamicKira522ReductionTable
+  table_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  certificate_type: Phase4SymbolicDynamicKira522Certificate
+  certificate_sha256: 833327e2ea6351f2c82ce843b5950a2ca9f28a2183213bd3316e930cbe6b60b3
+  ready_type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionReady
+  ready_sha256: df6c60a24fd27abbadcca20988a8796467b5cd1b98769fc074d39a37d886f1cd
+  clean_type: Phase4SymbolicDynamicKira522InventoryExtensionPromotionCleanReplay
+  clean_sha256: ae76518c95f1d771dd911807af92efd544c5c2904be0e9df9d0147d8925b2605
+  source_count: 522
+  frozen_472_count: 472
+  promoted_extension_count: 50
+  symbolic_zero_count: 296
+  ordinary_nonzero_count: 226
+  master_count: 11
+  output_basis_id: exact_shifted_scalar_5pt_v2
+  exact_overlap_472_components: 5192
+  exact_all522_components: 5742
+  table_ready_for_read_only_downstream_consumption: true
+  H3_H4_characteristic_zero_promotion_root_reader_implemented: false
+
+current_31_graph_pipeline_audit:
+  graph_object: 31_regular_LSZ_amputated_graphs
+  reusable_graph_source_core: true
+  current_profile_ids: [H1_positive, H1_parity_swap, H2_positive, H2_parity_swap]
+  H3_H4_profile_ids_present: false
+  current_Kira_reader_inventory_count: 472
+  current_Kira_reader_uses_immutable_old_472_path: true
+  current_source_union_count: 472
+  full_522_source_coefficient_stream_present: false
+  promoted_50_rows_are_reduction_inventory_not_amplitude_coefficients: true
+  direct_extension_to_frozen_H3_H4_hard_gate: false
+  required_adapter_contract:
+    - add_H3_adjacent_and_H4_nonadjacent_helicity_profiles_without_changing_graph_or_color_order
+    - consume_the_frozen_5_complex_plus_2_extra_parity_plus_5_physical_records_in_declared_order
+    - read_only_load_the_promoted_522_table_and_require_exact_522_coverage_before_reduction
+    - emit_complete_31_graph_522_source_coefficients_and_canonical_11MI_vectors
+    - keep_candidate_freeze_and_all_target_reads_in_separate_processes
+
+scalar_master_evaluation:
+  manifest_path: artifacts/scalar-toolchain/bundle.json
+  manifest_type: artifact_bundle_manifest
+  manifest_spec_sha256: c7fba8be0eac5a7c773b737b58a1b9ddca8c7775c928b40f2ae6db3ffa288709
+  manifest_sha256: 7dc4966212e78a17389b42a08170ee055ea1e9b18e5522ed14be5f0e13144516
+  certificate_path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+  certificate_type: ScalarIntegralToolchainCertificate
+  certificate_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  backend: QCDLoop
+  version: 2.1.0
+  real_invariants_only_in_repository_adapter: true
+  topologies: [tadpole, bubble, triangle, box]
+  laurent_powers: [-2, -1, 0]
+  physical_real_kinematics_plus_i0_supported_for_four_or_fewer_legs: true
+  generic_complex_external_invariants_supported: false
+  direct_shifted_Dplus2_pentagon_supported: false
+  complete_complex_11MI_vector_supported: false
+
+mhv_observable_authorization:
+  artifact_root: artifacts/mhv-external-field-delta-z-bridge
+  spec_sha256: f205385e96b144888feb86c2a49d177fe04b7e0924ef37aa47c21ab53887dc76
+  authorization_type: MHVAmputatedObservableAuthorizationCertificate
+  authorization_sha256: ce525a8a117e49b764833b32211b1bcec66a48da27232a6360dbed87041c50ba
+  clean_type: MHVAmputatedObservableAuthorizationCleanReplay
+  clean_sha256: 449157c703a386613a655779d47314bff4b566ee62553cd15123cecee17e7cf0
+  scoped_observable: repository_BDK_MHV_renormalized_LSZ_amputated_observable
+  scoped_observable_authorized: true
+  additional_numeric_delta_Z_required_or_authorized: false
+  explicit_MHV_external_field_delta_Z_decomposition_complete: false
+  general_scheme_MHV_physical_amplitude_authorized: false
+  hard_gate_action: compare_the_31_graph_amputated_observable_without_appending_delta_Z
+
+minimal_blockers:
+  ordered_ids:
+    - H3_H4_FROZEN_POINT_PROFILE_ADAPTER_MISSING
+    - PROMOTION_ROOT_522_CHARACTERISTIC_ZERO_READER_MISSING
+    - COMPLETE_31_GRAPH_522_SOURCE_COEFFICIENT_STREAM_MISSING
+    - GENERIC_COMPLEX_KINEMATICS_MASTER_EVALUATOR_MISSING
+    - SHIFTED_DPLUS2_PENTAGON_EVALUATOR_OR_CERTIFIED_OMISSION_MISSING
+    - CANDIDATE_11MI_FREEZE_RESIDUE_SPURIOUS_AND_BRANCH_ASSEMBLY_PENDING
+  blocker_count: 6
+  delta_Z_is_not_a_blocker_inside_scoped_amputated_observable: true
+
+successor_data_flow:
+  ordered_steps:
+    - frozen_selection_and_physical_plus_i0_path
+    - H3_H4_frozen_point_profile_adapter
+    - complete_31_graph_source_coefficients_in_exact_522_inventory
+    - promoted_522_to_canonical_11MI_reader
+    - candidate_MI_freeze_then_exact_residue_and_spurious_pole_gates
+    - complex_and_physical_scalar_master_evaluation_including_P5_Dplus2
+    - freeze_all_candidate_predictions_hashes_and_branch_records
+    - only_then_read_external_finite_targets
+    - compare_H3_H4_in_scoped_amputated_observable_without_extra_delta_Z
+
+artifact_plan:
+  readiness_artifact_type: Phase3H3H4AmplitudeHardGateReadiness
+  future_candidate_freeze_type: Phase3H3H4Candidate11MIFreeze
+  future_residue_gate_type: Phase3H3H4ResidueAndSpuriousPoleGate
+  future_scalar_evaluation_type: Phase3H3H4ComplexScalarMasterEvaluation
+  future_certificate_type: Phase3H3H4AmplitudeFiniteGateCertificate
+  readiness_stage_writes_no_artifacts: true
+  formal_build_entry_point_present: false
+  formal_replay_entry_point_present: false
+
+claim_boundary:
+  status: BLOCKED_ON_H3_H4_SOURCE_TO_522_11MI_AND_COMPLEX_MASTER_EVALUATION
+  readiness_inspection_complete: true
+  frozen_point_and_branch_inputs_ready: true
+  prior_adjacent_and_nonadjacent_point_benchmarks_reusable: true
+  promoted_522_reduction_table_ready: true
+  H3_H4_adapter_complete: false
+  complete_31_graph_522_source_stream_complete: false
+  candidate_MI_frozen: false
+  residue_gate_executed: false
+  spurious_pole_cancellation_verified: false
+  complex_master_vector_evaluated: false
+  shifted_pentagon_evaluated_or_omitted_by_certificate: false
+  external_target_read: false
+  H3_H4_amplitude_finite_gate: false
+  partial_amplitude_assembled: false
+  integration_complete: false
+  general_scheme_MHV_physical_amplitude_authorized: false
+  scientific_full_numerator_certificate: false
+  formal_CAS_written: false

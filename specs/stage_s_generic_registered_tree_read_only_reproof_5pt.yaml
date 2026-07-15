@@ -1,0 +1,85 @@
+schema_version: 1
+stage_id: 5pt-stage-s-generic-registered-tree-read-only-reproof-v1
+stage_spec_scientific_sha256: c6dd43abb20e48d5a580fed56f6725f90ba7b92b0d46d51c3fcb79bd43dc6405
+status: STAGE_S_REGISTERED_TREE_READ_ONLY_REPROOF_READY
+scope: independent_read_only_integrity_verification_and_full_no_store_reproof_of_registered_generic_stage_s_tree
+
+source_pins:
+  module:
+    path: src/autobcj_minireplay/stage_s_generic_registered_tree_read_only_reproof.py
+    raw_sha256: b259d1611c3d00e6b43b707d200caba1fba846f10b497b55850e7abb2a49da80
+  script:
+    path: scripts/build_stage_s_generic_registered_tree_read_only_reproof.py
+    raw_sha256: 209b4537a365808966d3629b24c7307b813c65296898ead646d07e4b4f9622f2
+  test:
+    path: tests/test_stage_s_generic_registered_tree_read_only_reproof.py
+    raw_sha256: 0bdb38662fce9f792b22c510442d0f4d0a6a3b512bb135e020369447cc5b0718
+  documentation:
+    path: docs/STAGE_S_GENERIC_REGISTERED_TREE_READ_ONLY_REPROOF.md
+    raw_sha256: 01e7f1a1945b8b6fcef2f1f98fa6c69e89db47cab0d6d196ab8897511f48b2d3
+  artifact_dag:
+    path: src/autobcj_minireplay/artifact_dag.py
+    raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+protocol:
+  fast_action: --verify-tree-read-only
+  full_action: --reprove-all207-read-only
+  canonical_file_encoding: canonical_json_bytes_plus_single_LF
+  target_tree_file_snapshot_fields:
+    - relative_path
+    - dev
+    - inode
+    - mode
+    - nlink
+    - uid
+    - gid
+    - size
+    - mtime_ns
+    - ctime_ns
+    - bytes_sha256
+  target_tree_snapshot_must_be_identical: true
+  verify_content_hash: true
+  verify_spec_hash: true
+  verify_artifact_type: true
+  verify_direction_order: true
+  verify_clean_payload: true
+  full_rebuild_uses_generic_no_store_proof: true
+  generic_formal_writer_calls_forbidden: true
+  formal_artifact_writes: false
+  log_path_must_be_outside_target: true
+  python_bytecode_disabled_before_project_import: true
+
+execution:
+  default_workers: 24
+  worker_count_is_performance_only: true
+  emit_progress_is_diagnostic_only: true
+  full_mode_default: false
+
+registered_generic:
+  registration_authorized: true
+  stage_id: 5pt-stage-s-generic-residual-theorem-v1
+  stage_spec_path: specs/stage_s_generic_residual_theorem_5pt.yaml
+  stage_spec_raw_sha256: 0085cdc4db272024ee436681fec961180800817191186af6e61a0234aad3d813
+  stage_spec_scientific_sha256: 1f5523fac0e91dff37df6bb5e5538ac91dc55bb16b9e37b1b2322d9f84431f8c
+  artifact_root: artifacts/stage-s-generic-residual-theorem
+  direction_ledger_type: StageSGenericResidualDirectionProofLedger
+  certificate_type: StageSGenericResidualTheoremCertificate
+  clean_replay_type: StageSGenericResidualTheoremCleanReplay
+  direction_ledger_count: 207
+  total_object_count: 209
+  final_live_proof_capability_sha256: ee9f996fa9fb1adee1b2fbcf074df01bea718badd80704cd300784dcb72aac2c
+  final_all207_global_proof_root_sha256: 5138a5761823ef9a037b3f98e4b70476d60d736e2dfdaff809a0925c8c0bfc93
+  direction_ledger_artifact_root_sha256: 0132a71da1b73c4e1d8d1f194a0c22f6fad6fab95e1f0473ca33c4982d22d7cc
+  certificate_sha256: 0ea141621265d2eb58551a7d0d2bed64d3234fdb4f0decf5c5b8468b58235ae8
+  clean_replay_sha256: be0a318e223342b5dac675900e5764310c8593d5abd8652df222ca5d5dfbfdec
+
+claim_boundary:
+  status: STAGE_S_REGISTERED_TREE_READ_ONLY_REPROOF_READY
+  registered_tree_available: true
+  fast_read_only_verification_available: true
+  full_read_only_reproof_available: true
+  formal_artifact_writes: false
+  generic_replay_called: false
+  generic_atomic_store_called: false
+  full_recomputation_run_during_code_readiness: false
+  full_numerator_certified: false

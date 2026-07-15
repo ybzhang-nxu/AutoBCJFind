@@ -1,0 +1,4 @@
+interface:
+  display_name: "Space Quotient"
+  short_description: "Build exact presentation-space quotients"
+  default_prompt: "Use $space-quotient to construct a kinematic quotient with a deterministic section and dimension checks."

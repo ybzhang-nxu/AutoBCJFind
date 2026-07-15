@@ -1,0 +1,245 @@
+schema_version: 1
+stage_id: 5pt-phase3-h1-h2-functional-gauge-replacement-stream-v1
+status: PENDING_REGISTERED_H1_H2_RECONSTRUCTED_RATIONAL_FUNCTION_LINEAGE
+scope: target_unread_H1_H2_twenty_functional_epsilon_to_k_affine_MI_zero_streams
+
+source_pins:
+  module: {path: src/autobcj_minireplay/phase3_h1_h2_functional_gauge_replacement_stream.py, raw_sha256: 30bd11ffd9a285d64744c63d828232398309a6afcbecc286df5d24c9a025e781}
+  script: {path: scripts/build_phase3_h1_h2_functional_gauge_replacement_stream.py, raw_sha256: 317d586f324578aa023c9144674964737a734fbeb7ebf499231a2764369f89c4}
+  test: {path: tests/test_phase3_h1_h2_functional_gauge_replacement_stream.py, raw_sha256: 2a6db6f86de037cefd30ac4ca2785a8ad6106c2af3f0ad448ad40297c32fa77e}
+  documentation: {path: docs/PHASE3_H1_H2_FUNCTIONAL_GAUGE_REPLACEMENT_STREAM.md, raw_sha256: b6585f878ead9a69928ceb46badd0869b9be0c45f705091bf3a13b12f1a1ff4b}
+  gauge_contract_module: {path: src/autobcj_minireplay/phase3_h1_h4_gauge_hard_gate_successor.py, raw_sha256: e1b92e9a0cee32a80ac5426627314bd3d06e24db9fd9ef284e647ebf14753cdc}
+  gauge_contract_spec: {path: specs/phase3_h1_h4_gauge_hard_gate_successor_5pt.yaml, raw_sha256: dcbb58cd608a127e1d6417cae815fb826618d550bca1e32054f84be9498fb976}
+  H3_H4_reference_module: {path: src/autobcj_minireplay/phase3_h3_h4_functional_gauge_replacement_stream.py, raw_sha256: a2f469b14861bdc40d6ef6afe1a836d93d3a5c94f7c6c7ff2a661653ff767a94}
+  cached_R2_module: {path: src/autobcj_minireplay/phase3_h1_h2_cached_rational_function_formal_successor_r2.py, raw_sha256: bb431f1e7e86da35622361917d1e7a546ca6158ee220b85ee0f37225ead6efc4}
+  cached_R2_spec: {path: specs/phase3_h1_h2_cached_rational_function_formal_successor_r2_5pt.yaml, raw_sha256: 1c295684f992c9e0e6093f5c7b0fbf109fbfbfce85f402e6a561b37c6140552a}
+  affine_cache_module: {path: src/autobcj_minireplay/phase3_h3_h4_affine_u_hv_source_mi_stream.py, raw_sha256: 576d793f17865bf88cdaade03dd5f203eaf5a514c44c5f9bd8ae5e39c8fb4629}
+  affine_cache_spec: {path: specs/phase3_h3_h4_affine_u_hv_source_mi_stream_5pt.yaml, raw_sha256: 81bb7ef4da50851b55046f996119a5f19d5f09e5157cbf5b529653335147f603}
+  source_core_module: {path: src/autobcj_minireplay/phase3_h1_h2_current_formula_streaming.py, raw_sha256: d80045e1b3194c70c2f6f7f015361d2a73d3145c0e8cbf6d4bec7ab7a8c2fcb4}
+  artifact_dag_module: {path: src/autobcj_minireplay/artifact_dag.py, raw_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3}
+  graph_assembly:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    raw_sha256: c60d4af61dcc916a8ecd0ee4c8cf3098e77f477f354976c288693ca23830f3fc
+    artifact_type: five_point_formula_shaped_graph_color_assembly_certificate
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  old_472_table:
+    path: artifacts/symbolic-dynamic-kira/certificates/SymbolicDynamicKiraReductionTable.json
+    raw_sha256: 4ee7659b5b4934b8a71e7d3e9a833c5f9bca1ec69661c2c767501dd215a87ec5
+    artifact_type: SymbolicDynamicKiraReductionTable
+    content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  promoted_522_table:
+    path: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion/Phase4SymbolicDynamicKira522ReductionTable/ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40.json
+    raw_sha256: 44cf8f56a905d37911b8b9d79be35c63b537ddcd7619b88243cfd79d48afeade
+    artifact_type: Phase4SymbolicDynamicKira522ReductionTable
+    content_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  route_scaleless_witness:
+    path: artifacts/stage-s-all207-fixed-profile-lsz-dimreg-quotient/StageSAll207CanonicalRoute296ScalelessWitness/606c508dc5a5b78d474a152af6d51fd32607f451a7561fb4416d05512d78a4cd.json
+    raw_sha256: f209cdf0735088fbf34858796ab8fad0a6c96a740e5f5bd9a506a9a5cfe46fdb
+    artifact_type: StageSAll207CanonicalRoute296ScalelessWitness
+    content_sha256: 606c508dc5a5b78d474a152af6d51fd32607f451a7561fb4416d05512d78a4cd
+  P_LSZ_graph_audit:
+    path: artifacts/stage-s-lsz-zero-tree-projection/StageSLSZGraphKernelAudit/1efb1cc1908eb32ff0c0bd794eee3f3a56dc0ff444062e5a426c6fff7f679e3d.json
+    raw_sha256: b53766ec4e40625ef07dad8b94abfbaab0c360956ffa21a23862c4b9d9cce23d
+    artifact_type: StageSLSZGraphKernelAudit
+    content_sha256: 1efb1cc1908eb32ff0c0bd794eee3f3a56dc0ff444062e5a426c6fff7f679e3d
+  forbidden_target_modules:
+    - autobcj_minireplay.phase3_h1_h2_bdk_chart_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+
+read_boundary:
+  external_target_module_value_or_artifact_read: false
+  known_answer_module_value_or_artifact_read: false
+  superseded_candidate_lineage_consumed: false
+  master_integral_evaluated: false
+  normal_helicity_endpoint_result_substitutes_for_gauge_stream: false
+  historical_tree_or_point_Ward_consumed: false
+  reconstructed_rational_function_metadata_read_only_after_registration: true
+
+final_candidate_lineage:
+  registration_state: PENDING
+  producer_path: PENDING_ATTESTED_R2
+  path: PENDING_REGISTERED_H1_H2_RECONSTRUCTED_RATIONAL_FUNCTION_LINEAGE
+  artifact_type: Phase3H1H2CurrentFormulaRationalCandidateMaps
+  content_sha256: PENDING_REGISTERED_H1_H2_RECONSTRUCTED_RATIONAL_FUNCTION_LINEAGE
+  R2_identity_attestation_closure:
+    registration_state: PENDING_IF_R2_SELECTED
+    R2_spec_path: specs/phase3_h1_h2_cached_rational_function_formal_successor_r2_5pt.yaml
+    shared_output_root: artifacts/phase3-h1-h2-current-formula-rational-function-theorem
+    attestation_root: artifacts/phase3-h1-h2-cached-rational-function-formal-successor-r2-attestations
+    candidate_maps_sha256: PENDING_R2_CANDIDATE_MAPS
+    clean_replay_sha256: PENDING_R2_CLEAN_REPLAY
+    build_execution_identity_sha256: PENDING_R2_BUILD_EXECUTION_IDENTITY
+    replay_execution_attestation_sha256: PENDING_R2_REPLAY_EXECUTION_ATTESTATION
+    attestation_closure_sha256: PENDING_R2_ATTESTATION_CLOSURE
+  required_payload_contract:
+    accepted_producer_paths: [phase3_h1_h2_cached_rational_function_formal_successor_R2]
+    ordered_profile_ids: [H1_positive, H1_parity_swap, H2_positive, H2_parity_swap]
+    content_addressed_candidate_maps_required: true
+    candidate_freeze_required: true
+    target_imported_before_candidate_freeze: false
+    known_answer_artifact_accepted: false
+    superseded_candidate_artifact_accepted: false
+    cached_R2_naked_candidate_map_or_clean_accepted: false
+    cached_R2_typed_identity_attestation_closure_required: true
+
+functional_stream_contract:
+  families: [H1, H2]
+  parity_sheets: [positive, parity_swap]
+  external_legs: [1, 2, 3, 4, 5]
+  job_order:
+    - H1_positive_leg1
+    - H1_positive_leg2
+    - H1_positive_leg3
+    - H1_positive_leg4
+    - H1_positive_leg5
+    - H1_parity_swap_leg1
+    - H1_parity_swap_leg2
+    - H1_parity_swap_leg3
+    - H1_parity_swap_leg4
+    - H1_parity_swap_leg5
+    - H2_positive_leg1
+    - H2_positive_leg2
+    - H2_positive_leg3
+    - H2_positive_leg4
+    - H2_positive_leg5
+    - H2_parity_swap_leg1
+    - H2_parity_swap_leg2
+    - H2_parity_swap_leg3
+    - H2_parity_swap_leg4
+    - H2_parity_swap_leg5
+  job_count: 20
+  replacement: epsilon_i_to_k_i_before_graph_source_scalarization
+  coefficient_domain: Frac(Q(d,x,y,z,a,b))[u]_degree_le_1
+  fit_state_counts: [0, 1]
+  canonical_shifted_master_count: 11
+  affine_coefficients_per_master: 2
+  exact_zero_slots: 440
+  lossless_source_and_MI_payloads: true
+
+reduction_contract:
+  ordered_source_count_per_job: 522
+  ordered_exponents_sha256: de8bb8abb19fde775973be5e1ff1885443d71f40569705a4362055506f4e379a
+  route_scaleless_count_per_job: 296
+  route_scaleless_exponents_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+  route_scaleless_requires_independent_witness: true
+  ordinary_count_per_job: 226
+  ordinary_exponents_sha256: ab0df3792da916847161382b962fd079dd2b551ce0bd203e2c926f8cd5a526b6
+  ordinary_rows_reduced_through_promoted_Kira_to_11MI: true
+  ordinary_source_coefficients_individually_zero_required: false
+
+P_LSZ_contract:
+  domain_dimension: 56
+  rank: 31
+  kernel_dimension: 25
+  formal_graph_count: 25
+  regular_graph_count: 31
+  formal_graph_ids_sha256: 8914e234aac5b8f7878432411112dbcc9693abd22f5479b5ddd5bd72cfe34cdf
+  regular_graph_ids_sha256: bdf5450bdf80f625d4ee9d13c76333b22375c3d1989eb480d8062a7a91cc8bd6
+  acts_before_helicity_scalarization: true
+  formal_graph_namespace: formal_external_graph_ids
+  source_namespace: canonical_five_index_exponents
+  namespaces_strictly_disjoint: true
+  formal_graphs_called_scaleless_IBP_or_integration_zero: false
+
+hard_gate_consumer_contract:
+  consumer_stage_id: 5pt-phase3-h1-h4-gauge-hard-gate-successor-v1
+  required_full_job_count: 40
+  H1_H2_producer_job_order: [H1_positive_leg1, H1_positive_leg2, H1_positive_leg3, H1_positive_leg4, H1_positive_leg5, H1_parity_swap_leg1, H1_parity_swap_leg2, H1_parity_swap_leg3, H1_parity_swap_leg4, H1_parity_swap_leg5, H2_positive_leg1, H2_positive_leg2, H2_positive_leg3, H2_positive_leg4, H2_positive_leg5, H2_parity_swap_leg1, H2_parity_swap_leg2, H2_parity_swap_leg3, H2_parity_swap_leg4, H2_parity_swap_leg5]
+  H3_H4_reference_stage_id: 5pt-phase3-h3-h4-functional-gauge-replacement-stream-v1
+  H3_H4_reference_job_order: [H3_positive_leg1, H3_positive_leg2, H3_positive_leg3, H3_positive_leg4, H3_positive_leg5, H3_parity_swap_leg1, H3_parity_swap_leg2, H3_parity_swap_leg3, H3_parity_swap_leg4, H3_parity_swap_leg5, H4_positive_leg1, H4_positive_leg2, H4_positive_leg3, H4_positive_leg4, H4_positive_leg5, H4_parity_swap_leg1, H4_parity_swap_leg2, H4_parity_swap_leg3, H4_parity_swap_leg4, H4_parity_swap_leg5]
+  future_composition_job_order: [H1_positive_leg1, H1_positive_leg2, H1_positive_leg3, H1_positive_leg4, H1_positive_leg5, H1_parity_swap_leg1, H1_parity_swap_leg2, H1_parity_swap_leg3, H1_parity_swap_leg4, H1_parity_swap_leg5, H2_positive_leg1, H2_positive_leg2, H2_positive_leg3, H2_positive_leg4, H2_positive_leg5, H2_parity_swap_leg1, H2_parity_swap_leg2, H2_parity_swap_leg3, H2_parity_swap_leg4, H2_parity_swap_leg5, H3_positive_leg1, H3_positive_leg2, H3_positive_leg3, H3_positive_leg4, H3_positive_leg5, H3_parity_swap_leg1, H3_parity_swap_leg2, H3_parity_swap_leg3, H3_parity_swap_leg4, H3_parity_swap_leg5, H4_positive_leg1, H4_positive_leg2, H4_positive_leg3, H4_positive_leg4, H4_positive_leg5, H4_parity_swap_leg1, H4_parity_swap_leg2, H4_parity_swap_leg3, H4_parity_swap_leg4, H4_parity_swap_leg5]
+  H1_H2_exact_affine_MI_zero_slots: 440
+  H3_H4_exact_affine_MI_zero_slots: 440
+  full_H1_H4_exact_affine_MI_zero_slots: 880
+  tree_or_point_Ward_evidence_accepted_as_functional_stream: false
+
+execution:
+  required_MemAvailable_GiB: 96
+  maximum_swap_used_bytes: 1048576
+  default_workers: 4
+  maximum_workers: 4
+  estimated_peak_GiB_per_worker: 20
+  estimated_parent_and_serialized_payload_GiB: 8
+  estimated_default_aggregate_peak_GiB: 88
+  master_polynomial_cache_entries: 2
+  worker_start_method: fork
+  one_job_runs_u0_then_u1_in_one_worker: true
+  worker_reuses_read_only_promoted_Kira_pullback_cache_across_jobs: true
+  heavy_stage_exclusive_scheduler_required: true
+  conflicting_process_tokens: [build_stage_s, build_phase3_h1_h2_functional_gauge_replacement_stream.py, build_phase3_h1_h2_current_formula_rational_function_theorem.py, build_phase3_h1_h2_cached_rational_function_formal_successor_r2.py, build_phase3_h1_h2_functional_clear_cache_production.py, build_phase3_h3_h4_full_functional_522_source_mi_stream.py, build_phase3_h3_h4_functional_gauge_replacement_stream.py]
+  conflict_scan_required_before_worker_fork: true
+
+job_registry:
+  - {job_id: H1_positive_leg1, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 1, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_positive_leg2, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 2, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_positive_leg3, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 3, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_positive_leg4, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 4, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_positive_leg5, family_id: H1, parity_sheet: positive, profile_id: H1_positive, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 5, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_parity_swap_leg1, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 1, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_parity_swap_leg2, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 2, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_parity_swap_leg3, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 3, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_parity_swap_leg4, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 4, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H1_parity_swap_leg5, family_id: H1, parity_sheet: parity_swap, profile_id: H1_parity_swap, helicities: [1, 1, 1, 1, 1], replaced_external_leg: 5, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_positive_leg1, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 1, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_positive_leg2, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 2, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_positive_leg3, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 3, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_positive_leg4, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 4, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_positive_leg5, family_id: H2, parity_sheet: positive, profile_id: H2_positive, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 5, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_parity_swap_leg1, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 1, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_parity_swap_leg2, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 2, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_parity_swap_leg3, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 3, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_parity_swap_leg4, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 4, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+  - {job_id: H2_parity_swap_leg5, family_id: H2, parity_sheet: parity_swap, profile_id: H2_parity_swap, helicities: [-1, 1, 1, 1, 1], replaced_external_leg: 5, status: PENDING_FINAL_CANDIDATE_LINEAGE, job_chunk_sha256: PENDING_FUNCTIONAL_STREAM_BUILD}
+
+formal_protocol:
+  artifact_root: artifacts/phase3-h1-h2-functional-gauge-replacement-stream
+  job_artifact_type: Phase3H1H2FunctionalGaugeReplacementJobChunk
+  build_execution_identity_artifact_type: Phase3H1H2FunctionalGaugeReplacementBuildExecutionIdentity
+  manifest_artifact_type: Phase3H1H2FunctionalGaugeReplacementManifest
+  clean_replay_artifact_type: Phase3H1H2FunctionalGaugeReplacementCleanReplay
+  job_chunk_count: 20
+  content_hashed_member_count_before_manifest: 21
+  manifest_object_ordinal: 22
+  clean_object_ordinal: 23
+  create_once: true
+  canonical_compact_JSON_plus_LF: true
+  unhashed_metadata_forbidden: true
+  no_follow_dirfd_publish: true
+  atomic_temp_fsync_hardlink_publish: true
+  exact_directory_mode: '0755'
+  exact_file_mode: '0644'
+  manifest_written_root_last: true
+  fresh_full_recompute_before_clean_append: true
+  clean_replay_terminal_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+registration:
+  registration_state: PENDING_FINAL_CANDIDATE
+  formal_build_authorized: false
+  fresh_replay_authorized: false
+  public_zero_write_replay_authorized: false
+  ordered_job_chunk_roots_sha256: PENDING_FUNCTIONAL_STREAM_BUILD
+  build_execution_identity_sha256: PENDING_BUILD_EXECUTION_IDENTITY
+  manifest_sha256: PENDING_PROCESS_BOUND_MANIFEST
+  clean_replay_sha256: PENDING_FRESH_REPLAY
+
+claim_boundary:
+  status: PENDING_REGISTERED_H1_H2_RECONSTRUCTED_RATIONAL_FUNCTION_LINEAGE
+  final_candidate_lineage_bound: false
+  H1_H2_functional_gauge_replacement_stream_count: 0
+  required_H1_H2_functional_gauge_replacement_stream_count: 20
+  exact_affine_MI_zero_slots_verified: 0
+  required_exact_affine_MI_zero_slots: 440
+  route_scaleless_296_bound_independently_per_job: false
+  ordinary_226_reduced_to_11MI_per_job: false
+  P_LSZ_25_graph_namespace_bound_per_job: false
+  H1_H2_functional_gauge_gate: false
+  full_H1_H4_gauge_hard_gate: false
+  external_target_read: false
+  formal_artifacts_written: false
+  scientific_full_numerator_certificate: false

@@ -1,0 +1,22 @@
+jobs:
+- reduce_sectors:
+    reduce:
+    - topologies:
+      - pentagon_adjacent_5pt
+      sectors:
+      - 31
+      r: 5
+      s: 4
+      d: 0
+    select_integrals:
+      select_mandatory_list:
+      - - pentagon_adjacent_5pt
+        - targets
+    run_initiate: true
+    run_triangular: true
+    run_back_substitution: true
+- kira2math:
+    target:
+    - - pentagon_adjacent_5pt
+      - targets
+    reconstruct_mass: false

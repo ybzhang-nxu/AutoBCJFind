@@ -1,0 +1,376 @@
+schema_version: 2
+spec_id: 5pt-canonical-integral-basis-v2
+
+historical_source:
+  spec_id: 5pt-canonical-integral-basis-v1
+  path: specs/integral_basis_5pt.yaml
+  stable_content_sha256: e1f959aba11575d5a15bbdd06a8919c4e71ed3a1908909995eba458f2a6793dd
+  file_sha256: b11aab431591ffb136e0fef20215fae1e0f9c0c012aa3ec60d77c45d034fe777
+  preservation_policy: IMMUTABLE_HISTORICAL_CANDIDATE_NOT_EDITED_BY_V2
+
+scope:
+  family_id: pentagon_adjacent_5pt
+  denominator_convention: "Y_i=ell_i^2"
+  source_dimension: D_loop
+  coefficient_domain: "Frac(Q[D_loop,s12,s23,s34,s45,s51]) localized at the denominator alphabet"
+  generic_kinematic_domain: "(D_loop-4)*s12*s23*s34*s45*s51*(s12-s34)*(s12-s45)*(s23-s45)*(s23-s51)*(s34-s51) != 0"
+  denominator_alphabet:
+    derivation: GENERATED_FROM_ALL_MAP_COEFFICIENT_DENOMINATORS_AFTER_d_TO_D_loop
+    canonicalization: MONIC_IRREDUCIBLE_Q_POLYNOMIALS
+    factors:
+      - "D_loop - 4"
+      - s12
+      - "s12 - s34"
+      - "s12 - s45"
+      - s23
+      - "s23 - s45"
+      - "s23 - s51"
+      - s34
+      - "s34 - s51"
+      - s45
+      - s51
+    specialization_policy: REQUIRE_LIMIT_OR_ALTERNATE_BASIS_CERTIFICATE_ON_ANY_ZERO_FACTOR
+    direct_D_loop_4_substitution: FORBIDDEN_SINGULAR_SPECIALIZATION
+    D_loop_4_minus_2epsilon_policy: REDUCE_AS_RATIONAL_FUNCTION_THEN_TAKE_CONTROLLED_LAURENT_LIMIT
+  source_space: 21_unit_power_scalar_candidates
+  source_count: 21
+  exact_target_space: shifted_pentagon_plus_5_boxes_plus_5_non_scaleless_bubbles
+  exact_target_count: 11
+  scaleless_families_are_quotiented: true
+  graph_or_numerator_integration_claimed: false
+  gate1_claimed: false
+
+coefficient_field:
+  expression: "Frac(Q(D_loop,s12,s23,s34,s45,s51))"
+  backend_symbol_bridge: "d=D_loop"
+  epsilon_symbol: epsilon
+  loop_dimension: "D_loop=4-2*epsilon"
+
+candidate_source_order:
+  - {source_id: P5_sameD, candidate_id: P5_Dplus2, topology: pentagon, indices: [1, 1, 1, 1, 1]}
+  - {source_id: B4_hat1, candidate_id: B4_hat1, topology: box, indices: [0, 1, 1, 1, 1]}
+  - {source_id: B4_hat2, candidate_id: B4_hat2, topology: box, indices: [1, 0, 1, 1, 1]}
+  - {source_id: B4_hat3, candidate_id: B4_hat3, topology: box, indices: [1, 1, 0, 1, 1]}
+  - {source_id: B4_hat4, candidate_id: B4_hat4, topology: box, indices: [1, 1, 1, 0, 1]}
+  - {source_id: B4_hat5, candidate_id: B4_hat5, topology: box, indices: [1, 1, 1, 1, 0]}
+  - {source_id: T3_123, candidate_id: T3_123, topology: triangle, indices: [1, 1, 1, 0, 0]}
+  - {source_id: T3_124, candidate_id: T3_124, topology: triangle, indices: [1, 1, 0, 1, 0]}
+  - {source_id: T3_125, candidate_id: T3_125, topology: triangle, indices: [1, 1, 0, 0, 1]}
+  - {source_id: T3_134, candidate_id: T3_134, topology: triangle, indices: [1, 0, 1, 1, 0]}
+  - {source_id: T3_135, candidate_id: T3_135, topology: triangle, indices: [1, 0, 1, 0, 1]}
+  - {source_id: T3_145, candidate_id: T3_145, topology: triangle, indices: [1, 0, 0, 1, 1]}
+  - {source_id: T3_234, candidate_id: T3_234, topology: triangle, indices: [0, 1, 1, 1, 0]}
+  - {source_id: T3_235, candidate_id: T3_235, topology: triangle, indices: [0, 1, 1, 0, 1]}
+  - {source_id: T3_245, candidate_id: T3_245, topology: triangle, indices: [0, 1, 0, 1, 1]}
+  - {source_id: T3_345, candidate_id: T3_345, topology: triangle, indices: [0, 0, 1, 1, 1]}
+  - {source_id: U2_13, candidate_id: U2_13, topology: bubble, indices: [1, 0, 1, 0, 0]}
+  - {source_id: U2_24, candidate_id: U2_24, topology: bubble, indices: [0, 1, 0, 1, 0]}
+  - {source_id: U2_35, candidate_id: U2_35, topology: bubble, indices: [0, 0, 1, 0, 1]}
+  - {source_id: U2_14, candidate_id: U2_14, topology: bubble, indices: [1, 0, 0, 1, 0]}
+  - {source_id: U2_25, candidate_id: U2_25, topology: bubble, indices: [0, 1, 0, 0, 1]}
+
+same_D_basis:
+  basis_id: same_D_scalar_5pt_dual_ibp_v2
+  status: DUAL_INDEPENDENT_IBP_BACKENDS_AGREE
+  rank: 11
+  master_ids:
+    - P5_sameD
+    - B4_hat1
+    - B4_hat2
+    - B4_hat3
+    - B4_hat4
+    - B4_hat5
+    - U2_13
+    - U2_24
+    - U2_35
+    - U2_14
+    - U2_25
+  backend_scope: SAME_D_SCALAR_UNIT_POWER_FAMILY_ONLY
+
+fire_denominator_bridge:
+  fire_denominators: "D_i=-Y_i"
+  project_and_kira_denominators: Y_i
+  integral_map: "I_FIRE(a)=(-1)^sum(a_i)*I_Y(a)"
+  coefficient_map: "c_Y=(-1)^(N_source+N_target)*c_FIRE"
+  sign_derived_per_term: true
+  independent_beta_integral_residual_required: true
+
+candidate_to_same_D_map:
+  map_id: candidate21_to_sameD11_v2
+  status: DUAL_IBP_EXACT
+  source_ids:
+    - P5_sameD
+    - B4_hat1
+    - B4_hat2
+    - B4_hat3
+    - B4_hat4
+    - B4_hat5
+    - T3_123
+    - T3_124
+    - T3_125
+    - T3_134
+    - T3_135
+    - T3_145
+    - T3_234
+    - T3_235
+    - T3_245
+    - T3_345
+    - U2_13
+    - U2_24
+    - U2_35
+    - U2_14
+    - U2_25
+  target_basis_id: same_D_scalar_5pt_dual_ibp_v2
+  entries:
+    - {source_id: P5_sameD, terms: [{target_master: P5_sameD, coefficient: "1"}]}
+    - {source_id: B4_hat1, terms: [{target_master: B4_hat1, coefficient: "1"}]}
+    - {source_id: B4_hat2, terms: [{target_master: B4_hat2, coefficient: "1"}]}
+    - {source_id: B4_hat3, terms: [{target_master: B4_hat3, coefficient: "1"}]}
+    - {source_id: B4_hat4, terms: [{target_master: B4_hat4, coefficient: "1"}]}
+    - {source_id: B4_hat5, terms: [{target_master: B4_hat5, coefficient: "1"}]}
+    - source_id: T3_123
+      terms:
+        - {target_master: U2_13, coefficient: "(6-2*d)/(d*s12-4*s12)"}
+    - source_id: T3_124
+      terms:
+        - {target_master: U2_24, coefficient: "(6-2*d)/(d*s23-d*s45-4*s23+4*s45)"}
+        - {target_master: U2_14, coefficient: "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)"}
+    - source_id: T3_125
+      terms:
+        - {target_master: U2_25, coefficient: "(6-2*d)/(d*s51-4*s51)"}
+    - source_id: T3_134
+      terms:
+        - {target_master: U2_13, coefficient: "(6-2*d)/(d*s12-d*s45-4*s12+4*s45)"}
+        - {target_master: U2_14, coefficient: "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)"}
+    - source_id: T3_135
+      terms:
+        - {target_master: U2_13, coefficient: "(6-2*d)/(d*s12-d*s34-4*s12+4*s34)"}
+        - {target_master: U2_35, coefficient: "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)"}
+    - source_id: T3_145
+      terms:
+        - {target_master: U2_14, coefficient: "(6-2*d)/(d*s45-4*s45)"}
+    - source_id: T3_234
+      terms:
+        - {target_master: U2_24, coefficient: "(6-2*d)/(d*s23-4*s23)"}
+    - source_id: T3_235
+      terms:
+        - {target_master: U2_35, coefficient: "(6-2*d)/(d*s34-d*s51-4*s34+4*s51)"}
+        - {target_master: U2_25, coefficient: "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)"}
+    - source_id: T3_245
+      terms:
+        - {target_master: U2_24, coefficient: "(6-2*d)/(d*s23-d*s51-4*s23+4*s51)"}
+        - {target_master: U2_25, coefficient: "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)"}
+    - source_id: T3_345
+      terms:
+        - {target_master: U2_35, coefficient: "(6-2*d)/(d*s34-4*s34)"}
+    - {source_id: U2_13, terms: [{target_master: U2_13, coefficient: "1"}]}
+    - {source_id: U2_24, terms: [{target_master: U2_24, coefficient: "1"}]}
+    - {source_id: U2_35, terms: [{target_master: U2_35, coefficient: "1"}]}
+    - {source_id: U2_14, terms: [{target_master: U2_14, coefficient: "1"}]}
+    - {source_id: U2_25, terms: [{target_master: U2_25, coefficient: "1"}]}
+
+same_D_to_shifted_map:
+  map_id: sameD11_to_shifted11_bdk_v2
+  status: EXACT_SOURCED_DIMENSION_RECURRENCE
+  source_basis_id: same_D_scalar_5pt_dual_ibp_v2
+  target_basis_id: exact_shifted_scalar_5pt_v2
+  source_formula: "P5_sameD=sum_i[-c_i/2*B4_hati]+(4-D_loop)*c0/2*P5_Dplus2"
+  entries:
+    - source_id: P5_sameD
+      terms:
+        - {target_master: P5_Dplus2, coefficient: "(D_loop*s12**2*s23**2 - 2*D_loop*s12**2*s23*s51 + D_loop*s12**2*s51**2 - 2*D_loop*s12*s23**2*s34 + 2*D_loop*s12*s23*s34*s45 + 2*D_loop*s12*s23*s34*s51 + 2*D_loop*s12*s23*s45*s51 + 2*D_loop*s12*s34*s45*s51 - 2*D_loop*s12*s45*s51**2 + D_loop*s23**2*s34**2 - 2*D_loop*s23*s34**2*s45 + 2*D_loop*s23*s34*s45*s51 + D_loop*s34**2*s45**2 - 2*D_loop*s34*s45**2*s51 + D_loop*s45**2*s51**2 - 4*s12**2*s23**2 + 8*s12**2*s23*s51 - 4*s12**2*s51**2 + 8*s12*s23**2*s34 - 8*s12*s23*s34*s45 - 8*s12*s23*s34*s51 - 8*s12*s23*s45*s51 - 8*s12*s34*s45*s51 + 8*s12*s45*s51**2 - 4*s23**2*s34**2 + 8*s23*s34**2*s45 - 8*s23*s34*s45*s51 - 4*s34**2*s45**2 + 8*s34*s45**2*s51 - 4*s45**2*s51**2)/(2*s12*s23*s34*s45*s51)"}
+        - {target_master: B4_hat1, coefficient: "(-s12*s23 + s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s45*s51)"}
+        - {target_master: B4_hat2, coefficient: "(s12*s23 + s12*s51 - s23*s34 + s34*s45 - s45*s51)/(2*s12*s23*s51)"}
+        - {target_master: B4_hat3, coefficient: "(s12*s23 - s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s23*s34)"}
+        - {target_master: B4_hat4, coefficient: "(-s12*s23 + s12*s51 + s23*s34 + s34*s45 - s45*s51)/(2*s23*s34*s45)"}
+        - {target_master: B4_hat5, coefficient: "(s12*s23 - s12*s51 - s23*s34 + s34*s45 + s45*s51)/(2*s34*s45*s51)"}
+    - {source_id: B4_hat1, terms: [{target_master: B4_hat1, coefficient: "1"}]}
+    - {source_id: B4_hat2, terms: [{target_master: B4_hat2, coefficient: "1"}]}
+    - {source_id: B4_hat3, terms: [{target_master: B4_hat3, coefficient: "1"}]}
+    - {source_id: B4_hat4, terms: [{target_master: B4_hat4, coefficient: "1"}]}
+    - {source_id: B4_hat5, terms: [{target_master: B4_hat5, coefficient: "1"}]}
+    - {source_id: U2_13, terms: [{target_master: U2_13, coefficient: "1"}]}
+    - {source_id: U2_24, terms: [{target_master: U2_24, coefficient: "1"}]}
+    - {source_id: U2_35, terms: [{target_master: U2_35, coefficient: "1"}]}
+    - {source_id: U2_14, terms: [{target_master: U2_14, coefficient: "1"}]}
+    - {source_id: U2_25, terms: [{target_master: U2_25, coefficient: "1"}]}
+
+candidate_to_shifted_map:
+  map_id: candidate21_to_exact_shifted11_v2
+  status: COMPOSED_EXACT_FROM_DUAL_SAME_D_AND_SOURCED_DIMENSION_RECURRENCE
+  composition: sameD11_to_shifted11_bdk_v2_after_candidate21_to_sameD11_v2
+  source_ids:
+    - P5_sameD
+    - B4_hat1
+    - B4_hat2
+    - B4_hat3
+    - B4_hat4
+    - B4_hat5
+    - T3_123
+    - T3_124
+    - T3_125
+    - T3_134
+    - T3_135
+    - T3_145
+    - T3_234
+    - T3_235
+    - T3_245
+    - T3_345
+    - U2_13
+    - U2_24
+    - U2_35
+    - U2_14
+    - U2_25
+  target_basis_id: exact_shifted_scalar_5pt_v2
+  entries:
+    - source_id: P5_sameD
+      terms:
+        - {target_master: P5_Dplus2, coefficient: "(D_loop*s12**2*s23**2 - 2*D_loop*s12**2*s23*s51 + D_loop*s12**2*s51**2 - 2*D_loop*s12*s23**2*s34 + 2*D_loop*s12*s23*s34*s45 + 2*D_loop*s12*s23*s34*s51 + 2*D_loop*s12*s23*s45*s51 + 2*D_loop*s12*s34*s45*s51 - 2*D_loop*s12*s45*s51**2 + D_loop*s23**2*s34**2 - 2*D_loop*s23*s34**2*s45 + 2*D_loop*s23*s34*s45*s51 + D_loop*s34**2*s45**2 - 2*D_loop*s34*s45**2*s51 + D_loop*s45**2*s51**2 - 4*s12**2*s23**2 + 8*s12**2*s23*s51 - 4*s12**2*s51**2 + 8*s12*s23**2*s34 - 8*s12*s23*s34*s45 - 8*s12*s23*s34*s51 - 8*s12*s23*s45*s51 - 8*s12*s34*s45*s51 + 8*s12*s45*s51**2 - 4*s23**2*s34**2 + 8*s23*s34**2*s45 - 8*s23*s34*s45*s51 - 4*s34**2*s45**2 + 8*s34*s45**2*s51 - 4*s45**2*s51**2)/(2*s12*s23*s34*s45*s51)"}
+        - {target_master: B4_hat1, coefficient: "(-s12*s23 + s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s45*s51)"}
+        - {target_master: B4_hat2, coefficient: "(s12*s23 + s12*s51 - s23*s34 + s34*s45 - s45*s51)/(2*s12*s23*s51)"}
+        - {target_master: B4_hat3, coefficient: "(s12*s23 - s12*s51 + s23*s34 - s34*s45 + s45*s51)/(2*s12*s23*s34)"}
+        - {target_master: B4_hat4, coefficient: "(-s12*s23 + s12*s51 + s23*s34 + s34*s45 - s45*s51)/(2*s23*s34*s45)"}
+        - {target_master: B4_hat5, coefficient: "(s12*s23 - s12*s51 - s23*s34 + s34*s45 + s45*s51)/(2*s34*s45*s51)"}
+    - {source_id: B4_hat1, terms: [{target_master: B4_hat1, coefficient: "1"}]}
+    - {source_id: B4_hat2, terms: [{target_master: B4_hat2, coefficient: "1"}]}
+    - {source_id: B4_hat3, terms: [{target_master: B4_hat3, coefficient: "1"}]}
+    - {source_id: B4_hat4, terms: [{target_master: B4_hat4, coefficient: "1"}]}
+    - {source_id: B4_hat5, terms: [{target_master: B4_hat5, coefficient: "1"}]}
+    - source_id: T3_123
+      terms:
+        - {target_master: U2_13, coefficient: "(6-2*d)/(d*s12-4*s12)"}
+    - source_id: T3_124
+      terms:
+        - {target_master: U2_24, coefficient: "(6-2*d)/(d*s23-d*s45-4*s23+4*s45)"}
+        - {target_master: U2_14, coefficient: "(2*d-6)/(d*s23-d*s45-4*s23+4*s45)"}
+    - source_id: T3_125
+      terms:
+        - {target_master: U2_25, coefficient: "(6-2*d)/(d*s51-4*s51)"}
+    - source_id: T3_134
+      terms:
+        - {target_master: U2_13, coefficient: "(6-2*d)/(d*s12-d*s45-4*s12+4*s45)"}
+        - {target_master: U2_14, coefficient: "(2*d-6)/(d*s12-d*s45-4*s12+4*s45)"}
+    - source_id: T3_135
+      terms:
+        - {target_master: U2_13, coefficient: "(6-2*d)/(d*s12-d*s34-4*s12+4*s34)"}
+        - {target_master: U2_35, coefficient: "(2*d-6)/(d*s12-d*s34-4*s12+4*s34)"}
+    - source_id: T3_145
+      terms:
+        - {target_master: U2_14, coefficient: "(6-2*d)/(d*s45-4*s45)"}
+    - source_id: T3_234
+      terms:
+        - {target_master: U2_24, coefficient: "(6-2*d)/(d*s23-4*s23)"}
+    - source_id: T3_235
+      terms:
+        - {target_master: U2_35, coefficient: "(6-2*d)/(d*s34-d*s51-4*s34+4*s51)"}
+        - {target_master: U2_25, coefficient: "(2*d-6)/(d*s34-d*s51-4*s34+4*s51)"}
+    - source_id: T3_245
+      terms:
+        - {target_master: U2_24, coefficient: "(6-2*d)/(d*s23-d*s51-4*s23+4*s51)"}
+        - {target_master: U2_25, coefficient: "(2*d-6)/(d*s23-d*s51-4*s23+4*s51)"}
+    - source_id: T3_345
+      terms:
+        - {target_master: U2_35, coefficient: "(6-2*d)/(d*s34-4*s34)"}
+    - {source_id: U2_13, terms: [{target_master: U2_13, coefficient: "1"}]}
+    - {source_id: U2_24, terms: [{target_master: U2_24, coefficient: "1"}]}
+    - {source_id: U2_35, terms: [{target_master: U2_35, coefficient: "1"}]}
+    - {source_id: U2_14, terms: [{target_master: U2_14, coefficient: "1"}]}
+    - {source_id: U2_25, terms: [{target_master: U2_25, coefficient: "1"}]}
+
+exact_shifted_basis:
+  basis_id: exact_shifted_scalar_5pt_v2
+  status: CERTIFIED_FROM_DUAL_SAME_D_IBP_PLUS_SOURCED_EXACT_DIMENSION_RECURRENCE
+  master_ids:
+    - P5_Dplus2
+    - B4_hat1
+    - B4_hat2
+    - B4_hat3
+    - B4_hat4
+    - B4_hat5
+    - U2_13
+    - U2_24
+    - U2_35
+    - U2_14
+    - U2_25
+  master_count: 11
+  shifted_pentagon_dimension: "D_loop+2"
+  other_master_dimension: D_loop
+
+epsilon_precision:
+  exact_in_epsilon:
+    precision_id: EXACT_IN_EPSILON
+    basis_id: exact_shifted_scalar_5pt_v2
+    master_ids:
+      - P5_Dplus2
+      - B4_hat1
+      - B4_hat2
+      - B4_hat3
+      - B4_hat4
+      - B4_hat5
+      - U2_13
+      - U2_24
+      - U2_35
+      - U2_14
+      - U2_25
+    coefficient_representation: rational_function_in_epsilon
+    truncation: none
+    shifted_pentagon_policy: REQUIRED_RETAIN
+    zero_statement: IDENTICALLY_ZERO_RATIONAL_FUNCTION
+  through_epsilon0:
+    precision_id: NLO_THROUGH_EPS0
+    basis_id: exact_shifted_scalar_5pt_v2
+    master_ids:
+      - P5_Dplus2
+      - B4_hat1
+      - B4_hat2
+      - B4_hat3
+      - B4_hat4
+      - B4_hat5
+      - U2_13
+      - U2_24
+      - U2_35
+      - U2_14
+      - U2_25
+    laurent_depth: {minimum_power: -2, maximum_power: 0}
+    shifted_pentagon_policy: RETAIN_UNTIL_SEPARATE_NO_POLE_MIXING_CERTIFICATE
+    omission_authorized: false
+    status: READY_WITH_FULL_11_ELEMENT_BASIS_ONLY
+    forbidden_claims:
+      - "P5_Dplus2 is O(epsilon)"
+      - "epsilon*c0 alone authorizes omission of P5_Dplus2"
+
+comparison_policy:
+  source_vectors_must_be_reduced: true
+  direct_candidate_comparison: FORBIDDEN
+  canonical_representation: canonical_mi_vector
+  explicit_zero_components_required: true
+  exact_and_truncated_result_codes_must_differ: true
+
+evidence:
+  kira_manifest:
+    path: artifacts/kira_5pt_explicit_reduction_bundle.json
+    content_sha256: af9aafc0426b5ec07372d0ce5c2ab7bd63bf52d047d46532a715063aaedacdca
+  kira_same_D_certificate:
+    path: artifacts/certificates/KiraFivePointExplicitSameDReductionCertificate.json
+    content_sha256: c01be240242530e662689a314e471b0ad686aa569c4f7fcbefb73b3fcdb30ae9
+  bdk_dimension_shift_certificate:
+    path: artifacts/certificates/FivePointPentagonDimensionShiftCertificate.json
+    content_sha256: 9f6e4058b456484602fde2db48d5718769d3bee403e705c0f12097b98d5a8f80
+    source_arxiv: hep-ph/9212308v1
+    source_pdf_sha256: 065d5ddb0bca8c3b1bf18bb925dc6e753e022b0a6e7e334c166761c52283fa05
+    equations: ["(4)", "(6)-(9)", "(14)-(19)"]
+  kira_composed_map_certificate:
+    path: artifacts/certificates/FivePointCanonicalReductionMapCertificate.json
+    content_sha256: ef6f751e273a8671b0b8fcfd162b83fcbc016c90843483282243af7e965ea3df
+  fire_manifest:
+    path: artifacts/fire_5pt_independent_reduction_bundle.json
+    content_sha256: 094947f791d8ed429b22b507d2aaaef8f36ff1ac14964aea817461733c16d929
+  fire_same_D_certificate:
+    path: artifacts/certificates/FIREFivePointExplicitSameDReductionCertificate.json
+    content_sha256: d9f532985ea56616c326736c1689b0e637722945ea3cdd980becb310a4e0eed8
+  dual_same_D_certificate:
+    path: artifacts/certificates/DualIBPFivePointSameDReductionCertificate.json
+    content_sha256: 2c36f05b466cd1c3f29d10f2228560cd84b41278aa79ec9c6dfcd8f6838cfc3c
+  independence_boundary:
+    same_D_rank_and_triangle_rules: DUAL_KIRA_AND_FIRE
+    shifted_pentagon_recurrence: BDK_SOURCE_PLUS_EXACT_SYMBOLIC_REGENERATION_NOT_DUAL_IBP

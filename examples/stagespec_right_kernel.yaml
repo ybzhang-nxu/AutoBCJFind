@@ -1,0 +1,16 @@
+schema_version: 1
+stage_id: right-kernel-row-demo
+variables: [x, y]
+equations: [c0]
+matrix:
+  - [1, 0]
+target: [1]
+proposals:
+  - id: fix-y-row
+    action: add_row
+    name: normalization
+    coefficients: [0, 1]
+    rhs: 2
+max_steps: 3
+metadata:
+  purpose: demonstrate right-kernel-guided constraint refinement

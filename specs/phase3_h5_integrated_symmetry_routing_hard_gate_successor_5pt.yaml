@@ -1,0 +1,172 @@
+schema_version: 1
+stage_id: 5pt-phase3-h5-integrated-symmetry-routing-hard-gate-successor-v1
+status: BLOCKED_ON_REGISTERED_H1_H2_RATIONAL_FUNCTION_AND_H3_H4_FULL_FUNCTIONAL_STREAM_ROOTS
+scope: target_unread_exact_integrated_function_D5xP_routing_hard_gate
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h5_integrated_symmetry_routing_hard_gate_successor.py
+  module_sha256: 0c1513851e7a22ceeb2db86b4045c6bcf83dd433d244abebde71ccbab8649cff
+  script_path: scripts/build_phase3_h5_integrated_symmetry_routing_hard_gate_successor.py
+  script_sha256: e95172b063fe69d18d5678edf7d215ff9bd8d9a21972e908f4b8f930ced235c9
+  test_path: tests/test_phase3_h5_integrated_symmetry_routing_hard_gate_successor.py
+  test_sha256: 5790ccce6e48dbe6e4c5a3df2e50447382e09ca4d3cbe7ca982d3f03fb80f3cb
+  documentation_path: docs/PHASE3_H5_INTEGRATED_SYMMETRY_ROUTING_HARD_GATE_SUCCESSOR.md
+  documentation_sha256: dd69e35b1361c192ebee3624d57c6c98b6acc351f5be24fd854dc837b0901c4d
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+
+frozen_algebra:
+  readiness_module:
+    path: src/autobcj_minireplay/phase3_h5_symmetry_routing_hard_gate_successor.py
+    raw_sha256: 23d269bb7c807703d50a8aa07000b63daf6975e572a4167d76dccf9c1daed514
+  readiness_spec:
+    path: specs/phase3_h5_symmetry_routing_hard_gate_successor_5pt.yaml
+    raw_sha256: 633a3d951f45f5a1e1db319232d127cc0f491e336654fde9f74227ab577567f3
+  route_contract_sha256: 5ba0abd8c8e5ca1199fe2804e7d6567c41c1b68df353f05eab306bc735fb240e
+  structural_H5_certificate:
+    path: artifacts/phase3-h5-h6-structural/Phase3H5D5ParityAffineInterfaceCertificate/50b7cda2a72006cac48da826ffaa83c7214e10eeac8de64415a9f9e22291d88c.json
+    raw_sha256: a0441093ea0b732cd4b08be0f6d1894d093fec9b1a880ccb9aa82a47f7201a45
+    artifact_type: Phase3H5D5ParityAffineInterfaceCertificate
+    content_sha256: 50b7cda2a72006cac48da826ffaa83c7214e10eeac8de64415a9f9e22291d88c
+  graph_color_assembly:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    raw_sha256: c60d4af61dcc916a8ecd0ee4c8cf3098e77f477f354976c288693ca23830f3fc
+    artifact_type: five_point_formula_shaped_graph_color_assembly_certificate
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  promoted_Kira_522_table:
+    path: artifacts/phase4-symbolic-dynamic-kira-522-inventory-extension-promotion/Phase4SymbolicDynamicKira522ReductionTable/ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40.json
+    raw_sha256: 44cf8f56a905d37911b8b9d79be35c63b537ddcd7619b88243cfd79d48afeade
+    artifact_type: Phase4SymbolicDynamicKira522ReductionTable
+    content_sha256: ef730c49c5371cd1f20d44e4f7a0ae2349a3b3d999a3c65d437c2c644798ab40
+  raw_route_record_count: 160
+  exact_function_composition_check_count: 3200
+  superseded_root_prefixes_forbidden: [7e431c]
+
+function_stream_inputs:
+  - family_id: H1
+    stream_kind: rational_function
+    ready: false
+    producer_stage_spec_path: specs/phase3_h1_h2_rational_function_formal_successor_5pt.yaml
+    producer_stage_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    required_producer_status: PHASE3_H1_H2_FORMAL_SUCCESSOR_R1_REGISTERED
+    producer_root_key: consumer_contract.H5_family_stream_roots.H1
+    producer_root_sha256: PENDING_H1_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT
+    function_artifact_path: PENDING_H1_REGISTERED_RATIONAL_FUNCTION_STREAM_ARTIFACT
+    function_artifact_sha256: PENDING_H1_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT
+    function_artifact_type: Phase3H5ExactFunctionFamilyStream
+    missing_root_id: H1_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT_PENDING
+  - family_id: H2
+    stream_kind: rational_function
+    ready: false
+    producer_stage_spec_path: specs/phase3_h1_h2_rational_function_formal_successor_5pt.yaml
+    producer_stage_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    required_producer_status: PHASE3_H1_H2_FORMAL_SUCCESSOR_R1_REGISTERED
+    producer_root_key: consumer_contract.H5_family_stream_roots.H2
+    producer_root_sha256: PENDING_H2_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT
+    function_artifact_path: PENDING_H2_REGISTERED_RATIONAL_FUNCTION_STREAM_ARTIFACT
+    function_artifact_sha256: PENDING_H2_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT
+    function_artifact_type: Phase3H5ExactFunctionFamilyStream
+    missing_root_id: H2_REGISTERED_RATIONAL_FUNCTION_STREAM_ROOT_PENDING
+  - family_id: H3
+    stream_kind: full_functional_MI
+    ready: false
+    producer_stage_spec_path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml
+    producer_stage_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    required_producer_status: PHASE3_H3_H4_FULL_FUNCTIONAL_522_STREAM_REGISTERED
+    producer_root_key: consumer_contract.H5_family_stream_roots.H3
+    producer_root_sha256: PENDING_H3_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT
+    function_artifact_path: PENDING_H3_REGISTERED_FULL_FUNCTIONAL_STREAM_ARTIFACT
+    function_artifact_sha256: PENDING_H3_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT
+    function_artifact_type: Phase3H5ExactFunctionFamilyStream
+    missing_root_id: H3_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT_PENDING
+  - family_id: H4
+    stream_kind: full_functional_MI
+    ready: false
+    producer_stage_spec_path: specs/phase3_h3_h4_full_functional_522_source_mi_stream_5pt.yaml
+    producer_stage_spec_raw_sha256: PENDING_REGISTERED_STAGE_SPEC
+    required_producer_status: PHASE3_H3_H4_FULL_FUNCTIONAL_522_STREAM_REGISTERED
+    producer_root_key: consumer_contract.H5_family_stream_roots.H4
+    producer_root_sha256: PENDING_H4_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT
+    function_artifact_path: PENDING_H4_REGISTERED_FULL_FUNCTIONAL_STREAM_ARTIFACT
+    function_artifact_sha256: PENDING_H4_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT
+    function_artifact_type: Phase3H5ExactFunctionFamilyStream
+    missing_root_id: H4_REGISTERED_FULL_FUNCTIONAL_STREAM_ROOT_PENDING
+
+exact_function_contract:
+  family_order: [H1, H2, H3, H4]
+  seed_profile_order: [H1_positive, H1_parity_swap, H2_positive, H2_parity_swap, H3_positive, H3_parity_swap, H4_positive, H4_parity_swap]
+  transformation_order: [C0P0, C0P1, C1P0, C1P1, C2P0, C2P1, C3P0, C3P1, C4P0, C4P1, C0RP0, C0RP1, C1RP0, C1RP1, C2RP0, C2RP1, C3RP0, C3RP1, C4RP0, C4RP1]
+  coefficient_domain: Q
+  function_representation: canonical_sparse_Q_linear_combination_of_namespace_qualified_exact_atoms
+  route_map_representation: exact_bijective_atom_map_with_nonzero_Q_multiplier
+  route_comparison_count: 160
+  function_composition_check_count: 3200
+  point_values_forbidden_as_proof: true
+  structural_roots_forbidden_as_function_equality_substitute: true
+  family_namespaces_pairwise_disjoint: true
+  exact_zero_residual_required: true
+
+execution_gate:
+  start_method: spawn
+  family_lane_order: [H1, H2, H3, H4]
+  family_lane_count: 4
+  child_thread_count: 1
+  minimum_MemAvailable_bytes: 103079215104
+  maximum_SwapUsed_bytes: 1048576
+  estimated_family_peak_GiB: {H1: 14, H2: 18, H3: 20, H4: 22}
+  estimated_total_peak_GiB: 74
+  family_local_function_cache_read_only: true
+  shared_Kira_cache_read_only: true
+  shared_route_map_cache_read_only: true
+  conflicting_process_tokens:
+    - build_phase3_h1_h2_current_formula_rational_function_theorem.py
+    - build_phase3_h1_h2_rational_function_formal_successor.py
+    - build_phase3_h3_h4_full_functional_522_source_mi_stream.py
+    - build_stage_s
+    - build_phase3_h3_h4_finite_candidate_assembly.py
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h5-integrated-symmetry-routing-hard-gate-successor
+  ordered_artifact_types:
+    - Phase3H5IntegratedSymmetryRoutingContract
+    - Phase3H5IntegratedFunctionInputAudit
+    - 4xPhase3H5FamilyExactRoutingAudit
+    - Phase3H5IntegratedSymmetryRoutingReady
+    - artifact_bundle_manifest
+    - Phase3H5IntegratedSymmetryRoutingCleanReplay
+  build_object_count: 8
+  content_addressed_create_once: true
+  build_manifest_root_last: true
+  fresh_replay_separate_process_clean_root_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  registration_state: DRAFT_INPUT_ROOTS_PENDING
+  formal_build_authorized: false
+  fresh_replay_authorized: false
+  public_zero_write_replay_authorized: false
+  contract_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  input_audit_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  H1_audit_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  H2_audit_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  H3_audit_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  H4_audit_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  ready_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  manifest_sha256: PENDING_REGISTERED_INPUT_ROOTS
+  clean_replay_sha256: PENDING_FRESH_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_REGISTERED_H1_H2_RATIONAL_FUNCTION_AND_H3_H4_FULL_FUNCTIONAL_STREAM_ROOTS
+  readiness_contract_reused_without_expansion: true
+  registered_function_stream_count: 0
+  exact_route_comparison_executed: false
+  exact_function_composition_executed: false
+  point_values_used_as_function_proof: false
+  structural_roots_used_as_function_equality: false
+  external_target_or_benchmark_read: false
+  superseded_root_consumed: false
+  H5_final_hard_gate_complete: false
+  registered_formal_hard_gate: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

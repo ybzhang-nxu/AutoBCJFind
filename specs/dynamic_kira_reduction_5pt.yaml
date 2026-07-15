@@ -1,0 +1,73 @@
+schema_version: 1
+stage_id: 5pt-graph-summed-dynamic-kira-reduction-v1
+
+upstream:
+  integrand_reduction_bridge_certificate_sha256: 456ab7d0fa983ebdcc230dda5ef34db5f946d48a5d18377a4e334c7afdcf576c
+  integrand_reduction_bridge_spec_sha256: 36acf1d6dadef5477d4f2cf3061956466d6271871b1ed93098bdd067febbc00c
+  canonical_integral_basis_v2_spec_sha256: e3fc568f35cec0d0dc31117823ff272e9e852d7820099832275bc09d266908cc
+  canonical_integral_basis_v2_certificate_sha256: b13d90b289298c30ae01b14c4da9988bfffed3988de10b8705775977692d9edc
+  canonical_integral_basis_v2_manifest_sha256: 2b660656b33b0ccd995e1833405ac0c3ce6e715259c081c645851c0c760257bc
+
+source_inventory:
+  payload_path: payload.regular_unreduced_scalar_target.terms
+  expected_unique_source_count: 472
+  index_field: powers_a1_to_a5
+  coefficient_field: coefficient_mod_prime
+  include_every_scaleless_source_in_kira_targets: true
+  expected_external_leg_graph_count_kept_outside_regular_target: 25
+  external_leg_policy: PRESERVE_UPSTREAM_1_OVER_KI2_PRESCRIPTION_BLOCKER
+
+kira_profile:
+  backend: Kira
+  version: "3.1"
+  family_id: pentagon_adjacent_5pt
+  top_level_sector: 31
+  integral_ordering: 1
+  finite_field_prime_source: bridge.target.prime
+  invariant_source: selected_helicity_point_pair_relations
+  invariant_symbols: [s12, s23, s34, s45, s51]
+  invariant_specialization: SET_VALUE_TO_CANONICAL_0_TO_P_MINUS_1_LIFT
+  internal_prime_option: "--prime=<bridge prime>"
+  preserved_symbol: d
+  symbol_bridge: d=D_loop
+  forbidden_set_value_symbols: [d, D_loop, epsilon]
+  bound_derivation:
+    r: max_over_sources(sum(max(ai,0)))
+    s: max_over_sources(sum(max(-ai,0)))
+    d: max_over_sources(sum(max(ai-1,0)))
+  required_jobs: [run_initiate, run_triangular, run_back_substitution, kira2math]
+
+scaleless_audit:
+  classes: [polynomial_no_loop_denominator, tadpole, external_bubble]
+  require_kira_zero_for_every_source: true
+  require_independent_dimreg_witness_for_every_source: true
+  witness: SHIFT_LOOP_MOMENTUM_AND_VERIFY_NO_NONZERO_PROPAGATOR_SCALE
+
+canonicalization:
+  same_D_basis_id: same_D_scalar_5pt_dual_ibp_v2
+  shifted_basis_id: exact_shifted_scalar_5pt_v2
+  coefficient_field: GF(bridge_prime)(d)
+  same_D_map_source: actual_dynamic_kira_raw_output
+  shifted_map_source: canonical_integral_basis_v2_same_D_to_shifted_map
+  retain_shifted_pentagon: true
+  unit_power_dual_backend_anchor_count: 21
+  dynamic_fire_scope: NOT_RUN_FOR_NON_UNIT_POWER_SOURCES
+  inventory_reuse_scope: SAME_472_EXPONENT_SET_ONLY_NOT_A_DSPIN_OR_HELICITY_COVERAGE_CLAIM
+
+exact_audit:
+  rational_normalization_probe_policy: FIRST_THREE_NONSINGULAR_D_VALUES_STARTING_AT_5
+  require_every_source_raw_coverage: true
+  require_every_source_composition_residual_zero: true
+  require_all_21_unit_power_rows_match_v2_dual_backend_map: true
+  require_external_leg_blocker_unchanged: true
+
+claim_boundary:
+  coefficient_linked_dynamic_ibp_complete_at_selected_GF_point: true
+  dynamic_reduction_multi_backend_complete: false
+  external_bubble_prescription_complete: false
+  integration_complete: false
+  path_B_complete: false
+  amplitude_benchmark_complete: false
+  gate1_complete: false
+  scheme_interpolation_complete: false
+  Dspin_inventory_union_complete: false

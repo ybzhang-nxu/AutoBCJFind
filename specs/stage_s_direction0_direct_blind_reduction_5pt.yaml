@@ -1,0 +1,157 @@
+schema_version: 1
+stage_id: 5pt-stage-s-direction0-direct-blind-reduction-v1
+scope: fixed_all_plus_profile_direction0_direct_image_rowwise_dimreg_scaleless_zero_with_zero_tree_blocker_retained
+
+source_pins:
+  module_path: src/autobcj_minireplay/stage_s_direction0_direct_blind_reduction.py
+  module_sha256: 3248a27ab03d1b09e959ea6d92d0faba86a519be8137c2e8b7a1d63b847e2998
+  script_path: scripts/build_stage_s_direction0_direct_blind_reduction.py
+  script_sha256: 90ff1755ddce29ae96340233558d5c9adff3e79cf8d1f0cd88aef3f7e70974cf
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  stage_s_module_path: src/autobcj_minireplay/stage_s_4d_scalarization_inventory.py
+  stage_s_module_sha256: 5d7170adaff2e53d839ee272f0a28a0566ccce8b8db336b5a9a03785366b4a02
+  forbidden_production_imports:
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.integrand_polynomial
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+    - autobcj_minireplay.all_plus_benchmark
+
+upstream_stage_s_4D:
+  stage_spec_path: specs/stage_s_4d_scalarization_inventory_5pt.yaml
+  stage_spec_raw_sha256: 47c958d6363b17b4c25d58ff2c3ac5a44bbfcddf28d2bc16476019d413de7f54
+  stage_spec_sha256: 5d746f899c53523b95ebd681b3659f2eeb215d0caf3a8bdfb22dcdea24ee61dc
+  production_artifact_root: artifacts/stage-s-4d-scalarization-inventory
+  certificate_type: StageS4DScalarizationInventoryCertificate
+  certificate_sha256: 83fb160552e259a585cd6c537c0438ef419045fdac02303020f607d72f49fdb6
+  clean_replay_type: StageS4DScalarizationInventoryCleanReplay
+  clean_replay_sha256: 1bf1874bb766c6668ae9590fc8da1e94ed06e5efc6f5ff5c516ad6d9d924fe36
+  profile_type: StageS4DAllPlusProfile
+  profile_sha256: 354a4a75acc27d7457f75864a31bad8ece60b8a1d4cfcf753e542f0c6bc0f985
+  direction0_type: StageS4DDirectionZeroScalarizationInventory
+  direction0_sha256: b148105194be1e156179c526caf928b64339cb0a0318d4fb4336c056c28df488
+  descriptor_inventory_sha256: fe77175945952e162ecfba6c15a11e0e8740e5d4321f07fa67229faf168597a4
+  scalar_polynomial_cache_sha256: 60b189600f281114e8e00008988652aa35edf3dc6c1b1d501eff37317b795e03
+  required_status: S_4D_SCALARIZATION_INVENTORY_READY_IBP_AND_OFFSHELL_PENDING
+  fixed_profile_id: GF1000273_seed73100273_positive_all_plus_reference_plus_1
+  fixed_profile_prime: 1000273
+  fixed_profile_seed: 73100273
+  live_map_must_be_rebuilt_before_dynamic_kira_is_opened: true
+  production_default_must_not_fallback_to_preflight_root: true
+
+live_direction0_map:
+  record_format:
+    - integral_denominator_exponents_a1_to_a5
+    - coefficient_mod_1000273
+  ordered_records:
+    - [[0, 0, 0, 1, 1], 138406]
+    - [[0, 0, 1, 1, 0], 773578]
+    - [[0, 1, 1, 0, 0], 298237]
+    - [[1, 0, 0, 0, 1], 810752]
+    - [[1, 1, 0, 0, 0], 657273]
+  ordered_records_sha256: f17d1eece8dc009fec787857440301474cf4a00cfa6529d62b93c2efec9ce1d2
+  nonzero_record_count: 5
+  all_coefficients_nonzero: true
+  source_profile_scope: fixed_all_plus_GF1000273_only
+  no_dynamic_kira_row_may_select_filter_or_modify_this_map: true
+
+upstream_dynamic_kira:
+  artifact_root: artifacts
+  manifest_path: dynamic_kira_5pt_reduction_bundle.json
+  manifest_sha256: 9ad5e543f7ad3c65e12f131b2424fb9b19f9526ac376fcbe1dfd43bd4267da21
+  spec_sha256: b57054e6ebbddfc79bbf1238f29df81e5f3df4fb08b07005d6079f0a8012f2e4
+  spec_snapshot_path: dynamic-kira/dag/dynamic_kira_spec.json
+  spec_snapshot_sha256: 362ec2f55dec3f65ed71d454b08ac7d4f9e3215869aa0de84734d30a511cd217
+  input_artifact_path: dynamic-kira/dag/kira_inputs.json
+  input_artifact_sha256: c986d264e5db04982e0512c765ac5deec98dd47be6b396de32169adc6f9fd839
+  raw_output_artifact_path: dynamic-kira/dag/kira_raw_outputs.json
+  raw_output_artifact_sha256: 71d85434e779fff126cfc5ddb02a8b8205e24fda90d1a0f398de04fb0f9bc42b
+  reduction_table_path: dynamic-kira/certificates/DynamicKiraSourceReductionTable.json
+  reduction_table_sha256: d4fd8b05e8d03aa6984309bc37638beec57d767364f025ac43b1e41d60a9aeba
+  family_id: pentagon_adjacent_5pt
+  coefficient_field: GF(1000033)(d)
+  preserved_dimension_symbol: d
+  raw_integralfamilies_path: dynamic-kira/run/config/integralfamilies.yaml
+  raw_integralfamilies_sha256: 3de4f4ee3097b29e6b1eb96cf630d0ad3d1d94469807ad23413abec0b39ffe0c
+  raw_kinematics_path: dynamic-kira/run/config/kinematics.yaml
+  raw_kinematics_sha256: ab0a449cdec0a27d5e760e7a95d71f103043bdc3fec5a1ced502560b11351de0
+  raw_targets_path: dynamic-kira/run/targets
+  raw_targets_sha256: 654b8e17f5d0ebeb27a5f716a1aaff1ba3b4f28fb7b6b8b0dba26ba781def484
+  raw_reduction_rules_path: dynamic-kira/run/results/pentagon_adjacent_5pt/kira_targets.m
+  raw_reduction_rules_sha256: c23800de61ad656f25b3547d850b3195b549a87bd1fcdb61ca691fa6ac0534d3
+  raw_masters_path: dynamic-kira/run/results/pentagon_adjacent_5pt/masters
+  raw_masters_sha256: 8cd3efb295d30ac391a78f3958e016c00bb237ee24e12cd50e3aa927197d211f
+  raw_kira_log_path: dynamic-kira/run/kira.log
+  raw_kira_log_sha256: 303aec2d5e5f9ccd1a86405ba77d4145aad30e296f9b1ee00ca07d77dd712ada
+  raw_stdout_log_path: dynamic-kira/run/stdout.log
+  raw_stdout_log_sha256: 00228ee2741de8e0ab902e3f35fa4506efc2c446a2e132ca06f2474dd1bd1e52
+  source_count: 472
+  raw_rule_count: 461
+  selected_source_ordinals: [222, 239, 289, 386, 444]
+  selected_input_records_sha256: 3286bcaf24eedd8ed74e1a6d4ce5e60b1964c8356a9c22cfed7a76543d3dd221
+  selected_raw_zero_rules_sha256: 7f036fd8bb727c0d5bafc1b6a456b1556ed24b5bc0dd95cf728905db22d8fb94
+  selected_normalized_zero_rows_sha256: 6681e092e6dbe266bd297a34bc335da21371a94b3a3380c82e9d5ef7b6e39e67
+  bridge_coefficient_mod_prime_is_ignored: true
+  no_cross_prime_arithmetic: true
+  strict_raw_files_and_table_are_both_verified: true
+
+canonical_route_scaleless_proof:
+  canonical_Y_order: [Y1, Y2, Y3, Y4, Y5]
+  canonical_route_shift_coefficients_in_k1_to_k5_basis:
+    - [0, 0, 0, 0, 0]
+    - [1, 0, 0, 0, 0]
+    - [1, 1, 0, 0, 0]
+    - [1, 1, 1, 0, 0]
+    - [1, 1, 1, 1, 0]
+  momentum_conservation_relation: k1+k2+k3+k4+k5=0
+  masslessness_relations: [k1^2=0, k2^2=0, k3^2=0, k4^2=0, k5^2=0]
+  allowed_positive_denominator_pairs_zero_based: [[0, 1], [1, 2], [2, 3], [3, 4], [0, 4]]
+  required_positive_denominator_power: 1
+  required_negative_numerator_power: 0
+  theorem_id: massless_on_shell_two_propagator_bubble_is_scaleless_in_dimensional_regularization
+  regularization_scope: ordinary_massless_dimensional_regularization_without_offshell_or_mass_regulator
+  proof_record_count: 5
+  proof_records_sha256: 709741d63e988a1e905b66fea717fa1e8f104e10d09a2e5e82635fc86ae2b8b0
+  raw_integralfamily_routes_and_kinematics_are_parsed_live: true
+  kira_zero_and_independent_route_proof_are_both_required: true
+
+blocked_obligation:
+  global_zero_tree_blocked_descriptor_count: 906315
+  direction0_zero_tree_blocked_support_record_count: 8960
+  direction0_zero_tree_blocked_support_records_sha256: 0732965a2518f9e3485282cfc90aec7c75d5e62c50e48b2e08ee88bf2997a4d8
+  blocked_status: ZERO_TREE_REGULATED_OFFSHELL_LSZ_REQUIRED
+  blocked_records_are_not_opened_as_dynamic_kira_targets: true
+  blocked_records_are_not_called_zero_scaleless_or_IBP_reducible: true
+  formal_external_graph_and_direct_loop_external_bubble_are_distinct_objects: true
+  regulated_offshell_or_LSZ_resolution_pending: true
+
+artifact_plan:
+  live_map_type: StageSDirection0LiveMapRebuild
+  route_witness_type: StageSDirection0CanonicalRouteScalelessWitness
+  kira_witness_type: StageSDirection0DynamicKiraFiveZeroWitness
+  certificate_type: StageSDirection0DirectBlindReductionCertificate
+  clean_replay_type: StageSDirection0DirectBlindReductionCleanReplay
+  content_addressed_create_once: true
+  strict_clean_replay_rebuilds_live_map_raw_kira_and_route_proof: true
+
+claim_boundary:
+  status: S_DIRECTION0_DIRECT_BLIND_REDUCTION_DIMREG_ZERO_OFFSHELL_LSZ_PENDING
+  S_layer_opened: true
+  S_layer_complete: false
+  direction0_direct_fixed_profile_reduction_complete: true
+  five_adjacent_unit_bubble_rows_dimreg_scaleless_zero: true
+  dynamic_kira_zero_rows_consumed: true
+  scaleless_dimreg_rule_consumed: true
+  direction0_full_image_complete: false
+  direction0_zero_tree_blocked_support_resolved: false
+  all_207_directions_reduced: false
+  generic_profile_or_helicity_source_inventory_complete: false
+  current_207_dimensional_kernel_eliminated: false
+  regulated_offshell_or_LSZ_resolution_complete: false
+  full_integration_complete: false
+  scientific_full_numerator_certificate: false
+  known_numerator_formula_or_benchmark_consumed: false

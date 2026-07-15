@@ -1,0 +1,36 @@
+{
+  "artifact_type": "certificate:HoldoutCertificate",
+  "content_hash": "434ad830f5cdd63c0667698e08753003824ef8dd999c6ba862578bd6ccef6327",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:22Z"
+  },
+  "payload": {
+    "certificate_type": "HoldoutCertificate",
+    "claims": {
+      "all_passed": true,
+      "checked": 13,
+      "coefficient_hash": "1731a265a6578cf419f000363d1a355d46ebcce7528b717de8a3c1552272c8a3",
+      "failures": [],
+      "profile": {
+        "D": 6,
+        "prime": 1000003
+      },
+      "records_hash": "4be6cd58a78d6def05b86e76691232c181b820db3f282df88e318c4256d036b0",
+      "semantic_checks": {
+        "all_selected_holdouts_pass": true,
+        "one_row_per_topology": true
+      },
+      "solve_artifact_hash": "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+    },
+    "notes": "Independent all-topology holdout replay consuming the solve artifact coefficients.",
+    "producer": "autobcj-minireplay",
+    "schema_version": 1,
+    "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+    "stage_id": "5pt-Q-survival-minireplay"
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+  ]
+}

@@ -1,0 +1,189 @@
+schema_version: 1
+stage_id: 5pt-full-basis-all-ring-physical-descriptor-dictionary-extension-v1
+scope: coefficient_free_all_ring_global_descriptor_union_create_once_difference_extension
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_all_ring_physical_descriptor_dictionary_extension.py
+  module_sha256: f9cf525d5c6213e6dbdc481fedf74231f2479532b051642d48e4d31522cf0ba0
+  script_path: scripts/build_full_basis_all_ring_physical_descriptor_dictionary_extension.py
+  script_sha256: 17a72d1583261b2e6132d919edb5c3ecbac97c0d2751f4413996b97204663221
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  all_ring_map_path: src/autobcj_minireplay/full_basis_all_ring_regular_integrand_map.py
+  all_ring_map_sha256: 9ceb15e4a2469ca417b671d128931c34e8951da46977b8834cd9ae269cc60cc7
+  residual_classifier_path: src/autobcj_minireplay/full_basis_residual_support_classification.py
+  residual_classifier_sha256: 44ed658d4e56d2bb4d116b7b7da7982ffb276c864ad3581b6d98d3fa625ef015
+  R_only_extension_path: src/autobcj_minireplay/full_basis_all_orbit_physical_descriptor_dictionary_extension.py
+  R_only_extension_sha256: 5ccc5af3df78cb18cb1fb19f273d3d059fe11dabd7564686cd9cf704482d11d9
+  forbidden_production_imports:
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.full_basis_affine_particular_support
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.graph_color_assembly
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_all_ring_map:
+  stage_spec_path: specs/full_basis_all_ring_regular_integrand_map_5pt.yaml
+  stage_spec_raw_sha256: 256636fc3062ddf0ee1cfebaca82145ac8d861a19dd2f9e04c080169d933a0f1
+  stage_spec_sha256: 167e9f8790f67333d9322d0d4224700364169bc4f4fd3ef5b554ec55b3d550fe
+  artifact_root: artifacts/full-basis-all-ring-regular-integrand-map
+  certificate_type: FullBasisAllRingRegularIntegrandMap
+  certificate_sha256: 5ca11043fd77c7972a9903a50132ad8b5c2cbe0154525aaec0638b3014b2fdd2
+  clean_replay_type: FullBasisAllRingRegularIntegrandMapCleanReplay
+  clean_replay_sha256: 1c20411272cdde011106960055f6d99ed5a559bf8fbf312e42bda0f9547d87ec
+  coverage_blocker_type: FullBasisAllRingDescriptorCoverageBlocker
+  coverage_blocker_sha256: 1512cc4e7b0f95297f8b0e53681e4ad61b955342b02fc04ba63dc3cb8e424c1f
+  crossing_type: FullBasisAllRingCrossingCommitment
+  crossing_sha256: 40f1a0eeeb9d8bd87c7b8ed0fe02173c2b25647ec8cef0048a6165404ffb1b53
+  channel_map_type: FullBasisAllRingRouteSourceMap
+  channel_map_count: 12
+  global_descriptor_union_count: 20983712
+  global_descriptor_union_sha256: a7d393ae8b96b95fae4c4608637a5c8873aa93d117392e61dda51784a74a9ee9
+  full_descriptor_records_serialized: false
+
+upstream_base_dictionary:
+  stage_spec_path: specs/full_basis_residual_support_classification_5pt.yaml
+  stage_spec_raw_sha256: 4152226b937482f6059fdb18e3f8bbd5f6852abc4d3c8cfb51f3a7914804c404
+  stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  artifact_root: artifacts/full-basis-residual-support-classification
+  dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+  dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+  chunk_type: FullBasisPhysicalSourceDescriptorChunk
+  descriptor_count: 1591610
+  ordered_descriptor_hashes_sha256: 72827ef3fa9b4f76089c26b661bedf07de68e4bbe205d01fe72e8e5ba67eb325
+  ordered_chunk_count: 389
+  ordered_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  must_open_only_after_global_union_freeze: true
+  records_copied_or_rewritten: false
+
+upstream_R_only_extension:
+  promotion_confirmed: true
+  stage_spec_path: specs/full_basis_all_orbit_physical_descriptor_dictionary_extension_5pt.yaml
+  stage_spec_raw_sha256: fe45f6c9bf8a8c4c7c7ea362414dd4f09c1f7420bef9ed48a38767199d39820c
+  stage_spec_sha256: c1d660861a50983c617d8eb0187c5b0e7abc6cc7fb27457835d968934ec77905
+  artifact_root: artifacts/full-basis-all-orbit-physical-descriptor-dictionary-extension
+  extension_type: FullBasisAllOrbitPhysicalDescriptorDictionaryExtension
+  extension_sha256: 6d470b3147ac75663529b73bd4b8fb5099bedd2fdfd0296d7ecd0d9eab4c8947
+  clean_replay_type: FullBasisAllOrbitPhysicalDescriptorDictionaryExtensionCleanReplay
+  clean_replay_sha256: 12b35cd9c0b8af287d9bff599a534c1591592e053fd3afc5c0d23b1dfd53b09d
+  chunk_type: FullBasisAllOrbitPhysicalDescriptorExtensionChunk
+  new_descriptor_count: 1386268
+  new_ordered_descriptor_hashes_sha256: 1ade5607e3c4a07659aeb2e6e79919ed7c7f3a22706a8ea9d8d8b21da024b46e
+  new_ordered_chunk_count: 339
+  base_union_extension_descriptor_count: 2977878
+  base_union_extension_sha256: d8962a60c4c99c72c222c961a96f50cd0d88c376b33847dc877a9c12947f7e5a
+  must_open_only_after_global_union_freeze: true
+
+coefficient_free_global_scan:
+  coordinate_indices: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1099, 1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126]
+  pilot_coordinate_indices: [0, 1, 2, 3, 7, 11, 19, 31]
+  ring_channel_count: 12
+  per_channel_selected_graph_count: 56
+  per_channel_graph_descendant_pair_count: 351
+  per_channel_raw_structural_atom_count: 3672513
+  all_channel_raw_structural_atom_count: 44070156
+  descriptor_schema_id: FB-RSC-PHYSICAL-SOURCE-v1
+  descriptor_component_format: [canonical_Y_denominator_powers_a1_to_a5, normalized_nonzero_tree_inverse_factor_subsets, unresolved_zero_tree_factor_subsets, noncanonical_route_square_shifts, normalized_tensor_factor_multiset, physical_two_particle_s_factor_multiset]
+  orbit_or_solution_coefficients_used_to_select_descriptor: false
+  Q_lift_particular_opened: false
+  kernel_coefficients_opened: false
+  Kira_or_IBP_opened: false
+  known_numerator_or_benchmark_opened: false
+  integration_or_scaleless_filter_applied: false
+
+stream_and_difference_contract:
+  binary_record_format: [32_byte_descriptor_sha256, 4_byte_big_endian_component_length, canonical_descriptor_component_bytes]
+  per_channel_records_sorted_and_unique: true
+  global_union_is_exact_12_way_ordered_merge: true
+  equal_hashes_require_byte_identical_components: true
+  global_union_must_be_fsync_frozen_before_late_inputs_open: true
+  late_input_union_is_exact_base_plus_R_only_extension: true
+  late_input_union_must_be_strict_subset_of_global_union: true
+  output_is_exact_global_minus_late_input_union: true
+  base_or_R_only_records_serialized_in_output: false
+  full_global_descriptor_records_serialized_in_output: false
+
+registered_pilot:
+  coordinate_indices: [0, 1, 2, 3, 7, 11, 19, 31]
+  channel_count: 12
+  channel_summaries_sha256: 2c3e0ebeb36d3819ac2ac86823b9b0e6253fcf99202a05459a26066d3ea8c1ad
+  global_descriptor_union_count: 140599
+  global_descriptor_union_sha256: 3890e1b05ff8e66c255c1e481f6031c1ac5ec88a61879cf7c82a4fa23300919d
+  global_ordered_descriptor_records_sha256: 4b053e7b80f35f1a54e949a246124d8204fd78117020ffd386b40d26b6885a62
+  capacity_estimate:
+    capacity_planning_only_not_a_scientific_set_proof: true
+    pilot_sum_channel_descriptor_count: 246180
+    pilot_channel_stream_bytes: 35233350
+    estimated_full_channel_stream_bytes: 5114336721
+    pilot_global_descriptor_count: 140599
+    pilot_global_stream_bytes: 20095150
+    estimated_full_global_stream_bytes: 2999102698
+    estimated_peak_scratch_bytes_channels_plus_global: 8113439419
+    late_union_capacity_from_registered_upstream_cardinalities: 2977878
+    provisional_difference_capacity_not_yet_live_proved: 18005834
+    provisional_chunk_count_at_16384_not_yet_live_proved: 1099
+    estimated_difference_record_stream_bytes: 2573488681
+  late_base_or_R_extension_artifact_open_count: 0
+  formal_CAS_written: false
+  pilot_sha256: 91e117ee6025ce427173db023950d03fd3f4c608e7fa0da279a8d8a0d530e719
+registered_full_result:
+  global_descriptor_union_count: 20983712
+  global_descriptor_union_sha256: a7d393ae8b96b95fae4c4608637a5c8873aa93d117392e61dda51784a74a9ee9
+  global_ordered_descriptor_records_sha256: b960745c0b5d2ab7ad2ab4215a1aeb58e0237bfb4235956c2871ad248df30082
+  late_input_union_count: 2977878
+  late_input_union_sha256: d8962a60c4c99c72c222c961a96f50cd0d88c376b33847dc877a9c12947f7e5a
+  late_input_ordered_descriptor_records_sha256: dfe2a983284f6f27922af80e42642251499af76082b8061935d57780fb43ef6b
+  difference_descriptor_count: 18005834
+  difference_ordered_descriptor_hashes_sha256: c7087c033ac5a7f5b4d908f8c8b46c7c327ce3f49c8dbf4eb36426f10d948fa9
+  difference_ordered_descriptor_records_sha256: 80b09e44b5ccaff726addef0dd08efc096930eb582afbae9c31e573f2d5f5bab
+  difference_first_descriptor_sha256: 0000005c48d118208d4a663dcca4dc258642c59d10bf4e9859e71e414717bf6e
+  difference_last_descriptor_sha256: fffffef19cc60dc9a92232c780be47b88cc355007d9246f79c1523a86acd0005
+  difference_chunk_count_at_registered_limit: 1099
+  global_equals_late_disjoint_union_difference: true
+  late_input_is_live_proved_subset_of_global: true
+  difference_is_live_proved_not_capacity_assumed: true
+  base_or_R_only_records_copied_to_difference: false
+  full_result_sha256: 3cb284184f8e8132657f30f1917bf464240bdde8f833186fb10ad90c8e8812a3
+registered_formal_artifacts: null
+
+artifact_plan:
+  chunk_type: FullBasisAllRingPhysicalDescriptorExtensionChunk
+  extension_type: FullBasisAllRingPhysicalDescriptorDictionaryExtension
+  clean_replay_type: FullBasisAllRingPhysicalDescriptorDictionaryExtensionCleanReplay
+  chunk_record_limit: 16384
+  expected_chunk_count_before_live_difference_proof: null
+  chunks_store_only_live_proved_difference_records: true
+  base_and_R_only_records_are_not_duplicated: true
+  content_addressed_create_once: true
+  restart_rebuilds_phase_A_then_verifies_or_creates_each_chunk: true
+  extension_root_written_only_after_every_chunk: true
+  strict_clean_replay_required: true
+
+execution:
+  process_start_method: fork
+  channel_worker_count: 12
+  chunk_worker_count: 8
+  scratch_streams_are_non_authoritative: true
+  scratch_streams_removed_after_run: true
+  execution_tuning_has_no_effect_on_scientific_payload: true
+
+claim_boundary:
+  status: FULL_BASIS_ALL_RING_PHYSICAL_DESCRIPTOR_DICTIONARY_EXTENSION_LIVE_DIFFERENCE_REGISTERED_CREATE_ONCE_PENDING
+  coefficient_free_global_union_constructed: true
+  exact_global_minus_base_union_R_extension_constructed: true
+  create_once_difference_extension_complete: false
+  Q_lift_particular_consumed: false
+  kernel_coefficients_consumed: false
+  Kira_or_IBP_consumed: false
+  known_numerator_or_benchmark_consumed: false
+  coverage_success_artifact_emitted: false
+  integration_reduction_complete: false
+  integration_zero_claim_made: false
+  scientific_full_numerator_certificate: false

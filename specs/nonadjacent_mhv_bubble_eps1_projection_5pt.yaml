@@ -1,0 +1,93 @@
+schema_version: 1
+stage_id: 5pt-nonadjacent-mhv-massless-bubble-epsilon1-projection-v1
+
+upstream_prediction:
+  spec_path: specs/nonadjacent_mhv_ten_point_prediction_5pt.yaml
+  spec_sha256: 547cbd1475025e476d7f6a597c772b3a99b1951f549dce534421f13b6b45b126
+  spec_file_sha256: b61d9acd667d71ebf6f4ac76b872d099d95f3b41880888abd4c7928a98f90e84
+  bundle_path: artifacts/nonadjacent_mhv_ten_point_prediction_bundle.json
+  bundle_content_sha256: e9f32cb371d82d9e8847fd69466c83e71e3f14e9eb1cf8269a9faebf13233c52
+  bundle_file_sha256: 1dd3f9f30a29b82ad23795f724616dfde712ead4e3b58325616d70b58a58c94e
+  prediction_path: artifacts/nonadjacent-mhv-ten-point-prediction/dag/pre_target_prediction.json
+  prediction_content_sha256: 793e62fbeb77f10ccfac5fe3bea1f2b13ee6ff361f81f6dc32a6fa1ceeb04fd3
+  prediction_file_sha256: 0f3d40045b50aa5243adbb7145ac7f1721f9684b20395911b53280bc500acf12
+  certificate_path: artifacts/nonadjacent-mhv-ten-point-prediction/certificates/NonadjacentMHVTenPointPredictionCertificate.json
+  certificate_content_sha256: 07935c03e25012f6062cb57e27643b09def085ac666cddd220855d4e220d85c3
+  certificate_file_sha256: 5e7621c4c1e36ae0824feb3c1d23f2662b8294d74cc7fe9b7cf60ab5f3ddde53
+  source_path: src/autobcj_minireplay/nonadjacent_mhv_prediction.py
+  source_sha256: 434e9fb84cca73a5b0679452c40b94b5a88c956c5ae33c0869b976c4061e37b3
+
+scalar_convention_sources:
+  normalization_id: qcdloop_native_rGamma_divided
+  scalar_toolchain_config_path: config/scalar_toolchain.json
+  scalar_toolchain_config_sha256: b4c86b82ec56eb63ad73260eb78627ed5684cdca229a71e07959072c02e584c6
+  scalar_toolchain_certificate_path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+  scalar_toolchain_certificate_content_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  scalar_toolchain_certificate_file_sha256: 228fb9276358698480ae32ac7e61d0eac4ea6ddd0b08868b88794ce8b9f8c189
+  convention_spec_path: specs/conventions_5pt.yaml
+  convention_spec_file_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  qcdloop_version: 2.1.0
+  qcdloop_git_tag: 2.1.0
+  qcdloop_git_commit: 52d94ce9e628c1b1f9784f66a6ef9de285359ae3
+  qcdloop_source_archive_sha256: 75ac2d00231714210859d39c4beebce14f183707afe47f4550f33ef9f348b3c1
+  qcdloop_bubble_source_path: $HOME/.local/src/qcdloop-2.1.0-src/src/bubble.cc
+  qcdloop_bubble_source_sha256: 59ee46ea98b6d6be7d22e9ba757e4785a69b64cd44f114ebeb4360bc913efbbb
+  qcdloop_normalization_source_path: $HOME/.local/src/qcdloop-2.1.0-src/src/box.cc
+  qcdloop_normalization_source_sha256: f8414282f8510d08ccea8a23e11194a4173a215ad7696aef5badc8a0fe8c4ddd
+  primary_paper: https://arxiv.org/abs/1605.03181
+
+implementation_sources:
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  gf_rational_path: src/autobcj_minireplay/dynamic_kira_reduction.py
+  gf_rational_sha256: b624c8d880d68edff56094653dafd69aaa7380b7d7b0c9b2a223765dac30b54f
+
+massless_bubble_contract:
+  D_loop: d=4-2*epsilon
+  log_definition: L_s=log((-s-i0)/mu_R^2)
+  exact_rGamma_divided_form: exp(-epsilon*L_s)/(epsilon*(1-2*epsilon))
+  epsilon_minus_1: 1
+  epsilon_0: 2-L_s
+  epsilon_1: 4-2*L_s+(1/2)*L_s^2
+  epsilon_1_constant: 4
+  epsilon_1_linear_log_coefficient: -2
+  epsilon_1_squared_log_coefficient: 1/2
+  pi_squared_coefficient: 0
+  derivation_identity: Gamma(epsilon)*Gamma(1-epsilon)^2/Gamma(2-2*epsilon)/rGamma=1/(epsilon*(1-2*epsilon))
+
+projection_scope:
+  prime: 1000033
+  point_count: 10
+  helicity_id: mhv_nonadjacent
+  helicities: [-1, 1, -1, 1, 1]
+  schemes: [FDH, HV]
+  coefficient_substitution: d=4-2*epsilon
+  simple_bubble_coefficient_poles_per_point_per_scheme: 4
+  retain_formal_single_logs: [L_s12, L_s23, L_s34, L_s45, L_s51]
+  retain_formal_squared_logs: [L_s12^2, L_s23^2, L_s34^2, L_s45^2, L_s51^2]
+  retain_one_mass_box_finite_functions: [F_B4_hat1, F_B4_hat2, F_B4_hat3, F_B4_hat4, F_B4_hat5]
+  retain_shifted_six_dimensional_pentagon: P5_Dplus2
+  output_normalizations: [raw_integrand_coupling, sqrt2_power5_amplitude]
+
+target_boundary:
+  finite_BDK_target_present: false
+  finite_BDK_target_imported: false
+  target_coefficients_consumed: false
+  forbidden_target_modules:
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.mhv_universal_pole_target
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.single_minus_bdk_target
+
+claim_boundary:
+  individual_FDH_HV_epsilon0_formal_scalar_projection_complete: true
+  massless_bubble_epsilon1_normalization_complete: true
+  one_mass_box_finite_functions_retained_formally: true
+  shifted_pentagon_boundary_retained: true
+  finite_BDK_target_verified: false
+  numerical_finite_remainder_benchmark_complete: false
+  external_field_equivalence_complete: false
+  unregulated_56_graph_integration_equivalence_claimed: false
+  formula_shaped_ansatz_only: true
+  general_ansatz_complete: false
+  gate1_complete: false

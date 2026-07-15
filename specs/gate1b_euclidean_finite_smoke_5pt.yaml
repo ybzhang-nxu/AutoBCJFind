@@ -1,0 +1,143 @@
+schema_version: 1
+stage_id: 5pt-gate1b-euclidean-finite-smoke-v1
+
+upstream:
+  graph_color_assembly_certificate:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  symbolic_reduction_manifest:
+    path: artifacts/symbolic_dynamic_kira_5pt_reduction_bundle.json
+    content_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+    table_content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  scalar_toolchain_manifest:
+    path: artifacts/scalar-toolchain/bundle.json
+    content_sha256: 7dc4966212e78a17389b42a08170ee055ea1e9b18e5522ed14be5f0e13144516
+    certificate_content_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  shifted_pentagon_manifest:
+    path: artifacts/shifted_pentagon_nlo_bundle.json
+    content_sha256: cba008e62a61f6f464b17f8787aded9e0d9c989c8a793523b373f483581eef78
+    theorem_content_sha256: ed71ad19b09450f33f6c09ef3181b309d8a3f2e87776323637b7603eff12a554
+  convention_spec:
+    path: specs/conventions_5pt.yaml
+    canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  low_level_graph_worker:
+    module: autobcj_minireplay.amplitude_profile_integrand_family
+    function: _compute_point_u_snapshot
+    source_sha256: 67347bc7d53e8421e4e0f5503eb97f6a41aa06f7e90691e2a7ced43d8bff16d7
+
+fixed_point:
+  point_id: bdk-adjacent-mhv-euclidean-q1
+  helicity_id: adjacent_mhv
+  helicities: [-1, -1, 1, 1, 1]
+  canonical_word: [1, 2, 3, 4, 5]
+  emitted_ring_id: R_12345
+  reference_offset: 1
+  lambdas:
+    - ["5", "-1"]
+    - ["-4", "-5"]
+    - ["1", "1"]
+    - ["-2", "-5"]
+    - ["-2", "5"]
+  tilde_lambdas:
+    - ["3", "3"]
+    - ["2", "3"]
+    - ["1", "-3"]
+    - ["4/5", "-21/10"]
+    - ["16/5", "21/10"]
+  adjacent_invariant_names: [s12, s23, s34, s45, s51]
+  adjacent_invariants: ["-87", "-9", "-9/10", "-168", "-759/10"]
+  exact_requirements:
+    momentum_conservation: true
+    all_external_momenta_massless: true
+    all_adjacent_invariants_negative: true
+
+finite_fields:
+  congruence: p_mod_8_equals_1
+  crt_primes:
+    - 2147482577
+    - 2146482641
+    - 2145482593
+    - 2144482609
+    - 2143482641
+    - 2142482609
+    - 2141482529
+    - 2140482593
+  sealed_fresh_holdout_prime: 2139482633
+  construction_u: [0, 1]
+  evaluation_u: 2
+  required_source_inventory_count: 472
+  graph_snapshot_worker_count: 8
+  reconstruction:
+    method: bounded_extended_Euclidean_after_CRT
+    numerator_bound: "10000000000000000000000000000000000000"
+    denominator_bound: "10000000000000000000000000000000000000"
+    sufficient_uniqueness_condition: 2*A*B<M
+    fresh_prime_componentwise_holdout: true
+
+reduction:
+  dimension_substitution: d=4-2*epsilon
+  spin_state: FDH_u_equals_2
+  normalization_bridge:
+    source: coefficient_stripped_in_(g/sqrt(2))^5
+    target: coefficient_stripped_in_g^5
+    operation: multiply_by_sqrt(2)^5_before_CRT
+    exponent_selected_before_target_access: true
+  exact_shifted_basis: exact_shifted_scalar_5pt_v2
+  boxes:
+    B4_hat1: [s23, s34, s51]
+    B4_hat2: [s34, s45, s12]
+    B4_hat3: [s45, s51, s23]
+    B4_hat4: [s51, s12, s34]
+    B4_hat5: [s12, s23, s45]
+  bubbles:
+    U2_13: s12
+    U2_24: s23
+    U2_35: s34
+    U2_14: s45
+    U2_25: s51
+  extracted_box_coefficient_powers: [0, 1, 2]
+  extracted_bubble_coefficient_powers: [0, 1]
+  p5_minimum_epsilon_valuation: 1
+
+scalar_evaluation:
+  backend: QCDLoop
+  version: 2.1.0
+  normalization_id: qcdloop_native_rGamma_divided
+  mu_squared: "1"
+  primary_precision: quadruple
+  independent_holdout_precision: double
+  one_mass_box_arguments: masses_squared=(0,0,0,0);invariants=(0,0,0,M,s,t)
+  massless_bubble_arguments: masses_squared=(0,0);invariants=(s)
+  finite_contraction:
+    box: b0*I_epsilon^0+b1*I_epsilon^-1+b2*I_epsilon^-2
+    bubble: u0*I_epsilon^0+u1*I_epsilon^-1
+  analytic_continuation: Feynman_+i0
+  expected_sheet: Euclidean_all_real
+
+post_freeze_target:
+  local_import_module: autobcj_minireplay.bdk_adjacent_mhv_target
+  source_url: https://arxiv.org/pdf/hep-ph/9302280v1
+  source_id: hep-ph/9302280v1
+  equations: [7, 8, 10]
+  amplitude: A^[1]_{5;1}(1-,2-,3+,4+,5+)
+  global_i_stripped: true
+  c_Gamma_stripped: true
+  renormalization: MSbar
+  scheme: FDH
+  delta_R: 0
+  pure_gluon: true
+  target_module_source_sha256: add75c0e16b1ee461c5d2a289bd9f16e27a0f14d6cb1d41205d8935d352be48e
+  required_quad_absolute_error_at_most: "1e-25"
+  required_quad_relative_error_at_most: "1e-25"
+  required_double_relative_error_at_most: "1e-10"
+  read_order: only_after_content_addressed_prediction_and_coefficients_are_frozen
+
+claim_boundary:
+  authorized_status: GATE1B_EUCLIDEAN_FINITE_SMOKE_VERIFIED
+  euclidean_finite_smoke_complete: true
+  pole_certificate_combined: false
+  gate1b_complete: false
+  gate1_complete: false
+  function_level_reconstruction_complete: false
+  non_euclidean_branch_verified: false
+  exact_in_epsilon_amplitude_complete: false

@@ -1,0 +1,87 @@
+schema_version: 1
+stage_id: 5pt-full-basis-all-ring-physical-descriptor-dictionary-extension-promotion-v1
+scope: root_last_read_only_complete_CAS_manifest_promotion_without_descriptor_copy
+
+source_pins:
+  module_path: src/autobcj_minireplay/full_basis_all_ring_physical_descriptor_dictionary_extension_promotion.py
+  module_sha256: 2785cf22bc994e166ded6a0bfcce432c64f50d78654451157e754e62534c8c0e
+  script_path: scripts/build_full_basis_all_ring_physical_descriptor_dictionary_extension_promotion.py
+  script_sha256: 85e7cedfad02146d8a9a884d6d4910918db37febb1be22ff195c0a156edcf026
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  extension_path: src/autobcj_minireplay/full_basis_all_ring_physical_descriptor_dictionary_extension.py
+  extension_sha256: f9cf525d5c6213e6dbdc481fedf74231f2479532b051642d48e4d31522cf0ba0
+  extension_script_path: scripts/build_full_basis_all_ring_physical_descriptor_dictionary_extension.py
+  extension_script_sha256: 17a72d1583261b2e6132d919edb5c3ecbac97c0d2751f4413996b97204663221
+  forbidden_production_imports:
+    - autobcj_minireplay.layered_qds_affine_lift
+    - autobcj_minireplay.full_basis_affine_particular_support
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.graph_color_assembly
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.bdk_adjacent_mhv_target
+    - autobcj_minireplay.bdk_nonadjacent_mhv_target
+
+upstream_extension:
+  stage_spec_path: specs/full_basis_all_ring_physical_descriptor_dictionary_extension_5pt.yaml
+  stage_spec_raw_sha256: c30dc874bab4b842811108cde5c4331b55ffc00a1eec2945e25cdf57c3526b0d
+  stage_spec_sha256: 759cf8e99a1fe157763a8b3570a4c917c8be5230d8d46cabf9e2833e3f4ce561
+  artifact_root: artifacts/full-basis-all-ring-physical-descriptor-dictionary-extension
+  extension_type: FullBasisAllRingPhysicalDescriptorDictionaryExtension
+  extension_sha256: d50a36089a4d3a61e2c342b0b2170fdc507e6cc6f0ed4bed2490e0a0262519f7
+  clean_replay_type: FullBasisAllRingPhysicalDescriptorDictionaryExtensionCleanReplay
+  clean_replay_sha256: 749a4343b42595a1ad99c05f14930551ebdeb73e2bbeff0e0294e813f16567b4
+  chunk_type: FullBasisAllRingPhysicalDescriptorExtensionChunk
+  chunk_count: 1099
+  difference_descriptor_count: 18005834
+  difference_ordered_descriptor_hashes_sha256: c7087c033ac5a7f5b4d908f8c8b46c7c327ce3f49c8dbf4eb36426f10d948fa9
+  difference_ordered_descriptor_records_sha256: 80b09e44b5ccaff726addef0dd08efc096930eb582afbae9c31e573f2d5f5bab
+  ordered_chunk_sha256s_sha256: 20bddf921bd58a367e5417d56e8ba8055763b44ef67e6602d0c32f52f3bc1c6f
+  chunk_commitments_sha256: c6399b3534ea44bceeab770c0aa9b566abffa1caa0639976870f7da2a453c884
+  large_stage_claim_status: FULL_BASIS_ALL_RING_PHYSICAL_DESCRIPTOR_DICTIONARY_EXTENSION_LIVE_DIFFERENCE_REGISTERED_CREATE_ONCE_PENDING
+  large_stage_formal_promotion_performed: false
+
+registered_manifest:
+  object_count: 1101
+  total_bytes: 3499469109
+  chunk_object_count: 1099
+  chunk_total_bytes: 3498858819
+  extension_object_count: 1
+  extension_bytes: 608987
+  clean_replay_object_count: 1
+  clean_replay_bytes: 1303
+  extra_object_count: 0
+  descriptor_records_copied_into_promotion: false
+
+artifact_plan:
+  promotion_type: FullBasisAllRingPhysicalDescriptorDictionaryExtensionPromotion
+  clean_replay_type: FullBasisAllRingPhysicalDescriptorDictionaryExtensionPromotionCleanReplay
+  read_and_verify_every_extension_chunk: true
+  recompute_complete_manifest_object_count_and_bytes: true
+  promotion_artifact_written_root_last: true
+  descriptor_chunks_copied_or_rewritten: false
+  content_addressed_create_once: true
+  strict_clean_replay_required: true
+  downstream_must_pin_extension_clean_and_promotion_certificate: true
+
+execution:
+  process_start_method: fork
+  audit_worker_count: 8
+  execution_tuning_has_no_effect_on_scientific_payload: true
+
+claim_boundary:
+  status: FULL_BASIS_ALL_RING_PHYSICAL_DESCRIPTOR_DICTIONARY_EXTENSION_PROMOTED_READY
+  complete_extension_CAS_manifest_audited: true
+  extension_promoted_ready_for_downstream: true
+  downstream_dual_pin_required: true
+  descriptor_chunk_copied_or_rewritten: false
+  coefficient_free_atoms_rebuilt: false
+  Q_lift_particular_consumed: false
+  kernel_coefficients_consumed: false
+  Kira_or_IBP_consumed: false
+  known_numerator_or_benchmark_consumed: false
+  integration_reduction_complete: false
+  integration_zero_claim_made: false
+  scientific_full_numerator_certificate: false

@@ -1,0 +1,63 @@
+schema_version: 1
+stage_id: 5pt-bdk-all-plus-post-audit-target-v1
+
+known_answer_policy:
+  role: post_audit_only
+  forbidden_consumers:
+    - numerator_solver
+    - cut_target_builder
+    - graph_integrand_builder
+    - ibp_reducer
+  comparison_authorized_only_after:
+    - solved_coefficient_artifact
+    - graph_color_assembly_certificate
+    - integrated_amplitude_certificate
+
+upstream:
+  convention_spec_path: specs/conventions_5pt.yaml
+  convention_spec_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  helicity_bundle_path: artifacts/helicity-kinematics/bundle.json
+  helicity_bundle_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  helicity_point_manifest_path: artifacts/helicity-kinematics/artifacts/kinematics_point_manifest.json
+  helicity_point_manifest_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+
+source:
+  source_id: bern-dixon-kosower-five-gluon
+  arxiv: hep-ph/9302280
+  version: v1
+  pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+  equation_refs: ["(1)", "(2)", "(4)", "(6)"]
+  source_object: "A^[1]_(5;1)(1+,2+,3+,4+,5+)"
+  source_formula: "i/(96*pi^2)*(sum_cyclic s12*s23 + epsilon_BDK(1,2,3,4))/(<12><23><34><45><51>)"
+  source_color_normalization: "N_c*Tr(T^a1...T^a5), Tr(T^a T^b)=delta^ab"
+
+normalization_bridge:
+  source_cGamma_at_epsilon0: "1/(16*pi^2)"
+  project_global_i: stripped
+  project_leading_color: "strip N_c*Tr(T^a1...T^a5)"
+  target_object: "A_all_plus/(i*cGamma)|epsilon0 with common i stripped"
+  rational_prefactor: "1/6"
+  bdk_epsilon_spinor: "[12]<23>[34]<41>-<12>[23]<34>[41]"
+  project_tr5_spinor: "<12>[23]<34>[41]-[12]<23>[34]<41>"
+  epsilon_map: "epsilon_BDK(1,2,3,4)=-tr5_project(1,2,3,4)"
+
+kinematics:
+  point_family: 5pt-exact-helicity-kinematics-family-v1
+  prime: 1000033
+  helicities: [1, 1, 1, 1, 1]
+  point_count: 10
+  base_point_count: 5
+  parity_sheets: [positive, negative]
+  cyclic_order: [1, 2, 3, 4, 5]
+
+acceptance:
+  exact_formula_checks_per_point:
+    - bdk_epsilon_equals_minus_project_tr5
+    - target_denominator_nonzero
+    - cyclic_invariance
+    - little_group_weight_t_minus_2_per_leg
+  status_on_success: POST_AUDIT_ALL_PLUS_TARGET_FROZEN_NOT_COMPARED
+  amplitude_value_compared: false
+  integration_complete: false
+  gate1a_complete: false
+  gate1b_complete: false

@@ -1,0 +1,142 @@
+schema_version: 1
+stage_id: 5pt-single-minus-ten-point-current-formula-v1
+
+upstream:
+  graph_color_assembly_certificate:
+    path: artifacts/graph-color-assembly/graph_color_assembly_certificate.json
+    content_sha256: 63c460900b7fa417c3c07c3c4eb748b5b29ebe818225cd91f34a94bda428b5a1
+  helicity_bundle:
+    path: artifacts/helicity-kinematics/bundle.json
+    content_sha256: b8863b42cdec7b63af772b9031babaf7f2095ca552791d007ef6b086781ad3d9
+  helicity_point_manifest:
+    path: artifacts/helicity-kinematics/artifacts/kinematics_point_manifest.json
+    content_sha256: e8e644775766d0bc8c6a57858534eecd9a639954b1ec647181ff77fa68939f8c
+  symbolic_reduction_manifest:
+    path: artifacts/symbolic_dynamic_kira_5pt_reduction_bundle.json
+    content_sha256: 7cbd306025e28b93d34fc883450f00e552170095533024a797cedff9130457bf
+    table_content_sha256: 5b7ce38dd7cafceb6f1d96605ccca0b7509019dcb87239f65fb56d5e3b628951
+  scalar_toolchain_certificate:
+    path: artifacts/scalar-toolchain/certificates/ScalarIntegralToolchainCertificate.json
+    content_sha256: e05b3dc05cfba9f299d0b78dd5e597d30da70ca2d4f9ac2e2065924b9e7ec606
+  shifted_pentagon_theorem:
+    path: artifacts/shifted-pentagon-nlo/certificates/ShiftedPentagonNLOOmissionConditionalTheoremCertificate.json
+    content_sha256: ed71ad19b09450f33f6c09ef3181b309d8a3f2e87776323637b7603eff12a554
+  lsz_primary_source_evidence:
+    path: artifacts/external-bubble-lsz-projection/dag/primary_source_evidence.json
+    content_sha256: e209f4cdc95acec5a8e5e38ef8cb8b142abe277d502121f6f5459a925758f814
+  lsz_linear_projection:
+    path: artifacts/external-bubble-lsz-projection/dag/lsz_linear_projection.json
+    content_sha256: 4ee74ec855388634de07eb92c6212a7e84c8986df327c777707d907f6b8412f8
+  convention_spec:
+    path: specs/conventions_5pt.yaml
+    canonical_sha256: 0717c04379ae9013feded17b5e462fd25debef52d2b36d521238c619b924424f
+  frozen_low_level_worker:
+    module: autobcj_minireplay.amplitude_profile_integrand_family
+    function: _compute_point_u_snapshot
+    source_sha256: 67347bc7d53e8421e4e0f5503eb97f6a41aa06f7e90691e2a7ced43d8bff16d7
+
+scope:
+  prime: 1000033
+  point_ids:
+    - seed-3101-sheet-positive
+    - seed-3101-sheet-negative
+    - seed-3253-sheet-positive
+    - seed-3253-sheet-negative
+    - seed-3469-sheet-positive
+    - seed-3469-sheet-negative
+    - seed-3671-sheet-positive
+    - seed-3671-sheet-negative
+    - seed-3907-sheet-positive
+    - seed-3907-sheet-negative
+  base_seed_count: 5
+  parity_sheet_count: 2
+  helicity_id: single_minus
+  helicities: [-1, 1, 1, 1, 1]
+  canonical_word: [1, 2, 3, 4, 5]
+  emitted_ring_id: R_12345
+  reference_offset: 1
+  tree_reference_offsets: [1, 2]
+
+current_formula_family:
+  construction_u: [0, 1]
+  direct_holdout_u: [2, 6]
+  expected_graph_counts:
+    nonzero_color: 56
+    regular: 31
+    external_bubble_1PR: 25
+  regular_source_union_count: 472
+  require_graph_level_affine_holdout: true
+  require_regular_source_affine_holdout: true
+  require_external_residue_affine_holdout: true
+  parallel_worker_count: 10
+
+lsz_amputated_scope:
+  projection: remove_25_external_line_1PR_graph_components_retain_31_regular_graphs
+  projection_rank: 31
+  projection_kernel_dimension: 25
+  helicity_independent_graph_partition_rederived: true
+  single_minus_tree_exact_zero_required: true
+  single_minus_tree_ward_zero_required: true
+  wavefunction_times_tree_term_required_zero: true
+  reuse_all_plus_numeric_authorization: false
+
+nlo_prediction:
+  status_on_freeze: SINGLE_MINUS_TEN_POINT_PREDICTION_FROZEN_TARGET_UNREAD
+  u: 2
+  D_spin: 4
+  dimension_substitution: d=4-2*epsilon
+  symbolic_basis: exact_shifted_scalar_5pt_v2
+  require_total_epsilon_pole_residual: 0
+  require_each_formal_log_residual: 0
+  formal_log_letters: [L_s12, L_s23, L_s34, L_s45, L_s51]
+  require_p5_epsilon_valuation_at_least: 1
+  normalization_bridge:
+    source: coefficient_stripped_in_(g/sqrt(2))^5
+    target: coefficient_stripped_in_g^5
+    operation: multiply_by_sqrt(2)^5
+    exponent_selected_before_target_access: true
+
+predeclared_ansatz_and_holdout:
+  bounded_spinor_rational_ansatz_declared: false
+  reason: no_minimal_answer_blind_spinor_monomial_basis_is_justified_by_only_five_seed_pairs
+  function_theorem_claimed: false
+  direct_comparison_point_ids:
+    - seed-3101-sheet-positive
+    - seed-3101-sheet-negative
+    - seed-3253-sheet-positive
+    - seed-3253-sheet-negative
+    - seed-3469-sheet-positive
+    - seed-3469-sheet-negative
+  sealed_pointwise_holdout_ids:
+    - seed-3671-sheet-positive
+    - seed-3671-sheet-negative
+    - seed-3907-sheet-positive
+    - seed-3907-sheet-negative
+  holdout_interpretation: post_freeze_pointwise_validation_not_function_reconstruction
+
+post_freeze_target:
+  local_import_module: autobcj_minireplay.single_minus_bdk_target
+  source_url: https://arxiv.org/pdf/hep-ph/9302280v1
+  source_id: hep-ph/9302280v1
+  pdf_sha256: 476f1e2fc9e27053b8753279e689618daf57d85f95a033ea9d169b228ccfe182
+  equation: 4
+  source_prefactor: i/(48*pi^2)
+  cGamma_at_epsilon_zero: 1/(16*pi^2)
+  project_global_i: stripped
+  rational_prefactor: 1/3
+  require_exact_pointwise_residual: 0
+  require_cyclic_audit_per_point: true
+  require_little_group_audit_per_point: true
+  target_module_source_sha256: d04981ab715606b4c026f72c39a815c60bcf3e938c6368cdd16977ac0d6127c7
+  read_order: only_after_all_ten_predictions_are_content_addressed
+
+claim_boundary:
+  authorized_status: SINGLE_MINUS_TEN_POINT_CURRENT_FORMULA_TARGET_VERIFIED
+  ten_point_current_formula_verified: true
+  single_minus_finite_pointwise_target_verified: true
+  bounded_function_reconstruction_complete: false
+  general_ansatz_complete: false
+  path_B_complete: false
+  gate1a_complete: false
+  gate1b_complete: false
+  gate1_complete: false

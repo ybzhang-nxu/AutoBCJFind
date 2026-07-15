@@ -1,0 +1,132 @@
+schema_version: 1
+stage_id: 5pt-phase3-factorization-limit-input-family-production-v2
+status: BLOCKED_ON_EXACT_FUNCTION_AND_LIMIT_EXPANSION_ARTIFACTS
+scope: target_independent_limit_chart_and_physical_branch_witness_family
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_factorization_limit_input_family_production.py
+  module_sha256: 8d3dba9709ca6d5f2f97ecf92f9eece029f2afcb20ac547df97ef8e19fe89192
+  script_path: scripts/build_phase3_factorization_limit_input_family_production.py
+  script_sha256: e2e4beac2ad543fda09d931d9c4f9d36e94d17399ae505706c8717b85c97b4d9
+  test_path: tests/test_phase3_factorization_limit_input_family_production.py
+  test_sha256: 47bf5886319818dd334b5acdf656fb6a5ae580e350128c623d9dae673268c974
+  documentation_path: docs/PHASE3_FACTORIZATION_LIMIT_INPUT_FAMILY_PRODUCTION.md
+  documentation_sha256: ee922d479dc96eaae5a0a940e27df2688abaaca9a89586d6e9f72328c9a59b69
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  adjacent_gate_module_path: src/autobcj_minireplay/phase3_adjacent_factorization_hard_gate_production.py
+  adjacent_gate_module_sha256: dc77108abffbde672e56133479496149b0944043646890cd2c18d57d6522bb33
+  readiness_module_path: src/autobcj_minireplay/phase3_h3_h4_four_point_splitting_target_readiness.py
+  readiness_module_sha256: a07ac7df7323b08938ed18425b37e299f052926c4b024ea33da63d0c14662fe6
+  readiness_spec_path: specs/phase3_h3_h4_four_point_splitting_target_readiness_5pt.yaml
+  readiness_spec_sha256: d4f09928b2149a2a4846add80f6b23794d664caaa9d40cbc1ac0ac9535608351
+  conventions_path: specs/conventions_5pt.yaml
+  conventions_sha256: 1636132680b62ab3bf66b22a769fc21c447fc47c4d5ad7803d90a8eb16b3a1ff
+  kinematics_certificate_path: artifacts/factorization-kinematics-family/certificates/KinematicsFamilyCertificate.json
+  kinematics_certificate_sha256: 34eb72954f8bcad8a005c27ccacc9e2115de8db56399ae97d860eee36f054766
+  kinematics_bundle_path: artifacts/factorization-kinematics-family/bundle.json
+  kinematics_bundle_sha256: efa8b3387676ba23b2b6d5176231fcb766895d704d85204ce53010049b680aa1
+  kinematics_samples_path: artifacts/factorization-kinematics-family/artifacts/exact_limit_kinematics_samples.json
+  kinematics_samples_sha256: 10146299dc3b305ff525865e0c2ca9a6bc5085bef734b1a3af5d919d626b573c
+  physical_path_certificate_path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0Path/f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465.json
+  physical_path_certificate_sha256: 4c2e183b6f8040360213b2bbc63eaab90e16fb34b48e92182ea335d8f4cbd39a
+  physical_path_clean_replay_path: artifacts/phase3-h1-h4-physical-2to3-plus-i0-path/Phase3H1H4Physical2to3PlusI0PathCleanReplay/3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c.json
+  physical_path_clean_replay_sha256: 7553a3de38011fb29aee6d3e995623663f0f5dcdb1b0fe7622024eda48302481
+  physical_gate_composition_path: artifacts/phase3-h1-h4-validation-physical-gate-composition/Phase3H1H4ValidationPhysicalGateComposition/5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8.json
+  physical_gate_composition_sha256: 59c2e66d9b2963dfe6da7c65b88a9a0f4da162f3d6f732278f8994475cab7f43
+
+frozen_upstream_contract:
+  readiness_no_store_sha256: 2b00d35e676d7738d6017a74625333fed3ce7099dcecbfc9fd54b14a3b0f3503
+  adjacent_obligation_root_sha256: 2933a15d6d0ab4a7d3477c5d4e7bd42042797ad305ac72f9d5b67505ab515734
+  soft_obligation_root_sha256: 93aab4708565509b14b27e69ef0f97cfc86e7e17861b97b14d6b6faf61e73c5a
+  kinematics_certificate_content_sha256: a04781058cee0be42f4ec928b8cefa22f6640df1364d0ecb06ff5744f1d02df7
+  kinematics_bundle_content_sha256: 7acfdf926ff02a9ca372228ffaf980dee8e19bcb0a0a2056b020c07588d7d5a6
+  kinematics_sample_manifest_content_sha256: 362f8f108cfdc8b5fa016e19885410869854b346c761815df0f39fc29652cb9e
+  kinematics_family_count: 15
+  kinematics_profile_count: 3
+  physical_path_certificate_content_sha256: f57b6bb78cb70ea382ffdb8c4ba777be2c10d8a061c980fa46ff56af227e9465
+  physical_path_clean_replay_content_sha256: 3a88b053aae27a0d3b2fe358275619ce0d337cc617a36d633925750b658db65c
+  physical_gate_composition_content_sha256: 5d037e5b0a52f4764d7d1a93461da3b3fb0b6491da2b9585787eff07814289d8
+  physical_request_count: 5
+  kinematic_factor_path_count: 75
+  Gram_path_count: 5
+
+future_input_registry:
+  exact_function_roots:
+    - {function_ordinal: 0, function_id: H1, ready: false, artifact_path: DRAFT_PENDING_H1_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H1_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 1, function_id: H2, ready: false, artifact_path: DRAFT_PENDING_H2_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H2_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 2, function_id: H3, ready: false, artifact_path: DRAFT_PENDING_H3_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H3_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+    - {function_ordinal: 3, function_id: H4, ready: false, artifact_path: DRAFT_PENDING_H4_EXACT_FUNCTION, artifact_sha256: DRAFT_PENDING_H4_EXACT_FUNCTION, artifact_type: Phase3ExactHelicityFunction}
+  exact_limit_expansions:
+    - {function_ordinal: 2, function_id: H3, ready: false, artifact_path: DRAFT_PENDING_H3_EXACT_LIMIT_EXPANSION, artifact_sha256: DRAFT_PENDING_H3_EXACT_LIMIT_EXPANSION, artifact_type: Phase3ExactHelicityFunctionLimitExpansion}
+    - {function_ordinal: 3, function_id: H4, ready: false, artifact_path: DRAFT_PENDING_H4_EXACT_LIMIT_EXPANSION, artifact_sha256: DRAFT_PENDING_H4_EXACT_LIMIT_EXPANSION, artifact_type: Phase3ExactHelicityFunctionLimitExpansion}
+answer_blind_limit_contract:
+  request_count: 40
+  adjacent_request_count: 20
+  soft_request_count: 20
+  holomorphic_soft_family_count: 12
+  anti_holomorphic_soft_family_count: 8
+  epsilon_orders: [-2, -1, 0]
+  scheme_profiles: [FDH, HV]
+  tau_values_for_exact_kinematic_proof: ["1", "1/2", "1/3", "1/5", "0"]
+  limit_coordinate: tau_to_zero_plus
+  tau_direction: positive_real
+  epsilon_then_limit_operation_order: expand_epsilon_first_then_tau_to_zero_plus
+  log_coordinate: principal_Log_tau
+  feynman_prescription: +i0
+  invariant_log_rule: "Log((-s_ab(tau)-i0)/mu_R^2)=Log(tau)+Log((-s_ab(1)-i0)/mu_R^2)"
+  coefficient_fields: [Q, Q(i), symbolic_limit_basis]
+  ordinary_reducer_direct_singular_substitution_forbidden: true
+  finite_field_log_comparison_forbidden: true
+  target_artifact_read_forbidden: true
+  known_answer_read_forbidden: true
+  superseded_root_read_forbidden: true
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-factorization-limit-input-family-production
+  ordered_artifact_types:
+    - Phase3AntiHolomorphicSoftKinematicsFamily
+    - Phase3FactorizationLimitChartBasisFamily
+    - Phase3FactorizationPhysicalBranchWitnessFamily
+    - Phase3FactorizationLimitInputFamilyReady
+    - Phase3FactorizationLimitInputFamilyManifest
+    - Phase3FactorizationLimitInputFamilyCleanReplay
+  production_artifact_count: 4
+  content_addressed_create_once: true
+  manifest_written_last: true
+  clean_replay_separate_fresh_run_last: true
+  registered_public_replay_zero_write: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  anti_holomorphic_soft_family_sha256: DRAFT_PENDING_BUILD
+  limit_chart_basis_sha256: DRAFT_PENDING_BUILD
+  physical_branch_witness_family_sha256: DRAFT_PENDING_BUILD
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_EXACT_FUNCTION_AND_LIMIT_EXPANSION_ARTIFACTS
+  frozen_kinematics_15_families_verified: true
+  physical_plus_i0_composition_and_path_verified: true
+  spinor_conventions_bound: true
+  exact_function_root_count_ready: 0
+  exact_limit_expansion_count_ready: 0
+  anti_holomorphic_soft_family_verified: true
+  holomorphic_soft_family_count_bound: 12
+  complete_soft_family_count: 20
+  dedicated_tau_chart_definition_count: 40
+  limit_chart_basis_ready: false
+  physical_branch_witness_family_ready: false
+  ordinary_reducer_direct_singular_substitution_used: false
+  finite_field_log_comparison_used: false
+  target_artifact_read: false
+  known_answer_read: false
+  superseded_root_read: false
+  registered_formal_inputs: false
+  factorization_theorem_claimed: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

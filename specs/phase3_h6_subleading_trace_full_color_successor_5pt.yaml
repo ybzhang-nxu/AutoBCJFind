@@ -1,0 +1,128 @@
+schema_version: 1
+stage_id: 5pt-phase3-h6-subleading-trace-full-color-successor-v1
+status: BLOCKED_ON_INTEGRATED_TWELVE_RING_FUNCTION_FAMILY_AND_POST_IBP_FULL_COLOR_ROUTE_LEDGER
+scope: target_unread_integrated_subleading_trace_and_full_color_hard_gate
+
+source_pins:
+  module_path: src/autobcj_minireplay/phase3_h6_subleading_trace_full_color_successor.py
+  module_sha256: 014ce59ec610f4cbca374bb1fe89e2407fdd81a5881c9fb4e97765c09c3ae90a
+  script_path: scripts/build_phase3_h6_subleading_trace_full_color_successor.py
+  script_sha256: b6483881f1e179777bce7692e57845c91c6b433b04254469108b5e85c4b5169d
+  test_path: tests/test_phase3_h6_subleading_trace_full_color_successor.py
+  test_sha256: d54704f2768edb1f89568f3a8cd88bed66096b5f3a0d2790fc5da2f72f9ee34a
+  documentation_path: docs/PHASE3_H6_SUBLEADING_TRACE_FULL_COLOR_SUCCESSOR.md
+  documentation_sha256: 3fc557c1d63be17672d617cd3e5cebf9b6a11c7b3a80d80e62eab303047b91f0
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  structural_module_path: src/autobcj_minireplay/phase3_h5_h6_structural.py
+  structural_module_sha256: fa0f57b1c5a9058a586608c5be6ee59b23a8da99c09f9d45f8eacb2c1516bdad
+  structural_spec_path: specs/phase3_h5_h6_structural_5pt.yaml
+  structural_spec_sha256: 3c862375fb19ad4dcc6b9226227581813f5780a66d4ffa3a4060dfacb4e3170b
+  color_projection_module_path: src/autobcj_minireplay/color_projection.py
+  color_projection_module_sha256: 459d4dff01b5aa7fb57d5e58dcac7afbf5e22baf17b04594b704036fca5f5bfb
+  color_projection_spec_path: specs/color_projection_5pt.yaml
+  color_projection_spec_sha256: 1acce09de1a5ddc28301b02f4b3ad4a06f7e0bed6843bc8ecfa80a31277d107b
+
+registered_structural_upstreams:
+  bundle:
+    path: artifacts/phase3-h5-h6-structural/Phase3H5H6StructuralBundle/e2e86fec18888531fd0510e31693c4c8165d2d126ecd5160732b7c5d23b25f9f.json
+    content_sha256: e2e86fec18888531fd0510e31693c4c8165d2d126ecd5160732b7c5d23b25f9f
+    artifact_type: Phase3H5H6StructuralBundle
+  H6_contract:
+    path: artifacts/phase3-h5-h6-structural/Phase3H6FullColorAffineAssemblyContract/5047c3061ec8f84e6d1ba95fa48343e06049c2b4900de26d9b5039f47ea60853.json
+    content_sha256: 5047c3061ec8f84e6d1ba95fa48343e06049c2b4900de26d9b5039f47ea60853
+    artifact_type: Phase3H6FullColorAffineAssemblyContract
+  clean_replay:
+    path: artifacts/phase3-h5-h6-structural/Phase3H5H6StructuralCleanReplay/1b020811771ae50faf10f4e70a90b0564d817a3c989788ee1049baa489c8be81.json
+    content_sha256: 1b020811771ae50faf10f4e70a90b0564d817a3c989788ee1049baa489c8be81
+    artifact_type: Phase3H5H6StructuralCleanReplay
+  color_projection:
+    path: artifacts/color-projection/color_projection_certificate.json
+    content_sha256: 507891fcbd09dadeb22e0a0ab560600d4b274489682ee0ef27523cbb1b62b91b
+    artifact_type: five_point_color_projection_certificate
+
+minimum_function_routing_upstreams:
+  integrated_twelve_ring_function_family:
+    ready: false
+    artifact_path: DRAFT_PENDING_INTEGRATED_FUNCTION_ROOT
+    artifact_sha256: DRAFT_PENDING_INTEGRATED_FUNCTION_ROOT
+    artifact_type: Phase3IntegratedTwelveRingFunctionFamily
+    required_status: H1_H5_INTEGRATED_TWELVE_RING_FUNCTION_FAMILY_REGISTERED
+    required_ring_component_count: 12
+  post_IBP_full_color_route_ledger:
+    ready: false
+    artifact_path: DRAFT_PENDING_POST_IBP_ROUTE_ROOT
+    artifact_sha256: DRAFT_PENDING_POST_IBP_ROUTE_ROOT
+    artifact_type: Phase3PostIBPFullColorRouteLedger
+    required_status: POST_IBP_297_GRAPH_TO_TWELVE_RING_ROUTE_LEDGER_REGISTERED
+    required_graph_count: 297
+    required_ring_count: 12
+
+color_hard_gate_contract:
+  graph_count: 297
+  ring_count: 12
+  single_trace_count: 12
+  double_trace_count: 10
+  ring_basis_order:
+    - R_12345
+    - R_12354
+    - R_12435
+    - R_12453
+    - R_12534
+    - R_12543
+    - R_13245
+    - R_13254
+    - R_13425
+    - R_13524
+    - R_14235
+    - R_14325
+  graph_to_ring_matrix_sha256: 66532d336d35cbbd59fdc73c5cefe7b065833b29ebaf429d3832e50f7cfed16d
+  ring_to_trace_matrix_sha256: 306c059f4694943a2f66462c3bbd4157761e01d4469942bf991e56d3c4e77668
+  structural_relation_sha256: 06506c82e213c3e7e9e1d694f5549407d767c606362459baf220141a3dfaf5a5
+  standard_COP_U1_relation_sha256: 90a33e7a6bbbcc6d51106b1da5636dc1ca97b9a9ae1730e004141b0feb0ca3db
+  COP_coefficient_check_count: 120
+  explicit_SU2_sample_count: 12
+  explicit_SU2_ring_rank: 6
+  explicit_SU3_sample_count: 16
+  explicit_SU3_ring_rank: 12
+  explicit_ring_trace_index_check_count: 336
+  explicit_amplitude_probe_check_count: 84
+  generic_N_proof_source: exact_Z_ring_to_reduced_trace_transform_not_finite_N_rank
+
+formal_artifact_contract:
+  artifact_root: artifacts/phase3-h6-subleading-trace-full-color-successor
+  ordered_artifact_types:
+    - Phase3H6FullColorHardGateContract
+    - Phase3H6FullColorIntegratedEvidence
+    - Phase3H6SubleadingTraceFullColorReady
+    - artifact_bundle_manifest
+    - Phase3H6SubleadingTraceFullColorCleanReplay
+  content_addressed_create_once: true
+  build_manifest_root_last: true
+  clean_replay_separate_fresh_run_root_last: true
+  recursive_inventory_exact: true
+
+formal_promotion_registry:
+  promotion_authorized: false
+  formal_replay_authorized: false
+  contract_sha256: DRAFT_PENDING_BUILD
+  integrated_evidence_sha256: DRAFT_PENDING_BUILD
+  ready_sha256: DRAFT_PENDING_BUILD
+  manifest_sha256: DRAFT_PENDING_BUILD
+  clean_replay_sha256: DRAFT_PENDING_REPLAY
+
+claim_boundary:
+  status: BLOCKED_ON_INTEGRATED_TWELVE_RING_FUNCTION_FAMILY_AND_POST_IBP_FULL_COLOR_ROUTE_LEDGER
+  readiness_inspection_only: true
+  registered_structural_color_prerequisite_reused: true
+  COP_U1_decoupling_bridge_verified: true
+  explicit_color_index_contract_verified: true
+  generic_N_basis_transform_verified: true
+  integrated_twelve_ring_function_family_ready: false
+  post_IBP_full_color_route_ledger_ready: false
+  integrand_color_structure_used_as_integrated_amplitude: false
+  external_target_read: false
+  H6_final_hard_gate_complete: false
+  registered_formal_hard_gate: false
+  scientific_full_numerator_certificate: false
+  persistent_artifact_count: 0

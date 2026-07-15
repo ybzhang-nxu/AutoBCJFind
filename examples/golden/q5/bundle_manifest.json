@@ -1,0 +1,122 @@
+{
+  "artifact_type": "artifact_bundle_manifest",
+  "content_hash": "00a4340b4c7432b7e26d7ac4b6a01de81c41abee3345768be1c939b11e07c777",
+  "metadata": {
+    "created_at": "2026-07-10T10:19:22Z"
+  },
+  "payload": {
+    "bundle_schema_version": 1,
+    "members": [
+      {
+        "artifact_type": "certificate:ExpressionCertificate",
+        "content_hash": "34264806ee7027179f45e6a87b2351a328f74bf676611f6013a292bf0d08829c",
+        "path": "certificates/ExpressionCertificate.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+        ]
+      },
+      {
+        "artifact_type": "certificate:HoldoutCertificate",
+        "content_hash": "434ad830f5cdd63c0667698e08753003824ef8dd999c6ba862578bd6ccef6327",
+        "path": "certificates/HoldoutCertificate.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+        ]
+      },
+      {
+        "artifact_type": "certificate:RankFiltrationCertificate",
+        "content_hash": "99471c1a9b539860fbdd8ffc06fbf914f56b55faf92031ddad04d55d9fa84987",
+        "path": "certificates/RankFiltrationCertificate.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8"
+        ]
+      },
+      {
+        "artifact_type": "certificate:ReconstructionCertificate",
+        "content_hash": "ed582db46ae1dce18001c0f97d24c9be79bd9e9b1b84be9033d93d8467eb48ff",
+        "path": "certificates/ReconstructionCertificate.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80"
+        ]
+      },
+      {
+        "artifact_type": "certificate:SpaceQuotientCertificate",
+        "content_hash": "a9649ab926dfc32192736d92b559a6d14efce8bb8f91b14a395c432538d301e6",
+        "path": "certificates/SpaceQuotientCertificate.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8"
+        ]
+      },
+      {
+        "artifact_type": "certificate:SymmetryCertificate",
+        "content_hash": "9cab7a537891e07fadc06b7e0cde103d11f7cf486e9881128eda56dd3e5e9570",
+        "path": "certificates/SymmetryCertificate.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8"
+        ]
+      },
+      {
+        "artifact_type": "run_manifest",
+        "content_hash": "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8",
+        "path": "manifests/run_manifest.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "99429cfa6157c462e62ba80977225ac747a1640e3df1444b20ce14adfdab8d2b"
+        ]
+      },
+      {
+        "artifact_type": "stage_spec",
+        "content_hash": "99429cfa6157c462e62ba80977225ac747a1640e3df1444b20ce14adfdab8d2b",
+        "path": "manifests/stage_spec.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": []
+      },
+      {
+        "artifact_type": "legacy_q_equation_system",
+        "content_hash": "f8acb635f7758a377c9965a61a9a7d54deba9eba28d3cefde13d47c6a68211e8",
+        "path": "raw/LegacyQEquationSystem.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "ac76927f38f77ac65a561528ff096bad9902c52fdccae4ce44694840be7db1d8"
+        ]
+      },
+      {
+        "artifact_type": "replay_summary",
+        "content_hash": "cf9f7b4fdc3e1f2c48c70c9418fd26d22aba0c1a9d11bb4231271976cc62754c",
+        "path": "reports/replay_summary.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "34264806ee7027179f45e6a87b2351a328f74bf676611f6013a292bf0d08829c",
+          "434ad830f5cdd63c0667698e08753003824ef8dd999c6ba862578bd6ccef6327",
+          "99471c1a9b539860fbdd8ffc06fbf914f56b55faf92031ddad04d55d9fa84987",
+          "9cab7a537891e07fadc06b7e0cde103d11f7cf486e9881128eda56dd3e5e9570",
+          "a9649ab926dfc32192736d92b559a6d14efce8bb8f91b14a395c432538d301e6",
+          "ed582db46ae1dce18001c0f97d24c9be79bd9e9b1b84be9033d93d8467eb48ff"
+        ]
+      },
+      {
+        "artifact_type": "coefficient_solution",
+        "content_hash": "354911bfc4cdaeffa68ac386d1fa432a7b0a763a3b87bd64b9243535fef7ee80",
+        "path": "solve/QCoefficientSolveArtifact.json",
+        "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+        "upstream_hashes": [
+          "f8acb635f7758a377c9965a61a9a7d54deba9eba28d3cefde13d47c6a68211e8"
+        ]
+      }
+    ],
+    "root_hashes": [
+      "cf9f7b4fdc3e1f2c48c70c9418fd26d22aba0c1a9d11bb4231271976cc62754c"
+    ]
+  },
+  "schema_version": 1,
+  "spec_hash": "319abec225b644fe7edb36461e0207b5fd9d9355c249bc6c957a1a0bb5cb1d2a",
+  "upstream_hashes": [
+    "cf9f7b4fdc3e1f2c48c70c9418fd26d22aba0c1a9d11bb4231271976cc62754c"
+  ]
+}

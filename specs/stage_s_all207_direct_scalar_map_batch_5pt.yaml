@@ -1,0 +1,163 @@
+schema_version: 1
+stage_id: 5pt-stage-s-all207-direct-scalar-map-batch-v1
+scope: answer_blind_all_207_fixed_profile_direct_scalar_maps_with_coefficient_independent_conservative_support
+
+source_pins:
+  module_path: src/autobcj_minireplay/stage_s_all207_direct_scalar_map_batch.py
+  module_sha256: 9ff805373ecf7f7be0cf085726daadfd9557b19d87cbe768595cd733cdd85b4f
+  script_path: scripts/build_stage_s_all207_direct_scalar_map_batch.py
+  script_sha256: 0773e0850edc622c75d8407bdee74e0499eb1ff88db99ca1bcd61e38d947f184
+  artifact_dag_path: src/autobcj_minireplay/artifact_dag.py
+  artifact_dag_sha256: 0cf55fe78fbc18c5c414d54c1049c29a4cd8c6d4235d7d8da4e87a79a27138d3
+  stage_s_module_path: src/autobcj_minireplay/stage_s_4d_scalarization_inventory.py
+  stage_s_module_sha256: 5d7170adaff2e53d839ee272f0a28a0566ccce8b8db336b5a9a03785366b4a02
+  residual_support_module_path: src/autobcj_minireplay/full_basis_residual_support_classification.py
+  residual_support_module_sha256: 44ed658d4e56d2bb4d116b7b7da7982ffb276c864ad3581b6d98d3fa625ef015
+  forbidden_production_imports:
+    - autobcj_minireplay.dynamic_kira_reduction
+    - autobcj_minireplay.symbolic_dynamic_kira_reduction
+    - autobcj_minireplay.integrand_reduction_bridge
+    - autobcj_minireplay.integrand_polynomial
+    - autobcj_minireplay.current_formula
+    - autobcj_minireplay.all_plus_benchmark
+    - autobcj_minireplay.stage04i.full_q_space
+    - autobcj_minireplay.stage04i.analytic_triple
+    - autobcj_minireplay.stage04i.legacy_q_data
+
+upstream_stage_s_4D:
+  stage_spec_path: specs/stage_s_4d_scalarization_inventory_5pt.yaml
+  stage_spec_raw_sha256: 47c958d6363b17b4c25d58ff2c3ac5a44bbfcddf28d2bc16476019d413de7f54
+  stage_spec_sha256: 5d746f899c53523b95ebd681b3659f2eeb215d0caf3a8bdfb22dcdea24ee61dc
+  artifact_root: artifacts/stage-s-4d-scalarization-inventory
+  certificate_type: StageS4DScalarizationInventoryCertificate
+  certificate_sha256: 83fb160552e259a585cd6c537c0438ef419045fdac02303020f607d72f49fdb6
+  clean_replay_type: StageS4DScalarizationInventoryCleanReplay
+  clean_replay_sha256: 1bf1874bb766c6668ae9590fc8da1e94ed06e5efc6f5ff5c516ad6d9d924fe36
+  profile_type: StageS4DAllPlusProfile
+  profile_sha256: 354a4a75acc27d7457f75864a31bad8ece60b8a1d4cfcf753e542f0c6bc0f985
+  descriptor_inventory_type: StageS4DDescriptorScalarizationInventory
+  descriptor_inventory_sha256: fe77175945952e162ecfba6c15a11e0e8740e5d4321f07fa67229faf168597a4
+  scalar_polynomial_cache_type: StageS4DScalarPolynomialCache
+  scalar_polynomial_cache_sha256: 60b189600f281114e8e00008988652aa35edf3dc6c1b1d501eff37317b795e03
+  direction0_inventory_type: StageS4DDirectionZeroScalarizationInventory
+  direction0_inventory_sha256: b148105194be1e156179c526caf928b64339cb0a0318d4fb4336c056c28df488
+  required_status: S_4D_SCALARIZATION_INVENTORY_READY_IBP_AND_OFFSHELL_PENDING
+  fixed_profile_id: GF1000273_seed73100273_positive_all_plus_reference_plus_1
+  fixed_profile_prime: 1000273
+  complete_descriptor_count: 1591610
+  direct_descriptor_count: 685295
+  zero_tree_blocked_descriptor_count: 906315
+  complete_tensor_signature_count: 24040
+  complete_route_signature_count: 181
+  complete_combination_count: 183160
+  direct_tensor_signature_count: 12925
+  direct_route_signature_count: 61
+  direct_combination_count: 70085
+
+upstream_residual_support:
+  stage_spec_path: specs/full_basis_residual_support_classification_5pt.yaml
+  stage_spec_raw_sha256: 4152226b937482f6059fdb18e3f8bbd5f6852abc4d3c8cfb51f3a7914804c404
+  stage_spec_sha256: 33713119e0bbbb720cdd57b2b968317b206eef4201f7fe80bde71630f626e1ec
+  artifact_root: artifacts/full-basis-residual-support-classification
+  certificate_type: FullBasisResidualSupportClassification
+  certificate_sha256: 2db8f03778463d471e8d2661ad734c214f2b4d3d48c7a7086802b893215369c5
+  clean_replay_type: FullBasisResidualSupportClassificationCleanReplay
+  clean_replay_sha256: 62c0df3e21061be88cae90d640bf0d0cf5ed2830c6100fb4045d5cce1394c43c
+  descriptor_dictionary_type: FullBasisPhysicalSourceDescriptorDictionary
+  descriptor_dictionary_sha256: d1bec8584a866250309ce031cdaa7cc6363ea12ad026dc95f346df0d8e6c1c8e
+  descriptor_ordered_chunk_count: 389
+  descriptor_ordered_chunk_commitments_sha256: c7b6a3f5a6399f184952da965913a81c3b3fd0e5630c5f234140c1dd418a7e3f
+  direction_type: FullBasisResidualDirectionClassification
+  direction_support_chunk_type: FullBasisResidualDirectionSupportChunk
+  direction_count: 207
+  direction_artifact_sha256s_sha256: 6ff65f4796c94f919390c4c68777dce67f8aba7f2ed9d3246180718e53a537d5
+  direction_support_ordered_chunk_count: 12008
+  direction_support_chunk_sha256s_sha256: ba2b44ae493109cc689ecbb0202cf47ff26471162b25e6b601c93c66214dece5
+  category_expanded_support_record_total: 48717945
+  required_status: S_BLIND_REDUCTION_PENDING
+
+pre_registered_472_structural_inventory:
+  construction: coefficient_independent_integer_exponent_generator_frozen_before_direction_support_is_opened
+  component_minimum: -4
+  component_maximum: 1
+  positive_entry_value: 1
+  negative_power_sum_bounds_by_positive_denominator_count:
+    "5": 0
+    "4": 4
+    "3": 3
+    2_adjacent: 3
+    2_nonadjacent: 2
+    "1": 3
+    "0": 2
+  adjacent_positive_denominator_pairs_zero_based: [[0, 1], [1, 2], [2, 3], [3, 4], [0, 4]]
+  ordered_exponent_count: 472
+  ordered_exponents_sha256: dcb8c1107b66b06cf4c22d822d4c86fa231d3cbce9ee62366696f3975cbf7111
+  route_scaleless_exponent_count: 296
+  route_scaleless_exponents_sha256: 53e7edb2ca5adda2aff43bb4ac7a77dc30fdafbd7854fdff26af32c23adb9ef3
+  conservative_or_actual_maps_may_not_be_selected_filtered_or_modified_by_this_inventory: true
+  no_reduction_table_artifact_or_backend_path_is_opened: true
+
+coefficient_independent_conservative_support:
+  affine_factor_kinds: [L, ROUTE_SQUARE]
+  external_constant_factor_kinds: [E, KDOT_E, NONZERO_TREE_INVERSE, PHYSICAL_S]
+  exponent_rule: denominator_powers_minus_any_nonnegative_five_exponent_with_total_degree_at_most_affine_factor_count
+  maximum_affine_factor_count: 4
+  maximum_overapprox_record_count_per_class: 126
+  descriptor_coefficients_and_fixed_profile_polynomial_coefficients_ignored: true
+  descriptor_to_descriptor_cancellation_ignored: true
+  route_scaleless_classes:
+    - polynomial_no_loop_denominator
+    - massless_tadpole_after_loop_shift
+    - adjacent_massless_external_bubble_after_loop_shift
+  nonadjacent_two_denominator_bubble_is_negative_control: true
+
+direction0_anchor:
+  upstream_direction_sha256: 33f48882a781cb41e85cb25969d06bed59e6238d4b152be70cac0594e57d3309
+  category_expanded_support_record_count: 16620
+  direct_support_record_count: 7660
+  zero_tree_blocked_support_record_count: 8960
+  direct_scalar_exponent_records:
+    - [[0, 0, 0, 1, 1], 138406]
+    - [[0, 0, 1, 1, 0], 773578]
+    - [[0, 1, 1, 0, 0], 298237]
+    - [[1, 0, 0, 0, 1], 810752]
+    - [[1, 1, 0, 0, 0], 657273]
+  direct_scalar_exponent_records_sha256: f17d1eece8dc009fec787857440301474cf4a00cfa6529d62b93c2efec9ce1d2
+  blocked_support_records_sha256: 0732965a2518f9e3485282cfc90aec7c75d5e62c50e48b2e08ee88bf2997a4d8
+
+artifact_plan:
+  descriptor_kernel_inventory_type: StageSAll207DescriptorKernelInventory
+  direction_scalar_map_type: StageSAll207DirectScalarMap
+  batch_type: StageSAll207DirectScalarMapBatch
+  clean_replay_type: StageSAll207DirectScalarMapBatchCleanReplay
+  blocker_type: StageSAll207DirectScalarMapBatchBlocker
+  direction_artifact_count: 207
+  content_addressed_create_once: true
+  strict_clean_replay_rescans_all_389_descriptor_chunks_and_all_12008_support_chunks: true
+  blocked_support_is_committed_but_never_emitted_as_scalar_integrals: true
+
+execution:
+  process_start_method: fork
+  direction_worker_count: 16
+  child_thread_count: 1
+  deterministic_ordered_results: true
+  execution_tuning_excluded_from_scientific_hash: true
+
+claim_boundary:
+  status: S_ALL207_DIRECT_SCALAR_MAP_BATCH_READY_REDUCTION_UNOPENED_OFFSHELL_LSZ_PENDING
+  S_layer_opened: true
+  S_layer_complete: false
+  all_207_direct_fixed_profile_scalar_maps_complete: true
+  all_207_coefficient_independent_conservative_supports_complete: true
+  pre_registered_472_coverage_compared_after_maps_are_built: true
+  integration_reduction_backend_opened: false
+  IBP_or_reduction_table_consumed: false
+  scaleless_theorem_applied_only_to_conservative_support_classification: true
+  zero_tree_blocked_support_resolved: false
+  regulated_offshell_or_LSZ_resolution_complete: false
+  current_207_dimensional_kernel_eliminated: false
+  integration_quotiented: false
+  generic_profile_or_helicity_inventory_complete: false
+  validation_data_consumed_to_select_profile_or_map: false
+  known_numerator_formula_or_benchmark_consumed: false
+  scientific_full_numerator_certificate: false
